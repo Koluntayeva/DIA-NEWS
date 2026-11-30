@@ -7,8 +7,455 @@
    events[]: {name, start, end?, place?, url?}: the conference calendar. Empty hides it. */
 const DIA_NEWS={
  "demo": false,
- "updated": "2026-11-29T03:06:13.120Z",
+ "updated": "2026-11-30T03:20:41.645Z",
  "items": [
+  {
+   "id": "nlhvP29jPTU",
+   "cat": "research",
+   "date": "2026-11-30",
+   "added": "2026-11-30T03:20:41.645Z",
+   "title": {
+    "ru": "Мышцы могут открыть новый способ борьбы с диабетом без инсулина",
+    "en": "Muscles may offer a new way to fight diabetes without insulin",
+    "kk": "Бұлшық еттер инсулинсіз диабетпен күресудің жаңа жолын ашуы мүмкін",
+    "de": "Muskeln könnten einen neuen Weg gegen Diabetes ohne Insulin eröffnen",
+    "es": "Los músculos podrían abrir una nueva vía contra la diabetes sin insulina"
+   },
+   "text": {
+    "ru": "Новое исследование рассматривает роль мышц в контроле уровня глюкозы без инсулина. Подробности в исходном материале ограничены.",
+    "en": "A new study examines how muscles could help control blood sugar without insulin. Details in the source are limited.",
+    "kk": "Жаңа зерттеуде бұлшық еттердің инсулинсіз қан глюкозасын бақылаудағы рөлі қаралады. Дереккөздегі мәліметтер шектеулі.",
+    "de": "Eine neue Studie untersucht, wie Muskeln den Blutzucker ohne Insulin beeinflussen könnten. Die Details der Quelle sind begrenzt.",
+    "es": "Un nuevo estudio analiza cómo los músculos podrían ayudar a controlar la glucosa sin insulina. Los detalles de la fuente son limitados."
+   },
+   "url": "https://newatlas.com/diabetes/muscles-diabetes-insulin-pathway/",
+   "src": "New Atlas",
+   "photoQuery": "muscle cells microscope",
+   "photo": {
+    "id": "u_QXug_1QuM90",
+    "url": "https://images.unsplash.com/photo-1714845596559-ae19bfdd46c3?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8N3x8bXVzY2xlJTIwY2VsbHMlMjBtaWNyb3Njb3BlfGVufDF8MHx8fDE3OTYwMDg4NDF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Bioscience Image Library by Fayette Reynolds",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/microscopic-view-of-plant-tissue-with-cells-QXug_1QuM90?utm_source=dia_news&utm_medium=referral",
+    "alt": "Microscopic view of plant tissue with cells"
+   },
+   "body": {
+    "ru": "Медицинский колледж Университета Цинциннати сообщил о ранее неизвестном способе, которым скелетные мышцы выводят глюкозу из крови без участия инсулина; об этом 30 ноября 2026 года написало издание New Atlas. Результаты опубликованы в журнале Communications Biology издательства Nature. Джудит А. Хейни, профессор-эмерит, является одним из корреспондирующих авторов, а первым автором указана Натали Норман.\n\nОбычно инсулин побуждает мышцы поглощать сахар. В этом исследовании команда стимулировала изолированные мышечные ткани животных в условиях без инсулина и обнаружила, что они всё равно активно усваивают значительное количество глюкозы по пути, не связанному с транспортёром GLUT4. Учёные из Медицинской школы Икана при Маунт-Синай помогли создать новый метод измерения такого поглощения.\n\nПуть, названный mSGLT, имеет общие черты с SGLT2, транспортёром в почках, на который нацелены некоторые существующие препараты для диабета, однако по ключевым признакам он отличается. По данным исследователей, инсулин не регулирует его активность, а для её работы нужна активность Na,K-ATPase-α2. На скелетные мышцы приходится около 40% мышечной ткани, и они служат основным депо глюкозы.\n\nАвторы полагают, что терапия, направленная на поглощение глюкозы мышцами, может быть столь же значимой, как ингибиторы SGLT2, которые снижают уровень сахара, заставляя почки выводить избыток глюкозы с мочой. Открытие может стать основой для лечения диабета, гипергликемии и других состояний, где инсулин участвует в регуляции уровня глюкозы в крови.\n\nСуществуют и важные ограничения. Работа проведена на мышиных моделях, а учёным ещё предстоит установить конкретные белки этого пути, а не только его свойства. До появления нового лечения нужны дополнительные исследования.",
+    "en": "A team at the University of Cincinnati's College of Medicine has reported a previously unknown way in which skeletal muscle draws glucose out of the blood without insulin, according to a New Atlas report dated 30 November 2026. The findings appeared in the Nature journal Communications Biology. Judith A. Heiny, a professor emerita, is one of the corresponding authors, and Natalie Norman is the first author.\n\nNormally, insulin prompts muscle to take in sugar. In this study, the team stimulated isolated muscle tissue from animal models under insulin-free conditions and found that it still absorbed a large amount of glucose through a route that does not involve the GLUT4 transporter. Scientists at the Icahn School of Medicine at Mount Sinai helped develop a new method for measuring this uptake.\n\nThe pathway, called mSGLT, shares some features with SGLT2, a kidney transporter that existing diabetes drugs target, yet it differs in important ways. The researchers report that insulin does not regulate it and that it requires Na,K-ATPase-α2 activity. Skeletal muscle accounts for about 40% of muscle tissue and acts as a major glucose reservoir.\n\nThe authors suggest that a therapy aimed at muscle glucose uptake could be as significant as SGLT2 inhibitors, which lower blood sugar by prompting the kidneys to excrete excess glucose in urine. The discovery could open the way to treatments for diabetes, hyperglycemia and other conditions in which insulin plays a role in blood glucose control.\n\nImportant limits remain. The work was done in mouse models, and scientists still need to pinpoint the actual proteins behind the pathway, not only its properties. More research is needed before any new treatment exists.",
+    "kk": "Цинциннати университетінің медицина колледжінің зерттеушілері бұрын белгісіз болған жолды ашты: қаңқа бұлшықеттері қанағы глюкозаны инсулинсіз сіңіреді. Бұл туралы New Atlas 2026 жылғы 30 қарашада хабарлады. Нәтижелер Nature баспасының Communications Biology журналында жарияланды. Корреспондент авторлардың бірі — профессор-эмерит Джудит А. Хейни, ал бірінші автор — Натали Норман.\n\nӘдетте инсулин бұлшықетті қантты сіңіруге итермелейді. Зерттеуде топ жануарлардың оқшауланған бұлшықет тінін инсулинсіз жағдайда ынталандырды және олардың GLUT4 тасымалдаушысына қатыспайтын жол арқылы да глюкозаны едәуір мөлшерде сіңіретінін анықтады. Маунт-Синай Икан медицина мектебінің ғалымдары осы сіңіруді өлшеудің жаңа әдісін жасауға көмектесті.\n\nmSGLT деп аталатын бұл жол бүйректегі SGLT2 тасымалдаушысына кейбір белгілері бойынша ұқсас, оны қолданыстағы диабет дәрілері нысанаға алады, алайда маңызды жақтарынан өзгеше. Зерттеушілердің айтуынша, инсулин оны реттемейді, ал жұмыс істеуі үшін Na,K-ATPase-α2 белсенділігі қажет. Қаңқа бұлшықеттері бұлшықет тінінің шамамен 40%-ын құрайды және глюкозаның негізгі қоймасы болып табылады.\n\nАвторлардың пікірінше, бұлшықет арқылы глюкозаны сіңіруге бағытталған емдеу SGLT2 ингибиторлары сияқты маңызды болуы мүмкін; ол бүйректі артық глюкозаны зәрмен шығаруға итермелеп, қант деңгейін төмендетеді. Бұл ашылым диабетке, гипергликемияға және инсулиннің қан глюкозасын реттеуге қатысатын басқа жағдайларға арналған емдеуге жол ашуы мүмкін.\n\nМаңызды шектеулер бар. Жұмыс тышқан модельдерінде жүргізілді, ал ғалымдарға бұл жолдағы нақты ақуыздарды, тек оның қасиеттерін ғана емес, анықтау әлі қажет. Жаңа емдеу пайда болғанға дейін қосымша зерттеулер керек.",
+    "de": "Ein Team der Medizinischen Fakultät der University of Cincinnati hat einen bisher unbekannten Weg beschrieben, über den Skelettmuskeln Glukose ohne Insulin aus dem Blut aufnehmen; darüber berichtete New Atlas am 30. November 2026. Die Ergebnisse erschienen in der Nature-Zeitschrift Communications Biology. Judith A. Heiny, Professorin emerita, ist eine der korrespondierenden Autorinnen, Erstautorin ist Natalie Norman.\n\nNormalerweise veranlasst Insulin die Muskeln, Zucker aufzunehmen. Das Team stimulierte isoliertes Muskelgewebe von Tiermodellen unter insulinfreien Bedingungen und stellte fest, dass es dennoch viel Glukose über einen Weg aufnimmt, der nicht den Transporter GLUT4 nutzt. Wissenschaftler der Icahn School of Medicine am Mount Sinai halfen, eine neue Messmethode für diese Aufnahme zu entwickeln.\n\nDer Weg mSGLT ähnelt in einigen Eigenschaften SGLT2, einem Nierentransporter, auf den bestehende Diabetesmedikamente zielen, unterscheidet sich aber in wichtigen Punkten. Laut den Forschern wird er nicht durch Insulin reguliert und benötigt Na,K-ATPase-α2-Aktivität. Skelettmuskeln machen etwa 40 % des Muskelgewebes aus und dienen als großer Glukosespeicher.\n\nDie Autoren halten es für möglich, dass eine Therapie, die auf die Glukoseaufnahme in den Muskeln zielt, ebenso bedeutsam sein könnte wie SGLT2-Hemmer, die den Blutzucker senken, indem sie die Nieren zur Ausscheidung überschüssiger Glukose im Urin anregen. Die Entdeckung könnte den Weg zu Behandlungen von Diabetes, Hyperglykämie und anderen Zuständen ebnen, bei denen Insulin an der Blutzuckerregulation beteiligt ist.\n\nEs bleiben wichtige Grenzen. Die Arbeit wurde an Mausmodellen durchgeführt, und die Forscher müssen noch die konkreten beteiligten Proteine bestimmen, nicht nur die Eigenschaften des Weges. Bis eine neue Behandlung verfügbar ist, sind weitere Untersuchungen nötig.",
+    "es": "Un equipo de la Facultad de Medicina de la Universidad de Cincinnati describió una vía hasta ahora desconocida por la que el músculo esquelético capta glucosa de la sangre sin insulina, según informó New Atlas el 30 de noviembre de 2026. Los resultados se publicaron en la revista Communications Biology, del grupo Nature. Judith A. Heiny, profesora emérita, es una de las autoras correspondientes, y la primera autora es Natalie Norman.\n\nNormalmente, la insulina induce a los músculos a absorber azúcar. En el estudio, el equipo estimuló tejido muscular aislado de modelos animales en condiciones sin insulina y comprobó que aún absorbía una cantidad considerable de glucosa por una ruta que no depende del transportador GLUT4. Científicos de la Escuela de Medicina Icahn del Monte Sinaí ayudaron a desarrollar un nuevo método para medir esa captación.\n\nLa vía, llamada mSGLT, comparte algunas características con SGLT2, un transportador renal al que apuntan fármacos existentes para la diabetes, pero difiere de él en aspectos importantes. Según los investigadores, la insulina no la regula y necesita la actividad de Na,K-ATPasa-α2. El músculo esquelético representa alrededor del 40 % del tejido muscular y funciona como un gran depósito de glucosa.\n\nLos autores sugieren que una terapia dirigida a la captación de glucosa por los músculos podría ser tan relevante como los inhibidores de SGLT2, que reducen el azúcar en sangre al hacer que los riñones eliminen el exceso de glucosa por la orina. El hallazgo podría abrir la puerta a tratamientos para la diabetes, la hiperglucemia y otras afecciones en las que la insulina participa en el control de la glucosa.\n\nQuedan límites importantes. El trabajo se hizo en modelos de ratón, y los científicos aún deben identificar las proteínas concretas de esta vía, no solo sus propiedades. Hacen falta más investigaciones antes de que exista un nuevo tratamiento."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Доля скелетных мышц в мышечной ткани",
+      "en": "Share of skeletal muscle in muscle tissue",
+      "kk": "Қаңқа бұлшықеттерінің бұлшықет тіндеріндегі үлесі",
+      "de": "Anteil der Skelettmuskeln am Muskelgewebe",
+      "es": "Proporción del músculo esquelético en el tejido muscular"
+     },
+     "v": {
+      "ru": "около 40%",
+      "en": "about 40%",
+      "kk": "шамамен 40%",
+      "de": "etwa 40 %",
+      "es": "alrededor del 40 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlWRT9vYz01",
+   "cat": "access",
+   "stage": "policy",
+   "date": "2026-11-30",
+   "added": "2026-11-30T03:20:41.645Z",
+   "title": {
+    "ru": "В Южной Корее с 1 декабря страховое покрытие помп для инсулина при диабете 2 типа получат только пациенты с низким уровнем С-пептида",
+    "en": "South Korea to cover insulin pumps for type 2 diabetes from December 1 only for patients with low C-peptide results",
+    "kk": "Оңтүстік Кореяда 2 типті диабетке арналған инсулин помпаларына сақтандыру төлемі 1 желтоқсаннан бастап тек С-пептид деңгейі төмен пациенттерге беріледі",
+    "de": "Südkorea übernimmt ab 1. Dezember die Kosten für Insulinpumpen bei Typ-2-Diabetes nur bei niedrigen C-Peptid-Werten",
+    "es": "Corea del Sur cubrirá las bombas de insulina para diabetes tipo 2 desde el 1 de diciembre solo con resultados bajos de péptido C"
+   },
+   "text": {
+    "ru": "Новые правила страхового покрытия вступают в силу 1 декабря и зависят от результатов теста на С-пептид.",
+    "en": "New coverage rules take effect on December 1 and depend on C-peptide test results.",
+    "kk": "Жаңа сақтандыру ережелері 1 желтоқсанда күшіне енеді және С-пептид тестінің нәтижесіне байланысты.",
+    "de": "Die neuen Regeln zur Kostenübernahme gelten ab dem 1. Dezember und hängen von den C-Peptid-Testergebnissen ab.",
+    "es": "Las nuevas normas de cobertura entran en vigor el 1 de diciembre y dependen de los resultados de la prueba de péptido C."
+   },
+   "url": "https://www.techtimes.com/articles/331771/20261129/south-korea-insulin-pump-coverage-type-2-starts-december-1-only-low-c-peptide-test-results.htm",
+   "src": "Tech Times",
+   "photoQuery": "insulin pump on table",
+   "local": true,
+   "photo": {
+    "id": "u_iGUKuAx5bl4",
+    "url": "https://images.unsplash.com/photo-1749491863395-81f265fa930b?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8aW5zdWxpbiUyMHB1bXAlMjBvbiUyMHRhYmxlfGVufDF8MHx8fDE3OTYwMDg4NDJ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Vagaro",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-card-reader-sits-on-a-table-iGUKuAx5bl4?utm_source=dia_news&utm_medium=referral",
+    "alt": "A card reader sits on a table"
+   },
+   "body": {
+    "ru": "С 1 декабря 2026 года национальная страховка Южной Кореи начнёт компенсировать инсулиновые помпы и датчики непрерывного мониторинга глюкозы (CGM) пациентам с диабетом 2 типа. Условие жёсткое: одного диагноза диабета 2 типа недостаточно. Анализы должны показать, что поджелудочная железа вырабатывает очень мало инсулина, что определяется по уровню С-пептида.\n\nМинистерство здравоохранения и социального обеспечения оценивает, что около 11 000 пациентов с тяжёлой формой диабета 2 типа получат право на помощь впервые. Предусмотрены два уровня: для тех, кто зарегистрирован с новой категорией инвалидности из-за нарушения работы поджелудочной железы, и для тех, у кого результаты тестов на секрецию инсулина ниже установленных порогов, но регистрации нет. Нужно также быть зарегистрированным в Национальной службе медицинского страхования (NHIS).\n\nСроки важны для документов. Покрытие распространяется только на рецепты, выписанные 1 декабря или позже; рецепт, выписанный в ноябре, сохраняет прежние правила, даже если его выкупят в декабре. Пересмотренное уведомление министерства от 20 ноября также задаёт размер выплат в зависимости от возраста. В примере министерства пациент от 19 до 34 лет, купивший помпу за 4,5 млн вон, заплатит 450 000 вон при регистрации с нарушением поджелудочной железы или 1,35 млн вон по уровню «недостаточности островков». Обычно пациенты сначала оплачивают устройство, а затем получают возмещение от NHIS.\n\nКритика сохраняется. Ким Чжун-хва, глава страхового направления Корейской ассоциации диабета, на октябрьском симпозиуме предупредил, что показатели С-пептида меняются вместе с уровнем глюкозы и работой почек, поэтому опора только на него может исключить пациентов с похожими клиническими потребностями. Он предложил комплексный индекс тяжести. Стандарты помощи Американской диабетической ассоциации на 2026 год, напротив, не требуют уровня С-пептида перед началом инсулиновой помповой терапии.",
+    "en": "From December 1, 2026, South Korea's national health insurance will begin paying for insulin pumps and continuous glucose monitor (CGM) sensors for adults with type 2 diabetes. The rule is narrow: a type 2 diagnosis alone is not enough. Lab results must show that the pancreas produces very little insulin, which is judged by C-peptide levels.\n\nThe Ministry of Health and Welfare expects about 11,000 people with severe type 2 diabetes to become newly eligible. There are two tiers: one for patients registered with the new pancreatic disability category, and one for patients whose insulin-secretion test results fall below set thresholds without that registration. Eligible people must also be enrolled with the National Health Insurance Service (NHIS).\n\nTiming matters for paperwork. Coverage applies only to prescriptions issued on or after December 1; a prescription written in November keeps the old rules even if it is filled in December. The ministry's revised notice, dated November 20, also sets payment levels by age. In the ministry's example, a patient aged 19 to 34 who buys a 4.5 million won pump would pay 450,000 won if registered with pancreatic disorder, or 1.35 million won under the islet-insufficiency tier. Patients generally pay for the device first and then claim reimbursement from NHIS.\n\nCriticism remains. Kim Jong-hwa, insurance director of the Korean Diabetes Association, warned at an October symposium that C-peptide readings shift with blood glucose and kidney function, so relying on them alone could exclude patients with similar clinical needs. He proposed a composite severity index. By contrast, the American Diabetes Association's 2026 Standards of Care do not require a C-peptide level before starting insulin pump therapy.",
+    "kk": "2026 жылдың 1 желтоқсанынан бастап Оңтүстік Корея ұлттық медициналық сақтандыруы 2-типті диабеті бар ересектерге инсулин помпаларын және глюкозаны үздіксіз өлшейтін датчиктерді (CGM) өтеуді бастайды. Ереже тар: тек 2-типті диабет диагнозы жеткіліксіз. Зертханалық нәтижелер ұйқы безі өте аз инсулин өндіретінін көрсетуі керек, бұл С-пептид деңгейімен бағаланады.\n\nДенсаулық сақтау және әлеуметтік қамсыздандыру министрлігінің болжамынша, ауыр 2-типті диабеті бар шамамен 11 000 адам жаңадан құқық алады. Екі деңгей бар: ұйқы безінің бұзылуына байланысты жаңа мүгедектік санатында тіркелген пациенттерге және инсулин бөлінуі тестілерінің нәтижелері белгіленген шектен төмен, бірақ мұндай тіркеуі жоқ пациенттерге арналған. Құқық алушылар Ұлттық медициналық сақтандыру қызметінде (NHIS) тіркелуі тиіс.\n\nҚұжаттар үшін уақыт маңызды. Қамту тек 1 желтоқсанда немесе одан кейін жазылған рецепттерге қолданылады; қарашада жазылған рецепт желтоқсанда алынса да, бұрынғы ережелерде қалады. Министрліктің 20 қарашадағы түзетілген хабарламасы төлем мөлшерін жасқа қарай белгілейді. Министрлік мысалында 19-дан 34-ке дейінгі пациент 4,5 млн вонға помпа сатып алса, ұйқы безінің бұзылысы бойынша тіркелген жағдайда 450 000 вон, ал аралдық жеткіліксіздік деңгейінде 1,35 млн вон төлейді. Әдетте пациенттер алдымен құрылғыға ақы төлеп, содан кейін NHIS-тен өтем сұрайды.\n\nСын әлі де бар. Корей диабет қауымдастығының сақтандыру директоры Ким Чжон-хва қазанда өткен симпозиумда С-пептид көрсеткіштерінің қант деңгейі мен бүйрек жұмысына байланысты өзгеретінін және тек соған сүйену ұқсас клиникалық қажеттілігі бар пациенттерді шеттетуі мүмкін екенін ескертті. Ол құрама ауырлық индексін ұсынды. Керісінше, Американдық диабет қауымдастығының 2026 жылғы стандарттары инсулин помпасы терапиясын бастамас бұрын С-пептид деңгейін талап етпейді.",
+    "de": "Ab dem 1. Dezember 2026 übernimmt die nationale Krankenversicherung Südkoreas die Kosten für Insulinpumpen und kontinuierliche Glukosemessgeräte (CGM) für Erwachsene mit Typ-2-Diabetes. Die Regelung ist eng gefasst: Die Diagnose Typ-2-Diabetes allein genügt nicht. Laborwerte müssen zeigen, dass die Bauchspeicheldrüse nur sehr wenig Insulin produziert, was anhand des C-Peptid-Spiegels beurteilt wird.\n\nDas Gesundheitsministerium rechnet damit, dass rund 11.000 Menschen mit schwerem Typ-2-Diabetes neu anspruchsberechtigt werden. Es gibt zwei Stufen: eine für Patienten mit der neu geschaffenen Behinderungskategorie wegen Bauchspeicheldrüsenstörung und eine für Patienten, deren Insulinsekretionstests unter festgelegten Schwellenwerten liegen, ohne diese Registrierung. Berechtigte müssen außerdem beim National Health Insurance Service (NHIS) registriert sein.\n\nDer Zeitpunkt ist für die Abrechnung entscheidend. Die Leistung gilt nur für Rezepte, die am 1. Dezember oder später ausgestellt werden; ein im November ausgestelltes Rezept behält die alten Regeln, auch wenn es im Dezember eingelöst wird. Die überarbeitete Mitteilung des Ministeriums vom 20. November legt die Zuzahlungen zudem nach Alter fest. Im Beispiel des Ministeriums zahlt ein 19- bis 34-jähriger Patient, der eine Pumpe für 4,5 Millionen Won kauft, 450.000 Won bei Registrierung wegen Bauchspeicheldrüsenstörung oder 1,35 Millionen Won in der Stufe der Inselinsuffizienz. In der Regel bezahlen Patienten das Gerät zuerst und beantragen die Erstattung danach bei der NHIS.\n\nDie Kritik bleibt. Kim Jong-hwa, Versicherungsdirektor der Koreanischen Diabetes-Gesellschaft, warnte auf einem Symposium im Oktober, dass C-Peptid-Werte mit Blutzucker und Nierenfunktion schwanken; wer sich allein darauf stützt, könnte klinisch ähnliche Patienten ausschließen. Er schlug einen zusammengesetzten Schweregradindex vor. Die Standards of Care 2026 der American Diabetes Association verlangen dagegen keinen C-Peptid-Wert vor Beginn einer Insulinpumpentherapie.",
+    "es": "Desde el 1 de diciembre de 2026, el seguro nacional de salud de Corea del Sur empezará a financiar bombas de insulina y sensores de monitorización continua de glucosa (CGM) para adultos con diabetes tipo 2. La norma es estrecha: el diagnóstico de diabetes tipo 2 por sí solo no basta. Los análisis deben mostrar que el páncreas produce muy poca insulina, lo que se juzga por los niveles de péptido C.\n\nEl Ministerio de Sanidad y Bienestar calcula que unas 11.000 personas con diabetes tipo 2 grave pasarán a tener derecho a la cobertura. Hay dos niveles: uno para pacientes inscritos en la nueva categoría de discapacidad por trastorno pancreático, y otro para quienes tienen resultados de pruebas de secreción de insulina por debajo de los umbrales fijados, sin esa inscripción. Los beneficiarios también deben estar registrados en el Servicio Nacional de Seguro de Salud (NHIS).\n\nEl momento importa para los trámites. La cobertura se aplica solo a recetas emitidas el 1 de diciembre o después; una receta de noviembre mantiene las normas antiguas aunque se retire en diciembre. El aviso revisado del ministerio, fechado el 20 de noviembre, también fija los pagos según la edad. En el ejemplo del ministerio, un paciente de 19 a 34 años que compre una bomba de 4,5 millones de wones pagaría 450.000 wones si está inscrito por trastorno pancreático, o 1,35 millones de wones en el nivel de insuficiencia de los islotes. Normalmente, los pacientes pagan primero el dispositivo y después reclaman el reembolso al NHIS.\n\nLas críticas persisten. Kim Jong-hwa, director de seguros de la Asociación Coreana de Diabetes, advirtió en un simposio de octubre que las lecturas de péptido C cambian según la glucosa en sangre y la función renal, por lo que depender solo de ellas podría excluir a pacientes clínicamente similares. Propuso un índice de gravedad compuesto. En cambio, los Estándares de Atención 2026 de la Asociación Americana de Diabetes no exigen un nivel de péptido C antes de empezar la terapia con bomba de insulina."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Новых получателей покрытия",
+      "en": "Newly eligible patients",
+      "kk": "Жаңадан құқық алатын пациенттер",
+      "de": "Neu anspruchsberechtigte Patienten",
+      "es": "Pacientes recién elegibles"
+     },
+     "v": {
+      "ru": "около 11 000",
+      "en": "about 11,000",
+      "kk": "шамамен 11 000",
+      "de": "etwa 11.000",
+      "es": "unos 11.000"
+     }
+    },
+    {
+     "k": {
+      "ru": "Помпа 4,5 млн вон (пример, возраст 19–34)",
+      "en": "4.5 million won pump (example, ages 19–34)",
+      "kk": "4,5 млн вонлық помпа (мысал, 19–34 жас)",
+      "de": "Pumpe für 4,5 Mio. Won (Beispiel, 19–34 Jahre)",
+      "es": "Bomba de 4,5 millones de wones (ejemplo, 19–34 años)"
+     },
+     "v": {
+      "ru": "450 000 вон при нарушении работы поджелудочной железы",
+      "en": "450,000 won with pancreatic disorder",
+      "kk": "ұйқы безі бұзылысы кезінде 450 000 вон",
+      "de": "450.000 Won bei Bauchspeicheldrüsenstörung",
+      "es": "450.000 wones con trastorno pancreático"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nFveD9vYz01",
+   "cat": "market",
+   "stage": "report",
+   "date": "2026-11-29",
+   "added": "2026-11-30T03:20:41.645Z",
+   "title": {
+    "ru": "Москва стала лидером по продажам российских лекарств от диабета и ожирения",
+    "en": "Moscow leads sales of Russian drugs for diabetes and obesity",
+    "kk": "Мәскеу диабет пен семіздікке қарсы отандық дәрілер сатылымында көшбасшы болды",
+    "de": "Moskau führt bei den Verkäufen russischer Medikamente gegen Diabetes und Adipositas",
+    "es": "Moscú lidera las ventas de medicamentos rusos contra la diabetes y la obesidad"
+   },
+   "text": {
+    "ru": "По данным сообщения, столица опередила другие регионы по продажам отечественных препаратов для лечения диабета и ожирения.",
+    "en": "According to the report, the capital outpaced other regions in sales of domestic drugs for diabetes and obesity.",
+    "kk": "Хабарламаға сәйкес, астана диабет пен семіздікті емдеуге арналған отандық дәрілер сатылымында басқа өңірлерден озып шықты.",
+    "de": "Laut Bericht lag die Hauptstadt beim Verkauf einheimischer Medikamente gegen Diabetes und Adipositas vor anderen Regionen.",
+    "es": "Según el informe, la capital superó a otras regiones en ventas de medicamentos nacionales para la diabetes y la obesidad."
+   },
+   "url": "https://news.mail.ru/politics/73275970/",
+   "src": "https://mos.news/",
+   "photoQuery": "pharmacy shelves",
+   "local": true,
+   "photo": {
+    "id": "u_lile4HrTcvQ",
+    "url": "https://images.unsplash.com/photo-1789108978116-2763682414a4?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTh8fHBoYXJtYWN5JTIwc2hlbHZlc3xlbnwxfDB8fHwxNzk2MDA4ODQyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Cheung Yin",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/pharmacy-interior-with-stocked-product-shelves-lile4HrTcvQ?utm_source=dia_news&utm_medium=referral",
+    "alt": "A brightly lit pharmacy interior with shelves stocked with various health and beauty products"
+   },
+   "body": {
+    "ru": "Москва занимает первое место в стране по объёму продаж отечественных препаратов на основе семаглутида и тирзепатида. Эти вещества используют при лечении диабета и для снижения массы тела. Данные 29 ноября 2026 года сообщили РИА Новости аналитики Центра развития перспективных технологий (ЦРПТ). За первые десять месяцев года в столице зафиксировали почти 2,2 млн упаковок, а точнее 2,18 млн.\n\nСледом за столицей идут Московская область с 1,43 млн упаковок, Санкт-Петербург с примерно 1 млн, Краснодарский край с 0,87 млн и Ростовская область с 0,45 млн. По словам аналитиков, на эти пять регионов приходится около 40% потребления отечественных препаратов указанных групп.\n\nВ ряде регионов спрос вырос в несколько раз. В Туве он увеличился в восемь раз, в Дагестане в 5,5 раза, в Чечне в 4,7 раза, в Еврейской автономной области в 4,5 раза, в Кабардино-Балкарии в 4,3 раза. В ЦРПТ подчеркнули, что такой рост объясняется низкой исходной долей потребления.\n\nСредняя цена упаковки в 2026 году заметно различалась по стране. По данным ЦРПТ, разброс составил от 5 428 рублей в Костромской области до 9 021 рубля в Магаданской области. Дальнейших шагов или прогнозов в материале не описано.",
+    "en": "Moscow ranks first in Russia for sales of domestically produced drugs based on semaglutide and tirzepatide, substances used in diabetes treatment and for weight reduction. The figures, published on 29 November 2026, come from analysts at the Center for the Development of Advanced Technologies (CRPT), who spoke to RIA Novosti. In the first ten months of the year, the capital recorded almost 2.2 million packs, more precisely 2.18 million.\n\nBehind Moscow come Moscow Oblast with 1.43 million packs, St Petersburg with roughly 1 million, Krasnodar Krai with 0.87 million and Rostov Oblast with 0.45 million. According to the analysts, these five regions account for about 40% of consumption of domestic preparations in these groups.\n\nIn several regions, demand rose many times over. In Tyva it grew eightfold, in Dagestan 5.5 times, in Chechnya 4.7 times, in the Jewish Autonomous Oblast 4.5 times and in Kabardino-Balkaria 4.3 times. CRPT stressed that such jumps reflect a low starting level of consumption.\n\nThe average price of a pack in 2026 varied considerably across the country. According to CRPT, it ranged from 5 428 rubles in Kostroma Oblast to 9 021 rubles in Magadan Oblast. The article describes no further steps or forecasts.",
+    "kk": "Мәскеу семаглутид пен тирзепатид негізіндегі отандық дәрі-дәрмектердің сатылымы бойынша Ресейде бірінші орында. Бұл заттар қант диабетін емдеуде және дене салмағын азайтуда қолданылады. 2026 жылғы 29 қарашада жарияланған деректерді «Гуманитарлық» РИА Новости агенттігіне Озық технологияларды дамыту орталығы (ЦРПТ) талдаушылары хабарлады. Жылдың алғашқы он айында астанада шамамен 2,2 млн орам, нақтырақ айтқанда 2,18 млн орам сатылған.\n\nМәскеуден кейін Мәскеу облысы 1,43 млн орам, Санкт-Петербург шамамен 1 млн, Краснодар өлкесі 0,87 млн және Ростов облысы 0,45 млн ораммен келеді. Талдаушылардың айтуынша, осы бес өңірге осы топтағы отандық препараттардың тұтынылуының шамамен 40% келеді.\n\nКейбір өңірлерде сұраныс бірнеше есеге өсті. Тывада сегіз есеге, Дағыстанда 5,5 есеге, Шешенстанда 4,7 есеге, Еврей автономиялық облысында 4,5 есеге, Қабардин-Балқарияда 4,3 есеге өскен. ЦРПТ бұл секіруді тұтынудың бастапқы деңгейінің төмен болуымен түсіндірді.\n\n2026 жылы бір орамның орташа бағасы елге қарай едәуір ауытқыған. ЦРПТ деректері бойынша, ол Қостанай облысындағы Кострома облысындағы 5 428 рубльден Магадан облысындағы 9 021 рубльге дейін болған. Материалда одан әрі қадамдар немесе болжамдар сипатталмаған.",
+    "de": "Moskau liegt in Russland beim Absatz von im Inland hergestellten Arzneimitteln auf Basis von Semaglutid und Tirzepatid an der Spitze. Diese Wirkstoffe werden bei Diabetes und zur Gewichtsreduktion eingesetzt. Die am 29. November 2026 veröffentlichten Zahlen stammen von Analysten des Zentrums für die Entwicklung fortschrittlicher Technologien (ZRPT), die mit der Nachrichtenagentur RIA Novosti sprachen. In den ersten zehn Monaten des Jahres wurden in der Hauptstadt knapp 2,2 Millionen Packungen registriert, genauer 2,18 Millionen.\n\nHinter Moskau folgen das Moskauer Gebiet mit 1,43 Millionen Packungen, Sankt Petersburg mit rund 1 Million, die Region Krasnodar mit 0,87 Millionen und das Gebiet Rostow mit 0,45 Millionen. Laut den Analysten entfallen auf diese fünf Regionen etwa 40 Prozent des Verbrauchs an inländischen Präparaten dieser Gruppen.\n\nIn mehreren Regionen hat sich die Nachfrage um ein Vielfaches erhöht. In Tuwa wuchs sie auf das Achtfache, in Dagestan um das 5,5-Fache, in Tschetschenien um das 4,7-Fache, im Autonomen Jüdischen Gebiet um das 4,5-Fache und in Kabardino-Balkarien um das 4,3-Fache. Das ZRPT betonte, dass solche Sprünge auf ein niedriges Ausgangsniveau des Verbrauchs zurückzuführen sind.\n\nDer durchschnittliche Preis pro Packung schwankte 2026 im Land erheblich. Laut ZRPT lag er zwischen 5 428 Rubel im Gebiet Kostroma und 9 021 Rubel im Gebiet Magadan. Weitere Schritte oder Prognosen werden in dem Bericht nicht beschrieben.",
+    "es": "Moscú encabeza en Rusia las ventas de medicamentos de fabricación nacional a base de semaglutida y tirzepatida, sustancias que se usan para tratar la diabetes y para reducir el peso corporal. Las cifras, publicadas el 29 de noviembre de 2026, proceden de analistas del Centro para el Desarrollo de Tecnologías Avanzadas (CRPT), que hablaron con la agencia RIA Novosti. En los primeros diez meses del año, la capital registró casi 2,2 millones de envases, concretamente 2,18 millones.\n\nDetrás de Moscú aparecen la región de Moscú con 1,43 millones de envases, San Petersburgo con cerca de 1 millón, el krai de Krasnodar con 0,87 millones y la región de Rostov con 0,45 millones. Según los analistas, esas cinco regiones concentran alrededor del 40 % del consumo de preparados nacionales de estos grupos.\n\nEn algunas regiones la demanda creció varias veces. En Tuvá aumentó ocho veces, en Daguestán 5,5 veces, en Chechenia 4,7 veces, en el Óblast Autónomo Judío 4,5 veces y en Kabardino-Balkaria 4,3 veces. El CRPT subrayó que estos saltos reflejan un nivel inicial de consumo bajo.\n\nEl precio medio de un envase en 2026 varió notablemente según la región. Según el CRPT, osciló entre 5 428 rublos en el óblast de Kostromá y 9 021 rublos en el óblast de Magadán. El artículo no describe pasos siguientes ni previsiones."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Упаковки в Москве за десять месяцев 2026 года",
+      "en": "Packs sold in Moscow, first ten months of 2026",
+      "kk": "2026 жылдың алғашқы он айында Мәскеуде сатылған орамдар",
+      "de": "Verkaufte Packungen in Moskau, erste zehn Monate 2026",
+      "es": "Envases vendidos en Moscú, primeros diez meses de 2026"
+     },
+     "v": {
+      "ru": "2,18 млн",
+      "en": "2.18 million",
+      "kk": "2,18 млн",
+      "de": "2,18 Millionen",
+      "es": "2,18 millones"
+     }
+    },
+    {
+     "k": {
+      "ru": "Доля пяти регионов-лидеров в потреблении отечественных препаратов",
+      "en": "Share of the five leading regions in consumption of domestic preparations",
+      "kk": "Бес көшбасшы өңірдің отандық препараттарды тұтынудағы үлесі",
+      "de": "Anteil der fünf führenden Regionen am Verbrauch inländischer Präparate",
+      "es": "Peso de las cinco regiones líderes en el consumo de preparados nacionales"
+     },
+     "v": {
+      "ru": "около 40%",
+      "en": "about 40%",
+      "kk": "шамамен 40%",
+      "de": "etwa 40 Prozent",
+      "es": "alrededor del 40 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Разброс средней цены упаковки в 2026 году",
+      "en": "Range of average pack price in 2026",
+      "kk": "2026 жылы орамның орташа бағасының ауытқуы",
+      "de": "Spanne des durchschnittlichen Packungspreises 2026",
+      "es": "Rango del precio medio por envase en 2026"
+     },
+     "v": {
+      "ru": "от 5 428 до 9 021 рублей",
+      "en": "from 5 428 to 9 021 rubles",
+      "kk": "5 428-ден 9 021 рубльге дейін",
+      "de": "von 5 428 bis 9 021 Rubel",
+      "es": "de 5 428 a 9 021 rublos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nEyST9vYz01",
+   "cat": "research",
+   "stage": "report",
+   "date": "2026-11-29",
+   "added": "2026-11-30T03:20:41.645Z",
+   "title": {
+    "ru": "В Турции число больных диабетом за 15 лет выросло до 10 миллионов",
+    "en": "Turkey's diabetes patient count rose to 10 million over 15 years",
+    "kk": "Түркияда 15 жылда диабеттен зардап шегушілер саны 10 миллионға дейін өсті",
+    "de": "In der Türkei ist die Zahl der Diabetiker in 15 Jahren auf 10 Millionen gestiegen",
+    "es": "En Turquía, el número de personas con diabetes subió a 10 millones en 15 años"
+   },
+   "text": {
+    "ru": "Эксперт назвал три причины роста заболеваемости; подробности в исходном материале ограничены.",
+    "en": "An expert named three causes of the rise; details in the source are limited.",
+    "kk": "Сарапшы өсудің үш себебін атады; дереккөздегі мәліметтер шектеулі.",
+    "de": "Ein Experte nannte drei Ursachen für den Anstieg; die Details der Quelle sind begrenzt.",
+    "es": "Un experto señaló tres causas del aumento; los detalles de la fuente son limitados."
+   },
+   "url": "https://www.milliyet.com.tr/pembenar/turkiyede-diyabet-alarmi-seker-hastasi-sayisi-10-milyona-ulasti-uzuv-kaybinin-en-onemli-sebebi-7710249",
+   "src": "Haberler",
+   "photoQuery": "glucose meter on table",
+   "local": true,
+   "photo": {
+    "id": "u_iIDY3j_Gnjc",
+    "url": "https://images.unsplash.com/photo-1682342287771-ba352ea7e315?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8Z2x1Y29zZSUyMG1ldGVyJTIwb24lMjB0YWJsZXxlbnwxfDB8fHwxNzk2MDA4ODQzfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-plate-of-food-and-a-glucometer-on-a-table-iIDY3j_Gnjc?utm_source=dia_news&utm_medium=referral",
+    "alt": "a plate of food and a Glucometer on a table"
+   },
+   "body": {
+    "ru": "Сообщение, опубликованное 29 ноября 2026 года, гласит, что в Турции число людей с диабетом за последние 15 лет выросло с примерно 3,5 миллиона до 10 миллионов. Эти данные привёл доцент Мустафа Доган из медицинского факультета Университета имени Намыка Кемаля в Текирдаге в разговоре с информагентством DHA.\n\nПо словам Догана, главными причинами являются ожирение, малоподвижный образ жизни и неправильное питание. За тот же период многие люди перешли от традиционной домашней кухни к упакованным и готовым продуктам. По его словам, рост заметен по всей стране, в том числе в регионе Мармара.\n\nОн объяснил, что различия между регионами отчасти связаны с более старым населением, которого больше в западных районах и в Мармаре; там, по его словам, случаев диабета больше, чем в других частях Анатолии. Диабет первого типа чаще появляется в детстве, второго типа — в более позднем возрасте: признаки начинаются примерно с 30 лет и концентрируются в возрасте от 40 до 60 лет. Для детей он подчеркнул, что сильная жажда, частое мочеиспускание, ночное недержание или потеря веса при нормальном питании требуют обследования и анализа уровня сахара в крови.\n\nДоган также перечислил серьёзные осложнения: почечную недостаточность, которая является одной из главных причин диализа, потерю зрения, болезни сердца и сосудов, а также ампутацию стопы, которую он назвал наиболее частой причиной потери конечностей не из-за травмы.\n\nПо его мнению, изменение образа жизни может замедлить течение болезни и снизить риск осложнений. Основной акцент он сделал на питании: сократить упакованные и высококалорийные продукты, вернуться к домашней еде и уменьшить хлеб и продукты с большим количеством углеводов. Он также рекомендовал не менее 10 тысяч шагов в день, а целью назвал 20 тысяч. В статье эти позиции представлены как мнение врача; новое исследование или официальные данные, подтверждающие цифру в 10 миллионов, не приводятся, и о новых мерах властей не сообщается.",
+    "en": "A report published on 29 November 2026 says the number of people with diabetes in Turkey has risen from about 3.5 million to 10 million over the past 15 years. The figures were given by Associate Professor Mustafa Doğan of the Faculty of Medicine at Namık Kemal University in Tekirdağ, speaking to the DHA news agency.\n\nAccording to Doğan, the main drivers are obesity, physical inactivity and poor nutrition. Over the same period, many people have moved away from traditional home cooking toward packaged and ready-made food. He said the increase is visible nationwide, including in the Marmara region.\n\nHe explained that regional differences are partly linked to older populations, which are more common in western areas and Marmara, where he said cases are higher than in other parts of Anatolia. Type 1 diabetes mostly appears in childhood, while type 2 appears later in life, starting around age 30 and clustering between 40 and 60. For children, he stressed that strong thirst, frequent urination, bedwetting or weight loss despite normal eating call for an evaluation and a blood sugar test.\n\nDoğan also listed serious complications: kidney failure, which is a major cause of dialysis, vision loss, heart and vascular disease, and foot amputation, which he described as the most common cause of limb loss not linked to injury.\n\nHe argued that changes in lifestyle can slow the disease and reduce complications. His advice focused on diet: cutting packaged and high-calorie foods, returning to home-cooked meals, and reducing bread and carbohydrate-rich foods. He also recommended at least 10,000 steps a day, with 20,000 as the goal, and called for the issue to be reviewed again. The article presents these points as the doctor's views; it does not cite a new survey or official dataset for the 10 million figure, and no new government measures are reported.",
+    "kk": "29 қараша 2026 жылы жарияланған хабарда Түркиядағы диабетпен өмір сүретін адамдар саны соңғы 15 жылда шамамен 3,5 миллионнан 10 миллионға дейін өскені айтылады. Бұл деректерді Текирдағдағы Намық Кемал университетінің медицина факультетінің доценті Мустафа Доған DHA ақпараттық агенттігіне берген сұхбатында хабарлаған.\n\nДоғанның айтуынша, негізгі себептер — семіздік, қозғалыссыз өмір салты және дұрыс тамақтанбау. Осы кезеңде көптеген адам дәстүрлі үй асынан қаптамадағы және дайын тағамдарға көше бастаған. Оның сөзінше, өсім бүкіл елде, соның ішінде Мармара аймағында байқалады.\n\nОл аймақтық айырмашылықтардың бір бөлігі халқының жасы үлкен болуымен байланысты екенін түсіндірді: мұндай адамдар батыс аудандарда және Мармарада көбірек, ал ол жерде ауру жағдайлары Анадолының басқа бөліктеріне қарағанда жоғары. 1-типті диабет көбіне балалық шақта, 2-типті кейінірек, шамамен 30 жастан басталып, 40–60 жас аралығында жиі кездесетінін айтты. Балалар үшін ол қатты шөлдеу, жиі несептену, түнде төсекке несептену немесе қалыпты тамақтанғанның өзінде салмақ жоғалту бағалауды және қан қантын тексеруді қажет ететінін атап өтті.\n\nДоған сондай-ақ ауыр асқынуларды атап өтті: диализдің негізгі себебі болып табылатын бүйрек жеткіліксіздігі, көру қабілетінің төмендеуі, жүрек пен қан тамырлары аурулары, сондай-ақ аяқтың ампутациясы — оны жарақатпен байланысы жоқ аяқ-қол жоғалтудың ең жиі себебі деп сипаттады.\n\nОның пікірінше, өмір салтын өзгерту ауру барысын баяулатып, асқынуларды азайта алады. Оның кеңесі негізінен тамақтануға бағытталған: қаптамадағы және жоғары калориялы өнімдерді азайту, үйде пісірілген тамаққа оралу, нанды және көмірсуы мол тағамдарды азайту. Ол сондай-ақ күніне кемінде 10 мың қадам жасауды ұсынып, мақсат ретінде 20 мың қадамды атады және мәселені қайта қарауға шақырды. Мақалада бұл пікірлер дәрігердің көзқарасы ретінде берілген; 10 миллион санын растайтын жаңа зерттеу немесе ресми деректер келтірілмеген, үкіметтің жаңа шаралары туралы хабарланбаған.",
+    "de": "Ein am 29. November 2026 veröffentlichter Bericht besagt, dass die Zahl der Menschen mit Diabetes in der Türkei in den vergangenen 15 Jahren von etwa 3,5 Millionen auf 10 Millionen gestiegen ist. Die Angaben stammen von Dozent Mustafa Doğan von der medizinischen Fakultät der Namık-Kemal-Universität in Tekirdağ, der mit der Nachrichtenagentur DHA sprach.\n\nLaut Doğan sind die Hauptursachen Adipositas, Bewegungsmangel und schlechte Ernährung. Im selben Zeitraum haben sich viele Menschen von der traditionellen Hausmannskost hin zu verpackten und Fertigprodukten bewegt. Er sagte, der Anstieg sei landesweit sichtbar, auch in der Region Marmara.\n\nEr erklärte, dass regionale Unterschiede teilweise mit einer älteren Bevölkerung zusammenhängen, die in westlichen Gebieten und in Marmara häufiger vorkommt; dort seien die Fallzahlen laut ihm höher als in anderen Teilen Anatoliens. Typ-1-Diabetes tritt vor allem im Kindesalter auf, Typ-2 später, etwa ab dem 30. Lebensjahr, und häuft sich zwischen 40 und 60 Jahren. Bei Kindern betonte er, dass starker Durst, häufiges Wasserlassen, Bettnässen oder Gewichtsverlust trotz normalem Essen eine Abklärung und eine Blutzuckermessung erfordern.\n\nDoğan nannte außerdem schwere Folgeerkrankungen: Nierenversagen, eine Hauptursache für Dialyse, Sehverlust, Herz- und Gefäßerkrankungen sowie Fußamputationen, die er als häufigste nicht unfallbedingte Ursache für Gliedmaßenverlust bezeichnete.\n\nSeiner Ansicht nach können Änderungen des Lebensstils das Fortschreiten der Krankheit bremsen und Komplikationen verringern. Sein Rat konzentrierte sich auf die Ernährung: verpackte und kalorienreiche Lebensmittel meiden, zu selbst gekochten Mahlzeiten zurückkehren und Brot sowie kohlenhydratreiche Speisen reduzieren. Außerdem empfahl er mindestens 10.000 Schritte täglich, mit 20.000 als Ziel, und forderte, das Thema erneut zu prüfen. Der Artikel stellt diese Punkte als Ansichten des Arztes dar; für die Zahl von 10 Millionen wird keine neue Umfrage oder amtliche Datenbasis genannt, und neue staatliche Maßnahmen werden nicht berichtet.",
+    "es": "Un informe publicado el 29 de noviembre de 2026 indica que el número de personas con diabetes en Turquía ha pasado de unos 3,5 millones a 10 millones en los últimos 15 años. Las cifras proceden del profesor asociado Mustafa Doğan, de la Facultad de Medicina de la Universidad Namık Kemal de Tekirdağ, quien habló con la agencia de noticias DHA.\n\nSegún Doğan, los principales factores son la obesidad, la falta de actividad física y la mala alimentación. En el mismo periodo, muchas personas han dejado la cocina tradicional casera por alimentos envasados y preparados. Afirmó que el aumento se observa en todo el país, también en la región de Marmara.\n\nExplicó que las diferencias regionales se deben en parte a poblaciones más envejecidas, más frecuentes en las zonas occidentales y en Marmara, donde, según él, los casos son más numerosos que en otras partes de Anatolia. La diabetes tipo 1 aparece sobre todo en la infancia, mientras que la tipo 2 surge más tarde, a partir de los 30 años aproximadamente, y se concentra entre los 40 y los 60. En los niños, subrayó que la sed intensa, la micción frecuente, la enuresis nocturna o la pérdida de peso pese a comer con normalidad requieren evaluación y una prueba de glucemia.\n\nDoğan también enumeró complicaciones graves: insuficiencia renal, una de las principales causas de diálisis, pérdida de visión, enfermedades cardiovasculares y amputación de pie, que describió como la causa más frecuente de pérdida de extremidades no relacionada con traumatismos.\n\nSegún él, los cambios en el estilo de vida pueden frenar la enfermedad y reducir las complicaciones. Sus recomendaciones se centraron en la dieta: dejar los productos envasados y muy calóricos, volver a las comidas caseras y reducir el pan y los alimentos ricos en carbohidratos. También recomendó al menos 10 000 pasos diarios, con 20 000 como objetivo, y pidió que el tema se revise de nuevo. El artículo presenta estos puntos como opiniones del médico; no cita una encuesta nueva ni datos oficiales para la cifra de 10 millones, y no se informa de nuevas medidas gubernamentales."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Рост числа людей с диабетом в Турции за 15 лет",
+      "en": "Rise in people with diabetes in Turkey over 15 years",
+      "kk": "Соңғы 15 жылда Түркиядағы диабет адамдар саны",
+      "de": "Anstieg der Diabetesfälle in der Türkei in 15 Jahren",
+      "es": "Aumento de personas con diabetes en Turquía en 15 años"
+     },
+     "v": {
+      "ru": "с 3,5 млн до 10 млн",
+      "en": "from 3.5 million to 10 million",
+      "kk": "3,5 миллионнан 10 миллионға дейін",
+      "de": "von 3,5 Millionen auf 10 Millionen",
+      "es": "de 3,5 millones a 10 millones"
+     }
+    },
+    {
+     "k": {
+      "ru": "Рекомендуемое количество шагов в день (по словам врача)",
+      "en": "Recommended daily steps (per the doctor)",
+      "kk": "Күнделікті ұсынылған қадам саны (дәрігер бойынша)",
+      "de": "Empfohlene Schritte pro Tag (laut Arzt)",
+      "es": "Pasos diarios recomendados (según el médico)"
+     },
+     "v": {
+      "ru": "не менее 10 000, цель 20 000",
+      "en": "at least 10,000, goal 20,000",
+      "kk": "кемінде 10 000, мақсат 20 000",
+      "de": "mindestens 10.000, Ziel 20.000",
+      "es": "al menos 10 000, objetivo 20 000"
+     }
+    }
+   ]
+  },
+  {
+   "id": "n1p3P29jPTU",
+   "cat": "research",
+   "stage": "report",
+   "date": "2026-11-29",
+   "added": "2026-11-30T03:20:41.645Z",
+   "title": {
+    "ru": "Качественное исследование: как женщины справляются с гестационным диабетом на разных этапах беременности",
+    "en": "Qualitative study examines how women manage gestational diabetes across pregnancy",
+    "kk": "Сапалық зерттеу: әйелдердің жүктіліктің әр кезеңінде гестациялық диабетпен қалай күресетіні талданды",
+    "de": "Qualitative Studie untersucht, wie Frauen Schwangerschaftsdiabetes in verschiedenen Schwangerschaftsphasen managen",
+    "es": "Estudio cualitativo analiza cómo las mujeres manejan la diabetes gestacional en las distintas etapas del embarazo"
+   },
+   "text": {
+    "ru": "Исследование описывает опыт женщин, которые управляют гестационным диабетом в течение беременности.",
+    "en": "The study describes the experiences of women managing gestational diabetes throughout pregnancy.",
+    "kk": "Зерттеуде жүктілік кезінде гестациялық диабетті басқаратын әйелдердің тәжірибесі сипатталады.",
+    "de": "Die Studie beschreibt die Erfahrungen von Frauen, die Schwangerschaftsdiabetes während der Schwangerschaft managen.",
+    "es": "El estudio describe las experiencias de mujeres que manejan la diabetes gestacional durante el embarazo."
+   },
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVpDX3FxVnRyZXNyRGpyWTA5dnRUbzdDeDY2UHpYZm1XUWc2M05sZy1KNzZESTJBSGdyTi01VTBkOXlETGtaT3dMN0l3a3JWRDh5QUp1OE95VjJyX25GN0ZXTkJsNmFndEI0N0hucFh6TFUwaG9DbWVUb3FLUGNlYmZTQzJwcV9kblV4NWhJdURyckgxSUY1TXZfWW9LTGc1aVY4X05LWnpsWWVJcHFDUjJqLU5JSjVWWDFialdzb1FSZw?oc=5",
+   "src": "Bioengineer.org",
+   "photoQuery": "blood glucose test kit",
+   "photo": {
+    "id": "u_SBtNby0IiG0",
+    "url": "https://images.unsplash.com/photo-1683727186226-910f31a9da45?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NHx8Ymxvb2QlMjBnbHVjb3NlJTIwdGVzdCUyMGtpdHxlbnwxfDB8fHwxNzk2MDA4ODQ0fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-person-blood-glucose-testing-using-gluco-meter-SBtNby0IiG0?utm_source=dia_news&utm_medium=referral",
+    "alt": "a person blood glucose testing using gluco-meter"
+   },
+   "bodyTried": true
+  },
+  {
+   "id": "nU1E_b2M9NQ",
+   "cat": "research",
+   "date": "2026-11-29",
+   "added": "2026-11-30T03:20:41.645Z",
+   "title": {
+    "ru": "Может ли загрязнение воздуха осложнять контроль диабета и высокого давления?",
+    "en": "Can air pollution make diabetes and high blood pressure harder to manage?",
+    "kk": "Ауа ластануы диабет пен қан қысымын бақылауды қиындата ала ма?",
+    "de": "Kann Luftverschmutzung Diabetes und Bluthochdruck schwerer behandelbar machen?",
+    "es": "¿Puede la contaminación del aire dificultar el control de la diabetes y la hipertensión?"
+   },
+   "text": {
+    "ru": "Врачи объясняют, как загрязнение воздуха может влиять на контроль диабета и артериального давления.",
+    "en": "Doctors explain how air pollution may affect the control of diabetes and blood pressure.",
+    "kk": "Дәрігерлер ауа ластануының диабет пен қан қысымын бақылауға қалай әсер етуі мүмкін екенін түсіндіреді.",
+    "de": "Ärzte erklären, wie Luftverschmutzung die Kontrolle von Diabetes und Blutdruck beeinflussen kann.",
+    "es": "Los médicos explican cómo la contaminación del aire puede afectar el control de la diabetes y la presión arterial."
+   },
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGxQRWRfelBodjRZcjJCT1dEei1BVE9RaUJHRDZaejJVUDNrUnpYRUp2bUpyQXpOR2ZkakxqdE5GX1ZnVUNZMm1JbHFFTzc5ejVfREFEWXBPbmQ2TWxMelB1d2VKY1AzRUotTG5VNDFDSWpfMjBRSzlZYVVzYjlmWXJvTi1FckRUUkM3VS1ldHl1WGRhZTFMN1gzaURPb2JqdGEzNFVQZkcwU293aE1fYkpDRzhvTnA5ZTRVRTBCdGJRMm1fUWd6cGhXOVhXbG5VaTJEUV9xaVBLUDZpdjBUeGhR0gHnAUFVX3lxTE1tM2N4clhDaFMtZUM2eXltQ2lWSWg5TGdWeXNycGNPcXBwVjF1OE44eFdSVEx6YVJGeGQ1b3FtTHl3cU5JWng2cC1YNTZFQV9TQ1RmZFVZNEhkaDBvV1QtbVlieXNrWHF3VTFNUlpqWXBYYnNmaF85c2p4WjBlNm0td0h5YmhpTDB2RkF6b3Ezc2k4SGNaRG1meXE1aXZ4SV9YWUQ3M19na0ZhSk9Dd0h1a0pQbWpGTkpZc0JpZFdTVHhDR0ZuSHZFZ09iOWx6RkE5d214djFMbHFrWXFRTzZaWWlaMGlfSQ?oc=5",
+   "src": "Firstpost",
+   "photoQuery": "city smog skyline",
+   "photo": {
+    "id": "u_vL9V8ilDLCQ",
+    "url": "https://images.unsplash.com/photo-1609970105047-d0cbe314122d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8Y2l0eSUyMHNtb2clMjBza3lsaW5lfGVufDF8MHx8fDE3OTYwMDg4NDR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Lisha Riabinina",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/city-skyline-under-blue-sky-during-daytime-vL9V8ilDLCQ?utm_source=dia_news&utm_medium=referral",
+    "alt": "city skyline under blue sky during daytime"
+   },
+   "bodyTried": true
+  },
+  {
+   "id": "nFtMD9vYz01",
+   "cat": "community",
+   "date": "2026-11-28",
+   "added": "2026-11-30T03:20:41.645Z",
+   "title": {
+    "ru": "Взрослые с диабетом 1 типа со временем вырабатывают устойчивость к стигме",
+    "en": "Adults with type 1 diabetes develop resistance to stigma over time",
+    "kk": "1 типті диабеті бар ересектер уақыт өте келе стигмаға төзімділік қалыптастырады",
+    "de": "Erwachsene mit Typ-1-Diabetes entwickeln mit der Zeit eine Resistenz gegenüber Stigma",
+    "es": "Los adultos con diabetes tipo 1 desarrollan con el tiempo resistencia al estigma"
+   },
+   "text": {
+    "ru": "Исследование показывает, что люди с диабетом 1 типа со временем становятся более устойчивы к стигматизации, связанной с их заболеванием.",
+    "en": "The study finds that people with type 1 diabetes become more resilient to stigma linked to their condition over time.",
+    "kk": "Зерттеу 1 типті диабеті бар адамдардың уақыт өте келе аурулары туралы стигмаға төзімді болатынын көрсетеді.",
+    "de": "Die Studie zeigt, dass Menschen mit Typ-1-Diabetes im Laufe der Zeit widerstandsfähiger gegenüber Stigmatisierung werden.",
+    "es": "El estudio muestra que las personas con diabetes tipo 1 se vuelven más resistentes al estigma relacionado con su enfermedad con el tiempo."
+   },
+   "url": "https://www.emjreviews.com/diabetes/news/adults-with-type-1-diabetes-develop-stigma-resistance-over-time/",
+   "src": "EMJ",
+   "photoQuery": "insulin pen close-up",
+   "photo": {
+    "id": "u_bCSvkHxSjtk",
+    "url": "https://images.unsplash.com/photo-1629398775304-bf8309e3e20d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8aW5zdWxpbiUyMHBlbiUyMGNsb3NlLXVwfGVufDF8MHx8fDE3OTYwMDg4NDV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Elsa Olofsson",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/white-sharpie-pen-on-gray-concrete-surface-bCSvkHxSjtk?utm_source=dia_news&utm_medium=referral",
+    "alt": "white sharpie pen on gray concrete surface"
+   },
+   "body": {
+    "ru": "28 ноября 2026 года EMJ опубликовал материал о качественном исследовании взрослых, живущих с диабетом 1 типа, которые рассказали, как справляются со стигмой. Стигма может ухудшать психологическое самочувствие и самоконтроль, однако исследователей интересовало, как менялись реакции людей в разных ситуациях и на разных этапах жизни.\n\nВ исследовании участвовали 23 человека в пяти фокус-группах: 70% составляли женщины, 83% — белые; медиана продолжительности диабета составила 11 лет, а 60% пользовались инсулиновыми помпами. Анализ выявил три основные темы и 10 подтем. Сначала участники чувствовали, что почти не влияют на то, как окружающие воспринимают их состояние, поэтому их реакции были скорее реактивными. Стигма ощущалась особенно остро вокруг момента постановки диагноза и когда исходила от тех, кто, как ожидалось, должен был лучше понимать ситуацию.\n\nСо временем участники описали, что постепенно возвращают себе контроль над своими реакциями. С опытом и новыми взглядами они стали увереннее решать, когда поправить неверное представление, когда ответить на замечание, а когда отойти в сторону. Подход зависел от обстоятельств и не был единым шаблоном. Поддержка сверстников, улучшение диабетического оборудования и общественные перемены тоже помогали справляться со стигмой, а контакт с другими людьми с диабетом 1 типа особенно ценился.\n\nАвторы считают, что результаты указывают на необходимость более серьёзной поддержки сразу после диагноза и дополнительного обучения медицинских работников, чтобы сократить стигматизирующие ситуации. Рекомендуется в первую очередь развивать связи с сообществом людей с диабетом 1 типа, а снятие стигмы не должно лежать на самих людях с этим состоянием. В названии исследования говорится о взрослых из Великобритании; статья является обзором опубликованной работы (McKechnie et al., Diabetic Medicine, 2026).",
+    "en": "On 28 November 2026, EMJ published a report on a qualitative study of adults living with type 1 diabetes (T1D) who described how they handle stigma. Stigma can weigh on psychological wellbeing and self-care, but the researchers wanted to know how people's responses shifted across different situations and stages of life.\n\nThe study involved 23 participants in five focus groups; 70% were women and 83% were white. The median diabetes duration was 11 years, and 60% used insulin pumps. The analysis produced three main themes and 10 subthemes. At first, participants felt they had little say over how others viewed their condition, so their responses tended to be reactive. Stigma seemed especially heightened around diagnosis and when it came from people who were expected to understand better.\n\nOver time, participants described gradually regaining control over how they responded. With experience and new perspectives, they grew more confident deciding when to correct a misconception, when to reply to a comment, and when to step away. Their approach depended on context rather than following a fixed pattern. Peer support, better diabetes equipment and broader social change also helped them manage stigma, and contact with other people living with T1D was especially valued.\n\nThe authors say the findings point to the need for more support right after diagnosis and additional training for healthcare professionals to reduce stigmatising encounters. They recommend prioritising links with the T1D community and stress that the job of tackling stigma should not rest on people living with the condition. The study's title refers to UK adults; the article summarises a paper published in Diabetic Medicine (McKechnie et al., 2026).",
+    "kk": "2026 жылдың 28 қарашасында EMJ 1-типті қант диабетімен өмір сүретін ересектердің стигмаға қалай қарсы тұратыны туралы сапалық зерттеу материалын жариялады. Стигма психологиялық әл-ауқатқа және өзін-өзі бақылауға әсер етуі мүмкін, бірақ зерттеушілер адамдардың жауаптарының түрлі жағдайда және өмірдің әр кезеңінде қалай өзгергенін білгісі келді.\n\nЗерттеуге бес фокус-топта 23 қатысушы қатысты: 70% әйелдер, 83% ақ нәсілділер болды. Диабет ұзақтығының медианасы 11 жыл, ал 60% инсулин помпасын пайдаланды. Талдау үш негізгі тақырып пен 10 ішкі тақырыпты анықтады. Алғашқыда қатысушылар өзгелердің олардың жағдайын қалай қабылдайтынына әсер ете алмайтындарын сезінді, сондықтан олардың жауаптары реактивті болды. Стигма диагноз қойылған кезеңде және түсінуі тиіс адамдардан келгенде ерекше күшейетін.\n\nУақыт өте келе қатысушылар жауаптарын бақылауды біртіндеп қалпына келтіргендерін сипаттады. Тәжірибе жинаған және жаңа көзқарас қалыптастырған сайын олар жаңсақ түсінікті түзету, сөзге жауап беру немесе жағдайдан шегіну туралы шешімді сенімдірек қабылдай бастады. Тәсіл жағдайға байланысты өзгеріп отырды және бекітілген жауап емес еді. Құрдастардың қолдауы, диабет құралдарының жетілуі және қоғамдық өзгерістер де стигмамен күресуге көмектесті; 1-типті диабеті бар басқа адамдармен байланыс аса бағаланды.\n\nАвторлар нәтижелер диагноз қойылғаннан кейін көбірек қолдау қажеттігін және стигматизациялайтын жағдайларды азайту үшін денсаулық сақтау қызметкерлерін қосымша оқытуды көрсетеді деп санайды. Олар 1-типті диабет қауымдастығымен байланысқа басымдық беруді ұсынады және стигмамен күресу жүгі осы ауруы бар адамдарға түспеуі керектігін атап өтеді. Зерттеу атауында Ұлыбритания ересектері туралы айтылады; мақала жарияланған жұмыстың қорытындысын береді (McKechnie et al., Diabetic Medicine, 2026).",
+    "de": "Am 28. November 2026 veröffentlichte EMJ einen Bericht über eine qualitative Studie mit Erwachsenen, die mit Typ-1-Diabetes leben und schildern, wie sie mit Stigmatisierung umgehen. Stigma kann das seelische Wohlbefinden und die Selbstbehandlung belasten; die Forschenden wollten jedoch wissen, wie sich die Reaktionen der Menschen in verschiedenen Situationen und Lebensphasen veränderten.\n\nAn der Untersuchung nahmen 23 Personen in fünf Fokusgruppen teil; 70 % waren Frauen, 83 % weiß. Die mediane Diabetesdauer betrug 11 Jahre, und 60 % nutzten Insulinpumpen. Die Auswertung ergab drei zentrale Themen und 10 Unterthemen. Zunächst fühlten sich die Teilnehmenden kaum in der Lage, zu beeinflussen, wie andere ihre Erkrankung sahen, weshalb ihre Reaktionen eher reaktiv ausfielen. Stigmatisierung war besonders stark rund um die Diagnose und wenn sie von Menschen kam, die eigentlich mehr Verständnis haben sollten.\n\nMit der Zeit beschrieben die Teilnehmenden, dass sie die Kontrolle über ihre Reaktionen schrittweise zurückgewannen. Mit Erfahrung und neuen Sichtweisen fiel es ihnen leichter zu entscheiden, wann sie ein Missverständnis korrigieren, auf eine Bemerkung antworten oder sich aus einer Situation zurückziehen. Ihr Vorgehen hing vom Kontext ab und war keine feste Reaktion. Austausch mit Gleichbetroffenen, bessere Diabetes-Hilfsmittel und gesellschaftliche Veränderungen halfen ebenfalls; besonders geschätzt wurde der Kontakt zu anderen Menschen mit Typ-1-Diabetes.\n\nDie Autorinnen und Autoren sehen in den Ergebnissen einen Bedarf an mehr Unterstützung direkt nach der Diagnose und an zusätzlicher Schulung für Fachkräfte im Gesundheitswesen, um stigmatisierende Begegnungen zu verringern. Die Vernetzung mit der Typ-1-Diabetes-Community solle Vorrang haben, und die Verantwortung für den Abbau von Stigmatisierung dürfe nicht allein bei den Betroffenen liegen. Der Titel der Studie bezieht sich auf Erwachsene im Vereinigten Königreich; der Artikel fasst eine in Diabetic Medicine veröffentlichte Arbeit zusammen (McKechnie et al., 2026).",
+    "es": "El 28 de noviembre de 2026, EMJ publicó una noticia sobre un estudio cualitativo con adultos que viven con diabetes tipo 1 y que describen cómo afrontan el estigma. El estigma puede afectar al bienestar psicológico y al autocuidado, pero los investigadores querían saber cómo cambiaban las respuestas de las personas según la situación y la etapa de la vida.\n\nEn el estudio participaron 23 personas en cinco grupos focales; el 70 % eran mujeres y el 83 % blancas. La mediana de duración de la diabetes fue de 11 años, y el 60 % usaba bombas de insulina. El análisis identificó tres temas principales y 10 subtemas. Al principio, los participantes sentían que tenían poco control sobre cómo los demás percibían su condición, por lo que sus respuestas eran más reactivas. El estigma se intensificaba sobre todo alrededor del diagnóstico y cuando venía de personas que se suponía que debían comprender mejor la situación.\n\nCon el tiempo, los participantes describieron que recuperaban gradualmente el control sobre cómo respondían. Con la experiencia y nuevas perspectivas, supieron decidir mejor cuándo corregir una idea errónea, cuándo responder a un comentario y cuándo alejarse de una situación estigmatizante. Su enfoque dependía del contexto y no seguía un patrón fijo. El apoyo entre pares, los avances en el equipamiento para la diabetes y los cambios sociales también les ayudaron; el contacto con otras personas con diabetes tipo 1 era especialmente valorado.\n\nLos autores consideran que los hallazgos subrayan la necesidad de más apoyo tras el diagnóstico y de formación adicional para los profesionales sanitarios, a fin de reducir los encuentros estigmatizantes. Recomiendan dar prioridad a los vínculos con la comunidad de diabetes tipo 1 y señalan que la tarea de combatir el estigma no debe recaer en las personas que viven con la condición. El título del estudio se refiere a adultos del Reino Unido; el artículo resume un trabajo publicado en Diabetic Medicine (McKechnie et al., 2026)."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники исследования (фокус-группы)",
+      "en": "Study participants (focus groups)",
+      "kk": "Зерттеу қатысушылары (фокус-топтар)",
+      "de": "Studienteilnehmende (Fokusgruppen)",
+      "es": "Participantes del estudio (grupos focales)"
+     },
+     "v": {
+      "ru": "23 человека в пяти фокус-группах",
+      "en": "23 participants in five focus groups",
+      "kk": "бес фокус-топта 23 қатысушы",
+      "de": "23 Personen in fünf Fokusgruppen",
+      "es": "23 personas en cinco grupos focales"
+     }
+    },
+    {
+     "k": {
+      "ru": "Медианная продолжительность диабета",
+      "en": "Median diabetes duration",
+      "kk": "Диабет ұзақтығының медианасы",
+      "de": "Mediane Diabetesdauer",
+      "es": "Mediana de duración de la diabetes"
+     },
+     "v": {
+      "ru": "11 лет",
+      "en": "11 years",
+      "kk": "11 жыл",
+      "de": "11 Jahre",
+      "es": "11 años"
+     }
+    },
+    {
+     "k": {
+      "ru": "Участники с инсулиновой помпой",
+      "en": "Participants using insulin pumps",
+      "kk": "Инсулин помпасын пайдаланушылар",
+      "de": "Teilnehmende mit Insulinpumpe",
+      "es": "Participantes con bomba de insulina"
+     },
+     "v": {
+      "ru": "60%",
+      "en": "60%",
+      "kk": "60%",
+      "de": "60 %",
+      "es": "60 %"
+     }
+    }
+   ]
+  },
   {
    "id": "nNrMD9vYz01",
    "cat": "research",
@@ -1756,485 +2203,6 @@ const DIA_NEWS={
    ]
   },
   {
-   "id": "nMWc_b2M9NQ",
-   "cat": "devices",
-   "stage": "launch",
-   "date": "2026-11-26",
-   "added": "2026-11-27T03:16:48.563Z",
-   "title": {
-    "ru": "В Краснощёковской ЦРБ запустили дистанционный контроль диабета",
-    "en": "Krasnoshchekovo district hospital launches remote diabetes monitoring",
-    "kk": "Краснощёков аудандық ауруханасында қант диабетін қашықтан бақылау іске қосылды",
-    "de": "Kreisklinik Krasnoschtschokowo startet Fernüberwachung bei Diabetes",
-    "es": "El hospital distrital de Krasnoshchekovo pone en marcha el control remoto de la diabetes"
-   },
-   "text": {
-    "ru": "Краснощёковская центральная районная больница запустила дистанционный контроль пациентов с диабетом.",
-    "en": "The Krasnoshchekovo district hospital has started remote monitoring of patients with diabetes.",
-    "kk": "Краснощёков аудандық орталық ауруханасы қант диабеті науқастарын қашықтан бақылауды бастады.",
-    "de": "Die Kreisklinik Krasnoschtschokowo hat die Fernüberwachung von Diabetespatienten gestartet.",
-    "es": "El hospital central del distrito de Krasnoshchekovo ha iniciado el seguimiento remoto de pacientes con diabetes."
-   },
-   "url": "https://barnaul-altai.ru/2026/11/26/357169-v-krasnoshhyokovskoj-czrb-zapustili-distanczionnyj-kontrol-diabeta.html",
-   "src": "barnaul-altai.ru",
-   "photoQuery": "glucose monitor smartphone app",
-   "local": true,
-   "photo": {
-    "id": "u_edZXf9oAtxg",
-    "url": "https://images.unsplash.com/photo-1617608408920-cedf61782cbb?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8N3x8Z2x1Y29zZSUyMG1vbml0b3IlMjBzbWFydHBob25lJTIwYXBwfGVufDF8MHx8fDE3OTU3NDk0MTF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Markus Spiske",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/black-android-smartphone-displaying-google-search-edZXf9oAtxg?utm_source=dia_news&utm_medium=referral",
-    "alt": "black android smartphone displaying google search"
-   },
-   "body": {
-    "ru": "В Краснощёковской центральной районной больнице Алтайского края начали дистанционное наблюдение за людьми с сахарным диабетом. Об этом 26 ноября 2026 года сообщило издание «Барнаул/Алтай». Подключиться можно через лечащего врача.\n\nПосле подключения результаты измерения глюкозы поступают в специальную информационную систему без участия пациента. Специалисты отслеживают динамику и оценивают, работает ли назначенное лечение. Если показатели выходят за целевые пределы, медработник звонит пациенту, выясняет самочувствие и при необходимости меняет тактику наблюдения и терапии.\n\nФормат призван сократить число визитов в медучреждение: достаточно измерять глюкозу по рекомендации врача, остальное берёт на себя система. Решение о возможности подключения принимает медспециалист с учётом состояния здоровья.\n\nВ первую очередь программа адресована тем, у кого диабет выявлен недавно, кому подбирают или корректируют сахароснижающие препараты, кто не может достичь целевых значений, а также всем, кто хочет постоянно контролировать показатели.\n\nДля подключения нужно обратиться к лечащему врачу: он расскажет о возможностях, поможет установить мобильное приложение на смартфон, зарегистрироваться и подключиться, объяснит, как передавать данные. Программа входит в региональный проект «Борьба с сахарным диабетом» национального проекта «Продолжительная и активная жизнь» и бесплатна для пациентов.",
-    "en": "Krasnoshchekovsk Central District Hospital in Altai Krai has started remote monitoring for people with diabetes, the regional outlet Barnaul/Altai reported on November 26, 2026. Patients can get enrolled through their treating physician.\n\nOnce a patient is connected, glucose readings are sent to a dedicated information system without the patient having to forward them. Specialists track how levels change over time and judge whether the prescribed treatment is working. If values fall outside target ranges, a staff member phones the patient, asks how they feel, and, where needed, changes the monitoring approach and therapy.\n\nThe format is meant to reduce the number of visits to the medical facility: a patient only needs to measure glucose when the doctor advises it, and the system handles the rest. Whether a person can join is decided by a medical specialist, who takes their health condition into account.\n\nThe programme is aimed first at people recently diagnosed, those whose blood-sugar-lowering medicines are being selected or adjusted, people who struggle to reach target values, and anyone who wants constant oversight of their readings.\n\nTo join, residents should contact their treating doctor at the hospital. The doctor explains the options, helps install a mobile app on a smartphone, register and connect, and shows how to submit readings correctly. The programme is part of the regional project \"Fighting Diabetes,\" which sits within the national project \"Long and Active Life,\" and it is free for patients.",
-    "kk": "Алтай өлкесіндегі Краснощеков аудандық орталық ауруханасында қант диабетімен ауыратын адамдарға арналған қашықтан бақылау іске қосылды. Бұл туралы 2026 жылғы 26 қарашада «Барнаул/Алтай» басылымы хабарлады. Қосылу үшін емдеуші дәрігерге жүгіну қажет.\n\nҚосылған соң глюкоза көрсеткіштері арнайы ақпараттық жүйеге науқастың өзінің қатысуынсыз түседі. Мамандар өзгерісті уақыт бойынша қадағалайды және тағайындалған емнің нәтижелі екенін бағалайды. Көрсеткіштер мақсатты шектен шықса, медқызметкер науқасқа хабарласып, оның жағдайын сұрайды және қажет болса бақылау тәсілін немесе емді өзгертеді.\n\nБұл тәсіл медицина мекемесіне баруды азайтуға арналған: науқас тек дәрігердің ұсынысы бойынша глюкозаны өлшесе жеткілікті, қалғанын жүйе атқарады. Қосылу мүмкіндігін медицина маманы науқастың денсаулық жағдайын ескере отырып шешеді.\n\nБағдарлама ең алдымен жақында диагноз қойылғандарға, қант мөлшерін төмендететін дәрі таңдалып немесе түзетіліп жатқандарға, мақсатты көрсеткішке жету қиын болғандарға және көрсеткіштерін үнемі бақылағысы келетін барлық адамға арналған.\n\nҚосылу үшін емдеуші дәрігерге жүгіну керек. Дәрігер мүмкіндіктерді түсіндіреді, смартфонға мобильді қосымшаны орнатуға, тіркелуге және жүйеге қосылуға көмектеседі, сондай-ақ көрсеткіштерді дұрыс жіберу жолын үйретеді. Бағдарлама «Қант диабетімен күрес» өңірлік жобасының және «Ұзақ әрі белсенді өмір» ұлттық жобасының құрамына кіреді, науқастар үшін тегін.",
-    "de": "Die Krankenhausabteilung der Stadt Krasnoschtschokowo (Zentralkrankenhaus des Bezirks Krasnoschtschokowskaja) in der Region Altai hat eine Fernüberwachung für Menschen mit Diabetes gestartet. Darüber berichtete das regionale Portal „Barnaul/Altai“ am 26. November 2026. Der Zugang läuft über die behandelnde Ärztin oder den behandelnden Arzt.\n\nNach der Anbindung gelangen die Glukosewerte automatisch in ein spezielles Informationssystem. Fachkräfte verfolgen, wie sich die Werte im Zeitverlauf verändern, und prüfen, ob die verordnete Behandlung wirkt. Liegen die Werte außerhalb der Zielbereiche, meldet sich eine Mitarbeiterin oder ein Mitarbeiter bei der Person, fragt nach dem Befinden und passt bei Bedarf die Überwachung oder die Therapie an.\n\nDas Modell soll die Zahl der Besuche in der Klinik verringern. Die Patientin oder der Patient muss Glukose nur dann messen, wenn es die Ärztin oder der Arzt empfiehlt; den Rest übernimmt das System. Ob eine Anbindung möglich ist, entscheidet eine Fachkraft unter Berücksichtigung des Gesundheitszustands.\n\nDas Angebot richtet sich vor allem an Menschen, bei denen die Erkrankung erst kürzlich festgestellt wurde, an Personen, deren blutzuckersenkende Medikamente neu gewählt oder angepasst werden, an alle, die Zielwerte nur schwer erreichen, sowie an alle, die ihre Werte dauerhaft im Blick behalten möchten.\n\nWer teilnehmen will, wendet sich an die behandelnde Ärztin oder den behandelnden Arzt im Krankenhaus. Dort werden die Möglichkeiten erklärt, eine mobile App auf dem Smartphone installiert, die Registrierung und die Verbindung eingerichtet und gezeigt, wie die Messwerte korrekt übermittelt werden. Das Programm gehört zum regionalen Projekt „Kampf gegen Diabetes“ im Rahmen des nationalen Projekts „Langes und aktives Leben“ und ist für Patientinnen und Patienten kostenlos.",
-    "es": "El hospital central de distrito de Krasnoshchókovo, en la región de Altái, puso en marcha la vigilancia a distancia para personas con diabetes, según informó el medio regional «Barnaul/Altái» el 26 de noviembre de 2026. Para sumarse hay que acudir al médico que lleva el tratamiento.\n\nUna vez conectados, los resultados de glucosa llegan a un sistema informático específico sin que el paciente tenga que enviarlos. Los especialistas siguen cómo evolucionan las cifras y valoran si el tratamiento prescrito funciona. Si los valores salen de los rangos objetivo, un miembro del personal llama al paciente, pregunta cómo se siente y, cuando hace falta, ajusta el seguimiento o la terapia.\n\nEl formato busca reducir el número de visitas al centro médico: basta con medir la glucosa cuando el médico lo recomiende, y el sistema se encarga del resto. Si una persona puede incorporarse lo decide un especialista médico, teniendo en cuenta su estado de salud.\n\nEl programa va dirigido, en primer lugar, a quienes tienen un diagnóstico reciente, a quienes se les está eligiendo o ajustando un fármaco para bajar el azúcar, a quienes tienen dificultades para alcanzar los valores objetivo y a cualquiera que quiera un control constante de sus cifras.\n\nPara incorporarse, los interesados deben contactar con su médico de cabecera en el hospital. Este explica las opciones, ayuda a instalar una aplicación móvil en el teléfono inteligente, a registrarse y a conectarse, y muestra cómo enviar correctamente las lecturas. El programa forma parte del proyecto regional «Lucha contra la diabetes», dentro del proyecto nacional «Vida larga y activa», y es gratuito para los pacientes."
-   }
-  },
-  {
-   "id": "nVGbz9vYz01",
-   "cat": "events",
-   "stage": "community",
-   "date": "2026-11-26",
-   "added": "2026-11-27T03:16:48.563Z",
-   "title": {
-    "ru": "Омичей приглашают в «Школы здоровья» учиться жить с диабетом и болезнями сердца",
-    "en": "Omsk residents invited to health schools to learn to live with diabetes and heart disease",
-    "kk": "Омск тұрғындары қант диабеті мен жүрек ауруымен өмір сүруді үйрену үшін «Денсаулық мектептеріне» шақырылады",
-    "de": "Einwohner Omsks sind eingeladen, in „Gesundheitsschulen“ den Umgang mit Diabetes und Herzerkrankungen zu lernen",
-    "es": "Se invita a los vecinos de Omsk a las «Escuelas de salud» para aprender a vivir con diabetes y enfermedades cardíacas"
-   },
-   "text": {
-    "ru": "В Омске открывают «Школы здоровья» для людей с диабетом и болезнями сердца.",
-    "en": "Health schools for people with diabetes and heart disease are being offered in Omsk.",
-    "kk": "Омскіде қант диабеті мен жүрек аурулары бар адамдарға арналған «Денсаулық мектептері» ұйымдастырылуда.",
-    "de": "In Omsk werden Gesundheitsschulen für Menschen mit Diabetes und Herzerkrankungen angeboten.",
-    "es": "En Omsk se ofrecen escuelas de salud para personas con diabetes y enfermedades cardíacas."
-   },
-   "url": "https://omskgazzeta.ru/all-news/omichej-priglashajut-v-shkoly-zdorovja-uchitsja-zhit-s-diabetom-i-boleznjami-serdca/",
-   "src": "Вечерний Омск",
-   "photoQuery": "classroom health education whiteboard",
-   "local": true,
-   "photo": {
-    "id": "u_C5GeaRZp2D4",
-    "url": "https://images.unsplash.com/photo-1676276374803-36e48196d5ac?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8Y2xhc3Nyb29tJTIwaGVhbHRoJTIwZWR1Y2F0aW9uJTIwd2hpdGVib2FyZHxlbnwxfDB8fHwxNzk1NzQ5NDExfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Walls.io",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-white-board-with-a-bunch-of-stickers-on-it-C5GeaRZp2D4?utm_source=dia_news&utm_medium=referral",
-    "alt": "a white board with a bunch of stickers on it"
-   },
-   "body": {
-    "ru": "В Омске набирают участников в «Школы здоровья» — групповые занятия, где пациентов учат контролировать свое состояние и предупреждать осложнения хронических болезней. О растущей популярности таких школ рассказали эксперты на пресс-конференции в Доме журналистов. Специалисты объясняют слушателям пошаговый порядок действий при управлении собственным самочувствием.\n\nДиабет входит в число таких заболеваний. В рамках направления «Борьба с сахарным диабетом» национального проекта «Продолжительная и активная жизнь» омские больницы получают современное оборудование для диагностики и лечения. Эндокринолог Городской поликлиники № 13 Марина Ступак сообщила, что школы по диабету работают каждую неделю с 2024 года. По её данным, в 2025 году такую программу прошли 670 омичей, а к ноябрю текущего года — 616.\n\nВ Школе здоровья при Клиническом кардиологическом диспансере занимаются профилактикой сердечно-сосудистых болезней. Адресована она людям, перенесшим инфаркт миокарда и другие опасные для жизни состояния. Заведующая дневным стационаром, кардиолог Юлия Юхина, отметила, что на каждое занятие приходят 20–30 человек: они осваивают теорию, учатся измерять давление и выполнять дыхательную гимнастику. Записываться заранее не нужно. В диспансере скоро откроются ещё две школы — об отказе от курения и о работе со стрессом.\n\nДля пациентов с бронхиальной астмой и ХОБЛ действует школа в Городской поликлинике № 4: там учат пользоваться ингаляторами и контролировать свое состояние. В материале не указано, как записаться в этих школах и во сколько они обходятся.",
-    "en": "Omsk residents are being invited to \"Health Schools\" — group classes where patients learn to keep track of their condition and prevent complications of chronic illnesses. Experts described the growing popularity of these classes at a press conference held at the House of Journalists in Omsk. Specialists walk participants through a step-by-step routine for managing their own well-being.\n\nDiabetes is one of the conditions covered. Under the \"Fight against diabetes\" component of the national project \"Long and Active Life,\" Omsk hospitals are receiving modern diagnostic and treatment equipment. Marina Stupak, an endocrinologist at City Polyclinic No. 13, said diabetes schools have run every week since 2024. She reported that 670 Omsk residents completed one in 2025, and 616 had done so as of November this year.\n\nAt the Clinical Cardiology Dispensary, the Health School focuses on preventing cardiovascular disease and is aimed at people who have already had a heart attack or another life-threatening event. Yulia Yukhina, head of the day ward and a cardiologist, said 20–30 people attend each session, where they learn the theory and practise measuring blood pressure and doing breathing exercises. No advance registration is needed. Two more schools are due to open at the dispensary soon, on quitting smoking and on managing stress.\n\nFor patients with bronchial asthma and COPD, City Polyclinic No. 4 runs its own school, teaching inhaler technique and self-monitoring. The article does not say how to enrol in these schools or what they cost.",
-    "kk": "Омбы тұрғындарын «Денсаулық мектептеріне» шақырады — бұл топтық сабақтар, онда науқастар өз жай-күйін бақылауды және созылмалы аурулардың асқынуын алдын алуды үйренеді. Танымал бола бастаған мұндай мектептер туралы сарапшылар Омбы журналистер үйінде өткен баспасөз конференциясында айтты. Мамандар қатысушыларға өз денсаулығын басқарудың қадамдық тәртібін түсіндіреді.\n\nДиабет — осындай аурулардың бірі. «Ұзақ және белсенді өмір» ұлттық жобасының «Қант диабетімен күрес» бағыты аясында омбы ауруханаларына диагностика мен емдеуге арналған заманауи жабдық беріліп жатыр. №13 Қалалық емхананың эндокринологы Марина Ступак 2024 жылдан бері диабет мектептерінің апта сайын өтіп келе жатқанын хабарлады. Оның мәліметінше, 2025 жылы мұндай мектептен 670 омбылық өтсе, биылғы қарашаға қарай бұл көрсеткіш 616 адамға жетті.\n\nКлиникалық кардиологиялық диспансердегі «Денсаулық мектебі» жүрек-қан тамыр ауруларының алдын алумен айналысады. Ол миокард инфарктісін және өмірге қауіп төндіретін басқа жағдайды бастан кешірген адамдарға арналған. Күндізгі стационар меңгерушісі, кардиолог Юлия Юхина әр сабаққа 20–30 адам келетінін айтты: олар теориямен танысып қана қоймай, қан қысымын өлшеуді және тыныс алу жаттығуларын үйренеді. Алдын ала жазылу қажет емес. Диспансерде жақын арада темекіден бас тарту және стресспен жұмыс істеу туралы тағы екі мектеп ашылмақ.\n\nБронхиалды астма және ӨСОА бар науқастар үшін №4 Қалалық емханада өз мектебі жұмыс істейді: мұнда ингаляторды дұрыс қолдануды және өз жағдайын бақылауды үйретеді. Материалда бұл мектептерге қалай жазылуға болатыны және олардың оқу ақысы туралы ақпарат жоқ.",
-    "de": "In Omsk werden Einwohner in die „Gesundheitsschulen“ eingeladen – Gruppenkurse, in denen Patientinnen und Patienten lernen, ihren Zustand im Blick zu behalten und Komplikationen chronischer Krankheiten vorzubeugen. Bei einer Pressekonferenz im Haus der Journalisten berichteten Fachleute, dass diese Schulen immer beliebter werden. Die Spezialisten führen die Teilnehmenden Schritt für Schritt durch das Vorgehen, mit dem sie ihr eigenes Wohlbefinden steuern können.\n\nDiabetes gehört zu diesen Erkrankungen. Im Rahmen des Programms „Kampf gegen Diabetes“ des Nationalprojekts „Langes und aktives Leben“ werden Omsker Krankenhäuser mit moderner Diagnose- und Behandlungstechnik ausgestattet. Die Endokrinologin Marina Stupak von der Stadtpoliklinik Nr. 13 erklärte, dass Diabetesschulen seit 2024 wöchentlich stattfinden. Laut ihren Angaben haben 2025 670 Omsker eine solche Schule besucht, Stand November dieses Jahres waren es 616.\n\nDie Gesundheitsschule des Klinischen Kardiologischen Dispensars widmet sich der Vorbeugung von Herz-Kreislauf-Erkrankungen. Sie richtet sich an Menschen, die bereits einen Herzinfarkt oder ein anderes lebensbedrohliches Ereignis erlebt haben. Die Leiterin der Tagesklinik, Kardiologin Julia Juchina, berichtete, dass zu jeder Sitzung 20 bis 30 Personen kommen; sie lernen Theorie, üben das Messen des Blutdrucks und Atemgymnastik. Eine Anmeldung ist nicht nötig. Im Dispensar sollen bald zwei weitere Schulen öffnen – zum Rauchstopp und zum Umgang mit Stress.\n\nFür Patienten mit Asthma bronchiale und COPD gibt es eine Schule in der Stadtpoliklinik Nr. 4. Dort wird der richtige Umgang mit Inhalatoren und die Selbstkontrolle geübt. Der Artikel nennt keine Angaben dazu, wie man sich anmeldet oder was die Kurse kosten.",
-    "es": "En Omsk se invita a los vecinos a las «Escuelas de salud»: clases grupales en las que los pacientes aprenden a vigilar su estado y a prevenir complicaciones de enfermedades crónicas. Expertos explicaron en una rueda de prensa en la Casa de los Periodistas que estas escuelas son cada vez más populares. Los especialistas guían a los participantes, paso a paso, en la forma de manejar su propio bienestar.\n\nLa diabetes es una de esas enfermedades. Dentro del programa «Lucha contra la diabetes», del proyecto nacional «Vida larga y activa», los hospitales de Omsk reciben equipos modernos para diagnóstico y tratamiento. La endocrinóloga Marina Stupak, de la Policlínica Municipal n.º 13, indicó que las escuelas de diabetes funcionan cada semana desde 2024. Según sus datos, 670 habitantes de Omsk completaron una en 2025, y 616 lo habían hecho hasta noviembre de este año.\n\nLa Escuela de salud del Dispensario Clínico Cardiológico se dedica a prevenir enfermedades cardiovasculares y está dirigida a quienes ya han sufrido un infarto de miocardio u otro evento que pone en riesgo la vida. La jefa del hospital de día, la cardióloga Yulia Yujina, explicó que a cada sesión acuden entre 20 y 30 personas, que aprenden teoría y practican cómo medir la presión arterial y hacer gimnasia respiratoria. No hace falta cita previa. Pronto se abrirán en el dispensario otras dos escuelas, sobre cómo dejar de fumar y sobre el manejo del estrés.\n\nPara pacientes con asma bronquial y EPOC, la Policlínica Municipal n.º 4 tiene su propia escuela, donde se enseña la técnica de los inhaladores y el autocontrol. El artículo no informa sobre cómo inscribirse ni sobre el coste de los cursos."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Прошли школу здоровья по диабету в 2025 году (Омск)",
-      "en": "Completed a diabetes health school in 2025 (Omsk)",
-      "kk": "2025 жылы диабет денсаулық мектебінен өткендер (Омбы)",
-      "de": "Diabetes-Gesundheitsschule abgeschlossen im Jahr 2025 (Omsk)",
-      "es": "Completaron una escuela de salud de diabetes en 2025 (Omsk)"
-     },
-     "v": {
-      "ru": "670 человек",
-      "en": "670 people",
-      "kk": "670 адам",
-      "de": "670 Personen",
-      "es": "670 personas"
-     }
-    },
-    {
-     "k": {
-      "ru": "Прошли школу здоровья по диабету к ноябрю 2026 года (Омск)",
-      "en": "Completed a diabetes health school by November 2026 (Omsk)",
-      "kk": "2026 жылдың қарашасына дейін диабет денсаулық мектебінен өткендер (Омбы)",
-      "de": "Diabetes-Gesundheitsschule abgeschlossen bis November 2026 (Omsk)",
-      "es": "Completaron una escuela de salud de diabetes hasta noviembre de 2026 (Omsk)"
-     },
-     "v": {
-      "ru": "616 человек",
-      "en": "616 people",
-      "kk": "616 адам",
-      "de": "616 Personen",
-      "es": "616 personas"
-     }
-    },
-    {
-     "k": {
-      "ru": "Участников на одном занятии кардиошколы",
-      "en": "Participants per session at the cardiology school",
-      "kk": "Кардиомектептегі бір сабаққа қатысушылар",
-      "de": "Teilnehmende pro Sitzung der Kardiologieschule",
-      "es": "Participantes por sesión en la escuela de cardiología"
-     },
-     "v": {
-      "ru": "20–30 человек",
-      "en": "20–30 people",
-      "kk": "20–30 адам",
-      "de": "20–30 Personen",
-      "es": "20–30 personas"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nNXUT9vYz01",
-   "cat": "research",
-   "stage": "report",
-   "date": "2026-11-26",
-   "added": "2026-11-27T03:16:48.563Z",
-   "title": {
-    "ru": "В Алматы за три месяца выявили почти 5,5 тыс. случаев диабета",
-    "en": "Almaty identifies nearly 5,500 diabetes cases in three months",
-    "kk": "Алматыда үш айда қант диабетінің 5,5 мыңға жуық жағдайы анықталды",
-    "de": "In Almaty wurden in drei Monaten fast 5.500 Diabetesfälle festgestellt",
-    "es": "En Almaty se detectaron casi 5.500 casos de diabetes en tres meses"
-   },
-   "text": {
-    "ru": "В Алматы за три месяца выявлено почти 5,5 тысячи случаев диабета.",
-    "en": "Almaty has detected almost 5,500 diabetes cases over three months.",
-    "kk": "Алматыда үш ай ішінде қант диабетінің 5,5 мыңға жуық жағдайы анықталды.",
-    "de": "In Almaty wurden innerhalb von drei Monaten knapp 5.500 Diabetesfälle entdeckt.",
-    "es": "En Almaty se han detectado casi 5.500 casos de diabetes en tres meses."
-   },
-   "url": "https://kz.kursiv.media/2026-11-26/lsbs-pochti-55-tys-sluchaev-diabeta-vyyavili-v-almaty-za-tri-mesyacza/",
-   "src": "Kursiv Media",
-   "photoQuery": "modern city skyline",
-   "local": true,
-   "photo": {
-    "id": "u_VLW2GjQHlgE",
-    "url": "https://images.unsplash.com/photo-1502228362178-086346ac6862?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NXx8bW9kZXJuJTIwY2l0eSUyMHNreWxpbmV8ZW58MXwwfHx8MTc5NTc0OTQxMnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Spencer  Watson",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/city-skyline-near-water-VLW2GjQHlgE?utm_source=dia_news&utm_medium=referral",
-    "alt": "city skyline near water"
-   },
-   "body": {
-    "ru": "По итогам третьего квартала 2026 года в Алматы профилактическим скринингом на диабет охватили 164 496 жителей города. У 5 455 из них болезнь подтвердилась, сообщило городское управление здравоохранения. Каждого человека с подтверждённым диагнозом внесли в диспансерный реестр.\n\nТакие пациенты теперь получают постоянную помощь в поликлиниках по месту жительства: врачи отслеживают их состояние, назначают плановые обследования и необходимое лечение.\n\nМедики предупреждают, что диабет может долго развиваться почти незаметно. Ранними тревожными признаками считаются сильная жажда, сухость во рту, частое мочеиспускание и постоянная слабость, поэтому специалисты советуют проверяться регулярно, не дожидаясь явного недомогания.\n\nЭндокринолог поликлиники Алматы №36 Балауса Айтуар отметила, что раннее выявление диабета или преддиабета позволяет вовремя начать терапию и снизить риск осложнений. По её словам, в Казахстане скрининг доступен гражданам от 40 до 76 лет и проводится раз в два года. При поликлиниках работают «Школы диабета», где учат правильному питанию и контролю глюкозы в крови, а лекарства пациенты получают бесплатно в рамках ГОБМП и ОСМС.\n\nВ материале уточняется, что сам диагноз не даёт автоматического права на инвалидность: при медико-социальной экспертизе учитывают степень нарушений в работе организма, осложнения и влияние болезни на повседневную жизнь. Айтуар добавила, что при регулярном наблюдении и правильном лечении люди с диабетом сохраняют полноценное качество жизни. Ранее Минздрав сообщал о снижении заболеваемости диабетом в Казахстане. В статье не сказано, сколько из выявленных случаев были ранее неизвестны.",
-    "en": "Between July and September 2026, a preventive diabetes screening in Almaty reached 164 496 residents, and 5 455 of them received a confirmed diagnosis, the city's health department reported. Everyone with a confirmed diagnosis has been entered into the dispensary register.\n\nThese patients now receive ongoing care at their neighborhood polyclinics, where doctors track their condition, schedule routine tests and arrange the necessary treatment.\n\nMedical staff warn that diabetes can develop for a long time with few noticeable signs. Early warning signs include intense thirst, dry mouth, frequent urination and constant weakness, so specialists advise regular checkups rather than waiting until someone feels clearly unwell.\n\nBalausa Aituar, an endocrinologist at Almaty city polyclinic No. 36, stressed that catching diabetes or prediabetes early allows therapy to start in time and lowers the risk of complications. She said that in Kazakhstan screening is available to citizens aged 40 to 76 and is carried out once every two years. Polyclinics also run \"Diabetes Schools,\" where people learn healthy eating and blood glucose control, and medications are provided free under the GOBMP and OSMS systems.\n\nThe article notes that a diabetes diagnosis alone does not automatically qualify a person for disability; medico-social assessment looks at the degree of bodily impairment, complications and the effect of the illness on daily life. Aituar added that with regular follow-up and proper treatment, people with diabetes can maintain a full quality of life. The Ministry of Health had earlier reported a decline in diabetes incidence in Kazakhstan. The article does not say how many of the detected cases were previously unknown.",
-    "kk": "2026 жылдың үшінші тоқсанының қорытындысы бойынша Алматыда қант диабетіне профилактикалық скринингтен 164 496 тұрғын өтті. Олардың 5 455-інде бұл ауру расталды, деп хабарлады қаланың денсаулық сақтау басқармасы. Диагнозы расталған әрбір адам диспансерлік тізімге енгізілді.\n\nЕнді мұндай науқастар тұратын жері бойынша емханаларда үздіксіз көмек алады: дәрігерлер олардың жағдайын бақылап, жоспарлы тексерулер мен қажетті емді тағайындайды.\n\nМедиктердің айтуынша, қант диабеті ұзақ уақыт білінбей дамуы мүмкін. Алғашқы алаңдатарлық белгілер — қатты шөлдеу, ауыз құрғауы, жиі зәр шығару және үнемі әлсіреу. Сондықтан мамандар жағдай нашарлағанша күтпей, денсаулықты үнемі тексеріп тұруға кеңес береді.\n\nАлматы қалалық емханасы №36-ның эндокринологы Балауса Айтуар қант диабеті немесе преддиабетті ерте анықтау уақтылы емді бастауға мүмкіндік беріп, асқыну қаупін азайтатынын атап өтті. Оның айтуынша, Қазақстанда скрининг 40-тан 76 жасқа дейінгі азаматтарға қолжетімді және екі жылда бір рет өткізіледі. Емханалар жанында «Диабет мектептері» жұмыс істейді, онда дұрыс тамақтану мен қандағы глюкозаны бақылауды үйретеді; дәрі-дәрмектер ГОБМП және ӘМС аясында тегін беріледі.\n\nМатериалда диагноз өздігінен мүгедектік мәртебесіне құқық бermейтіні айтылады: медициналық-әлеуметтік сараптамада ағзаның бұзылу дәрежесі, асқынулар және ауруның күнделікті өмірге әсері ескеріледі. Айтуар тұрақты бақылау мен дұрыс емдеу кезінде диабеті бар адамдар толық өмір сапасын сақтай алатынын қосты. Бұған дейін Денсаулық сақтау министрлігі Қазақстанда диабет ауруының азайғанын хабарлаған болатын. Мақалада анықталған жағдайлардың қанша бөлігі бұрын белгісіз болғаны айтылмаған.",
-    "de": "Im dritten Quartal 2026 erreichte ein präventives Diabetes-Screening in Almaty 164 496 Einwohner; bei 5 455 von ihnen wurde die Krankheit bestätigt, wie die städtische Gesundheitsbehörde mitteilte. Jede Person mit bestätigter Diagnose wurde in das dispensäre Register aufgenommen.\n\nDiese Patientinnen und Patienten werden nun dauerhaft in den Polikliniken ihres Wohnorts betreut: Ärzte verfolgen ihren Zustand, planen regelmäßige Untersuchungen und sorgen für die nötige Behandlung.\n\nMedizinisches Personal warnt, dass sich Diabetes lange Zeit mit kaum spürbaren Anzeichen entwickeln kann. Erste Warnsignale sind starker Durst, trockener Mund, häufiges Wasserlassen und anhaltende Schwäche. Deshalb raten Fachleute zu regelmäßigen Checks, statt bis zu einer deutlichen Verschlechterung zu warten.\n\nBalausa Aituar, Endokrinologin an der städtischen Poliklinik Nr. 36 in Almaty, betonte, dass eine frühe Erkennung von Diabetes oder Prädiabetes einen rechtzeitigen Behandlungsbeginn ermöglicht und das Risiko von Komplikationen senkt. Laut ihr steht das Screening in Kasachstan Bürgern im Alter von 40 bis 76 Jahren offen und wird alle zwei Jahre angeboten. An den Polikliniken gibt es außerdem „Diabetesschulen“, in denen Menschen gesunde Ernährung und die Kontrolle des Blutzuckers lernen; Medikamente erhalten Patienten im Rahmen von GOBMP und OSMS kostenlos.\n\nDer Artikel stellt klar, dass die Diagnose Diabetes allein keinen automatischen Anspruch auf eine Behinderung begründet: Bei der medizinisch-sozialen Begutachtung werden das Ausmaß der Funktionsstörungen, Komplikationen und die Auswirkungen auf den Alltag berücksichtigt. Aituar fügte hinzu, dass Menschen mit Diabetes bei regelmäßiger Betreuung und richtiger Behandlung eine volle Lebensqualität bewahren können. Das Gesundheitsministerium hatte zuvor einen Rückgang der Diabetes-Erkrankungen in Kasachstan gemeldet. Der Bericht nennt nicht, wie viele der festgestellten Fälle vorher unbekannt waren.",
-    "es": "Entre julio y septiembre de 2026, un cribado preventivo de diabetes en Almaty alcanzó a 164 496 residentes; en 5 455 de ellos se confirmó la enfermedad, informó el departamento de salud de la ciudad. Todas las personas con diagnóstico confirmado fueron incluidas en el registro de dispensario.\n\nEstos pacientes reciben ahora atención continua en las policlínicas de su barrio, donde los médicos siguen su estado, programan revisiones periódicas y organizan el tratamiento necesario.\n\nLos profesionales advierten de que la diabetes puede desarrollarse durante mucho tiempo con pocos signos visibles. Las primeras señales de alarma son sed intensa, boca seca, micción frecuente y debilidad constante, por lo que los especialistas recomiendan hacerse controles periódicos en lugar de esperar a encontrarse claramente mal.\n\nBalausa Aituar, endocrinóloga de la policlínica municipal n.º 36 de Almaty, subrayó que detectar a tiempo la diabetes o el prediabetes permite iniciar la terapia a tiempo y reduce el riesgo de complicaciones. Según explicó, en Kazajistán el cribado está disponible para ciudadanos de 40 a 76 años y se realiza cada dos años. Las policlínicas también cuentan con «Escuelas de diabetes», donde se enseña alimentación saludable y control de la glucosa en sangre; los medicamentos se entregan gratuitamente dentro del GOBMP y el OSMS.\n\nEl texto aclara que el diagnóstico de diabetes, por sí solo, no da derecho automático a la discapacidad: la evaluación médico-social considera el grado de alteración del organismo, las complicaciones y el efecto de la enfermedad en la vida diaria. Aituar añadió que, con un seguimiento regular y un tratamiento adecuado, las personas con diabetes pueden mantener una calidad de vida plena. El Ministerio de Salud había informado antes de un descenso de los casos de diabetes en Kazajistán. La información no indica cuántos de los casos detectados eran desconocidos hasta ahora."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Охвачено профилактическим скринингом на диабет в Алматы (3 квартал 2026)",
-      "en": "Residents screened for diabetes in Almaty (Q3 2026)",
-      "kk": "Алматыда қант диабетіне скринингтен өткен тұрғындар (2026, 3 тоқсан)",
-      "de": "Im Diabetes-Screening erfasste Einwohner in Almaty (3. Quartal 2026)",
-      "es": "Residentes evaluados en el cribado de diabetes en Almaty (3.er trimestre de 2026)"
-     },
-     "v": {
-      "ru": "164 496",
-      "en": "164 496",
-      "kk": "164 496",
-      "de": "164 496",
-      "es": "164 496"
-     }
-    },
-    {
-     "k": {
-      "ru": "У скольких жителей подтвердился диагноз диабета",
-      "en": "Residents with a confirmed diabetes diagnosis",
-      "kk": "Диабет диагнозы расталған тұрғындар саны",
-      "de": "Einwohner mit bestätigter Diabetes-Diagnose",
-      "es": "Residentes con diagnóstico confirmado de diabetes"
-     },
-     "v": {
-      "ru": "5 455",
-      "en": "5 455",
-      "kk": "5 455",
-      "de": "5 455",
-      "es": "5 455"
-     }
-    },
-    {
-     "k": {
-      "ru": "Возраст и периодичность скрининга в Казахстане",
-      "en": "Screening age range and frequency in Kazakhstan",
-      "kk": "Қазақстандағы скринингтің жас ауқымы және жиілігі",
-      "de": "Altersspanne und Häufigkeit des Screenings in Kasachstan",
-      "es": "Franja de edad y frecuencia del cribado en Kazajistán"
-     },
-     "v": {
-      "ru": "от 40 до 76 лет, раз в два года",
-      "en": "ages 40 to 76, once every two years",
-      "kk": "40-тан 76 жасқа дейін, екі жылда бір рет",
-      "de": "40 bis 76 Jahre, alle zwei Jahre",
-      "es": "de 40 a 76 años, cada dos años"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nakk_b2M9NQ",
-   "cat": "access",
-   "date": "2026-11-26",
-   "added": "2026-11-27T03:16:48.563Z",
-   "title": {
-    "ru": "У правозащитника Бахрома Хамроева, страдающего диабетом, в колонии изъяли лекарства",
-    "en": "Medicines confiscated in prison from rights defender Bakhrom Khamroev, who has diabetes",
-    "kk": "Қант диабетімен ауыратын құқық қорғаушы Бахром Хамроевтен колонияда дәрілер алынып қойылған",
-    "de": "Bei dem an Diabetes erkrankten Menschenrechtler Bachrom Chamroew wurden in einer Strafkolonie Medikamente beschlagnahmt",
-    "es": "Se confiscaron medicamentos al defensor de derechos humanos Bakhrom Jamroev, que padece diabetes, en una colonia penal"
-   },
-   "text": {
-    "ru": "В колонии у правозащитника с диабетом изъяли лекарства, необходимые для лечения.",
-    "en": "Medicines needed to treat his diabetes were taken from a human rights defender in a penal colony.",
-    "kk": "Колонияда қант диабеті бар құқық қорғаушыдан емдеуге қажетті дәрілер алынған.",
-    "de": "In einer Strafkolonie wurden einem Menschenrechtler mit Diabetes die zur Behandlung nötigen Medikamente abgenommen.",
-    "es": "En una colonia penal se retiraron al defensor de derechos humanos, que tiene diabetes, los medicamentos necesarios para su tratamiento."
-   },
-   "url": "https://ovd.info/express-news/2026/11/26/u-pravozashchitnika-bakhroma-khamroeva-stradayushchego-diabetom-v-kolonii",
-   "src": "ОВД-Инфо",
-   "photoQuery": "medicine pills bottle",
-   "photo": {
-    "id": "u_w8p9cQDLX7I",
-    "url": "https://images.unsplash.com/photo-1628771065518-0d82f1938462?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8bWVkaWNpbmUlMjBwaWxscyUyMGJvdHRsZXxlbnwxfDB8fHwxNzk1NzQ5NDEyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Towfiqu barbhuiya",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/colorful-pills-spilling-from-orange-bottle-w8p9cQDLX7I?utm_source=dia_news&utm_medium=referral",
-    "alt": "colorful pills spilling from orange bottle"
-   },
-   "body": {
-    "ru": "26 ноября ОВД-Инфо сообщил, что сотрудники ИК-18 «Полярная сова» в поселке Харп изъяли лекарства у правозащитника Бахрома Хамроева, у которого диабет. Это произошло во время обыска в его камере. Сведения передал математик Азат Мифтахов, отбывающий срок в той же колонии: он рассказал об этом перед заседанием суда Ямало-Ненецкого автономного округа, подключившись по видеосвязи. Сразу после его слов сотрудник суда отключил трансляцию.\n\nЗа несколько дней до этого, 22 ноября, Хамроев обнаружил, что из его Корана вырвана страница. Он содержится в камерном помещении в одиночестве, поэтому, по данным издания, другие заключенные не могли попасть в его камеру. Администрация сначала заявила, что по записям камер никто не заходил, а позже сказала, что, возможно, хотели проверить его реакцию. На следующий день страницу вклеили обратно и вернули книгу.\n\nВо время обыска Хамроева заперли в душевой, хотя заключенный должен присутствовать при такой проверке. У него забрали еду и письменные принадлежности, которые по состоянию здоровья ему разрешено держать при себе. Помимо диабета, у правозащитника повышенное давление. Ранее колония не выдавала ему личные глюкометр и тонометр и не передавала лекарства от родственников.\n\nВ июне Хамроева на 15 суток отправили в ШИЗО после одиночного пикета, в ходе которого он требовал показать ему Мифтахова, рассказывавшего о пытках в колонии. В мае 2023 года его осудили на 14 лет, в апелляции срок сократили до 13 лет и девяти месяцев. Более 30 лет он помогал трудовым мигрантам; по данным издания, его преследование связано с публикациями в соцсетях и помощью фигурантам дел «Хизб ут-Тахрир». «Мемориал» признал его политзаключенным. В материале не сказано, как колония ответила на изъятие лекарств и что будет дальше; сведения основаны на словах Мифтахова, переданных SOTAvision.",
-    "en": "On 26 November, OVD-Info reported that staff at penal colony IK-18 \"Polar Owl\" in the settlement of Kharp had confiscated medicines from human rights defender Bahrom Khamroev, who has diabetes, during a search of his cell. The account came from mathematician Azat Miftakhov, who is serving his sentence in the same colony. He spoke before a court hearing in the Yamal-Nenets Autonomous Okrug, joining by video link, and a court employee disconnected the broadcast right after he mentioned the incident.\n\nA few days earlier, on 22 November, Khamroev found that a page had been torn out of his Quran. He is held alone in a cell-type unit, so, according to the outlet, other prisoners could not have reached his cell. Staff first said surveillance footage showed no one had entered, then said he may simply have been tested to see how he would react. The next day, the page was glued back in and the book returned to him.\n\nDuring the search, Khamroev was locked in a shower, although a prisoner is supposed to be present at such inspections. His food and writing materials, which he is allowed to keep with him for health reasons, were taken. Besides diabetes, he has high blood pressure. The colony had earlier not issued him his personal glucose meter and blood pressure monitor, and had not passed on medicines sent by relatives.\n\nIn June, Khamroev was sent to a punishment isolation cell (ШИЗО) for 15 days after a solo picket in which he demanded to see Miftakhov, who had reported torture in the colony. In May 2023 he was sentenced to 14 years; on appeal the term was cut to 13 years and nine months. For more than 30 years he helped migrant workers. The outlet says his prosecution is linked to social media posts and to legal aid for defendants in Hizb ut-Tahrir cases. Memorial recognizes him as a political prisoner. The article does not say how the colony responded to the seizure or what comes next, and its account rests on Miftakhov's words as relayed by SOTAvision.",
-    "kk": "2026 жылғы 26 қарашада ОВД-Інфо Харп кентіндегі «Полярная сова» ИК-18 колониясының қызметкерлері құқық қорғаушы Бахром Хамроевтің дәрі-дәрмектерін камерасын тінту кезінде алып қойғанын хабарлады. Бұл мәліметті сол колонияда жазасын өтеп жатқан математик Азат Мифтахов айтты; ол Ямал-Ненец автономиялық округінің сотындағы отырыс алдында бейнебайланыс арқылы қосылып сөйледі. Ол оқиға туралы айтқаннан кейін сот қызметкері трансляцияны бірден өшірді.\n\nОсыдан бірнеше күн бұрын, 22 қарашада, Хамроев серуеннен оралғанда Құранынан бір бет жұлынып алынғанын байқаған. Ол камералық типтегі бөлімде жалғыз отырғандықтан, басылымның хабарлауынша, басқа сотталушылар оның камерасына кіре алмаған. Әкімшілік алдымен бейне бақылау жазбаларында ешкімнің кірмегені көрінеді деді, кейін оның әрекетін тексергісі келген болуы мүмкін деп түсіндірді. Келесі күні бетті қайта желімдеп, кітапты оған қайтарған.\n\nТінту кезінде Хамроевты душқа қамап тастаған, ал сотталушы мұндай тексеруде міндетті түрде болуы керек. Денсаулығына байланысты өзімен бірге ұстауға рұқсат етілген тамақ пен жазу құралдарын алып қойған. Диабеттен бөлек, оның қан қысымы да жоғары. Бұған дейін колония оған жеке глюкометр мен тонометр бермеген, туыстары жіберген дәрілерді де тапсырмаған.\n\nМаусымда Хамроев Мифтаховты көруді талап етіп жеке пикет өткізгеннен кейін, 15 тәулікке ШІЗО-ға жіберілген; Мифтахов колониядағы азаптау туралы хабарлаған болатын. 2023 жылдың мамырында оған 14 жыл берілген, апелляцияда мерзім 13 жыл 9 айға қысқартылған. Ол 30 жылдан astam уақыт еңбек мигранттарына көмектескен. Басылымның айтуынша, оның қудалануы әлеуметтік желідегі жазбаларымен және «Хизб ут-Тахрир» істері бойынша сотталушыларға заңдық көмегімен байланысты. «Мемориал» оны саяси тұтқын деп таныған. Мәтінде колонияның алып қоюға қалай жауап бергені және одан әрі не болатыны айтылмайды; деректер Мифтаховтың SOTAvision арқылы таратылған сөзіне сүйенеді.",
-    "de": "Am 26. November meldete OVD-Info, dass Mitarbeiter der Strafkolonie IK-18 „Polarische Eule“ im Ort Charp dem Menschenrechtler Bahrom Chamroew, der an Diabetes leidet, bei einer Durchsuchung seiner Zelle Medikamente abgenommen haben. Die Angaben stammen vom Mathematiker Asat Miftachow, der in derselben Kolonie seine Strafe verbüßt. Er äußerte sich kurz vor einer Gerichtsverhandlung im Autonomen Kreis der Jamal-Nenzen, zu der er per Video zugeschaltet war. Unmittelbar nachdem er den Vorfall erwähnt hatte, unterbrach ein Gerichtsmitarbeiter die Übertragung.\n\nEinige Tage zuvor, am 22. November, bemerkte Chamroew nach seinem Morgenspaziergang, dass eine Seite aus seinem Koran herausgerissen worden war. Da er allein in einem Zellentrakt untergebracht ist, konnten laut dem Bericht andere Häftlinge seine Zelle nicht betreten. Die Verwaltung erklärte zunächst, Überwachungsaufnahmen zeigten, dass niemand hineingegangen sei; später hieß es, man habe womöglich nur seine Reaktion prüfen wollen. Am folgenden Tag klebten Mitarbeiter die Seite wieder ein und gaben ihm das Buch zurück.\n\nWährend der Durchsuchung sperrte man Chamroew in eine Dusche, obwohl ein Häftling bei solchen Kontrollen anwesend sein muss. Man nahm ihm Lebensmittel und Schreibmaterial ab, die er aus gesundheitlichen Gründen ständig bei sich behalten darf. Neben Diabetes hat er einen hohen Blutdruck. Zuvor hatte ihm die Kolonie weder ein eigenes Blutzuckermessgerät und Blutdruckmessgerät ausgehändigt noch Medikamente weitergeleitet, die Angehörige geschickt hatten.\n\nIm Juni wurde Chamroew nach einem Einzelpicket, bei dem er verlangte, Miftachow zu sehen, der über Folter in der Kolonie berichtet hatte, für 15 Tage in einen Strafisolator (ШИЗО) gebracht. Im Mai 2023 wurde er zu 14 Jahren verurteilt; in der Berufung wurde die Strafe auf 13 Jahre und neun Monate verkürzt. Über 30 Jahre lang unterstützte er Arbeitsmigranten. Laut dem Bericht hängt seine Verfolgung mit Beiträgen in sozialen Netzwerken und rechtlicher Hilfe für Angeklagte in „Hizb ut-Tahrir“-Verfahren zusammen. Die Organisation Memorial erkennt ihn als politischen Gefangenen an. Der Text sagt nicht, wie die Kolonie auf die Beschlagnahme reagiert hat oder welche Schritte folgen; die Angaben beruhen auf Miftachows Schilderung, die SOTAvision verbreitete.",
-    "es": "El 26 de noviembre, OVD-Info informó de que funcionarios de la colonia penal IK-18 «Polyarnaya Sova», en el poblado de Kharp, confiscaron medicamentos al defensor de derechos humanos Bahrom Jamroev, que padece diabetes, durante el registro de su celda. El relato lo dio el matemático Azat Miftakhov, que cumple condena en la misma colonia, antes de una audiencia judicial en el Okrug Autónomo de Yamalo-Nenets. Miftakhov participó por videoconferencia y, justo después de mencionar lo ocurrido, un empleado del tribunal desconectó la transmisión.\n\nUnos días antes, el 22 de noviembre, Jamroev notó al volver de su paseo matutino que le habían arrancado una página del Corán. Como está alojado solo en una unidad de régimen celular, según el medio otros presos no podían acceder a su celda. Primero, la administración dijo que las cámaras no mostraban a nadie entrando; después sostuvo que quizá solo quisieron ver cómo reaccionaba. Al día siguiente, el personal volvió a pegar la página y le devolvió el libro.\n\nDurante el registro, encerraron a Jamroev en una ducha, aunque el preso debe estar presente en estas inspecciones. Le quitaron comida y material de escritura, que por motivos de salud tiene permitido conservar consigo. Además de la diabetes, sufre hipertensión. Antes, la colonia no le había entregado su glucómetro y tensiómetro personales ni le había pasado medicamentos enviados por sus familiares.\n\nEn junio, tras un piquete individual en el que exigió ver a Miftakhov, quien había denunciado torturas en la colonia, fue enviado durante 15 días a un aislamiento disciplinario (ШИЗО). En mayo de 2023 fue condenado a 14 años; en apelación la pena se redujo a 13 años y nueve meses. Durante más de 30 años ayudó a trabajadores migrantes. Según el medio, su persecución se relaciona con publicaciones en redes sociales y con asistencia legal a acusados en casos de Hizb ut-Tahrir. Memorial lo reconoce como preso político. El texto no informa de la respuesta de la colonia a la confiscación ni de los próximos pasos; la información se basa en el relato de Miftakhov difundido por SOTAvision."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Срок после апелляции",
-      "en": "Sentence after appeal",
-      "kk": "Апелляциядан кейінгі мерзім",
-      "de": "Strafe nach der Berufung",
-      "es": "Condena tras la apelación"
-     },
-     "v": {
-      "ru": "13 лет 9 месяцев",
-      "en": "13 years 9 months",
-      "kk": "13 жыл 9 ай",
-      "de": "13 Jahre und 9 Monate",
-      "es": "13 años y 9 meses"
-     }
-    },
-    {
-     "k": {
-      "ru": "Срок в ШИЗО в июне",
-      "en": "Punishment cell term in June",
-      "kk": "Маусымдағы ШІЗО мерзімі",
-      "de": "Strafisolationshaft im Juni",
-      "es": "Aislamiento disciplinario en junio"
-     },
-     "v": {
-      "ru": "15 суток",
-      "en": "15 days",
-      "kk": "15 тәулік",
-      "de": "15 Tage",
-      "es": "15 días"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nRjM_b2M9NQ",
-   "cat": "research",
-   "stage": "report",
-   "date": "2026-11-26",
-   "added": "2026-11-27T03:16:48.563Z",
-   "title": {
-    "ru": "Фастфуд, энергетики и диабет: тревожные цифры по Казахстану",
-    "en": "Fast food, energy drinks and diabetes: alarming figures for Kazakhstan",
-    "kk": "Фастфуд, энергетикалық сусындар және қант диабеті: Қазақстан бойынша алаңдатарлық көрсеткіштер",
-    "de": "Fast Food, Energy Drinks und Diabetes: alarmierende Zahlen für Kasachstan",
-    "es": "Comida rápida, bebidas energéticas y diabetes: cifras preocupantes en Kazajistán"
-   },
-   "text": {
-    "ru": "Публикация приводит статистику о связи фастфуда и энергетиков с диабетом в Казахстане.",
-    "en": "A report presents figures on the link between fast food, energy drinks and diabetes in Kazakhstan.",
-    "kk": "Жарияланымда фастфуд пен энергетикалық сусындардың қант диабетімен байланысы туралы Қазақстан бойынша деректер берілген.",
-    "de": "Ein Bericht nennt Zahlen zum Zusammenhang zwischen Fast Food, Energy Drinks und Diabetes in Kasachstan.",
-    "es": "Un informe presenta cifras sobre la relación entre la comida rápida, las bebidas energéticas y la diabetes en Kazajistán."
-   },
-   "url": "https://dknews.kz/ru/ekonomika/411709-fastfud-energetiki-i-diabet-trevozhnye-cifry-po",
-   "src": "DKNews.kz",
-   "photoQuery": "energy drink cans and burger",
-   "local": true,
-   "photo": {
-    "id": "u_siNtCOsj2iI",
-    "url": "https://images.unsplash.com/photo-1578619918896-128ac25d1a86?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8ZW5lcmd5JTIwZHJpbmslMjBjYW5zJTIwYW5kJTIwYnVyZ2VyfGVufDF8MHx8fDE3OTU3NDk0MTN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Erik Mclean",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/monster-energy-drink-can-siNtCOsj2iI?utm_source=dia_news&utm_medium=referral",
-    "alt": "Monster Energy drink can"
-   },
-   "body": {
-    "ru": "Казахстан готовится ужесточить меры против нездорового питания на фоне роста детского диабета. Общественники хотят полностью запретить энергетики, а Минздрав намерен ограничить рекламу фастфуда и сладких напитков. По данным ведомства, 23,2% детей в возрасте от 5 до 9 лет имеют избыточный вес.\n\nВ ноябре общественное объединение «Союз отцов» запустило петицию о полном запрете энергетиков: речь о производстве, коммерческом ввозе и продаже вне зависимости от возраста покупателя. Продажа энергетиков лицам младше 21 года запрещена с 1 января 2025 года, но авторы инициативы считают эту норму недостаточной. По поручению президента Минздрав подготовил законопроекты, которые ограничат продвижение продуктов с высоким содержанием сахара, соли, насыщенных жиров и трансжиров на ТВ, радио, в соцсетях и наружной рекламе. Запрет на продажу самого фастфуда пока не обсуждается.\n\nЗаболеваемость сахарным диабетом среди детей до 14 лет за пять лет выросла с 15 до 22,9 случая на 100 тыс. населения; среди подростков 15–17 лет — с 24,8 в 2021 году до 37,1 в 2025-м. В 2025 году у 1 104 несовершеннолетних до 18 лет зафиксирован диабет 2-го типа, у 237 — впервые. В материале отмечается, что общий рост нельзя объяснить только питанием, ведь диабет 1-го типа имеет аутоиммунную природу.\n\nРазрыв между городом и селом заметен: ожирение у подростков — 100,6 случая на 100 тыс. в городах и 52,5 в сельской местности. Лидирует Шымкент (310), а в Туркестанской области — 18,9, то есть разница более чем в 16 раз. Статья предупреждает, что городские цифры могут отчасти отражать лучшую диагностику, а такие контрасты ставят вопросы к охвату профосмотрами. По концепции «Дети Казахстана» на 2026–2030 годы энергетики употребляют 42,6% подростков.\n\nДетское ожирение несёт долгосрочные расходы для системы здравоохранения, а производителям напитков и ресторанным сетям, возможно, придётся менять рекламу и ассортимент, если меры примут. Итоговый эффект, по тексту, будет зависеть не только от новых законов, но и от соблюдения уже действующих правил.",
-    "en": "Kazakhstan is preparing stricter steps against unhealthy eating amid rising childhood diabetes. Public activists want energy drinks fully banned, while the Ministry of Health plans to limit advertising of fast food and sweet drinks. Ministry data show 23.2% of children aged 5 to 9 are overweight.\n\nIn November, the public association \"Union of Fathers\" launched a petition for a complete ban on energy drinks, covering production, commercial import and sale regardless of buyer age. Sales to under-21s have been prohibited since 1 January 2025, but the petition's authors consider that rule insufficient. Following a presidential instruction, the Health Ministry drafted bills restricting promotion of foods high in sugar, salt, saturated fats and trans fats on TV, radio, social media and outdoor advertising. A ban on selling fast food itself is not currently under discussion.\n\nDiabetes incidence among children under 14 rose from 15 to 22.9 cases per 100,000 people over five years; among 15–17-year-olds it climbed from 24.8 in 2021 to 37.1 in 2025. In 2025, 1,104 under-18s were registered with type 2 diabetes, 237 of them for the first time. The article notes that the overall rise cannot be explained by diet alone, since type 1 diabetes has an autoimmune origin.\n\nUrban-rural gaps stand out. Teen obesity stood at 100.6 cases per 100,000 in cities versus 52.5 in rural areas. Shymkent leads with 310, while Turkestan region recorded 18.9, a difference of more than 16 times. The article cautions that urban figures may partly reflect better diagnostics, and that such contrasts raise questions about screening coverage. According to the \"Children of Kazakhstan\" concept for 2026–2030, 42.6% of teens consume energy drinks.\n\nChildhood obesity carries long-term costs for the health system, and beverage makers and restaurant chains may have to change their advertising and product ranges if the measures pass. According to the text, the outcome will depend as much on enforcing existing rules as on the new legislation.",
-    "kk": "Қазақстан бала арасындағы қант диабетінің өсуі аясында зиянды тамақтануға қарсы қатаң шараларды дайындап жатыр. Қоғам белсенділері энергетик сусындарға толық тыйым салуды ұсынып отыр, ал Денсаулық сақтау министрлігі фастфуд пен тәтті сусындардың жарнамасын шектегісі келеді. Министрлік деректері бойынша 5–9 жас аралығындағы балалардың 23,2%-ында артық салмақ бар.\n\nҚараша айында \"Әкелер одағы\" қоғамдық бірлестігі энергетиктерге толық тыйым салуды талап ететін петиция бастады: бұл өндіруге, коммерциялық әкелуге және сатуға қатысты, сатып алушының жасына қарамастан. Энергетиктерді 21 жасқа толмағандарға сатуға 2025 жылғы 1 қаңтардан бастап тыйым салынған, бірақ петиция авторлары бұл ережені жеткіліксіз деп санайды. Президенттің тапсырмасына сәйкес, Денсаулық сақтау министрлігі қант, тұз, қаныққан майлар мен транс-майлар көп өнімдердің жарнамасын теледидар, радио, әлеуметтік желілер және сыртқы жарнамада шектейтін заң жобаларын дайындады. Фастфуд сатуға тыйым салу мәселесі әзірге талқыланбайды.\n\n14 жасқа дейінгі балалар арасында қант диабетінің жағдайлары бес жылда 100 мың адамға шаққанда 15-тен 22,9-ға дейін өсті; 15–17 жас аралығындағы жасөспірімдерде ол 2021 жылы 24,8 болса, 2025 жылы 37,1 болды. 2025 жылы 18 жасқа дейінгі 1 104 адамда 2-түрдегі диабет тіркелді, оның 237-і алғаш рет анықталды. Материалда жалпы өсімді тек тамақтанумен түсіндіру мүмкін еместігі айтылады, өйткені 1-түрдегі диабеттің табиғаты аутоиммундық.\n\nҚала мен ауыл арасындағы айырмашылық байқалады: жасөспірімдердегі семіздік қалада 100,6, ауылда 52,5 жағдай (100 мың адамға). Шымкент көш бастайды (310), ал Түркістан облысында — 18,9, яғни айырмашылық 16 реттен асады. Материалда қалалық көрсеткіштердің бір бөлігі диагностиканың жақсаруына байланысты болуы мүмкін екені ескертіледі, ал мұндай контраст тексеру қамтуына қатысты сұрақтар туғызады. \"Қазақстан балалары\" тұжырымдамасы бойынша (2026–2030) жасөспірімдердің 42,6%-ы энергетик ішеді.\n\nБалалар семіздігі денсаулық сақтау жүйесіне ұзақмерзімді шығын әкеледі, ал сусын өндірушілер мен мейрамхана желілері шаралар қабылданса, жарнамасы мен ассортиментін өзгертуі мүмкін. Материалдың айтуынша, нәтиже жаңа заңдармен қатар, қолданыстағы ережелердің орындалуына да байланысты болады.",
-    "de": "Kasachstan bereitet strengere Maßnahmen gegen ungesunde Ernährung vor, während Diabetes bei Kindern zunimmt. Gesellschaftliche Aktivisten fordern ein vollständiges Verbot von Energydrinks, und das Gesundheitsministerium will die Werbung für Fast Food und süße Getränke einschränken. Laut Ministerium sind 23,2 % der Kinder im Alter von 5 bis 9 Jahren übergewichtig.\n\nIm November startete der öffentliche Verband „Union der Väter“ eine Petition für ein komplettes Verbot von Energydrinks, das Herstellung, kommerzielle Einfuhr und Verkauf unabhängig vom Alter der Käufer umfasst. Der Verkauf an unter 21-Jährige ist seit dem 1. Januar 2025 bereits verboten, doch die Initiatoren halten diese Regel für unzureichend. Auf Anweisung von Präsident Kassym-Jomart Tokajew erarbeitete das Gesundheitsministerium Gesetzentwürfe, die die Bewerbung von Produkten mit viel Zucker, Salz, gesättigten Fettsäuren und Transfetten in Fernsehen, Radio, sozialen Netzwerken und Außenwerbung begrenzen sollen. Ein Verbot des Fast-Food-Verkaufs selbst steht derzeit nicht zur Debatte.\n\nBei Kindern unter 14 Jahren stieg die Diabetes-Erkrankungsrate in fünf Jahren von 15 auf 22,9 Fälle je 100.000 Einwohner; bei 15- bis 17-Jährigen kletterte sie von 24,8 im Jahr 2021 auf 37,1 im Jahr 2025. 2025 wurden 1.104 Minderjährige unter 18 mit Typ-2-Diabetes registriert, 237 davon erstmals. Der Bericht betont, dass der Gesamtanstieg nicht allein durch Ernährung erklärt werden kann, da Typ-1-Diabetes autoimmun bedingt ist.\n\nAuffällig sind Stadt-Land- und Regionalunterschiede: Adipositas bei Jugendlichen lag in Städten bei 100,6 und auf dem Land bei 52,5 Fällen je 100.000. Spitzenreiter ist Schymkent mit 310, während die Region Turkestan 18,9 verzeichnete – ein Unterschied von mehr als dem 16-fachen. Der Artikel warnt, dass urbane Zahlen teilweise auf bessere Diagnostik zurückgehen könnten, und solche Kontraste werfen Fragen zur Reichweite von Vorsorgeuntersuchungen auf. Laut dem Konzept „Kinder Kasachstans“ für 2026–2030 konsumieren 42,6 % der Jugendlichen Energydrinks.\n\nKindliches Übergewicht verursacht langfristige Kosten für das Gesundheitssystem; Getränkehersteller und Restaurantketten müssten bei Annahme der Maßnahmen womöglich Werbung und Sortiment anpassen. Der Erfolg, so der Text, hängt nicht nur von neuen Gesetzen ab, sondern auch davon, ob bestehende Regeln eingehalten werden.",
-    "es": "Kazajistán se prepara para endurecer las medidas contra la alimentación poco saludable, en medio del aumento de la diabetes infantil. Activistas sociales piden prohibir por completo las bebidas energéticas, mientras que el Ministerio de Salud planea limitar la publicidad de comida rápida y bebidas azucaradas. Según el ministerio, el 23,2 % de los niños de 5 a 9 años tiene sobrepeso.\n\nEn noviembre, la asociación pública «Unión de Padres» lanzó una petición para prohibir totalmente las bebidas energéticas, incluida su producción, importación comercial y venta, sin importar la edad del comprador. La venta a menores de 21 años ya está prohibida desde el 1 de enero de 2025, pero los impulsores de la iniciativa consideran insuficiente esa norma. Siguiendo una instrucción del presidente Kasym-Yomart Tokáyev, el Ministerio de Salud elaboró proyectos de ley que limitarían la promoción de alimentos con alto contenido de azúcar, sal, grasas saturadas y grasas trans en televisión, radio, redes sociales y publicidad exterior. Por ahora no se plantea prohibir la venta de comida rápida en sí.\n\nEntre los niños menores de 14 años, la incidencia de diabetes subió de 15 a 22,9 casos por cada 100 000 habitantes en cinco años; entre los de 15 a 17 años pasó de 24,8 en 2021 a 37,1 en 2025. En 2025 se registraron 1 104 casos de diabetes tipo 2 en menores de 18 años, de los cuales 237 se detectaron por primera vez. El texto señala que el aumento general no puede explicarse solo por la alimentación, ya que la diabetes tipo 1 tiene origen autoinmune.\n\nLas diferencias entre ciudad y campo y entre regiones son marcadas: la obesidad adolescente fue de 100,6 por cada 100 000 en las ciudades frente a 52,5 en zonas rurales. Shymkent encabeza la lista con 310, mientras que la región de Turkestán registró 18,9, una diferencia de más de 16 veces. El artículo advierte que las cifras urbanas podrían reflejar en parte un mejor diagnóstico, y que estos contrastes plantean dudas sobre la cobertura de los chequeos preventivos. Según el concepto «Niños de Kazajistán» para 2026–2030, el 42,6 % de los adolescentes consume bebidas energéticas.\n\nLa obesidad infantil supone costes a largo plazo para el sistema de salud, y los fabricantes de bebidas y las cadenas de restaurantes podrían tener que cambiar su publicidad y su oferta si se aprueban las medidas. Según el texto, el resultado dependerá tanto de las nuevas leyes como del cumplimiento de las normas ya vigentes."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Заболеваемость диабетом у детей до 14 лет за пять лет",
-      "en": "Diabetes incidence among children under 14 over five years",
-      "kk": "14 жасқа дейінгі балалардағы диабет (бес жыл ішінде)",
-      "de": "Diabetes-Erkrankungsrate bei Kindern unter 14 Jahren in fünf Jahren",
-      "es": "Incidencia de diabetes en menores de 14 años en cinco años"
-     },
-     "v": {
-      "ru": "с 15 до 22,9 случая на 100 тыс. населения",
-      "en": "from 15 to 22.9 cases per 100,000 people",
-      "kk": "100 мың адамға шаққанда 15-тен 22,9-ға дейін",
-      "de": "von 15 auf 22,9 Fälle je 100.000 Einwohner",
-      "es": "de 15 a 22,9 casos por cada 100 000 habitantes"
-     }
-    },
-    {
-     "k": {
-      "ru": "Подростки, употребляющие энергетические напитки",
-      "en": "Teens who consume energy drinks",
-      "kk": "Энергетик ішетін жасөспірімдер",
-      "de": "Jugendliche, die Energydrinks konsumieren",
-      "es": "Adolescentes que consumen bebidas energéticas"
-     },
-     "v": {
-      "ru": "42,6%",
-      "en": "42.6%",
-      "kk": "42,6%",
-      "de": "42,6 %",
-      "es": "42,6 %"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nMUc_b2M9NQ",
-   "cat": "devices",
-   "stage": "launch",
-   "date": "2026-11-26",
-   "added": "2026-11-27T03:16:48.563Z",
-   "title": {
-    "ru": "Жителям Коми рассказали о создании приложения для людей с диабетом",
-    "en": "Komi residents told about a new app for people with diabetes",
-    "kk": "Коми тұрғындарына қант диабеті бар адамдарға арналған қосымша жасалғаны туралы айтылды",
-    "de": "Einwohner der Republik Komi wurden über eine neue App für Menschen mit Diabetes informiert",
-    "es": "Se informó a los habitantes de Komi sobre la creación de una aplicación para personas con diabetes"
-   },
-   "text": {
-    "ru": "В Коми рассказали о разработке приложения для людей с диабетом.",
-    "en": "Residents of the Komi Republic have been told about the development of an app for people with diabetes.",
-    "kk": "Коми Республикасында қант диабеті бар адамдарға арналған қосымшаны әзірлеу туралы айтылды.",
-    "de": "Die Bewohner der Republik Komi wurden über die Entwicklung einer App für Menschen mit Diabetes informiert.",
-    "es": "Se ha informado a los habitantes de la República de Komi sobre el desarrollo de una aplicación para personas con diabetes."
-   },
-   "url": "https://eia.media/article/society/zhitelyam-komi-rasskazali-o-sozdanii-prilozheniya-dlya-diabetikov",
-   "src": "eia.media",
-   "photoQuery": "smartphone health app screen",
-   "local": true,
-   "photo": {
-    "id": "u_hOGKh5qHNAE",
-    "url": "https://images.unsplash.com/photo-1603539947678-cd3954ed515d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8c21hcnRwaG9uZSUyMGhlYWx0aCUyMGFwcCUyMHNjcmVlbnxlbnwxfDB8fHwxNzk1NzQ5NDEzfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "CARTIST",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/black-smartphone-showing-white-medication-pill-hOGKh5qHNAE?utm_source=dia_news&utm_medium=referral",
-    "alt": "black smartphone showing white medication pill"
-   },
-   "body": {
-    "ru": "Жителям Коми сообщили о предложении депутатов создать единое государственное мобильное приложение для людей с сахарным диабетом. Информация появилась 26 ноября 2026 года.\n\nСейчас пациенты пользуются разными программами, которые, по данным публикации, не всегда надежно защищают персональную информацию. Новый сервис должен объединить дневник самоконтроля, показатели глюкозы и переписку с врачом в одном месте.\n\nОнлайн-формат позволит оформлять рецепты без очного визита в больницу, что, как отмечается, сбережет время и пациентов, и медицинских работников. Люди, которым назначен инсулин, нередко вынуждены ездить к врачу только ради бумажного рецепта.\n\nКроме того, приложение откроет специалистам доступ к данным между приемами и поможет жителям удаленных поселков получать рекомендации и рецепты на расстоянии.\n\nМатериал описывает идею как предложение депутатов. В нем не указаны сроки запуска, стоимость или этапы разработки, поэтому пока неясно, когда и будет ли приложение создано.",
-    "en": "Residents of Komi have been told about a proposal from local deputies to create a single state mobile app for people with diabetes. The report was published on 26 November 2026.\n\nPatients currently use a variety of separate programs, and according to the article these do not always keep personal information securely protected. The proposed app would bring together a self-monitoring diary, glucose readings and messages with a doctor in one place.\n\nAn online format would allow prescriptions to be issued without an in-person visit to the hospital, which the authors say would save time for both patients and medical workers. Insulin users, the article notes, often have to travel to a clinic only to collect a paper prescription.\n\nThe app would also give physicians access to data between appointments, and would help people in remote villages obtain recommendations and prescriptions from a distance.\n\nThe article presents this as a suggestion from deputies. It gives no launch date, budget, or timeline for implementation, so it is unclear when or whether the app will be developed.",
-    "kk": "Коми тұрғындарына диабеті бар адамдарға арналған бірыңғай мемлекеттік мобильді қосымша жасау туралы депутаттардың ұсынысы жөнінде хабарланды. Бұл ақпарат 2026 жылғы 26 қарашада жарияланды.\n\nҚазір пациенттер әртүрлі бөлек бағдарламаларды пайдаланады, ал мақала бойынша олар жеке деректерді әрдайым сенімді қорғамайды. Жаңа қосымша өзін-өзі бақылау күнделігін, глюкоза көрсеткіштерін және дәрігермен хат алмасуды бір жерге біріктіруі тиіс.\n\nОнлайн форматы рецепттерді ауруханаға жеке баруынсыз жазуға мүмкіндік береді; бұл пациенттер мен медицина қызметкерлерінің уақытын үнемдейтіні айтылады. Инсулин қажет адамдар көбіне қағазға басылған рецепт алу үшін ғана дәрігерге баруға мәжбүр болады.\n\nСонымен қатар қосымша дәрігерлерге қабылдаулар арасындағы деректерге қол жеткізуге беріп, алыс ауылдардың тұрғындарына қашықтан ұсыныстар мен рецепттер алуға көмектеседі.\n\nМақалада бұл депутаттардың ұсынысы ретінде сипатталған. Іске қосу мерзімі, құны немесе әзірлеу кезеңдері көрсетілмеген, сондықтан қосымша қашан және құрыла ма, ол әлі белгісіз.",
-    "de": "Den Einwohnern der Republik Komi wurde ein Vorschlag von Abgeordneten vorgestellt, eine einheitliche staatliche mobile App für Menschen mit Diabetes zu entwickeln. Die Meldung erschien am 26. November 2026.\n\nPatienten nutzen derzeit verschiedene getrennte Programme, die laut dem Bericht persönliche Daten nicht immer zuverlässig schützen. Die geplante App soll ein Selbstkontrolltagebuch, Glukosewerte und den Schriftverkehr mit dem Arzt an einem Ort zusammenführen.\n\nEin Online-Format würde es ermöglichen, Rezepte ohne Besuch in der Klinik auszustellen, was nach Angaben der Initiatoren Zeit sowohl für Patienten als auch für medizinisches Personal sparen würde. Menschen, die Insulin benötigen, müssen laut dem Artikel häufig nur für ein Papierrezept zum Arzt fahren.\n\nZudem soll die App Ärzten zwischen den Terminen Zugang zu Daten geben und Bewohnern abgelegener Dörfer helfen, Empfehlungen und Rezepte aus der Ferne zu erhalten.\n\nDer Beitrag beschreibt dies als Vorschlag der Abgeordneten. Angaben zu Starttermin, Kosten oder Entwicklungsphasen fehlen, daher ist offen, wann und ob die App entsteht.",
-    "es": "A los habitantes de Komi se les informó de una propuesta de diputados para crear una aplicación móvil estatal única para personas con diabetes. La noticia se publicó el 26 de noviembre de 2026.\n\nActualmente los pacientes usan distintos programas que, según el artículo, no siempre protegen de forma fiable los datos personales. La nueva aplicación reuniría en un solo lugar el diario de autocontrol, la información sobre glucosa y la correspondencia con el médico.\n\nEl formato en línea permitiría emitir recetas sin acudir en persona al hospital, lo que, según se indica, ahorraría tiempo tanto a los pacientes como al personal sanitario. Quienes necesitan insulina, señala el texto, a menudo tienen que desplazarse a la consulta solo para obtener una receta en papel.\n\nAdemás, la aplicación daría a los médicos acceso a los datos entre citas y ayudaría a los habitantes de pueblos alejados a recibir recomendaciones y recetas a distancia.\n\nEl texto presenta la idea como una sugerencia de los diputados. No ofrece fecha de lanzamiento, presupuesto ni plazos de desarrollo, así que no está claro cuándo o si se creará la aplicación."
-   }
-  },
-  {
-   "id": "nGN3P29jPTU",
-   "cat": "market",
-   "stage": "report",
-   "date": "2026-11-26",
-   "added": "2026-11-26T03:13:05.042Z",
-   "title": {
-    "ru": "ЦРПТ: спрос на российские препараты для лечения диабета утроился",
-    "en": "CRPT: demand for Russian diabetes medicines has tripled",
-    "kk": "ЦРПТ: отандық қант диабетіне арналған дәрілерге сұраныс үш есе өсті",
-    "de": "CRPT: Nachfrage nach russischen Diabetesmedikamenten hat sich verdreifacht",
-    "es": "CRPT: la demanda de medicamentos rusos para la diabetes se ha triplicado"
-   },
-   "text": {
-    "ru": "По данным ЦРПТ, спрос на российские препараты для лечения диабета вырос почти в три раза.",
-    "en": "According to CRPT, demand for Russian diabetes medicines has grown almost threefold.",
-    "kk": "ЦРПТ деректері бойынша, қант диабетіне арналған отандық дәрілерге сұраныс шамамен үш есе өсті.",
-    "de": "Laut CRPT hat sich die Nachfrage nach russischen Diabetesmedikamenten fast verdreifacht.",
-    "es": "Según CRPT, la demanda de medicamentos rusos para la diabetes casi se ha triplicado."
-   },
-   "url": "https://spbdnevnik.ru/news/2026-11-26/crpt-spros-na-rossiiskie-preparaty-dlia-leceniia-diabeta-utroilsia",
-   "src": "spbdnevnik.ru",
-   "photoQuery": "pharmacy medicine boxes shelf",
-   "photo": {
-    "id": "u_q5btJcAlimM",
-    "url": "https://images.unsplash.com/photo-1795138219768-7413bfc84536?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTN8fHBoYXJtYWN5JTIwbWVkaWNpbmUlMjBib3hlcyUyMHNoZWxmfGVufDF8MHx8fDE3OTU2NjI3ODV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "KC Shum",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/cold-medicine-shelves-in-japanese-pharmacy-q5btJcAlimM?utm_source=dia_news&utm_medium=referral",
-    "alt": "Shelves stocked with various boxes of cold medicine in a Japanese pharmacy"
-   },
-   "body": {
-    "ru": "26 ноября 2026 года «Петербургский дневник» сообщил о новых данных по продажам российских препаратов для лечения диабета. Цифры предоставили аналитики Центра развития перспективных технологий (ЦРПТ) в разговоре с РИА Новости. Хотя заголовок говорит о том, что спрос утроился, в тексте приводится рост в 2,9 раза.\n\nТакие препараты созданы на основе семаглутида и тирзепатида, действующих веществ, которые лежат в основе популярных средств от диабета и для снижения веса. С января по октябрь 2026 года число проданных упаковок выросло в 2,9 раза по сравнению с тем же периодом 2025 года: с 4,6 миллиона до 13,6 миллиона.\n\nВ денежном выражении рынок этой группы вырос в 3,2 раза, с 26,1 до 84,2 миллиарда рублей. По словам центра, данный сегмент входит в число самых быстрорастущих в российской фармацевтике.\n\nОграничения: данные охватывают только десять месяцев, исходят от одного аналитического центра и не содержат разбивки по конкретным брендам, дозировкам, регионам или группам пациентов; о ценах и поставках в статье ничего не сказано. Не сообщается, продолжится ли рост, и не приводятся официальные прогнозы или ответы ведомств.",
-    "en": "On 26 November 2026, the Petersburg Diary (Петербургский дневник) reported new sales figures for Russian-made drugs used to treat diabetes. The numbers came from analysts at the Center for the Development of Advanced Technologies (ЦРПТ), who spoke to RIA Novosti. Although the headline says demand tripled, the figures in the text show a rise of 2.9 times.\n\nThese products are built on semaglutide and tirzepatide, the active substances behind popular treatments for diabetes and weight loss. From January to October 2026, the number of packs sold grew 2.9 times compared with the same period of 2025, from 4.6 million to 13.6 million.\n\nIn monetary terms, the market for this group expanded 3.2 times, from 26.1 billion to 84.2 billion rubles. According to the center, the segment is among the fastest-growing in Russia's pharmaceutical sector.\n\nLimitations: the data covers only ten months, comes from a single analytics center, and offers no breakdown by brand, dosage, region or patient group. The article also says nothing about prices or supply. It does not indicate whether the growth will continue, and it includes no official forecasts or responses from authorities.",
-    "kk": "2026 жылдың 26 қарашасында «Петербургский дневник» басылымы диабетті емдеуге арналған ресейлік препараттардың сатылымы туралы жаңа деректерді жариялады. Бұл мәліметтерді Қарқынды технологияларды дамыту орталығының (ЦРПТ) талдаушылары РИА Новостиге берді. Тақырыпта сұраныс үш есеге өскен деп айтылғанымен, мәтіндегі көрсеткіш 2,9 есе өсуді көрсетеді.\n\nБұл препараттар семаглутид пен тирзепатид негізінде жасалған. Бұл заттар диабетке және салмақ түсіруге арналған танымал құралдардың негізінде жатыр. 2026 жылғы қаңтардан қазанға дейін сатылған қаптамалар саны 2025 жылдың сол кезеңімен салыстырғанда 2,9 есе өсіп, 4,6 миллионнан 13,6 миллионға жеткен.\n\nАқша тұрғысынан бұл топ нарығы 3,2 есе ұлғайған: 26,1 миллиард рубльден 84,2 миллиард рубльге дейін. Орталықтың айтуынша, бұл сегмент Ресей фармацевтика саласындағы ең жылдам өсіп келе жатқан салалардың бірі.\n\nШектеулер: деректер тек он айды қамтиды, бір ғана талдау орталығынан алынған және брендтер, дозалар, аймақтар немесе пациенттер топтары бойынша бөлінбеген. Мақалада бағалар мен жеткізу туралы ештеңе айтылмайды. Өсім жалғасады ма, соған қатысты ресми болжам немесе билік органдарының жауабы келтірілмеген.",
-    "de": "Am 26. November 2026 berichtete die Zeitung „Petersburger Tagebuch“ (Петербургский дневник) über neue Verkaufszahlen russischer Arzneimittel zur Diabetesbehandlung. Die Angaben stammen von Analysten des Zentrums für die Entwicklung fortschrittlicher Technologien (ЦРПТ), die sich gegenüber der Agentur RIA Novosti äußerten. Die Überschrift spricht von einer Verdreifachung der Nachfrage, der Text nennt jedoch einen Anstieg um das 2,9-Fache.\n\nDie Präparate basieren auf Semaglutid und Tirzepatid, den Wirkstoffen hinter verbreiteten Mitteln gegen Diabetes und zur Gewichtsreduktion. Von Januar bis Oktober 2026 stieg die Zahl verkaufter Packungen im Vergleich zum gleichen Zeitraum 2025 um das 2,9-Fache, von 4,6 Millionen auf 13,6 Millionen.\n\nWertmäßig wuchs dieser Markt um das 3,2-Fache, von 26,1 Milliarden auf 84,2 Milliarden Rubel. Das Zentrum bezeichnet das Segment als eines der am schnellsten wachsenden im russischen Pharmamarkt.\n\nEinschränkungen: Die Daten decken nur zehn Monate ab, stammen von einer einzigen Analysestelle und enthalten keine Aufschlüsselung nach Marken, Dosierungen, Regionen oder Patientengruppen. Zu Preisen und Lieferungen macht der Artikel keine Angaben. Ob das Wachstum anhält, wird nicht gesagt; Prognosen oder Stellungnahmen von Behörden werden nicht genannt.",
-    "es": "El 26 de noviembre de 2026, el medio ruso Petersburgski Dnevnik (Петербургский дневник) publicó nuevas cifras de ventas de medicamentos rusos para tratar la diabetes. Los datos proceden de analistas del Centro para el Desarrollo de Tecnologías Avanzadas (ЦРПТ), que los compartieron con la agencia RIA Novosti. Aunque el titular habla de una demanda que se triplicó, el texto recoge un aumento de 2,9 veces.\n\nEstos fármacos se elaboran con semaglutida y tirzepatida, los principios activos detrás de tratamientos populares para la diabetes y para bajar de peso. Entre enero y octubre de 2026, las ventas de envases aumentaron 2,9 veces frente al mismo periodo de 2025, pasando de 4,6 millones a 13,6 millones.\n\nEn valor monetario, el mercado de este segmento creció 3,2 veces, de 26.100 millones a 84.200 millones de rublos. Según el centro, se trata de uno de los segmentos de mayor crecimiento del mercado farmacéutico ruso.\n\nLimitaciones: los datos abarcan solo diez meses, proceden de un único centro de análisis y no desglosan marcas, dosis, regiones ni grupos de pacientes. El artículo tampoco aporta información sobre precios ni suministro. No indica si el crecimiento continuará y no incluye pronósticos ni respuestas oficiales."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Продажи препаратов на основе семаглутида и тирзепатида, январь–октябрь 2026 г. (упаковки)",
-      "en": "Sales of semaglutide- and tirzepatide-based drugs, January–October 2026 (packs)",
-      "kk": "Семаглутид және тирзепатид негізіндегі препараттардың сатылымы, 2026 жылғы қаңтар–қазан (қаптама)",
-      "de": "Verkauf von Semaglutid- und Tirzepatid-Präparaten, Januar–Oktober 2026 (Packungen)",
-      "es": "Ventas de fármacos a base de semaglutida y tirzepatida, enero–octubre de 2026 (envases)"
-     },
-     "v": {
-      "ru": "с 4,6 млн до 13,6 млн, рост в 2,9 раза",
-      "en": "from 4.6 million to 13.6 million, a 2.9-fold rise",
-      "kk": "4,6 милliоннан 13,6 миллионға дейін, 2,9 есе өсім",
-      "de": "von 4,6 Mio. auf 13,6 Mio., Anstieg um das 2,9-Fache",
-      "es": "de 4,6 millones a 13,6 millones, un aumento de 2,9 veces"
-     }
-    },
-    {
-     "k": {
-      "ru": "Денежный объём рынка этих препаратов",
-      "en": "Monetary value of the market for these drugs",
-      "kk": "Осы препараттар нарығының ақшалай көлемі",
-      "de": "Wert des Marktes für diese Präparate",
-      "es": "Valor monetario del mercado de estos fármacos"
-     },
-     "v": {
-      "ru": "с 26,1 до 84,2 млрд рублей, рост в 3,2 раза",
-      "en": "from 26.1 to 84.2 billion rubles, a 3.2-fold rise",
-      "kk": "26,1 миллиард рубльден 84,2 миллиард рубльге дейін, 3,2 есе өсім",
-      "de": "von 26,1 auf 84,2 Mrd. Rubel, Anstieg um das 3,2-Fache",
-      "es": "de 26.100 a 84.200 millones de rublos, un aumento de 3,2 veces"
-     }
-    }
-   ]
-  },
-  {
    "id": "cure-katie-beth-hand",
    "cat": "cure",
    "stage": "results",
@@ -2716,6 +2684,27 @@ const DIA_NEWS={
   }
  ],
  "seen": [
+  "https://newatlas.com/diabetes/muscles-diabetes-insulin-pathway/",
+  "мышцы могут открыть новый способ борьбы с диабетом без инсулина",
+  "muscles may offer a new way to fight diabetes without insulin",
+  "https://www.techtimes.com/articles/331771/20261129/south-korea-insulin-pump-coverage-type-2-starts-december-1-only-low-c-peptide-test-results.htm",
+  "в южной корее с 1 декабря страховое покрытие помп для инсулина при диабете 2 типа получат только пациенты с низким уровнем с пептида",
+  "south korea to cover insulin pumps for type 2 diabetes from december 1 only for patients with low c peptide results",
+  "https://news.mail.ru/politics/73275970/",
+  "москва стала лидером по продажам российских лекарств от диабета и ожирения",
+  "moscow leads sales of russian drugs for diabetes and obesity",
+  "https://www.milliyet.com.tr/pembenar/turkiyede-diyabet-alarmi-seker-hastasi-sayisi-10-milyona-ulasti-uzuv-kaybinin-en-onemli-sebebi-7710249",
+  "в турции число больных диабетом за 15 лет выросло до 10 миллионов",
+  "turkey s diabetes patient count rose to 10 million over 15 years",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVpDX3FxVnRyZXNyRGpyWTA5dnRUbzdDeDY2UHpYZm1XUWc2M05sZy1KNzZESTJBSGdyTi01VTBkOXlETGtaT3dMN0l3a3JWRDh5QUp1OE95VjJyX25GN0ZXTkJsNmFndEI0N0hucFh6TFUwaG9DbWVUb3FLUGNlYmZTQzJwcV9kblV4NWhJdURyckgxSUY1TXZfWW9LTGc1aVY4X05LWnpsWWVJcHFDUjJqLU5JSjVWWDFialdzb1FSZw?oc=5",
+  "качественное исследование как женщины справляются с гестационным диабетом на разных этапах беременности",
+  "qualitative study examines how women manage gestational diabetes across pregnancy",
+  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGxQRWRfelBodjRZcjJCT1dEei1BVE9RaUJHRDZaejJVUDNrUnpYRUp2bUpyQXpOR2ZkakxqdE5GX1ZnVUNZMm1JbHFFTzc5ejVfREFEWXBPbmQ2TWxMelB1d2VKY1AzRUotTG5VNDFDSWpfMjBRSzlZYVVzYjlmWXJvTi1FckRUUkM3VS1ldHl1WGRhZTFMN1gzaURPb2JqdGEzNFVQZkcwU293aE1fYkpDRzhvTnA5ZTRVRTBCdGJRMm1fUWd6cGhXOVhXbG5VaTJEUV9xaVBLUDZpdjBUeGhR0gHnAUFVX3lxTE1tM2N4clhDaFMtZUM2eXltQ2lWSWg5TGdWeXNycGNPcXBwVjF1OE44eFdSVEx6YVJGeGQ1b3FtTHl3cU5JWng2cC1YNTZFQV9TQ1RmZFVZNEhkaDBvV1QtbVlieXNrWHF3VTFNUlpqWXBYYnNmaF85c2p4WjBlNm0td0h5YmhpTDB2RkF6b3Ezc2k4SGNaRG1meXE1aXZ4SV9YWUQ3M19na0ZhSk9Dd0h1a0pQbWpGTkpZc0JpZFdTVHhDR0ZuSHZFZ09iOWx6RkE5d214djFMbHFrWXFRTzZaWWlaMGlfSQ?oc=5",
+  "может ли загрязнение воздуха осложнять контроль диабета и высокого давления",
+  "can air pollution make diabetes and high blood pressure harder to manage",
+  "https://www.emjreviews.com/diabetes/news/adults-with-type-1-diabetes-develop-stigma-resistance-over-time/",
+  "взрослые с диабетом 1 типа со временем вырабатывают устойчивость к стигме",
+  "adults with type 1 diabetes develop resistance to stigma over time",
   "https://science.mail.ru/news/61427-rost-sahara-v-krovi-v-molodosti-svyazali-s-uhudsheniem-pamyati/",
   "как динамика глюкозы в молодости отражается на мозге к старости",
   "how glucose trends in youth affect the brain in old age",
@@ -2797,6 +2786,24 @@ const DIA_NEWS={
   "https://gazeta.a42.ru/lenta/news/237052-v-kuzbasse-diabetiku-prislos-pokupat-test-poloski-s-bolnicy-vzyskali",
   "суд взыскал с больницы в таштаголе деньги за тест полоски которые диабетик покупал сам",
   "court orders tashtagol hospital to pay for test strips a diabetic bought himself",
+  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
+  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
+  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
+  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
+  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
+  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
+  "https://investors.vrtx.com/node/35101/pdf",
+  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
+  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
+  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
+  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
+  "islet transplants with tegoprubart all 12 participants are living without insulin",
+  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
+  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
+  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
+  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
+  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
+  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://barnaul-altai.ru/2026/11/26/357169-v-krasnoshhyokovskoj-czrb-zapustili-distanczionnyj-kontrol-diabeta.html",
   "в краснощёковской црб запустили дистанционный контроль диабета",
   "krasnoshchekovo district hospital launches remote diabetes monitoring",
@@ -2818,24 +2825,6 @@ const DIA_NEWS={
   "https://spbdnevnik.ru/news/2026-11-26/crpt-spros-na-rossiiskie-preparaty-dlia-leceniia-diabeta-utroilsia",
   "црпт спрос на российские препараты для лечения диабета утроился",
   "crpt demand for russian diabetes medicines has tripled",
-  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
-  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
-  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
-  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
-  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
-  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
-  "https://investors.vrtx.com/node/35101/pdf",
-  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
-  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
-  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
-  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
-  "islet transplants with tegoprubart all 12 participants are living without insulin",
-  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
-  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
-  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
-  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
-  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
-  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://www.nur.kz/health/healthy-lifestyle/2461219-uchenye-vyyasnili-chto-poryadok-vypolneniya-kardio-i-silovyh-trenirovok-vliyaet-na-kontrol-sahara-v-krovi-pri-diabete/",
   "порядок кардио и силовых тренировок влияет на контроль сахара при диабете",
   "order of cardio and strength training affects blood sugar control in diabetes",
