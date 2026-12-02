@@ -7,8 +7,729 @@
    events[]: {name, start, end?, place?, url?}: the conference calendar. Empty hides it. */
 const DIA_NEWS={
  "demo": false,
- "updated": "2026-12-01T04:22:07.490Z",
+ "updated": "2026-12-02T04:34:11.270Z",
  "items": [
+  {
+   "id": "nVHc_b2M9NQ",
+   "cat": "cure",
+   "date": "2026-12-02",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "Ученые создали защитную оболочку для пересаживаемых клеток, способную изменить лечение диабета",
+    "en": "Scientists create a protective coating for transplanted cells that could change diabetes treatment",
+    "kk": "Ғалымдар диабетті емдеуді өзгерте алатын, көшіріп отырғызылатын жасушаларға арналған қорғаныш қабығын жасады",
+    "de": "Forscher entwickeln Schutzhülle für transplantierte Zellen, die die Diabetesbehandlung verändern könnte",
+    "es": "Científicos crean una cubierta protectora para células trasplantadas que podría cambiar el tratamiento de la diabetes"
+   },
+   "text": {
+    "ru": "Новая защитная оболочка для пересаживаемых клеток может улучшить будущие методы лечения диабета. Подробности в исходном материале ограничены.",
+    "en": "A new protective coating for transplanted cells may improve future diabetes treatments. Details in the source are limited.",
+    "kk": "Көшіріп отырғызылатын жасушаларға арналған жаңа қорғаныш қабығы диабетті болашақта емдеу әдістерін жақсартуы мүмкін. Дереккөздегі мәліметтер шектеулі.",
+    "de": "Eine neue Schutzhülle für transplantierte Zellen könnte künftige Diabetesbehandlungen verbessern. Details in der Quelle sind begrenzt.",
+    "es": "Una nueva cubierta protectora para células trasplantadas podría mejorar los futuros tratamientos de la diabetes. Los detalles de la fuente son limitados."
+   },
+   "url": "https://www.nur.kz/health/medical-conditions/2463415-uchenye-sozdali-zashchitnuyu-obolochku-dlya-peresazhivaemyh-kletok-sposobnuyu-izmenit-lechenie-diabeta/",
+   "src": "NUR.KZ",
+   "photoQuery": "pancreatic islet cells microscope",
+   "photo": {
+    "id": "u_hT57ehNeWk4",
+    "url": "https://images.unsplash.com/photo-1706478106657-1a8d73d82f29?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTB8fHBhbmNyZWF0aWMlMjBpc2xldCUyMGNlbGxzJTIwbWljcm9zY29wZXxlbnwxfDB8fHwxNzk2MTg2MDUxfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "National Institute of Allergy and Infectious Diseases",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/an-image-of-a-cell-with-blood-cells-in-it-hT57ehNeWk4?utm_source=dia_news&utm_medium=referral",
+    "alt": "an image of a cell with blood cells in it"
+   },
+   "body": {
+    "ru": "Исследователи Университета штата Пенсильвания создали ультратонкое защитное покрытие для трансплантируемых клеток, которые вырабатывают инсулин. Работа опубликована в журнале Nature Biomedical Engineering. Её цель — сделать клеточную терапию диабета безопаснее и избавить пациентов от необходимости постоянно принимать препараты, подавляющие иммунитет.\n\nГлавная трудность при пересадке островковых клеток донора — атака иммунной системы реципиента. Без барьера такие клетки обычно работают не дольше недели. Длительный приём иммунодепрессантов, в свою очередь, повышает восприимчивость к инфекциям и риск тяжёлых осложнений, в том числе онкологических.\n\nКоманду возглавил профессор биомедицинской инженерии Юн Ван, первым автором стал Кёнсен Ли. Над материалом учёные работали восемь лет. Это гидрогелевая оболочка толщиной всего 20 микрометров, созданная по образцу природной белковой оболочки человеческой яйцеклетки. Она скрывает донорские клетки от иммунитета, но остаётся проницаемой, поэтому инсулин может свободно поступать в организм.\n\nВ опытах на мышах с диабетом уровень сахара в крови вернулся к норме в течение недели после пересадки защищённых клеток. Большинство животных оставались здоровыми более 100 дней без лекарственного подавления иммунитета.\n\nАвторы подчёркивают, что необходимы дальнейшие доработки и клинические испытания. По их словам, при успехе технология сможет применяться не только при диабете, но и в иммунотерапии и регенеративной медицине.",
+    "en": "Researchers at Pennsylvania State University have built an ultra-thin protective layer for transplanted cells that produce insulin. The work, reported in the journal Nature Biomedical Engineering, aims to make cell-based diabetes treatment safer and spare patients from taking immune-suppressing drugs on a permanent basis.\n\nThe main obstacle in transplanting donor islet cells is the recipient's immune system, which attacks them. Without a barrier, such cells usually function for no more than a week. Long-term use of immunosuppressants, meanwhile, raises susceptibility to infections and the risk of serious complications, including cancer.\n\nThe team was led by biomedical engineering professor Yun Wang, with Kyungsun Lee as first author. The researchers spent eight years developing the material. It is a hydrogel shell only 20 micrometers thick, modeled on the natural protein layer surrounding human egg cells. It hides donor cells from the immune system while remaining permeable, so insulin can still reach the body.\n\nIn experiments on diabetic mice, blood sugar returned to normal within a week of transplanting the protected cells. Most of the animals stayed healthy for more than 100 days without drug-based immune suppression.\n\nThe authors stress that further refinement and clinical trials are needed. They say that if these succeed, the technology could be used not only for diabetes but also in immunotherapy and regenerative medicine.",
+    "kk": "Пенсильвания штаты университетінің зерттеушілері инсулин өндіретін трансплантацияланатын жасушаларға арналған ультра жұқа қорғаныс қабатын жасады. Журнал Nature Biomedical Engineering-те жарияланған бұл жұмыстың мақсаты — диабетке арналған жасушалық емді қауіпсіздеу және пациенттерді иммунитетті басатын дәрілерді үнемі қабылдаудан босату.\n\nДонорлық аралшық жасушаларын егу кезіндегі басты мәселе — реципиенттің иммундық жүйесінің оларға шабуылы. Кедергісіз трансплантацияланған жасушалар әдетте бір аптадан артық жұмыс істемейді. Ал иммунитетті басатын препараттарды ұзақ қабылдау инфекцияға бейімділікті және онкологияны қоса алғанда, ауыр асқынулар қаупін арттырады.\n\nКоманданы биомедициналық инженерия профессоры Юн Ван басқарды, ал бірінші автор — Кёнсен Ли. Олар материалды сегіз жыл бойы әзірледі. Бұл адам жұмыртқа жасушаларының табиғи ақуыз қабығына ұқсатылған, қалыңдығы небәрі 20 микрометр гидрогель қаптамасы. Ол донорлық жасушаларды иммундық жүйеден жасырады, бірақ инсулинның ағзаға өтуіне мүмкіндік береді.\n\nДиабеті бар тышқандарда қорғалған жасушаларды егуден кейін қан қантының деңгейі бір апта ішінде қалыпқа келді. Жануарлардың көпшілігі 100 күннен астам уақыт бойы дәрілік иммунитетті басусыз сау болып қалды.\n\nАвторлар әрі қарай жетілдіру және клиникалық сынақтар қажет екенін атап өтеді. Олардың айтуынша, сәттілік болған жағдайда технология тек диабетте ғана емес, иммунотерапияда және регенеративті медицинада да қолданылуы мүмкін.",
+    "de": "Forscher der Pennsylvania State University haben eine ultradünne Schutzschicht für transplantierte, insulinproduzierende Zellen entwickelt. Die Arbeit ist im Fachjournal Nature Biomedical Engineering erschienen. Ziel ist es, die Zelltherapie gegen Diabetes sicherer zu machen und Betroffene von der dauerhaften Einnahme immununterdrückender Medikamente zu befreien.\n\nBei der Transplantation von Spender-Inselzellen ist der Angriff des Immunsystems der empfangenden Person das größte Problem. Ohne Barriere arbeiten die übertragenen Zellen meist nicht länger als eine Woche. Die langfristige Gabe von Immunsuppressiva wiederum erhöht die Anfälligkeit für Infektionen und das Risiko schwerer Komplikationen, darunter Krebs.\n\nDas Team um den Professor für Biomedizintechnik Yun Wang arbeitete acht Jahre an dem Material, Kyungsun Lee ist Hauptautor der Studie. Es handelt sich um eine Hydrogel-Hülle von nur 20 Mikrometern Dicke, die der natürlichen Proteinhülle menschlicher Eizellen nachempfunden ist. Sie verbirgt die Spenderzellen vor dem Immunsystem, bleibt aber durchlässig, sodass Insulin in den Körper gelangen kann.\n\nIn Versuchen mit diabetischen Mäusen normalisierte sich der Blutzucker innerhalb einer Woche nach der Übertragung der geschützten Zellen. Die meisten Tiere blieben über 100 Tage gesund, ohne medikamentöse Unterdrückung des Immunsystems.\n\nDie Autoren betonen, dass weitere Verbesserungen und klinische Studien nötig sind. Sollte sich das bewähren, könnte die Technik nach ihren Angaben auch in der Immuntherapie und der regenerativen Medizin eingesetzt werden, nicht nur bei Diabetes.",
+    "es": "Investigadores de la Universidad Estatal de Pensilvania han creado un recubrimiento protector ultrafino para células trasplantadas que producen insulina. El trabajo, publicado en la revista Nature Biomedical Engineering, busca que la terapia celular contra la diabetes sea más segura y evitar que los pacientes tengan que tomar de forma permanente fármacos que suprimen el sistema inmunitario.\n\nEn el trasplante de islotes de donante, el principal problema es el ataque del sistema inmunitario del receptor. Sin una barrera, las células trasplantadas suelen funcionar como máximo una semana. Además, el uso prolongado de inmunodepresores aumenta la vulnerabilidad a infecciones y el riesgo de complicaciones graves, incluido el cáncer.\n\nEl equipo, dirigido por el profesor de ingeniería biomédica Yun Wang, con Kyungsun Lee como primer autor, dedicó ocho años a desarrollar el material. Se trata de un recubrimiento de hidrogel de solo 20 micrómetros de grosor, inspirado en la envoltura proteica natural de los óvulos humanos. Oculta las células donantes del sistema inmunitario, pero deja pasar la insulina al organismo.\n\nEn experimentos con ratones diabéticos, el nivel de azúcar en sangre volvió a la normalidad en una semana tras el trasplante de las células protegidas, y la mayoría de los animales se mantuvo sana más de 100 días sin supresión inmunitaria farmacológica.\n\nLos autores advierten que hacen falta más mejoras y ensayos clínicos. Según ellos, si funciona, la tecnología podría aplicarse también en inmunoterapia y medicina regenerativa, no solo en diabetes."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Толщина гидрогелевой оболочки",
+      "en": "Thickness of the hydrogel shell",
+      "kk": "Гидрогель қабатының қалыңдығы",
+      "de": "Dicke der Hydrogel-Hülle",
+      "es": "Grosor del recubrimiento de hidrogel"
+     },
+     "v": {
+      "ru": "20 микрометров",
+      "en": "20 micrometers",
+      "kk": "20 микрометр",
+      "de": "20 Mikrometer",
+      "es": "20 micrómetros"
+     }
+    },
+    {
+     "k": {
+      "ru": "Срок здоровой жизни мышей без иммуносупрессии",
+      "en": "Healthy period of mice without immune suppression",
+      "kk": "Иммунитетті басусыз тышқандардың сау болу мерзімі",
+      "de": "Gesunde Zeit der Mäuse ohne Immununterdrückung",
+      "es": "Periodo de salud de los ratones sin supresión inmunitaria"
+     },
+     "v": {
+      "ru": "более 100 дней",
+      "en": "more than 100 days",
+      "kk": "100 күннен астам",
+      "de": "über 100 Tage",
+      "es": "más de 100 días"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nRzA_b2M9NQ",
+   "cat": "approval",
+   "stage": "approved",
+   "date": "2026-12-02",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "Препарат Foundayo от Lilly (орфоглипрон) одобрен в Канаде как первая однократная таблетка ГПП-1 для снижения веса",
+    "en": "Lilly's Foundayo (orforglipron) approved in Canada as first once-daily GLP-1 pill for weight loss",
+    "kk": "Lilly компаниясының Foundayo (орфоглипрон) препараты Канадада салмақ жоғалту үшін бір рет қабылданатын алғашқы GLP-1 таблеткасы ретінде бекітілді",
+    "de": "Lillys Foundayo (Orforglipron) in Kanada als erste einmal täglich einzunehmende GLP-1-Tablette zur Gewichtsreduktion zugelassen",
+    "es": "Foundayo de Lilly (orforglipron) aprobado en Canadá como primera píldora GLP-1 de una dosis diaria para perder peso"
+   },
+   "text": {
+    "ru": "Канада одобрила Foundayo как первую и единственную таблетку ГПП-1 для снижения веса, которую принимают раз в день.",
+    "en": "Canada has approved Foundayo as its first and only once-daily GLP-1 pill for weight loss.",
+    "kk": "Канада Foundayo препаратын салмақ жоғалту үшін күніне бір рет қабылданатын бірінші әрі жалғыз GLP-1 таблеткасы ретінде бекітті.",
+    "de": "Kanada hat Foundayo als erste und einzige einmal täglich einzunehmende GLP-1-Tablette zur Gewichtsreduktion zugelassen.",
+    "es": "Canadá aprobó Foundayo como su primera y única píldora GLP-1 de una dosis diaria para perder peso."
+   },
+   "url": "https://www.biospace.com/press-releases/lillys-foundayo-orforglipron-approved-as-canadas-first-and-only-once-daily-glp-1-pill-for-weight-loss",
+   "src": "BioSpace",
+   "photoQuery": "prescription pill bottle on table",
+   "local": true,
+   "photo": {
+    "id": "u_OBQDZFvGHsQ",
+    "url": "https://images.unsplash.com/photo-1677735476292-0fc57ab097b2?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NHx8cHJlc2NyaXB0aW9uJTIwcGlsbCUyMGJvdHRsZSUyMG9uJTIwdGFibGV8ZW58MXwwfHx8MTc5NjE4NjA1Mnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "H&CO",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-glass-bottle-sitting-on-top-of-a-table-OBQDZFvGHsQ?utm_source=dia_news&utm_medium=referral",
+    "alt": "a glass bottle sitting on top of a table"
+   },
+   "body": {
+    "ru": "Регулятор здравоохранения Канады одобрил препарат Foundayo (орфоглипрон) от Eli Lilly 1 декабря 2026 года. Одобрение охватывает два показания: контроль массы тела и лечение диабета 2 типа у взрослых. В обоих случаях препарат принимают вместе со здоровой диетой и физической активностью. По словам компании, это первая и единственная в Канаде таблетка ГПП-1 для похудения, которую принимают один раз в сутки.\n\nПрепарат представляет собой пероральный непептидный агонист рецепторов ГПП-1, который принимают раз в день. Его можно пить в любое время суток, независимо от еды и воды. При контроле веса разрешение касается взрослых с ИМТ 30 и выше, а также с ИМТ от 27 до менее 30 при наличии хотя бы одного сопутствующего состояния, связанного с весом, например гипертонии, дислипидемии, преддиабета, диабета 2 типа, апноэ во сне или сердечно-сосудистого заболевания. При диабете 2 типа препарат показан для улучшения гликемического контроля в виде монотерапии, когда метформин считается неподходящим, либо в сочетании с другими сахароснижающими средствами.\n\nВ исследовании ATTAIN-1 участники, принимавшие высшую дозу и продолжавшие лечение, в среднем потеряли 12,4 кг (12,4% массы тела), тогда как при плацебо потеря составила 1,0 кг (0,9%). Если учитывать всех участников на высшей дозе независимо от завершения исследования, средняя потеря составила 11,6 кг (11,2%) против 2,2 кг (2,1%) при плацебо. В программе ACHIEVE для диабета 68% участников на высшей дозе достигли показателя HbA1c ниже 6,5%. Одобрение основано на двух программах исследований фазы 3, ATTAIN и ACHIEVE, в которых участвовали более 10 000 взрослых.\n\nВажно учитывать, что сведения взяты из пресс-релиза производителя, а сравнения в исследованиях представлены самой компанией. Побочные эффекты в релизе подробно не описаны, безопасность охарактеризована лишь общими словами. В исследовании ATTAIN-1 участвовали люди без диабета. Lilly подала заявки на Foundayo для контроля веса и/или лечения диабета 2 типа более чем в 45 странах.",
+    "en": "Canada's health regulator approved Foundayo (orforglipron), made by Eli Lilly, on December 1, 2026. The approval covers two uses: weight management and treatment of type 2 diabetes in adults. In both cases the medicine is taken together with a healthy diet and physical activity. According to the company, it is the first and only once-daily GLP-1 pill for weight loss in Canada.\n\nThe drug is a non-peptide oral GLP-1 receptor agonist taken once a day. It can be swallowed at any time of day, with or without food or water. For weight management, the Canadian approval applies to adults with a BMI of 30 or higher, and to those with a BMI from 27 to under 30 who also have at least one weight-related condition, such as high blood pressure, abnormal blood fats, prediabetes, type 2 diabetes, sleep apnea or cardiovascular disease. For type 2 diabetes, it is indicated to improve blood sugar control as a standalone treatment when metformin is considered unsuitable, or alongside other diabetes medicines.\n\nIn the ATTAIN-1 trial, participants on the highest dose who stayed on treatment lost an average of 12.4 kg (12.4% of body weight), compared with 1.0 kg (0.9%) on placebo. Counting all participants on the highest dose regardless of whether they finished the study, the average loss was 11.6 kg (11.2%), versus 2.2 kg (2.1%) on placebo. In the ACHIEVE diabetes program, 68% of people on the highest dose reached an HbA1c below 6.5%. The approval rests on two Phase 3 programs, ATTAIN and ACHIEVE, which together involved more than 10,000 adults.\n\nIt is worth noting that the information comes from a manufacturer's press release, and the company itself presents the trial comparisons. The release does not describe side effects in detail and speaks about safety only in general terms. The ATTAIN-1 trial enrolled people without diabetes. Lilly has submitted Foundayo for weight management and/or type 2 diabetes in more than 45 countries.",
+    "kk": "Канаданың денсаулық сақтау реттеушісі Eli Lilly шығарған Foundayo (орфоглипрон) препаратын 2026 жылғы 1 желтоқсанда мақұлдады. Мақұлдау екі көрсетілімді қамтиды: ересектердегі салмақты бақылау және 2 типті қант диабетін емдеу. Екі жағдайда да препарат сау тамақтану мен дене белсенділігімен бірге қабылданады. Компания мәлімдеуінше, бұл Канададағы салмақ тастауға арналған тәулігіне бір рет қабылданатын бірінші әрі жалғыз ГПП-1 таблеткасы.\n\nПрепарат — пептидті емес, ауыз арқылы қабылданатын, тәулігіне бір рет ішілетін ГПП-1 рецепторының агонисті. Оны тәулiктің кез келген уақытында, тамақпен немесе сумен бірге не онсыз ішуге болады. Салмақты бақылау бойынша канадалық мақұлдау ИТК 30 және одан жоғары ересектерге, сондай-ақ ИТК 27-den 30-дан төмен, бірақ салмаққа байланысты кем дегенде бір сырқаты бар адамдарға қатысты. Мысалы, гипертония, қандағы майлардың бұзылуы, преддиабет, 2 типті диабет, ұйқы кезіндегі апноэ немесе жүрек-қан тамырлары ауруы. 2 типті диабетте препарат метформин жарамсыз деп есептелгенде жеке дәрі ретінде, немесе басқа қант төмендететін дәрілермен бірге гликемияны бақылауды жақсарту үшін көрсетілген.\n\nATTAIN-1 зерттеуінде ең жоғары дозаны алып, емдеуді жалғастырған қатысушылар орта есеппен 12,4 кг (дене салмағының 12,4%) жоғалтты, ал плацебо тобында бұл көрсеткіш 1,0 кг (0,9%) болды. Зерттеуді аяқтағанына қарамастан, ең жоғары дозадағы барлық қатысушыларды есептесек, орта жоғалту 11,6 кг (11,2%) болды, плацебода — 2,2 кг (2,1%). ACHIEVE диабет бағдарламасында ең жоғары дозадағы адамдардың 68%-ы HbA1c көрсеткішін 6,5%-дан төмен деңгейге жеткізді. Мақұлдау 10 000-нан астам ересекті қамтыған ATTAIN және ACHIEVE 3-фазалық зерттеу бағдарламаларына негізделген.\n\nЕскеретін жайт: мәліметтер өндірушінің баспасөз релизінен алынған, ал зерттеулерді салыстыруды компанияның өзі ұсынады. Релизде жанама әсерлер толық сипатталмаған, қауіпсіздік туралы тек жалпы түрде айтылады. ATTAIN-1 зерттеуіне диабеті жоқ адамдар қатысты. Lilly Foundayo препаратын салмақты бақылау және/немесе 2 типті диабет үшін 45-тен астам елге тапсырды.",
+    "de": "Health Canada hat Foundayo (Orforglipron) von Eli Lilly am 1. Dezember 2026 zugelassen. Die Zulassung umfasst zwei Anwendungsgebiete: Gewichtsmanagement und Behandlung von Typ-2-Diabetes bei Erwachsenen. In beiden Fällen wird das Präparat zusammen mit gesunder Ernährung und körperlicher Aktivität eingenommen. Laut Unternehmen ist es die erste und einzige einmal täglich einzunehmende GLP-1-Tablette zur Gewichtsreduktion in Kanada.\n\nDer Wirkstoff ist ein nicht-peptidischer oraler GLP-1-Rezeptoragonist, der einmal täglich genommen wird. Er kann zu jeder Tageszeit geschluckt werden, mit oder ohne Nahrung und Wasser. Beim Gewichtsmanagement gilt die kanadische Zulassung für Erwachsene mit einem BMI von 30 oder mehr sowie für Erwachsene mit einem BMI von 27 bis unter 30, sofern mindestens eine gewichtsbezogene Begleiterkrankung besteht, etwa Bluthochdruck, Dyslipidämie, Prädiabetes, Typ-2-Diabetes, obstruktive Schlafapnoe oder eine Herz-Kreislauf-Erkrankung. Bei Typ-2-Diabetes ist es zur Verbesserung der Blutzuckerkontrolle als Monotherapie vorgesehen, wenn Metformin als ungeeignet gilt, oder in Kombination mit anderen Diabetesmitteln.\n\nIn der Studie ATTAIN-1 verloren Teilnehmer der höchsten Dosis, die in der Behandlung blieben, im Durchschnitt 12,4 kg (12,4 % des Körpergewichts), unter Placebo waren es 1,0 kg (0,9 %). Bezieht man alle Teilnehmer der höchsten Dosis unabhängig vom Studienabschluss ein, lag der Durchschnittsverlust bei 11,6 kg (11,2 %) gegenüber 2,2 kg (2,1 %) unter Placebo. Im ACHIEVE-Diabetesprogramm erreichten 68 % der Teilnehmer der höchsten Dosis einen HbA1c-Wert unter 6,5 %. Die Zulassung stützt sich auf zwei Phase-3-Programme, ATTAIN und ACHIEVE, an denen zusammen mehr als 10.000 Erwachsene teilnahmen.\n\nZu beachten: Die Angaben stammen aus einer Pressemitteilung des Herstellers, und die Studienvergleiche stellt das Unternehmen selbst dar. Nebenwirkungen beschreibt die Mitteilung nicht im Detail, die Sicherheit wird nur allgemein angesprochen. An der Studie ATTAIN-1 nahmen Menschen ohne Diabetes teil. Lilly hat Foundayo für Gewichtsmanagement und/oder Typ-2-Diabetes in mehr als 45 Ländern eingereicht.",
+    "es": "La agencia sanitaria de Canadá aprobó Foundayo (orforglipron), de Eli Lilly, el 1 de diciembre de 2026. La autorización cubre dos usos: control del peso y tratamiento de la diabetes tipo 2 en adultos. En ambos casos el medicamento se toma junto con una dieta saludable y actividad física. Según la compañía, es la primera y única pastilla GLP-1 de una toma diaria aprobada en Canadá para bajar de peso.\n\nEl fármaco es un agonista oral no peptídico del receptor GLP-1 que se toma una vez al día. Puede tomarse a cualquier hora, con o sin comida o agua. En el control del peso, la aprobación canadiense abarca a adultos con IMC de 30 o más, y a quienes tienen un IMC de 27 a menos de 30 con al menos una condición relacionada con el peso, como hipertensión, dislipidemia, prediabetes, diabetes tipo 2, apnea obstructiva del sueño o enfermedad cardiovascular. En diabetes tipo 2 está indicado para mejorar el control glucémico como monoterapia cuando la metformina se considera inadecuada, o combinado con otros medicamentos para la diabetes.\n\nEn el ensayo ATTAIN-1, los participantes con la dosis más alta que siguieron el tratamiento perdieron en promedio 12,4 kg (12,4 % del peso corporal), frente a 1,0 kg (0,9 %) con placebo. Si se incluye a todos los participantes con la dosis más alta, independientemente de si completaron el estudio, la pérdida media fue de 11,6 kg (11,2 %) frente a 2,2 kg (2,1 %) con placebo. En el programa de diabetes ACHIEVE, el 68 % de quienes recibieron la dosis más alta alcanzó una HbA1c inferior al 6,5 %. La aprobación se basa en dos programas de ensayos de fase 3, ATTAIN y ACHIEVE, que en conjunto incluyeron a más de 10 000 adultos.\n\nConviene tener en cuenta que la información procede de un comunicado del fabricante, y la propia compañía presenta las comparaciones de los ensayos. El comunicado no detalla los efectos secundarios y habla de la seguridad solo en términos generales. El ensayo ATTAIN-1 incluyó a personas sin diabetes. Lilly ha presentado Foundayo para control del peso y/o diabetes tipo 2 en más de 45 países."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Средняя потеря массы тела в ATTAIN-1 (высшая доза, продолжавшие лечение)",
+      "en": "Average weight loss in ATTAIN-1 (highest dose, stayed on treatment)",
+      "kk": "ATTAIN-1 зерттеуіндегі орташа салмақ жоғалту (ең жоғары доза, емдеуді жалғастырғандар)",
+      "de": "Durchschnittlicher Gewichtsverlust in ATTAIN-1 (höchste Dosis, in Behandlung geblieben)",
+      "es": "Pérdida media de peso en ATTAIN-1 (dosis más alta, siguieron el tratamiento)"
+     },
+     "v": {
+      "ru": "12,4 кг (12,4%) против 1,0 кг (0,9%) при плацебо",
+      "en": "12.4 kg (12.4%) vs 1.0 kg (0.9%) on placebo",
+      "kk": "12,4 кг (12,4%) против 1,0 кг (0,9%) плацебо",
+      "de": "12,4 kg (12,4 %) gegenüber 1,0 kg (0,9 %) unter Placebo",
+      "es": "12,4 kg (12,4 %) frente a 1,0 kg (0,9 %) con placebo"
+     }
+    },
+    {
+     "k": {
+      "ru": "Доля участников высшей дозы с HbA1c ниже 6,5% (ACHIEVE)",
+      "en": "Share of highest-dose participants with HbA1c below 6.5% (ACHIEVE)",
+      "kk": "ең жоғары дозадағы HbA1c 6,5%-дан төмен қатысушылардың үлесі (ACHIEVE)",
+      "de": "Anteil der Teilnehmer der höchsten Dosis mit HbA1c unter 6,5 % (ACHIEVE)",
+      "es": "Proporción de participantes con la dosis más alta y HbA1c inferior al 6,5 % (ACHIEVE)"
+     },
+     "v": {
+      "ru": "68%",
+      "en": "68%",
+      "kk": "68%",
+      "de": "68 %",
+      "es": "68 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nMUU_b2M9NQ",
+   "cat": "access",
+   "stage": "launch",
+   "date": "2026-12-02",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "Awiqli, первый в мире базальный инсулин для приема раз в неделю, теперь доступен в Сингапуре",
+    "en": "Awiqli, the world's first once-weekly basal insulin, now available in Singapore",
+    "kk": "Әлемдегі аптасына бір рет қабылданатын алғашқы базальды инсулин Awiqli енді Сингапурда қолжетімді",
+    "de": "Awiqli, das weltweit erste einmal wöchentlich anzuwendende Basalinsulin, ist jetzt in Singapur erhältlich",
+    "es": "Awiqli, la primera insulina basal semanal del mundo, ya está disponible en Singapur"
+   },
+   "text": {
+    "ru": "Инсулин Awiqli, который вводят раз в неделю, появился в продаже в Сингапуре.",
+    "en": "Awiqli, an insulin given once a week, is now on sale in Singapore.",
+    "kk": "Аптасына бір рет жасалатын Awiqli инсулині Сингапурда сатылымға шықты.",
+    "de": "Awiqli, ein einmal wöchentlich verabreichtes Insulin, ist nun in Singapur erhältlich.",
+    "es": "Awiqli, una insulina que se administra una vez por semana, ya se vende en Singapur."
+   },
+   "url": "https://www.prnewswire.com/apac/news-releases/a-new-era-in-insulin-treatment-awiqli-the-worlds-first-once-weekly-basal-insulin-is-now-available-in-singapore-302953588.html",
+   "src": "The Malaysian Reserve",
+   "photoQuery": "insulin pen close-up",
+   "local": true,
+   "photo": {
+    "id": "u_NiXMv9iFN1c",
+    "url": "https://images.unsplash.com/photo-1745939912168-cc7333d65327?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8aW5zdWxpbiUyMHBlbiUyMGNsb3NlLXVwfGVufDF8MHx8fDE3OTYxODYwNTJ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Haberdoedas",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-blue-insulin-pen-rests-on-a-white-surface-NiXMv9iFN1c?utm_source=dia_news&utm_medium=referral",
+    "alt": "A blue insulin pen rests on a white surface"
+   },
+   "body": {
+    "ru": "Компания Novo Nordisk сообщила 2 декабря 2026 года, что Awiqli (инсулин icodec), базальный инсулин для приема раз в неделю, теперь доступен в Сингапуре для взрослых с диабетом 2 типа. Управление здравоохранения Сингапура (HSA) одобрило ручку Awiqli FlexTouch; дата одобрения — 20 августа 2026 года.\n\nПрепарат относится к длительно действующим аналогам базального инсулина и рассчитан на покрытие потребности в базальном инсулине на целую неделю одной инъекцией. По сравнению с базальным инсулином, который вводят раз в день, число инъекций базального инсулина в год снижается с 365 до 52. Это означает 313 меньше уколов, или примерно на 86%. Сокращение касается только базального инсулина.\n\nДанные опираются на программу ONWARDS. В исследовании ONWARDS 1 участвовали 984 взрослых с диабетом 2 типа, которые ранее не получали инсулин. Через 52 недели гликированный гемоглобин (HbA1c) снизился на 1,55 процентного пункта у тех, кто получал Awiqli, и на 1,35 пункта у тех, кто получал гларгин U100 один раз в день. Компания называет программу ONWARDS фазой 3a и отмечает, что она включает шесть рандомизированных исследований.\n\nКомпания предупреждает, что некоторым людям могут по-прежнему требоваться другие препараты от диабета, в том числе болюсный инсулин к приему пищи. По данным национального опроса NPHS 2024 года, диабетом страдали 9,1% жителей Сингапура в возрасте 18–74 лет; по данным NHG Health, диабет 2 типа составляет около 90% всех случаев. Novo работает в Сингапуре с 1997 года и имеет около 100 сотрудников. В статье не описаны дальнейшие шаги после запуска.",
+    "en": "On 2 December 2026, Novo Nordisk announced that Awiqli (insulin icodec), a once-weekly basal insulin, is now available in Singapore for adults with type 2 diabetes. Singapore's Health Sciences Authority approved the Awiqli FlexTouch pen, with the approval dated 20 August 2026.\n\nThe drug is a long-acting basal insulin analogue designed to cover a full week of basal insulin needs with a single injection. Compared with once-daily basal insulin, the number of basal insulin injections per year falls from 365 to 52. That means 313 fewer injections, or about 86% fewer. The reduction applies only to basal insulin.\n\nThe data come from the ONWARDS programme. ONWARDS 1 involved 984 adults with type 2 diabetes who had not previously used insulin. After 52 weeks, HbA1c fell by 1.55 percentage points with Awiqli and by 1.35 points with once-daily insulin glargine U100. The company describes ONWARDS as a phase 3a programme of six randomized trials.\n\nThe company cautions that some people may still need other diabetes medicines, including mealtime insulin. A national survey (NPHS 2024) found that 9.1% of Singapore residents aged 18 to 74 had diabetes, and NHG Health says type 2 accounts for about 90% of cases. Novo has operated in Singapore since 1997 and employs about 100 people there. The article does not describe any steps beyond the availability announcement.",
+    "kk": "2026 жылдың 2 желтоқсанында Novo Nordisk компаниясы апта сайын бір рет салынатын базальды инсулин Awiqli (insulin icodec) Сингапурда 2-түрі қант диабеті бар ересектерге қолжетімді болғанын хабарлады. Сингапур Денсаулық ғылымдары басқармасы (HSA) Awiqli FlexTouch қаламын мақұлдаған; мақұлдау күні — 2026 жылғы 20 тамыз.\n\nБұл препарат — ұзақ әсер ететін базальды инсулин аналогы, ол бір инъекциямен бүкіл аптаға базальды инсулин қажеттілігін жабуға арналған. Күніне бір рет енгізілетін базальды инсулинмен салыстырғанда базальды инсулин инъекцияларының жылдық саны 365-тен 52-ге дейін азаяды. Бұл 313 инъекцияға аз, яғни шамамен 86%-ға төмен дегенді білдіреді. Азаю тек базальды инсулинге қатысты.\n\nДеректер ONWARDS бағдарламасынан алынған. ONWARDS 1 зерттеуіне инсулин бұрын қолданбаған, 2-түрі қант диабеті бар 984 ересек қатысқан. 52 аптадан кейін Awiqli алған топта HbA1c 1,55 пайыздық пунктке, күніне бір рет glargine U100 алған топта 1,35 пунктке төмендеген. Компания ONWARDS бағдарламасын кездейсоқ таңдалған алты зерттеуден тұратын 3a фазалық бағдарлама деп сипаттайды.\n\nКомпания кейбір адамдарға тамақтан кейінгі инсулинді қоса алғанда, басқа қант диабетіне қарсы препараттар әлі де қажет болуы мүмкін екенін ескертеді. Ұлттық сауалнама (NPHS 2024) Сингапурдағы 18–74 жас аралығындағы тұрғындардың 9,1%-ында қант диабеті бар екенін анықтаған; NHG Health мәліметінше, 2-түрі барлық жағдайдың шамамен 90%-ын құрайды. Novo Сингапурда 1997 жылдан бері жұмыс істейді және онда шамамен 100 адам жұмыс істейді. Мақалада қолжетімділік туралы хабарламадан кейінгі қадамдар сипатталмаған.",
+    "de": "Am 2. Dezember 2026 gab Novo Nordisk bekannt, dass Awiqli (Insulin icodec), ein einmal wöchentlich zu injizierendes Basalinsulin, nun in Singapur für Erwachsene mit Typ-2-Diabetes erhältlich ist. Die Gesundheitsbehörde Singapurs (HSA) hat den Awiqli FlexTouch-Pen zugelassen; das Zulassungsdatum ist der 20. August 2026.\n\nDas Präparat ist ein langwirksames Basalinsulin-Analogon, das den Basalinsulinbedarf für eine ganze Woche mit einer einzigen Injektion abdecken soll. Im Vergleich zu einem einmal täglich gegebenen Basalinsulin sinkt die Zahl der Basalinsulin-Injektionen pro Jahr von 365 auf 52. Das sind 313 Injektionen weniger, also etwa 86 % weniger. Die Verringerung betrifft nur das Basalinsulin.\n\nDie Daten stammen aus dem ONWARDS-Programm. An ONWARDS 1 nahmen 984 Erwachsene mit Typ-2-Diabetes teil, die zuvor kein Insulin erhalten hatten. Nach 52 Wochen sank der HbA1c-Wert unter Awiqli um 1,55 Prozentpunkte, unter einmal täglich gegebenem Insulin glargine U100 um 1,35 Punkte. Das Unternehmen beschreibt ONWARDS als Phase-3a-Programm aus sechs randomisierten Studien.\n\nDas Unternehmen weist darauf hin, dass manche Menschen weiterhin andere Diabetesmedikamente benötigen können, etwa Insulin zu den Mahlzeiten. Eine nationale Erhebung (NPHS 2024) ergab, dass 9,1 % der Einwohner Singapurs im Alter von 18 bis 74 Jahren an Diabetes litten; laut NHG Health macht Typ 2 rund 90 % der Fälle aus. Novo ist seit 1997 in Singapur tätig und beschäftigt dort rund 100 Personen. Der Artikel beschreibt keine Schritte über die Ankündigung der Verfügbarkeit hinaus.",
+    "es": "El 2 de diciembre de 2026, Novo Nordisk anunció que Awiqli (insulina icodec), una insulina basal de administración semanal, ya está disponible en Singapur para adultos con diabetes tipo 2. La Autoridad de Ciencias de la Salud de Singapur (HSA) aprobó la pluma Awiqli FlexTouch, con fecha de aprobación del 20 de agosto de 2026.\n\nEl fármaco es un análogo de insulina basal de acción prolongada, diseñado para cubrir las necesidades de insulina basal durante una semana completa con una sola inyección. Frente a la insulina basal de una vez al día, el número anual de inyecciones de insulina basal baja de 365 a 52. Son 313 inyecciones menos, es decir, alrededor de un 86 % menos. La reducción se aplica solo a la insulina basal.\n\nLos datos proceden del programa ONWARDS. En ONWARDS 1 participaron 984 adultos con diabetes tipo 2 que no habían usado insulina antes. Tras 52 semanas, la HbA1c bajó 1,55 puntos porcentuales con Awiqli y 1,35 puntos con insulina glargina U100 de una vez al día. La compañía describe ONWARDS como un programa de fase 3a con seis ensayos aleatorizados.\n\nLa empresa advierte de que algunas personas podrían seguir necesitando otros medicamentos para la diabetes, incluida la insulina de las comidas. Una encuesta nacional (NPHS 2024) halló que el 9,1 % de los residentes de Singapur de 18 a 74 años tenía diabetes, y NHG Health indica que el tipo 2 representa alrededor del 90 % de los casos. Novo lleva operando en Singapur desde 1997 y tiene unos 100 empleados allí. El artículo no describe pasos posteriores más allá del anuncio de disponibilidad."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Снижение количества инъекций базального инсулина в год",
+      "en": "Reduction in yearly basal insulin injections",
+      "kk": "Базальды инсулин инъекцияларының жылдық азаюы",
+      "de": "Verringerung der jährlichen Basalinsulin-Injektionen",
+      "es": "Reducción de inyecciones anuales de insulina basal"
+     },
+     "v": {
+      "ru": "с 365 до 52 (на 313 меньше, примерно на 86%)",
+      "en": "from 365 to 52 (313 fewer, about 86%)",
+      "kk": "365-тен 52-ге дейін (313-ке аз, шамамен 86%)",
+      "de": "von 365 auf 52 (313 weniger, etwa 86 %)",
+      "es": "de 365 a 52 (313 menos, alrededor del 86 %)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Снижение HbA1c на 52-й неделе (ONWARDS 1)",
+      "en": "HbA1c reduction at week 52 (ONWARDS 1)",
+      "kk": "52-аптадағы HbA1c төмендеуі (ONWARDS 1)",
+      "de": "HbA1c-Senkung in Woche 52 (ONWARDS 1)",
+      "es": "Descenso de HbA1c en la semana 52 (ONWARDS 1)"
+     },
+     "v": {
+      "ru": "1,55 п.п. у Awiqli против 1,35 п.п. у гларгина U100",
+      "en": "1.55 points with Awiqli vs 1.35 points with glargine U100",
+      "kk": "Awiqli-де 1,55 пункт, glargine U100-де 1,35 пункт",
+      "de": "1,55 Punkte mit Awiqli gegenüber 1,35 Punkten mit Insulin glargine U100",
+      "es": "1,55 puntos con Awiqli frente a 1,35 con glargina U100"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nkZFP29jPTU",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-02",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "Датчики непрерывного мониторинга глюкозы эффективнее анализа крови из пальца при диабете 2 типа, показало исследование",
+    "en": "Continuous glucose monitors outperform fingerstick tests for type 2 diabetes, study finds",
+    "kk": "Зерттеу көрсеткендей, үздіксіз глюкоза мониторингі 2 типті диабетте саусақтан қан алу сынағынан тиімдірек",
+    "de": "Kontinuierliche Glukosemonitore übertreffen Fingerstich-Tests bei Typ-2-Diabetes, zeigt eine Studie",
+    "es": "Los monitores continuos de glucosa superan a las pruebas de punción digital en la diabetes tipo 2, según un estudio"
+   },
+   "text": {
+    "ru": "Исследование показало, что системы непрерывного мониторинга глюкозы лучше помогают контролировать диабет 2 типа, чем измерения из пальца.",
+    "en": "A study found that continuous glucose monitors help manage type 2 diabetes better than fingerstick tests.",
+    "kk": "Зерттеу үздіксіз глюкоза мониторингі 2 типті диабетті саусақтан қан алу әдісіне қарағанда жақсырақ бақылауға көмектесетінін көрсетті.",
+    "de": "Eine Studie fand, dass kontinuierliche Glukosemonitore das Typ-2-Diabetes-Management besser unterstützen als Fingerstich-Tests.",
+    "es": "Un estudio encontró que los monitores continuos de glucosa ayudan a controlar la diabetes tipo 2 mejor que las pruebas de punción digital."
+   },
+   "url": "https://www.cbs19.tv/video/news/nation-world/continuous-glucose-monitors-outperform-fingerstick/501-55c5aa32-d50b-49ff-88e1-4e3fd2a0b3f0",
+   "src": "cbs19.tv",
+   "photoQuery": "continuous glucose monitor sensor device",
+   "photo": {
+    "id": "u_BlgBBf_b_94",
+    "url": "https://images.unsplash.com/photo-1714642596931-2293df25c4a3?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8Y29udGludW91cyUyMGdsdWNvc2UlMjBtb25pdG9yJTIwc2Vuc29yJTIwZGV2aWNlfGVufDF8MHx8fDE3OTYxODYwNTN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Jane Korsak",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/blood-glucose-meter-with-test-strips-BlgBBf_b_94?utm_source=dia_news&utm_medium=referral",
+    "alt": "A blood glucose meter with a lancing device and test strips on white"
+   },
+   "bodyTried": true
+  },
+  {
+   "id": "n2J3P29jPTU",
+   "cat": "cure",
+   "date": "2026-12-01",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "Чикагское испытание трансплантации при диабете дает надежду на будущее лечение в Луисвилле",
+    "en": "Chicago diabetes transplant trial offers hope for future treatment in Louisville",
+    "kk": "Чикагодағы диабетке арналған трансплантация сынағы Луисвиллде болашақ емге үміт береді",
+    "de": "Diabetes-Transplantationsstudie in Chicago gibt Hoffnung für künftige Behandlung in Louisville",
+    "es": "Ensayo de trasplante para la diabetes en Chicago ofrece esperanza para un futuro tratamiento en Louisville"
+   },
+   "text": {
+    "ru": "Трансплантационное исследование в Чикаго может в перспективе помочь пациентам с диабетом в Луисвилле. Подробности ограничены кратким описанием.",
+    "en": "A transplant trial in Chicago may eventually help diabetes patients in Louisville. Details are limited to a short description.",
+    "kk": "Чикагодағы трансплантация зерттеуі болашақта Луисвиллдегі диабет пациенттеріне көмектесуі мүмкін. Мәліметтер қысқа сипаттамамен шектеледі.",
+    "de": "Eine Transplantationsstudie in Chicago könnte langfristig Diabetes-Patienten in Louisville helfen. Die Details beschränken sich auf eine kurze Beschreibung.",
+    "es": "Un ensayo de trasplante en Chicago podría ayudar en el futuro a pacientes con diabetes en Louisville. Los detalles se limitan a una breve descripción."
+   },
+   "url": "https://www.wdrbwave.com/2026/12/01/chicago-diabetes-transplant-trial-offers-hope-future-treatment-louisville/",
+   "src": "WDRB",
+   "photoQuery": "islet cells laboratory glassware",
+   "local": true,
+   "photo": {
+    "id": "u_fNsQxOfYElM",
+    "url": "https://images.unsplash.com/photo-1707079347163-991ac18af562?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTF8fHBhbmNyZWF0aWMlMjBpc2xldCUyMGNlbGxzJTIwbWljcm9zY29wZXxlbnwxfDB8fHwxNzk2MTg2MDUxfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "National Institute of Allergy and Infectious Diseases",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-a-blue-background-fNsQxOfYElM?utm_source=dia_news&utm_medium=referral",
+    "alt": "a close up of a cell phone with a blue background"
+   },
+   "body": {
+    "ru": "Небольшое пилотное исследование в University of Chicago Medicine привлекло внимание сообщества людей с диабетом: все 12 взрослых, которым пересадили инсулинпродуцирующие островковые клетки, смогли отказаться от внешнего инсулина. У участников был давний диабет 1 типа и тяжёлые эпизоды низкого сахара в крови. Они также получали тегопрубарт, экспериментальный препарат, призванный не дать организму отторгнуть новые клетки. Организация Breakthrough T1D, помогавшая финансировать исследование, сообщила, что при презентации обновлённых результатов в июне все участники уже обходились без внешнего инсулина, а случаев отторжения и неожиданных побочных явлений зафиксировано не было.\n\nРезультаты важны и для Луисвилля, где институт Венди Новак (Wendy Novak Diabetes Institute) при Norton Healthcare входит в число немногих центров, работающих с островковыми клетками. Его исполнительный директор, детский эндокринолог доктор Каппер Винтергерст (Kupper Wintergerst), говорит, что у местной программы уже есть исследователи, лаборатории и клинические команды. Он надеется, что лечение сначала будет доступно взрослым, а затем и детям. Сроков появления подхода из Чикаго в Луисвилле не назвали.\n\nВ материале подчёркиваются ограничения. Испытание небольшое, и результаты не означают, что метод является лекарством или готов к широкому применению. Пациентам по-прежнему нужны препараты против отторжения, а для более долгих выводов необходимы дальнейшие исследования.\n\nДоступ — отдельная проблема. Остаются вопросы о том, как классифицировать и оплачивать трансплантацию островков. Защитники хотят, чтобы островки от посмертных доноров считались органами, что, по их мнению, расширит доступ. Винтергерст подчеркнул важность страхового покрытия. Донорских островков также не хватает, и некоторым пациентам могут понадобиться клетки от нескольких доноров или несколько трансплантаций, по данным Breakthrough T1D.",
+    "en": "A small pilot study at the University of Chicago Medicine is drawing attention in the diabetes community: all 12 adults who received transplanted insulin-producing islet cells were able to stop relying on outside insulin. The participants had long-standing type 1 diabetes and severe low blood sugar. They also took tegoprubart, an experimental drug meant to keep their bodies from rejecting the new cells. Breakthrough T1D, which helped fund the research, reported that when updated results were shared in June, every participant was off outside insulin, with no rejection episodes or unexpected adverse events recorded.\n\nThe findings carry weight in Louisville, where the Wendy Novak Diabetes Institute at Norton Healthcare is one of a limited number of centers working with islet cells. Its executive director, pediatric endocrinologist Dr. Kupper Wintergerst, said the local program has researchers, labs and clinical teams ready. He hopes treatment would begin with adults and later extend to children. No timeline was given for when the Chicago approach might become available in Louisville.\n\nThe report stresses limits. The trial is small, and the results do not mean the approach is a cure or ready for wide use. Patients still need medication to prevent rejection, and longer-term research is required.\n\nAccess is another hurdle. Questions remain about how islet transplants are classified and paid for. Advocates want deceased-donor islets to be treated as organs, which they argue could widen access. Wintergerst said insurance coverage will be critical. Donor islets are also in short supply, and some patients may need cells from more than one donor or more than one transplant, according to Breakthrough T1D.",
+    "kk": "Чикагодағы University of Chicago Medicine-дің шағын пилоттық зерттеуі диабет қауымдастығының назарын аударды: инсулин өндіретін аралшық жасушаларын егілген 12 ересектің барлығы сыртқы инсулинге тәуелділіктен бас тартты. Қатысушыларда ұзақ уақыт бойы 1 типті қант диабеті және қанда қант деңгейінің қатты төмендеуі болған. Олар сондай-ақ тегопрубарт алды, бұл жаңа жасушаларды организмнің қабылдамауына жол бермеуге арналған эксперименттік препарат. Зерттеуге қаржылай көмектескен Breakthrough T1D маусымда жаңартылған нәтижелер ұсынылғанда барлық қатысушылардың сыртқы инсулинсіз жүргенін, ал қабылдамау жағдайлары мен күтпеген жағымсыз әсерлер тіркелмегенін хабарлады.\n\nНәтижелер Луисвиллде де маңызды, мұнда Norton Healthcare жанындағы Wendy Novak Diabetes Institute аралшық жасушаларымен жұмыс істейтін аз санды орталықтың бірі. Оның атқарушы директоры, балалар эндокринологы доктор Kupper Wintergerst жергілікті бағдарламада зерттеушілер, зертханалар және клиникалық топтар бар екенін айтты. Ол алдымен ересектерге, кейін балаларға да емдеу қолжетімді болуын үміттенеді. Чикагодағы тәсілдің Луисвиллде қашан қолжетімді болатыны туралы мерзім аталмады.\n\nМатериалда шектеулер атап өтіледі. Сынақ шағын, ал нәтижелер бұл әдістің емі екенін немесе кең қолдануға дайын екенін білдірмейді. Науқастарға әлі де қабылдамауды болдырмайтын дәрі қажет, ал ұзақ мерзімді зерттеулер керек.\n\nҚолжетімділік тағы бір кедергі. Аралшық трансплантациясын қалай жіктеу және ақы төлеу мәселелері әлі шешілмеген. Жақтаушылар қайтыс болған донорлардың аралшықтарын органдар деп тану керек деп санайды, бұл қолжетімділікті кеңейтеді деп есептейді. Винтергерст сақтандыру жабуының маңызды екенін айтты. Донорлық аралшықтар да аз, ал кейбір науқастарға бірнеше донордан жасушалар немесе бірнеше трансплантация қажет болуы мүмкін, деді Breakthrough T1D.",
+    "de": "Eine kleine Pilotstudie der University of Chicago Medicine sorgt in der Diabetes-Community für Aufsehen: Alle 12 Erwachsenen, die transplantierte, insulinbildende Inselzellen erhielten, konnten auf Insulin von außen verzichten. Die Teilnehmenden hatten seit langem Typ-1-Diabetes und schwere Episoden von niedrigem Blutzucker. Zusätzlich bekamen sie Tegoprubart, ein Medikament in der Erprobung, das verhindern soll, dass der Körper die neuen Zellen abstößt. Breakthrough T1D, das die Forschung mitfinanzierte, berichtete, dass bei der Vorstellung aktualisierter Ergebnisse im Juni alle Teilnehmenden ohne Fremdinsulin auskamen; Abstoßungsreaktionen oder unerwartete unerwünschte Ereignisse wurden nicht verzeichnet.\n\nDie Ergebnisse sind auch für Louisville wichtig, wo das Wendy Novak Diabetes Institute bei Norton Healthcare zu den wenigen Einrichtungen gehört, die mit Inselzellen arbeiten. Dessen geschäftsführender Direktor, der Kinderendokrinologe Dr. Kupper Wintergerst, sagt, dass das lokale Programm bereits über Forschende, Labore und klinische Teams verfügt. Er hofft, dass die Behandlung zunächst Erwachsenen angeboten und später auf Kinder ausgeweitet wird. Einen Zeitplan, wann der Chicagoer Ansatz in Louisville verfügbar sein könnte, gibt es nicht.\n\nDer Bericht betont Grenzen: Die Studie ist klein, und die Ergebnisse bedeuten weder eine Heilung noch, dass das Verfahren breit einsetzbar ist. Patienten brauchen weiterhin Medikamente gegen Abstoßung, und längerfristige Forschung ist nötig.\n\nAuch der Zugang ist eine Hürde. Offen ist, wie Inseltransplantationen eingestuft und bezahlt werden. Befürworter wollen Inseln von verstorbenen Spendern als Organe anerkennen, was den Zugang ihrer Meinung nach erweitern würde. Wintergerst betonte, dass die Krankenversicherung entscheidend sein wird. Spenderinseln sind zudem knapp; manche Patienten benötigen Zellen von mehreren Spendern oder mehrere Transplantationen, so Breakthrough T1D.",
+    "es": "Un pequeño estudio piloto de University of Chicago Medicine ha generado entusiasmo en la comunidad de la diabetes: los 12 adultos que recibieron células productoras de insulina trasplantadas dejaron de depender de insulina externa. Los participantes tenían diabetes tipo 1 de larga evolución y episodios graves de hipoglucemia. También recibieron tegoprubart, un fármaco experimental destinado a evitar que el organismo rechace las células nuevas. Breakthrough T1D, que ayudó a financiar la investigación, informó de que, en los resultados actualizados presentados en junio, todos los participantes ya no usaban insulina externa, y que no se registraron episodios de rechazo ni eventos adversos inesperados.\n\nLos resultados también importan en Louisville, donde el Wendy Novak Diabetes Institute, de Norton Healthcare, es uno de los pocos centros que trabajan con células de los islotes. Su director ejecutivo, el endocrinólogo pediátrico doctor Kupper Wintergerst, afirma que el programa local ya cuenta con investigadores, laboratorios y equipos clínicos. Espera que el tratamiento empiece con adultos y después llegue a los niños. No se indicó cuándo podría estar disponible en Louisville el enfoque de Chicago.\n\nEl reportaje subraya las limitaciones: el ensayo es pequeño y los resultados no significan que el método sea una cura ni que esté listo para un uso generalizado. Los pacientes siguen necesitando medicamentos para evitar el rechazo, y hacen falta investigaciones a más largo plazo.\n\nEl acceso es otro obstáculo. Quedan dudas sobre cómo se clasifican y pagan los trasplantes de islotes. Quienes defienden el cambio quieren que los islotes de donantes fallecidos se consideren órganos, lo que, según ellos, ampliaría el acceso. Wintergerst dijo que la cobertura del seguro será clave. Además, los islotes de donantes escasean, y algunos pacientes podrían necesitar células de más de un donante o más de un trasplante, según Breakthrough T1D."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники пилотного испытания в Чикаго, получившие трансплантацию",
+      "en": "Participants in the Chicago pilot trial who received transplants",
+      "kk": "Трансплантация алған Чикаго пилоттық сынағының қатысушылары",
+      "de": "Teilnehmende der Chicagoer Pilotstudie mit Transplantation",
+      "es": "Participantes del ensayo piloto de Chicago que recibieron el trasplante"
+     },
+     "v": {
+      "ru": "12",
+      "en": "12",
+      "kk": "12",
+      "de": "12",
+      "es": "12"
+     }
+    },
+    {
+     "k": {
+      "ru": "Участники, полностью отказавшиеся от внешнего инсулина (данные за июнь)",
+      "en": "Participants off outside insulin (June update)",
+      "kk": "Сыртқы инсулинсіз қалған қатысушылар (маусымдағы деректер)",
+      "de": "Teilnehmende ohne Fremdinsulin (Stand Juni)",
+      "es": "Participantes sin insulina externa (actualización de junio)"
+     },
+     "v": {
+      "ru": "все 12 из 12",
+      "en": "all 12 of 12",
+      "kk": "12-нің барлығы",
+      "de": "alle 12 von 12",
+      "es": "los 12 de 12"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nGR3P29jPTU",
+   "cat": "cure",
+   "date": "2026-12-01",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "Первый пациент получил SAB-142 в исследовании PRISE-hATG при диабете 1 типа 3 стадии",
+    "en": "First patient dosed with SAB-142 in PRISE-hATG trial for stage 3 type 1 diabetes",
+    "kk": "PRISE-hATG зерттеуінде 3-сатылы 1 типті диабет үшін SAB-142 алған алғашқы пациент",
+    "de": "Erster Patient in der PRISE-hATG-Studie mit SAB-142 bei Typ-1-Diabetes im Stadium 3 behandelt",
+    "es": "Primer paciente tratado con SAB-142 en el ensayo PRISE-hATG para diabetes tipo 1 en estadio 3"
+   },
+   "text": {
+    "ru": "Исследование, которое ведут исследователи, стартовало с первым пациентом. Pivotal-исследование SAB-142 набирает участников, данные ожидаются во второй половине 2027 года.",
+    "en": "The investigator-led study has dosed its first patient. The pivotal SAB-142 study is enrolling, with data expected in H2 2027.",
+    "kk": "Зерттеушілер жүргізетін сынақ алғашқы пациентке препарат берді. SAB-142 негізгі зерттеуіне қатысушылар қабылдануда, деректер 2027 жылдың екінші жартысында күтіледі.",
+    "de": "Die vom Prüfer geleitete Studie hat den ersten Patienten behandelt. Die pivotale SAB-142-Studie rekrutiert derzeit, Daten werden für die zweite Jahreshälfte 2027 erwartet.",
+    "es": "El ensayo dirigido por investigadores ya administró el primer paciente. El estudio pivotal de SAB-142 está reclutando, con datos previstos para el segundo semestre de 2027."
+   },
+   "url": "https://finance.yahoo.com/healthcare/articles/first-patient-dosed-investigator-led-130000502.html",
+   "src": "Yahoo Finance",
+   "photoQuery": "laboratory cell culture vials",
+   "photo": {
+    "id": "u_pwcKF7L4-no",
+    "url": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8bGFib3JhdG9yeSUyMGNlbGwlMjBjdWx0dXJlJTIwdmlhbHN8ZW58MXwwfHx8MTc5NjE4NjA1NHww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Louis Reed",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/refill-of-liquid-on-tubes-pwcKF7L4-no?utm_source=dia_news&utm_medium=referral",
+    "alt": "refill of liquid on tubes"
+   },
+   "body": {
+    "ru": "1 декабря 2026 года компания SAB Biotherapeutics (Nasdaq: SABS) из Майами сообщила, что первому пациенту введена доза в рамках PRISE-hATG, исследования фазы 3 препарата SAB-142. Испытание проводится по инициативе исследователей, то есть его ведут клинические специалисты, а не только сама компания. Главным исследователем назван Майкл Холлер из Университета Флориды.\n\nSAB-142 — полностью человеческий антитимоцитарный глобулин, который компания разрабатывает для лечения диабета 1 типа и других аутоиммунных заболеваний. Исследование касается людей со стадией 3 диабета 1 типа, у которых диагноз поставлен не более двух лет назад и сохранилась остаточная функция бета-клеток: уровень С-пептида не ниже 0,2 нмоль/л. Возраст участников — от 5 до 40 лет.\n\nИсследование многоцентровое, рандомизированное, двойное слепое, с плацебо. Участников распределяют в соотношении 2:1 между SAB-142 и плацебо на фоне стандартной терапии диабета. Основная цель — проверить, сохраняет ли препарат функцию бета-клеток в течение 12 месяцев, по стимулированному С-пептиду. Запланировано семь клинических центров в США, Европе и Великобритании, набор пациентов уже идёт.\n\nВажное ограничение: в объявлении не приведено данных об эффективности или безопасности SAB-142 в этом исследовании. Компания также признаёт, что препарат может не показать ни эффективности, ни безопасности. Отдельное исследование фазы 2b SAFEGUARD касается людей, у которых диабет диагностирован недавно.\n\nДальше: при успешном результате исследование может стать основой для расширения показаний SAB-142 на пациентов со стадией 3 диабета 1 типа до двух лет после диагноза. Сроки получения результатов в объявлении не указаны.",
+    "en": "On December 1, 2026, SAB Biotherapeutics (Nasdaq: SABS), a company based in Miami, said the first patient had received a dose in PRISE-hATG, a Phase 3 study of its drug SAB-142. The trial is investigator-led, meaning researchers at the clinical sites run it rather than the company alone. The principal investigator is Michael J. Haller of the University of Florida.\n\nSAB-142 is a fully human anti-thymocyte globulin that the company is developing for type 1 diabetes and other autoimmune diseases. The study targets people with Stage 3 type 1 diabetes who were diagnosed up to two years earlier and still have residual beta-cell function, defined as a C-peptide level of at least 0.2 nmol/L. Participants are aged 5 to 40.\n\nThe study is multicenter, randomized, double-blind and placebo-controlled. Participants are assigned 2:1 to SAB-142 or placebo, alongside standard diabetes care. The main goal is to find out whether the drug preserves beta-cell function over 12 months, measured by stimulated C-peptide. Seven clinical sites are planned across the United States, Europe and the U.K., and enrollment is already underway.\n\nAn important caveat: the announcement reports no efficacy or safety data from this trial. The company also acknowledges that SAB-142 may fail to show efficacy or safety. A separate Phase 2b study, SAFEGUARD, focuses on people who were recently diagnosed.\n\nNext, if the trial succeeds, it could support a future expansion of SAB-142's label to include people with Stage 3 type 1 diabetes up to two years after diagnosis. The announcement does not say when results are expected.",
+    "kk": "2026 жылдың 1 желтоқсанында Майамидегі SAB Biotherapeutics компаниясы (Nasdaq: SABS) SAB-142 препаратының 3-фазалық зерттеуі PRISE-hATG аясында алғашқы науқасқа доза енгізілгенін хабарлады. Зерттеуді компания емес, зерттеушілер бастамашы болып, клиникаларда жүргізеді. Бас зерттеуші — Флорида университетінің Майкл Холлер.\n\nSAB-142 — компания диабеттің 1 типі мен басқа аутоиммунды аурулар үшін әзірлеп жатқан, толық адам текті антитимоцитарлық глобулин. Зерттеу 3-сатыдағы 1 типті диабеті бар адамдарға арналған: диагноз қойылғанына екі жылдан аспаған және бета-жасушалардың қалдық қызметі сақталған адамдар қатысады, С-пептид деңгейі 0,2 нмоль/л-ден кем емес. Қатысушылардың жасы 5-тен 40-қа дейін.\n\nЗерттеу көпорталықты, кездейсоқ іріктеліп, екі жақты соқыр әрі плацебомен салыстырылған. Қатысушылар SAB-142 пен плацебо арасында 2:1 қатынасында бөлінеді, стандартты диабет емімен қатар. Негізгі мақсат — препарат 12 ай бойы бета-жасушалардың қызметін сақтай ма, соны анықтау; ол стимуляцияланған С-пептидпен өлшенеді. АҚШ, Еуропа және Ұлыбританияда жеті клиникалық орталық жоспарланған, қабылдау қазірдің өзінде басталған.\n\nМаңызды шектеу: хабарламада осы зерттеудегі SAB-142-нің тиімділігі мен қауіпсіздігі туралы деректер жоқ. Компания препараттың тиімділік пен қауіпсіздікті көрсете алмауы мүмкін екенін де мойындайды. Жеке SAFEGUARD зерттеуі (фаза 2b) жаңа диагноз қойылған адамдарға арналған.\n\nКелесі қадам: нәтиже оң болса, зерттеу SAB-142-нің нұсқаулығын диагнозы екі жылға дейінгі 3-сатыдағы 1 типті диабеті бар адамдарға кеңейту үшін негіз бола алады. Нәтижелердің қашан шығатыны хабарламада көрсетілмеген.",
+    "de": "Am 1. Dezember 2026 teilte das in Miami ansässige Unternehmen SAB Biotherapeutics (Nasdaq: SABS) mit, dass in der Phase-3-Studie PRISE-hATG der erste Teilnehmer eine Dosis des Präparats SAB-142 erhalten hat. Die Studie wird von Prüfärzten initiiert und an den Standorten geleitet, nicht allein vom Unternehmen. Hauptprüfer ist Michael J. Haller von der University of Florida.\n\nSAB-142 ist ein vollständig humanes Anti-Thymozyten-Globulin, das die Firma für Typ-1-Diabetes und andere Autoimmunerkrankungen entwickelt. Die Studie richtet sich an Menschen mit Typ-1-Diabetes im Stadium 3, deren Diagnose bis zu zwei Jahre zurückliegt und die noch eine gewisse Restfunktion der Beta-Zellen haben, definiert durch ein C-Peptid von mindestens 0,2 nmol/l. Die Teilnehmenden sind 5 bis 40 Jahre alt.\n\nDie Studie ist multizentrisch, randomisiert, doppelblind und placebokontrolliert. Die Teilnehmenden werden im Verhältnis 2:1 entweder SAB-142 oder Placebo zugeteilt, jeweils zusätzlich zur üblichen Diabetesbehandlung. Das Hauptziel besteht darin, festzustellen, ob das Präparat die Beta-Zell-Funktion über zwölf Monate erhält, gemessen am stimulierten C-Peptid. Geplant sind sieben klinische Standorte in den USA, Europa und Großbritannien; die Rekrutierung läuft bereits.\n\nEine wichtige Einschränkung: Die Ankündigung enthält keine Wirksamkeits- oder Sicherheitsdaten aus dieser Studie. Das Unternehmen räumt zudem ein, dass SAB-142 möglicherweise weder Wirksamkeit noch Sicherheit nachweisen kann. Eine separate Phase-2b-Studie namens SAFEGUARD betrifft dagegen kürzlich diagnostizierte Patientinnen und Patienten.\n\nGelingt die Studie, könnte sie eine spätere Erweiterung der Zulassung von SAB-142 auf Menschen mit Typ-1-Diabetes im Stadium 3 bis zwei Jahre nach Diagnose stützen. Wann Ergebnisse vorliegen, wird in der Mitteilung nicht genannt.",
+    "es": "El 1 de diciembre de 2026, la empresa SAB Biotherapeutics (Nasdaq: SABS), con sede en Miami, informó de que el primer participante había recibido una dosis en PRISE-hATG, un ensayo de fase 3 del fármaco SAB-142. El estudio es iniciado por investigadores, que lo dirigen en los centros clínicos y no solo la compañía. El investigador principal es Michael J. Haller, de la Universidad de Florida.\n\nSAB-142 es una globulina antitimocítica totalmente humana que la compañía desarrolla para la diabetes tipo 1 y otras enfermedades autoinmunes. El ensayo se dirige a personas con diabetes tipo 1 en estadio 3, diagnosticadas hasta dos años antes y que conservan una función residual de las células beta, definida por un péptido C de al menos 0,2 nmol/L. Los participantes tienen entre 5 y 40 años.\n\nSe trata de un estudio multicéntrico, aleatorizado, doble ciego y controlado con placebo. Los participantes se asignan en proporción 2:1 a SAB-142 o a placebo, junto con el tratamiento estándar de la diabetes. El objetivo principal es comprobar si el fármaco mantiene la función de las células beta durante 12 meses, medida mediante el péptido C estimulado. Están previstos siete centros clínicos en Estados Unidos, Europa y Reino Unido, y el reclutamiento ya está en marcha.\n\nUna limitación importante: el anuncio no incluye datos de eficacia ni de seguridad de este ensayo. La empresa también reconoce que SAB-142 podría no demostrar eficacia o seguridad. Otro estudio, el SAFEGUARD de fase 2b, se centra en personas diagnosticadas recientemente.\n\nSi el ensayo tiene éxito, podría respaldar en el futuro una ampliación de la indicación de SAB-142 a personas con diabetes tipo 1 en estadio 3 hasta dos años después del diagnóstico. El comunicado no indica cuándo se esperan los resultados."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Запланировано клинических центров",
+      "en": "Planned clinical sites",
+      "kk": "Жоспарланған клиникалық орталықтар",
+      "de": "Geplante klinische Standorte",
+      "es": "Centros clínicos previstos"
+     },
+     "v": {
+      "ru": "7 (США, Европа, Великобритания)",
+      "en": "7 (U.S., Europe, U.K.)",
+      "kk": "7 (АҚШ, Еуропа, Ұлыбритания)",
+      "de": "7 (USA, Europa, Großbritannien)",
+      "es": "7 (EE. UU., Europa, Reino Unido)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Соотношение рандомизации (SAB-142 : плацебо)",
+      "en": "Randomization ratio (SAB-142 : placebo)",
+      "kk": "Рандомизация қатынасы (SAB-142 : плацебо)",
+      "de": "Randomisierungsverhältnis (SAB-142 : Placebo)",
+      "es": "Proporción de aleatorización (SAB-142 : placebo)"
+     },
+     "v": {
+      "ru": "2:1",
+      "en": "2:1",
+      "kk": "2:1",
+      "de": "2:1",
+      "es": "2:1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nhoMT9vYz01",
+   "cat": "devices",
+   "stage": "report",
+   "date": "2026-12-01",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "FDA связывает 1248 травм с продолжающимся отзывом помп Tandem Diabetes",
+    "en": "FDA links 1,248 injuries to ongoing Tandem Diabetes pump recall",
+    "kk": "FDA Tandem Diabetes инсулин помпаларын кері қайтаруға байланысты 1248 жарақатты анықтады",
+    "de": "FDA verbindet 1.248 Verletzungen mit laufendem Rückruf von Tandem-Diabetes-Pumpen",
+    "es": "La FDA vincula 1.248 lesiones con el retiro en curso de bombas de Tandem Diabetes"
+   },
+   "text": {
+    "ru": "Управление FDA связало 1248 случаев травм с продолжающимся отзывом инсулиновых помп Tandem Diabetes.",
+    "en": "The FDA has linked 1,248 injuries to an ongoing recall of Tandem Diabetes insulin pumps.",
+    "kk": "FDA 1248 жарақатты Tandem Diabetes инсулин помпаларын кері қайтарудың жалғасуымен байланыстырды.",
+    "de": "Die FDA hat 1.248 Verletzungen mit dem laufenden Rückruf von Tandem-Diabetes-Insulinpumpen in Verbindung gebracht.",
+    "es": "La FDA vinculó 1.248 lesiones con el retiro en curso de las bombas de insulina de Tandem Diabetes."
+   },
+   "url": "https://www.massdevice.com/fda-links-1248-injuries-to-ongoing-tandem-diabetes-pump-recall/",
+   "src": "MassDevice",
+   "photoQuery": "insulin pump device on table",
+   "photo": {
+    "id": "u_JkTjjxYLjPU",
+    "url": "https://images.unsplash.com/photo-1760840163528-8421b8f5fc79?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8aW5zdWxpbiUyMHB1bXAlMjBkZXZpY2UlMjBvbiUyMHRhYmxlfGVufDF8MHx8fDE3OTYxODYwNTR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Avesta",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-pen-and-a-disassembled-phone-on-a-wooden-table-JkTjjxYLjPU?utm_source=dia_news&utm_medium=referral",
+    "alt": "A pen and a disassembled phone on a wooden table"
+   },
+   "bodyTried": true
+  },
+  {
+   "id": "nWxSP29jPTU",
+   "cat": "research",
+   "stage": "report",
+   "date": "2026-12-01",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "Только одна страна в мире смогла переломить рост числа случаев диабета, показало исследование",
+    "en": "Only one country has reversed rising diabetes rates, study finds",
+    "kk": "Зерттеу көрсеткендей, әлемде диабет жағдайларының өсуін тоқтатқан жалғыз ел бар",
+    "de": "Nur ein Land hat steigende Diabetesraten umgekehrt, zeigt eine Studie",
+    "es": "Solo un país ha revertido el aumento de las tasas de diabetes, según un estudio"
+   },
+   "text": {
+    "ru": "Исследование отмечает, что лишь одна страна смогла остановить и обратить рост заболеваемости диабетом.",
+    "en": "A study notes that only one country has managed to halt and reverse rising diabetes rates.",
+    "kk": "Зерттеуде диабеттің өсуін тоқтатып, кері бұра алған жалғыз ел атап өтілген.",
+    "de": "Eine Studie hebt hervor, dass nur ein Land den Anstieg der Diabetesfälle stoppen und umkehren konnte.",
+    "es": "Un estudio señala que solo un país ha logrado frenar y revertir el aumento de los casos de diabetes."
+   },
+   "url": "https://www.sciencefocus.com/news/only-one-country-in-the-world-has-reversed-rising-diabetes-rates-remarkable-study-finds",
+   "src": "BBC Science Focus Magazine",
+   "photoQuery": "blood glucose meter on table",
+   "photo": {
+    "id": "u_S9G2mPyaN40",
+    "url": "https://images.unsplash.com/photo-1685485276216-891cd7d62bb5?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8Ymxvb2QlMjBnbHVjb3NlJTIwbWV0ZXIlMjBvbiUyMHRhYmxlfGVufDF8MHx8fDE3OTYxODYwNTV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "isens usa",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-person-sitting-at-a-table-with-a-cell-phone-S9G2mPyaN40?utm_source=dia_news&utm_medium=referral",
+    "alt": "a person sitting at a table with a cell phone"
+   },
+   "body": {
+    "ru": "Маврикий стал первой страной в мире, где удалось остановить рост заболеваемости диабетом 2 типа и повернуть динамику вспять. Об этом говорится в новом исследовании, опубликованном в журнале The Lancet Diabetes & Endocrinology. Доля людей с этим заболеванием на острове в Индийском океане снизилась с пикового уровня 23,3% в 2009 году до 19,9% в 2021-м.\n\nОстров, где живут около 1,2 миллиона человек и который лежит примерно в 2000 км к юго-востоку от побережья Африки, десятилетиями сталкивался с ухудшающейся ситуацией в области здравоохранения. С 1980-х годов, когда начали вести учёт, там быстро росли показатели ожирения и диабета. С 1987 по 2009 год число случаев диабета выросло на 61% у мужчин и на 56% у женщин. В период с 2009 по 2021 год этот показатель снизился на 11% у мужчин и на 16% у женщин.\n\nИсследователи считают, что перелом могли обеспечить общенациональные меры. За последние два десятилетия в стране приняли планы действий по питанию, физической активности и борьбе с курением, а также проверяли людей на факторы риска, в том числе с помощью мобильных клиник, которые выезжают в населённые пункты. Кроме того, были введены национальные стандарты помощи при диабете, а государственная медицинская помощь, включая жизненно необходимые лекарства, стала бесплатной.\n\nСоавтор исследования, профессор Яакко Туомилехто из Хельсинкского университета, отметил, что Маврикий сумел на уровне всего населения изменить многое, чего не удавалось другим странам. Он также подчеркнул опасность высокого уровня глюкозы в крови, которая повышает риск сердечно-сосудистых заболеваний и, по его словам, может способствовать развитию некоторых видов рака.\n\nВажно учитывать ограничения: лекарства от диабета 2 типа пока нет. Туомилехто считает, что главная задача — отсрочить начало болезни, и чем дольше это удаётся, тем лучше для человека. Эксперты полагают, что подход Маврикия может стать примером для стран, где число случаев всё ещё растёт.",
+    "en": "Mauritius has become the first country in the world to turn around rising rates of type 2 diabetes, according to a new study in The Lancet Diabetes & Endocrinology. The share of people on the Indian Ocean island with the disease fell from a peak of 23.3% in 2009 to 19.9% in 2021.\n\nThe island, home to around 1.2 million people and lying roughly 2,000 km off Africa's southeast coast, has struggled for decades with a worsening public health problem. Since records began in the 1980s, obesity and diabetes have both surged there. Between 1987 and 2009, diabetes rates rose by 61% in men and 56% in women. From 2009 to 2021, they fell by 11% in men and 16% in women.\n\nThe researchers believe national action may explain the change. Over the past two decades, the country introduced plans covering nutrition, physical activity and tobacco control, and screened people for risk factors, including through mobile clinics that travel to communities. It also set national standards for diabetes care and made public healthcare, including essential medicines, free of charge.\n\nStudy co-author Prof Jaakko Tuomilehto of the University of Helsinki said Mauritius has changed many factors across its whole population in a way that has not happened elsewhere. He also warned that high blood glucose is dangerous, raising cardiovascular risk and possibly the risk of some cancers.\n\nThere are limits to keep in mind. There is still no cure for type 2 diabetes. Tuomilehto argues that the main goal is to delay its onset, and the longer that can be achieved, the better for the individual. Experts say the Mauritius approach offers a model for other countries where cases are still climbing.",
+    "kk": "Маврикий — дүниежүзінде 2 типті қант диабетінің өсуін кері бұрған алғашқы ел болды. Бұл туралы The Lancet Diabetes & Endocrinology журналында жарияланған жаңа зерттеу айтады. Үнді мұхитындағы аралда осы ауруға шалдыққандардың үлесі 2009 жылғы 23,3% шыңынан 2021 жылы 19,9%-ға дейін төмендеді.\n\nШамамен 1,2 миллион адам тұратын, Африканың оңтүстік-шығыс жағалауынан шамамен 2000 км жерде орналасқан бұл арал ондаған жыл бойы денсаулық сақтау саласындағы жағдайдың нашарлауымен бетпе-бет келді. 1980 жылдары деректер жинала бастағаннан бері семіздік пен диабет сол жерде тез өсті. 1987 жылдан 2009 жылға дейін диабет жағдайлары ер адамдарда 61%-ға, әйелдерде 56%-ға артты. 2009 жылдан 2021 жылға дейін бұл көрсеткіш ер адамдарда 11%-ға, әйелдерде 16%-ға төмендеді.\n\nЗерттеушілер өзгерісті ұлттық деңгейдегі шаралар түсіндіруі мүмкін деп санайды. Соңғы жиырма жылда елде тамақтану, дене белсенділігі және темекіге қарсы күрес бойынша жоспарлар енгізіліп, қауіп факторларына тексеру жүргізілді, оның ішінде қоғамдастықтарға баратын жылжымалы клиникалар арқылы. Сонымен қатар диабетті емдеудің ұлттық стандарттары белгіленіп, оның ішінде маңызды дәрі-дәрмектерді қоса алғанда, мемлекеттік медициналық көмек тегін етілді.\n\nЗерттеудің бірлескен авторы, Хельсинки университетінің профессоры Яакко Туомилехто Маврикийдің бүкіл халық деңгейінде басқа елдерде болмаған көптеген факторларды өзгерте алғанын атап өтті. Ол қандағы глюкозаның жоғары деңгейі қауіпті екенін, жүрек-қан тамырлары қаупін арттыратынын және кейбір қатерлі ісік түрлерінің қаупін де арттыруы мүмкін екенін ескертті.\n\nЕсте сақтау керек шектеулер бар: 2 типті диабеттің емі әлі жоқ. Туомилехтоның пікірінше, басты міндет — ауруды бастауын кейінге қалдыру, ал мұны неғұрлым ұзақ істей алса, адам үшін соғұрлым жақсы. Сарапшылар Маврикий тәсілі жағдай әлі де нашарлап жатқан басқа елдер үшін үлгі бола алатынын айтады.",
+    "de": "Mauritius ist das erste Land der Welt, in dem die steigenden Raten von Typ-2-Diabetes umgekehrt wurden, wie eine neue Studie in The Lancet Diabetes & Endocrinology zeigt. Der Anteil der Menschen auf der Insel im Indischen Ozean mit dieser Krankheit sank von einem Höchstwert von 23,3 % im Jahr 2009 auf 19,9 % im Jahr 2021.\n\nDie Insel mit rund 1,2 Millionen Einwohnern liegt etwa 2.000 km vor der Südostküste Afrikas und kämpft seit Jahrzehnten mit einer sich verschärfenden gesundheitlichen Lage. Seit Beginn der Aufzeichnungen in den 1980er-Jahren sind dort Fettleibigkeit und Diabetes stark angestiegen. Zwischen 1987 und 2009 nahmen die Diabetesraten bei Männern um 61 % und bei Frauen um 56 % zu. Von 2009 bis 2021 sanken sie bei Männern um 11 % und bei Frauen um 16 %.\n\nDie Forschenden halten nationale Maßnahmen für eine mögliche Erklärung des Wandels. In den vergangenen zwei Jahrzehnten wurden Aktionspläne zu Ernährung, körperlicher Aktivität und Tabakkontrolle eingeführt und Menschen auf Risikofaktoren untersucht, unter anderem über mobile Kliniken, die in die Gemeinden fahren. Außerdem wurden landesweite Standards für die Diabetesversorgung festgelegt und die öffentliche Gesundheitsversorgung einschließlich unentbehrlicher Medikamente kostenlos gemacht.\n\nDer Mitautor der Studie, Prof. Jaakko Tuomilehto von der Universität Helsinki, sagte, Mauritius habe in der gesamten Bevölkerung viele Faktoren verändert, was anderswo so nicht geschehen sei. Er warnte zudem, dass hohe Blutzuckerwerte gefährlich sind, das Herz-Kreislauf-Risiko erhöhen und möglicherweise auch das Krebsrisiko steigern.\n\nZu beachten sind auch die Grenzen: Für Typ-2-Diabetes gibt es bislang keine Heilung. Tuomilehto betont, das Hauptziel sei, den Beginn der Krankheit hinauszuzögern, und je länger das gelinge, desto besser sei es für den Einzelnen. Experten sehen im Ansatz von Mauritius ein Vorbild für andere Länder, in denen die Fallzahlen noch steigen.",
+    "es": "Mauricio se ha convertido en el primer país del mundo que revierte el aumento de la diabetes tipo 2, según un nuevo estudio publicado en The Lancet Diabetes & Endocrinology. La proporción de personas con la enfermedad en esta isla del océano Índico bajó desde un máximo de 23,3 % en 2009 hasta 19,9 % en 2021.\n\nLa isla, con unos 1,2 millones de habitantes y situada a unos 2.000 km de la costa sureste de África, lleva décadas enfrentando un problema de salud pública que se agrava. Desde que se llevan registros, en la década de 1980, la obesidad y la diabetes han aumentado con fuerza. Entre 1987 y 2009, las tasas de diabetes subieron un 61 % en hombres y un 56 % en mujeres. Entre 2009 y 2021, bajaron un 11 % en hombres y un 16 % en mujeres.\n\nLos investigadores creen que las medidas nacionales podrían explicar el cambio. En las últimas dos décadas, el país puso en marcha planes de acción sobre nutrición, actividad física y control del tabaco, y examinó a la población en busca de factores de riesgo, incluso mediante clínicas móviles que recorren las comunidades. También fijó estándares nacionales para la atención de la diabetes y hizo gratuita la atención sanitaria pública, incluidos los medicamentos esenciales.\n\nEl coautor del estudio, el profesor Jaakko Tuomilehto, de la Universidad de Helsinki, afirmó que Mauricio ha cambiado muchos factores en toda su población, algo que no ha ocurrido en otros lugares. También advirtió de que la glucosa alta en sangre es peligrosa, ya que aumenta el riesgo cardiovascular y, posiblemente, el de algunos cánceres.\n\nHay límites que tener en cuenta: la diabetes tipo 2 todavía no tiene cura. Tuomilehto sostiene que el objetivo principal es retrasar su aparición, y cuanto más tiempo se logre, mejor para la persona. Los expertos consideran que el enfoque de Mauricio sirve de modelo para otros países donde los casos siguen aumentando."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Доля людей с диабетом на Маврикии, 2009 → 2021",
+      "en": "Share of people with diabetes in Mauritius, 2009 → 2021",
+      "kk": "Маврикийдегі диабеті бар адамдардың үлесі, 2009 → 2021",
+      "de": "Anteil der Menschen mit Diabetes auf Mauritius, 2009 → 2021",
+      "es": "Proporción de personas con diabetes en Mauricio, 2009 → 2021"
+     },
+     "v": {
+      "ru": "с 23,3% до 19,9%",
+      "en": "from 23.3% to 19.9%",
+      "kk": "23,3%-дан 19,9%-ға дейін",
+      "de": "von 23,3 % auf 19,9 %",
+      "es": "de 23,3 % a 19,9 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Изменение числа случаев диабета, 2009–2021",
+      "en": "Change in diabetes rates, 2009–2021",
+      "kk": "Диабет жағдайларының өзгеруі, 2009–2021",
+      "de": "Veränderung der Diabetesraten, 2009–2021",
+      "es": "Cambio en las tasas de diabetes, 2009–2021"
+     },
+     "v": {
+      "ru": "снизилось на 11% у мужчин и на 16% у женщин",
+      "en": "down 11% in men and 16% in women",
+      "kk": "ер адамдарда 11%-ға, әйелдерде 16%-ға төмендеді",
+      "de": "bei Männern um 11 %, bei Frauen um 16 % gesunken",
+      "es": "bajó un 11 % en hombres y un 16 % en mujeres"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nU4dD9vYz01",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-01",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "Крупнейшее исследование такого рода картирует риск диабета 2 типа в мышцах клетка за клеткой",
+    "en": "Largest study of its kind maps type 2 diabetes risk in muscle, one cell at a time",
+    "kk": "Осындай ірі зерттеу 2 типті диабет қаупін бұлшықетте жасуша-жасушадан картаға түсірді",
+    "de": "Größte Studie ihrer Art kartiert Typ-2-Diabetes-Risiko im Muskel, Zelle für Zelle",
+    "es": "El mayor estudio de su tipo mapea el riesgo de diabetes tipo 2 en el músculo, célula por célula"
+   },
+   "text": {
+    "ru": "Масштабное исследование изучает, как риск диабета 2 типа проявляется в мышечных клетках на уровне отдельных клеток.",
+    "en": "A large study examines how type 2 diabetes risk appears in muscle cells at the level of individual cells.",
+    "kk": "Ірі зерттеу 2 типті диабет қаупінің бұлшықет жасушаларында жеке жасуша деңгейінде қалай көрінетінін зерттейді.",
+    "de": "Eine große Studie untersucht, wie sich das Typ-2-Diabetes-Risiko in Muskelzellen auf Ebene einzelner Zellen zeigt.",
+    "es": "Un amplio estudio analiza cómo se manifiesta el riesgo de diabetes tipo 2 en las células musculares a nivel de célula individual."
+   },
+   "url": "https://www.newswise.com/articles/largest-study-of-its-kind-maps-type-2-diabetes-risk-in-muscle-one-cell-at-a-time",
+   "src": "Newswise",
+   "photoQuery": "muscle cells microscope",
+   "photo": {
+    "id": "u_UddW4jFHmN4",
+    "url": "https://images.unsplash.com/photo-1714846428077-42363bcae622?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OXx8bXVzY2xlJTIwY2VsbHMlMjBtaWNyb3Njb3BlfGVufDF8MHx8fDE3OTYxODYwNTV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Bioscience Image Library by Fayette Reynolds",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/microscopic-view-of-plant-tissue-with-circular-cells-UddW4jFHmN4?utm_source=dia_news&utm_medium=referral",
+    "alt": "Microscopic view of plant tissue with circular cells"
+   },
+   "bodyTried": true
+  },
+  {
+   "id": "ndoQj9vYz01",
+   "cat": "drugs",
+   "date": "2026-12-01",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "Китайский препарат HMS1005 показал эффективность при диабете 2 типа",
+    "en": "Chinese drug HMS1005 shows efficacy in type 2 diabetes",
+    "kk": "Қытайдың HMS1005 препараты 2 типті диабетте тиімділік көрсетті",
+    "de": "Chinesisches Medikament HMS1005 zeigt Wirksamkeit bei Typ-2-Diabetes",
+    "es": "El fármaco chino HMS1005 muestra eficacia en la diabetes tipo 2"
+   },
+   "text": {
+    "ru": "Препарат HMS1005 из Китая продемонстрировал эффективность у пациентов с диабетом 2 типа.",
+    "en": "The Chinese drug HMS1005 has shown efficacy in patients with type 2 diabetes.",
+    "kk": "Қытайдың HMS1005 препараты 2 типті диабеті бар пациенттерде тиімділік көрсетті.",
+    "de": "Das chinesische Medikament HMS1005 hat bei Patienten mit Typ-2-Diabetes Wirksamkeit gezeigt.",
+    "es": "El fármaco chino HMS1005 ha demostrado eficacia en pacientes con diabetes tipo 2."
+   },
+   "url": "https://dailybeirut.com/ru/%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D0%B5/%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D0%BF%D1%80%D0%B5%D0%BF%D0%B0%D1%80%D0%B0%D1%82-hms1005-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BB-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BF%D1%80%D0%B8-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82%D0%B5-ii-%D1%82%D0%B8%D0%BF%D0%B0/",
+   "src": "Daily Beirut",
+   "photoQuery": "pharmaceutical tablets laboratory",
+   "photo": {
+    "id": "u_o1N2-pSIhbw",
+    "url": "https://images.unsplash.com/photo-1683715038381-48713560128d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8aW5zdWxpbiUyMHBlbnxlbnwxfDB8fHwxNzk2MTg2MDU2fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-person-with-an-insulin-injection-pen-o1N2-pSIhbw?utm_source=dia_news&utm_medium=referral",
+    "alt": "a person with an insulin injection pen"
+   },
+   "body": {
+    "ru": "Китайская компания Hua Medicine представила промежуточные результаты клинических испытаний экспериментального препарата HMS1005 для лечения сахарного диабета второго типа. Сообщение опубликовано 1 декабря 2026 года.\n\nВ исследование вошли 48 взрослых с диабетом второго типа. Участников разделили на шесть групп, которым назначались суточные дозы от 123 до 492 мг. По данным издания, препарат улучшил контроль уровня сахара за 14 дней.\n\nПри диабете второго типа организм хуже реагирует на инсулин, а его выработка может быть недостаточной. Это ведёт к повышенному уровню глюкозы в крови и повышает риск осложнений со стороны сердца, почек, глаз и нервной системы.\n\nРечь идёт о промежуточных данных. Более полные результаты и дальнейшие этапы испытаний в доступной части материала не описаны.",
+    "en": "Chinese company Hua Medicine has presented interim results from clinical trials of HMS1005, an experimental drug for type 2 diabetes. The report was published on 1 December 2026.\n\nThe study involved 48 adults with type 2 diabetes. Participants were divided into six groups receiving daily doses from 123 mg to 492 mg. According to the outlet, the drug improved blood sugar control over 14 days.\n\nIn type 2 diabetes, the body responds less well to insulin, and its production may be insufficient. This leads to high blood glucose and raises the risk of complications affecting the heart, kidneys, eyes and nerves.\n\nThe results are interim. Fuller data and next steps are not described in the part of the article available to us.",
+    "kk": "Қытайлық Hua Medicine компаниясы 2 типті қант диабетін емдеуге арналған тәжірибелік HMS1005 препаратының клиникалық сынақтарының аралық нәтижелерін ұсынды. Хабарлама 2026 жылғы 1 желтоқсанда жарияланған.\n\nСынаққа 2 типті қант диабеті бар 48 ересек қатысты. Қатысушылар күнделікті 123 мг бастап 492 мг дейінгі дозаны алатын алты топқа бөлінді. Басылым мәліметінше, препарат 14 күн ішінде қандағы қант деңгейін бақылауды жақсартқан.\n\n2 типті диабетте ағза инсулинге нашар жауап береді, ал оның өндірілуі жеткіліксіз болуы мүмкін. Бұл қандағы глюкозаның артуына әкеліп, жүрек, бүйрек, көз және жүйке асқынуларының қаупін арттырады.\n\nНәтижелер аралық болып табылады. Толық деректер мен келесі кезеңдер мақаланың қолжетімді бөлімінде сипатталмаған.",
+    "de": "Der chinesische Arzneimittelentwickler Hua Medicine hat Zwischenergebnisse klinischer Studien zu HMS1005 vorgestellt, einem experimentellen Medikament gegen Typ-2-Diabetes. Die Meldung erschien am 1. Dezember 2026.\n\nAn der Untersuchung nahmen 48 Erwachsene mit Typ-2-Diabetes teil. Die Teilnehmer wurden in sechs Gruppen mit täglichen Dosen von 123 mg bis 492 mg eingeteilt. Laut dem Medium verbesserte das Präparat die Blutzuckerkontrolle innerhalb von 14 Tagen.\n\nBei Typ-2-Diabetes reagiert der Körper schlechter auf Insulin, und die Insulinproduktion kann unzureichend sein. Das führt zu erhöhtem Blutzucker und steigert das Risiko von Komplikationen an Herz, Nieren, Augen und Nerven.\n\nEs handelt sich um Zwischenergebnisse. Ausführlichere Daten und die nächsten Schritte werden im zugänglichen Teil des Artikels nicht beschrieben.",
+    "es": "La compañía china Hua Medicine ha presentado resultados provisionales de ensayos clínicos de HMS1005, un fármaco experimental para la diabetes tipo 2. La publicación es del 1 de diciembre de 2026.\n\nEn el estudio participaron 48 adultos con diabetes tipo 2. Los participantes se dividieron en seis grupos que recibieron dosis diarias de 123 mg a 492 mg. Según el medio, el fármaco mejoró el control del azúcar en sangre durante 14 días.\n\nEn la diabetes tipo 2, el organismo responde peor a la insulina y su producción puede ser insuficiente. Esto eleva la glucosa en sangre y aumenta el riesgo de complicaciones en el corazón, los riñones, los ojos y los nervios.\n\nSe trata de resultados provisionales. En la parte del artículo a la que tuvimos acceso no se describen datos más completos ni los próximos pasos."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники исследования HMS1005",
+      "en": "HMS1005 trial participants",
+      "kk": "HMS1005 сынағына қатысушылар",
+      "de": "Teilnehmer der HMS1005-Studie",
+      "es": "Participantes del ensayo de HMS1005"
+     },
+     "v": {
+      "ru": "48 взрослых с диабетом второго типа",
+      "en": "48 adults with type 2 diabetes",
+      "kk": "2 типті диабеті бар 48 ересек",
+      "de": "48 Erwachsene mit Typ-2-Diabetes",
+      "es": "48 adultos con diabetes tipo 2"
+     }
+    },
+    {
+     "k": {
+      "ru": "Суточные дозы HMS1005",
+      "en": "Daily HMS1005 doses",
+      "kk": "HMS1005 күнделікті дозалары",
+      "de": "Tägliche HMS1005-Dosen",
+      "es": "Dosis diarias de HMS1005"
+     },
+     "v": {
+      "ru": "от 123 до 492 мг",
+      "en": "123 mg to 492 mg",
+      "kk": "123 мг бастап 492 мг дейін",
+      "de": "123 mg bis 492 mg",
+      "es": "de 123 mg a 492 mg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nMmM_b2M9NQ",
+   "cat": "access",
+   "date": "2026-12-01",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "Сайяд Аран: в районах есть проблемы с поставками лекарств для больных диабетом",
+    "en": "Sayad Aran: there are supply problems for diabetes drugs in districts",
+    "kk": "Саяд Аран: аудандарда диабет ауруына арналған дәрілерді жеткізуде мәселелер бар",
+    "de": "Sayad Aran: In den Regionen gibt es Lieferprobleme bei Diabetesmedikamenten",
+    "es": "Sayad Aran: hay problemas de suministro de medicamentos para la diabetes en las regiones"
+   },
+   "text": {
+    "ru": "В Азербайджане отмечены перебои с поставками лекарств от диабета в районы страны.",
+    "en": "Supply problems for diabetes medicines in Azerbaijan's districts have been reported.",
+    "kk": "Әзірбайжанның аудандарында диабет дәрілерін жеткізуде ақаулар байқалған.",
+    "de": "Aus den Bezirken Aserbaidschans werden Lieferprobleme bei Diabetesmedikamenten gemeldet.",
+    "es": "Se han señalado problemas de suministro de medicamentos para la diabetes en los distritos de Azerbaiyán."
+   },
+   "url": "https://1news.az/news/20261201140043117-Saiyad-Aran-sushcestvuyut-problemy-s-postavkami-v-raiony-lekarstv-dlya-bolnykh-diabetom",
+   "src": "1News.az",
+   "photoQuery": "pharmacy shelves medicine boxes",
+   "local": true,
+   "photo": {
+    "id": "u_tvP6pCnq9iI",
+    "url": "https://images.unsplash.com/photo-1642055514517-7b52288890ec?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8cGhhcm1hY3klMjBzaGVsdmVzfGVufDF8MHx8fDE3OTYxODYwNTZ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Árpád Czapp",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-room-filled-with-lots-of-shelves-filled-with-boxes-and-boxes-tvP6pCnq9iI?utm_source=dia_news&utm_medium=referral",
+    "alt": "a room filled with lots of shelves filled with boxes and boxes"
+   },
+   "body": {
+    "ru": "1 декабря 2026 года депутат Милли Меджлиса Сайяд Аран поднял вопрос о перебоях с поставками препаратов для больных диабетом в районы. По сообщению агентства АПА, он выступил с этими словами на заседании парламента в тот же день.\n\nПо словам депутата, ситуация с доставкой противодиабетических лекарств в регионы крайне тяжёлая. Он попросил министра здравоохранения составить график: отправка в районы 25, 26 или 27 числа каждого месяца, а пункты выдачи должны быть готовы к 28–29 числу. Сейчас, по его словам, пациенты приходят за лекарствами и слышат, что их нет, потому что препараты ещё не прислали из Баку.\n\nАран предупредил, что такая ситуация ставит министра под удар критики, тогда как другие ведомства остаются в стороне. По его мнению, ответственность лежит на Минздраве и лично на министре.\n\nДепутат затронул и более широкие вопросы. Он сообщил, что министр готовит масштабный пакет реформ, которые должны начать действовать в начале следующего года и устранить двоевластие между TƏBİB и министерством. Также он напомнил, что фундамент больницы в селе Аранлы Имишлинского района заложен в 1980 году и уже 46 лет не достроен. В Имишлинском (140 тысяч жителей) и Саатлинском (120 тысяч) районах не хватает врачей основных специальностей, и жители ездят в Ширван или Баку даже за обычной справкой. Он попросил учесть эти проблемы в реформе.\n\nВ материале не приводится официального ответа министерства здравоохранения.",
+    "en": "On 1 December 2026, Sayyad Aran, a deputy of the Milli Majlis, raised the issue of interruptions in the supply of medicines for diabetes patients to the regions. According to the APA news agency, he made these remarks at that day's parliamentary session.\n\nThe deputy described the delivery of anti-diabetic drugs to the regions as being in a very difficult state. He asked the health minister to draw up a timetable: shipments to the districts on the 25th, 26th or 27th of each month, with pickup points ready by the 28th or 29th. Patients now come for their medication and are told it is unavailable because it has not yet been sent from Baku, he said.\n\nAran warned that this situation exposes the minister to criticism, while other agencies stay out of the spotlight. In his view, responsibility lies with the Ministry of Health and with the minister personally.\n\nThe deputy also raised broader issues. He said the minister is preparing a large package of reforms that should begin early next year and end the dual authority between TƏBİB and the ministry. He also recalled that the foundation of a hospital in Aranlı village, Imishli district, was laid in 1980 and has remained unfinished for 46 years. Imishli (140 thousand residents) and Saatly (120 thousand) lack doctors in core specialties, so people travel to Shirvan or Baku even for a routine certificate. He asked that these problems be included in the reform.\n\nThe report does not include an official response from the Ministry of Health.",
+    "kk": "2026 жылдың 1 желтоқсанында Милли Мәжіліс депутаты Сайяд Аран диабеті бар науқастарға арналған дәрілердің аудандарға жеткізілуіндегі үзілістер мәселесін көтерді. АПА агенттігінің хабарлауынша, ол бұл сөздерін сол күнгі парламент отырысында айтты.\n\nДепутаттың айтуынша, диабетке қарсы дәрілерді өңірлерге жеткізу жағдайы өте ауыр. Ол денсаулық сақтау министрінен кесте жасауды сұрады: дәрілер әр айдың 25, 26 немесе 27-сі күні аудандарға жөнелтіліп, беру пункттері 28–29-ына дейін дайын болуы тиіс. Оның айтуынша, қазір науқастар дәрі алуға келгенде, оларға Бакуден әлі жіберілмегендіктен дәрі жоқ деп айтылады.\n\nАран мұндай жағдай министрді сынға ұшыратады деп ескертті, ал басқа мекемелер көлеңкеде қалады. Оның пікірінше, жауапкершілік Денсаулық сақтау министрлігіне және министрдің өзіне жүктеледі.\n\nДепутат кеңірек мәселелерді де көтерді. Ол министрдің келесі жылдың басында іске аса бастауы тиіс ауқымды реформалар пакетін дайындап жатқанын және бұл реформалар TƏBİB мен министрлік арасындағы қос басшылықты жоятынын айтты. Сондай-ақ Имишли ауданындағы Аранлы ауылында ауруханаға арналған іргетас 1980 жылы қаланғанын, бірақ 46 жыл бойы бітпей тұрғанын атап өтті. Имишли (140 мың тұрғын) және Саатлы (120 мың) аудандарында негізгі мамандықтардағы дәрігерлер жетіспейді, сондықтан адамдар тіпті қарапайым анықтама алу үшін Ширван немесе Бакуге барады. Ол бұл мәселелерді реформаға енгізуді сұрады.\n\nМатериалда денсаулық сақтау министрлігінің ресми жауабы берілмеген.",
+    "de": "Am 1. Dezember 2026 hat der Abgeordnete Sayyad Aran im aserbaidschanischen Parlament (Milli Majlis) auf Lieferprobleme bei Diabetesmedikamenten in den Regionen hingewiesen. Laut der Nachrichtenagentur APA äußerte er sich in der Sitzung desselben Tages.\n\nDer Abgeordnete beschrieb die Belieferung der Regionen mit blutzuckersenkenden Medikamenten als äußerst schwierig. Er bat den Gesundheitsminister um einen festen Zeitplan: Die Sendungen sollten jeweils am 25., 26. oder 27. eines Monats in die Bezirke gehen, und die Ausgabestellen sollten bis zum 28. bzw. 29. bereit sein. Derzeit kämen Patienten zur Abholung und hörten, die Präparate seien nicht vorhanden, weil sie noch nicht aus Baku geschickt worden seien.\n\nAran warnte, dass diese Lage den Minister der Kritik aussetze, während andere Stellen außen vor blieben. Seiner Ansicht nach liege die Verantwortung beim Gesundheitsministerium und persönlich beim Minister.\n\nDer Abgeordnete sprach auch allgemeinere Themen an. Der Minister bereite ein umfangreiches Reformpaket vor, das Anfang des kommenden Jahres umgesetzt werden solle und die doppelte Zuständigkeit zwischen TƏBİB und dem Ministerium beenden werde. Außerdem erinnerte er daran, dass 1980 der Grundstein für ein Krankenhaus im Dorf Aranlı im Bezirk Imischli gelegt wurde und das Gebäude seit 46 Jahren nicht fertiggestellt ist. In den Bezirken Imischli (140.000 Einwohner) und Saatly (120.000) fehlten Ärzte für grundlegende Fachrichtungen, weshalb Menschen selbst für eine einfache Bescheinigung nach Schirwan oder Baku fahren müssten. Er forderte, diese Probleme in das Reformpaket aufzunehmen.\n\nDer Bericht enthält keine offizielle Stellungnahme des Gesundheitsministeriums.",
+    "es": "El 1 de diciembre de 2026, el diputado Sayyad Aran planteó en el parlamento de Azerbaiyán (Milli Majlis) problemas con el suministro de medicamentos para diabéticos a las regiones. Según la agencia APA, se pronunció en la sesión de ese mismo día.\n\nEl legislador describió la entrega de fármacos antidiabéticos a las regiones como una situación muy grave. Pidió al ministro de Salud un calendario fijo: envíos a los distritos los días 25, 26 o 27 de cada mes, con puntos de entrega listos para los días 28 o 29. Según relató, hoy los pacientes acuden por sus medicinas y les dicen que no hay, porque todavía no han llegado desde Bakú.\n\nAran advirtió de que esta situación expone al ministro a las críticas, mientras otras instituciones quedan al margen. En su opinión, la responsabilidad recae en el Ministerio de Salud y en el propio ministro.\n\nEl diputado también abordó cuestiones más amplias. Indicó que el ministro prepara un amplio paquete de reformas que debería empezar a aplicarse a comienzos del próximo año y que pondría fin a la doble autoridad entre TƏBİB y el ministerio. Recordó además que en 1980 se colocó la primera piedra de un hospital en la aldea de Aranlı, distrito de Imishli, y que, 46 años después, la obra sigue sin terminarse. En los distritos de Imishli (140.000 habitantes) y Saatly (120.000) faltan médicos de especialidades básicas, por lo que los vecinos deben viajar a Shirvan o Bakú incluso para obtener un certificado sencillo. Pidió que estos problemas se incluyan en la reforma.\n\nEl artículo no recoge una respuesta oficial del ministerio de Salud."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Дни отправки лекарств в районы (по словам депутата)",
+      "en": "Dispatch days for medicines to districts (per the deputy)",
+      "kk": "Дәрілерді аудандарға жөнелту күндері (депутат айтуынша)",
+      "de": "Versandtage für Medikamente in die Bezirke (laut Abgeordnetem)",
+      "es": "Días de envío de medicamentos a los distritos (según el diputado)"
+     },
+     "v": {
+      "ru": "25, 26 или 27 число каждого месяца",
+      "en": "25th, 26th or 27th of each month",
+      "kk": "әр айдың 25, 26 немесе 27-сі",
+      "de": "25., 26. oder 27. eines jeden Monats",
+      "es": "los días 25, 26 o 27 de cada mes"
+     }
+    },
+    {
+     "k": {
+      "ru": "Срок, с которого не достроена больница в селе Аранлы",
+      "en": "Years the hospital in Aranlı village has remained unbuilt",
+      "kk": "Аранлы ауылындағы ауруханаңың салынбай тұрған жылдары",
+      "de": "Jahre, seit denen das Krankenhaus in Aranlı nicht fertiggestellt ist",
+      "es": "Años sin terminar el hospital en la aldea de Aranlı"
+     },
+     "v": {
+      "ru": "46 лет (фундамент заложен в 1980 году)",
+      "en": "46 years (foundation laid in 1980)",
+      "kk": "46 жыл (іргетас 1980 жылы қаланған)",
+      "de": "46 Jahre (Grundstein 1980 gelegt)",
+      "es": "46 años (primera piedra en 1980)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nJTUT9vYz01",
+   "cat": "access",
+   "date": "2026-12-01",
+   "added": "2026-12-02T04:34:11.270Z",
+   "title": {
+    "ru": "В Тюменской области взрослым с диабетом доступны бесплатные тест-полоски",
+    "en": "Adults with diabetes in Tyumen region can get free test strips",
+    "kk": "Тюмень облысында диабеті бар ересектер тегін тест-жолақтар ала алады",
+    "de": "Erwachsene mit Diabetes in der Region Tjumen erhalten kostenlose Teststreifen",
+    "es": "Adultos con diabetes en la región de Tiumén pueden obtener tiras reactivas gratuitas"
+   },
+   "text": {
+    "ru": "Взрослые пациенты с диабетом в Тюменской области могут получать тест-полоски бесплатно.",
+    "en": "Adult diabetes patients in Tyumen region can receive test strips free of charge.",
+    "kk": "Тюмень облысындағы диабеті бар ересек пациенттер тест-жолақтарды тегін ала алады.",
+    "de": "Erwachsene Diabetespatienten in der Region Tjumen können Teststreifen kostenlos erhalten.",
+    "es": "Los pacientes adultos con diabetes en la región de Tiumén pueden recibir tiras reactivas gratis."
+   },
+   "url": "https://t-l.ru/412498.html",
+   "src": "Тюменская линия",
+   "photoQuery": "glucose test strips box",
+   "local": true,
+   "photo": {
+    "id": "u_eGKNYruleGE",
+    "url": "https://images.unsplash.com/photo-1646956141627-ef880b3ef654?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTJ8fHBoYXJtYWN5JTIwc2hlbHZlc3xlbnwxfDB8fHwxNzk2MTg2MDU2fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Adam Bezer",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/laboratory-shelves-filled-with-chemical-bottles-eGKNYruleGE?utm_source=dia_news&utm_medium=referral",
+    "alt": "Laboratory shelves filled with chemical bottles"
+   },
+   "body": {
+    "ru": "1 декабря 2026 года губернатор Тюменской области Александр Моор ответил на вопросы жителей в ходе прямой линии. Речь шла о непрерывном мониторинге глюкозы и подборе инсулина для людей с диабетом первого типа.\n\nМоор объяснил, чем отличается поддержка детей и взрослых. Датчики дети получают бесплатно, так как сами не могут следить за уровнем сахара в крови, тогда как взрослые способны делать это самостоятельно. По его словам, тест-полоски, которые выписывает врач по рецепту, для взрослого населения выдаются бесплатно.\n\nГубернатор напомнил, что региональные власти ранее выделили деньги, чтобы все нуждающиеся дети с диабетом были обеспечены приборами контроля глюкозы. Решение было принято после обращения жителя на одной из прямых линий.\n\nТекст, доступный для чтения, не уточняет, сколько тест-полосок получает взрослый пациент за определённый период и как на практике оформляется рецепт. Дальнейшие шаги в материале также не описаны.",
+    "en": "On December 1, 2026, Alexander Moor, governor of the Tyumen region, answered residents' questions during a live call-in session. The discussion covered continuous glucose monitoring and insulin selection for people with type 1 diabetes.\n\nMoor explained how support differs for children and adults. Children receive glucose sensors at no cost because they cannot track their own blood sugar levels, while adults can do so themselves. He said that test strips, which are issued on a doctor's prescription, are provided free of charge to the adult population.\n\nThe governor also recalled that regional authorities had earlier allocated funds so that every child with diabetes who needs glucose-monitoring devices is equipped with them. That decision followed a resident's appeal raised during one of the live call-in lines.\n\nThe accessible text does not specify how many test strips an adult receives over a given period, or how the prescription process works in practice. It also does not describe any further steps planned.",
+    "kk": "2026 жылғы 1 желтоқсанда Тюмень облысының әкімі Александр Моор тікелей эфир барысында тұрғындардың сұрақтарына жауап берді. Талқыланған тақырыптар — 1-типті қант диабеті бар адамдарға арналған глюкозаны үздіксіз бақылау және инсулинді таңдау.\n\nМоор балалар мен ересектерге көрсетілетін қолдаудың айырмашылығын түсіндірді. Балаларға глюкоза датчиктері тегін беріледі, өйткені олар қан қантының деңгейін өздері бақылай алмайды, ал ересектер бұл істі өздері атқара алады. Оның айтуынша, дәрігер рецепті бойынша жазылатын тест-жолақтар ересек халыққа тегін беріледі.\n\nГубернатор бұрын өңірлік биліктің қажет ететін барлық қант диабеті бар балаларды глюкоза бақылау құрылғыларымен қамтамасыз ету үшін қаражат бөлгенін еске салды. Бұл шешім тұрғынның тікелей эфир желілерінің бірінде жасаған өтінішінен кейін қабылданды.\n\nМақаланың қолжетімді мәтіні ересек пациентке бір кезеңде қанша тест-жолақ берілетінін және рецепт рәсімдеу тәртібін нақтыламайды. Материалда болашақтағы қадамдар туралы да айтылмаған.",
+    "de": "Am 1. Dezember 2026 beantwortete der Gouverneur des Gebiets Tjumen, Alexander Moor, im Rahmen einer Live-Sprechstunde Fragen von Einwohnern. Im Mittelpunkt standen die kontinuierliche Glukoseüberwachung und die Insulinauswahl für Menschen mit Typ-1-Diabetes.\n\nMoor erläuterte, wie sich die Unterstützung für Kinder und Erwachsene unterscheidet. Kinder erhalten die Glukosesensoren kostenlos, weil sie ihren Blutzuckerspiegel nicht selbst kontrollieren können, Erwachsene dagegen schon. Laut ihm werden Teststreifen, die auf ärztliche Verordnung ausgestellt werden, der erwachsenen Bevölkerung kostenlos abgegeben.\n\nDer Gouverneur erinnerte daran, dass die Regionalbehörden zuvor Mittel bereitgestellt hatten, damit alle bedürftigen Kinder mit Diabetes Geräte zur Glukosekontrolle erhalten. Die Entscheidung folgte auf eine Anfrage eines Bürgers in einer der Live-Sprechstunden.\n\nDer zugängliche Auszug des Artikels nennt nicht, wie viele Teststreifen ein Erwachsener erhält und wie das Verordnungsverfahren in der Praxis abläuft. Weitere geplante Schritte werden ebenfalls nicht beschrieben.",
+    "es": "El 1 de diciembre de 2026, Alexander Moor, gobernador de la región de Tyumen, respondió preguntas de los residentes durante una línea directa en vivo. Los temas fueron la monitorización continua de glucosa y la elección de insulina para personas con diabetes tipo 1.\n\nMoor explicó la diferencia en el apoyo a niños y adultos. Los niños reciben los sensores de glucosa sin costo porque no pueden controlar por sí mismos su nivel de azúcar en sangre, mientras que los adultos sí pueden hacerlo. Según indicó, las tiras reactivas que se emiten con receta médica se entregan gratis a la población adulta.\n\nEl gobernador recordó que las autoridades regionales habían asignado previamente fondos para que todos los niños con diabetes que necesitan dispositivos de control de glucosa los reciban. Esa decisión llegó tras una petición de un residente en una de las líneas directas.\n\nEl texto accesible no precisa cuántas tiras reciben los adultos en un periodo determinado ni cómo funciona en la práctica el trámite de la receta. Tampoco se describen pasos adicionales previstos."
+   }
+  },
   {
    "id": "nFUwP29jPTU",
    "cat": "approval",
@@ -1454,794 +2175,6 @@ const DIA_NEWS={
    "bodyTried": true
   },
   {
-   "id": "nM2M_b2M9NQ",
-   "cat": "events",
-   "stage": "conference",
-   "date": "2026-11-28",
-   "added": "2026-11-29T03:06:13.120Z",
-   "title": {
-    "ru": "Sidra Medicine провела Катарскую педиатрическую эндокринную и диабетическую конференцию 2026",
-    "en": "Sidra Medicine hosts the Qatar Pediatric Endocrine and Diabetes Conference 2026",
-    "kk": "Sidra Medicine 2026 жылғы Катардағы балалар эндокринологиясы және диабет конференциясын өткізді",
-    "de": "Sidra Medicine veranstaltete die Katarische Pädiatrische Endokrinologie- und Diabeteskonferenz 2026",
-    "es": "Sidra Medicine celebró la Conferencia Catarí de Endocrinología Pediátrica y Diabetes 2026"
-   },
-   "text": {
-    "ru": "В Катаре прошла педиатрическая эндокринологическая и диабетическая конференция 2026 года, организованная Sidra Medicine.",
-    "en": "Sidra Medicine held the 2026 Qatar Pediatric Endocrine and Diabetes Conference in Qatar.",
-    "kk": "Катарда Sidra Medicine ұйымдастырған 2026 жылғы балалар эндокринологиясы және диабет конференциясы өтті.",
-    "de": "In Katar fand die von Sidra Medicine organisierte pädiatrische Endokrinologie- und Diabeteskonferenz 2026 statt.",
-    "es": "En Catar se celebró la conferencia pediátrica de endocrinología y diabetes 2026, organizada por Sidra Medicine."
-   },
-   "url": "https://www.qatar-tribune.com/article/266815/latest-news/sidra-medicine-hosts-qatar-pediatric-endocrine-and-diabetes-conference-2026",
-   "src": "Qatar news agency",
-   "photoQuery": "hospital conference hall",
-   "local": true,
-   "photo": {
-    "id": "u_5nGCyV51P60",
-    "url": "https://images.unsplash.com/photo-1763706320063-b210731b37a1?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8Y29uZmVyZW5jZSUyMGhhbGwlMjBzZWF0c3xlbnwxfDB8fHwxNzk1OTIxNTc1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Hayk Badalyan",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/rows-of-empty-blue-theater-seats-in-dim-lighting-5nGCyV51P60?utm_source=dia_news&utm_medium=referral",
-    "alt": "Rows of empty blue theater seats in dim lighting"
-   },
-   "body": {
-    "ru": "Sidra Medicine, входящий в Qatar Foundation, провёл двухдневную Катарскую педиатрическую эндокринную и диабетическую конференцию (QPED 2026) в Дохе; заседания прошли 27 и 28 ноября. В ней участвовали специалисты по диабету и гормональным нарушениям у детей, а также медсёстры, преподаватели по обучению пациентов, диетологи, фармацевты и исследователи. Сообщение агентства QNA вышло 28 ноября.\n\nПредседатель конференции д-р Халид Хуссейн назвал её первым мероприятием такого рода в Катаре. В первый день основное внимание уделили детскому диабету: его видам, возможным новым методам лечения на ранних стадиях диабета 1 типа и сложностям, которые он создаёт. Исследователи обсуждали выявление детей, которым грозит риск заболевания, чтобы начать помощь заранее. Во второй день рассматривали распространённые эндокринные нарушения, включая низкорослость и детское ожирение, а также способы улучшить качество жизни пациентов.\n\nД-р Ахмед Аль-Хаммади, руководитель педиатрии Sidra Medicine, сообщил, что в конференции активно участвовали специалисты из Катара и других стран ССАГ, а также зарубежные докладчики. Выступили 15 докладчиков, программа включала примерно пять-шесть мастер-классов. Основные темы: эндокринные нарушения, заболевания щитовидной железы и диабет 1 типа у детей и подростков. Особое внимание уделили гибридным системам с замкнутым контуром, инсулиновым помпам и новым устройствам мониторинга глюкозы; по его словам, эти системы помогают избегать резких колебаний сахара в крови и снижают тревогу родителей.\n\nГоворя о будущем, Аль-Хаммади отметил, что обсуждались подходы на основе стволовых клеток и трансплантацию островков поджелудочной железы детям; дальнейший прогресс ожидается в 2027–2028 годах. По его словам, инсулиновые помпы остаются лучшим из доступных сейчас вариантов лечения. Он также сообщил, что за последние два года появились генные терапии для некоторых состояний, и в Катаре их уже применяют.\n\nД-р Хуссейн подчеркнул, что педиатрам необходимо следить за развитием этих направлений, а информирование общества о диабете и эндокринных нарушениях важно. Организаторы стремятся перенести рекомендации североамериканских, европейских и других международных организаций в практику Катара и стран ССАГ. Мастер-классы охватили технологии для диабета, инсулинотерапию, подсчёт углеводов и образ жизни при ожирении. В отчёте не приводятся данные о числе участников.",
-    "en": "Sidra Medicine, a Qatar Foundation member, held the two-day Qatar Pediatric Endocrine and Diabetes Conference (QPED 2026) in Doha, with sessions running on 27 and 28 November. Specialists in diabetes and hormonal disorders in children took part, alongside nurses, diabetes educators, dietitians, pharmacists and researchers. The Qatar News Agency (QNA) report was published on 28 November.\n\nConference chair Dr Khalid Hussain called it the first event of its kind in Qatar. Day one focused on childhood diabetes: its types, possible new treatments in the early stages of Type 1, and the challenges it brings. Researchers discussed identifying children at risk before the disease appears, so they can be treated early. Day two covered common endocrine disorders, including short stature and childhood obesity, and ways to improve patients' quality of life.\n\nDr Ahmed Al Hammadi, chair of Pediatric Medicine at Sidra Medicine, said the meeting drew strong participation from Qatar and other GCC states, as well as international speakers. Fifteen speakers presented, and the programme included roughly five to six workshops. The three main areas were endocrine disorders, thyroid conditions and Type 1 diabetes in children and adolescents. Hybrid closed-loop systems, insulin pumps and newer glucose monitoring devices received particular attention; he said these systems help prevent sharp swings in blood glucose and reduce parents' anxiety.\n\nLooking ahead, Al Hammadi said stem cell approaches and islet transplantation in children were discussed, with further progress expected between 2027 and 2028. He noted that insulin pumps are currently the best available treatment option. He also said gene therapies for some conditions had emerged over the past two years and were already being used in Qatar.\n\nDr Hussain stressed that paediatricians must keep up with developments in these fields and that public awareness of diabetes and endocrine disorders matters. Organizers aim to put recommendations from North American, European and other international bodies into practice in Qatar and the GCC. Workshops covered diabetes technology, insulin therapy, carbohydrate counting and lifestyle approaches to obesity. The report gives no attendance figures.",
-    "kk": "Sidra Medicine, Qatar Foundation мүшесі, Дохада екі күндік Катар балалар эндокринологиясы және диабет конференциясын (QPED 2026) өткізді; отырыстар 27 және 28 қарашада өтті. Оған балалардағы диабет пен гормондық бұзылыстар бойынша мамандар, медбикелер, диабет бойынша білім беруші мамандар, диетологтар, фармацевттер және зерттеушілер қатысты. QNA агенттігінің хабарламасы 28 қарашада жарияланды.\n\nКонференция төрағасы д-р Халид Хуссейн оны Қатардағы осы түрдегі алғашқы іс-шара деп атады. Бірінші күні назар балалар диабетіне аударылды: оның түрлері, 1-түр диабеттің алғашқы кезеңіндегі мүмкін жаңа емдеу әдістері және аурудың қиындықтары талқыланды. Зерттеушілер ауру пайда болғанға дейін қауіп тобындағы балаларды анықтау мүмкіндігін талқылады. Екінші күні кең таралған эндокриндік бұзылыстар, соның ішінде бойдың кішілігі мен балалар семіздігі, сондай-ақ пациенттердің өмір сапасын жақсарту жолдары қаралды.\n\nSidra Medicine балалар медицинасы бөлімінің төрағасы д-р Ахмед Әл-Хаммади конференцияға Қатар мен басқа Парсы шығанағы ынтымақтастық кеңесі (ПШЫК) елдерінен белсенді қатысу болғанын, сондай-ақ халықаралық баяндамашылар қатысқанын айтты. 15 баяндамашы сөз сөйледі, бағдарламада шамамен бес-алты шеберлік сабағы болды. Негізгі үш бағыт: эндокриндік бұзылыстар, қалқанша безі аурулары және балалар мен жасөспірімдердегі 1-түр диабет. Гибридті тұйық контурлы жүйелерге, инсулин сорғыларына және жаңа қант деңгейін бақылау құрылғыларына ерекше назар аударылды; оның айтуынша, бұл жүйелер қан қантының кенет ауытқуын болдырмауға көмектеседі және ата-аналардың уайымын азайтады.\n\nБолашаққа қатысты Әл-Хаммади балалардағы бағаналық жасушаларға негізделген тәсілдер мен ұйқы безі аралшықтарын трансплантациялау талқыланғанын, әрі одан әрі дамуды 2027–2028 жылдарда күту керектігін айтты. Оның сөзінше, инсулин сорғылары қазіргі уақытта қолжетімді ең жақсы емдеу нұсқасы болып қала береді. Сондай-ақ соңғы екі жылда кейбір аурулар үшін гендік терапия пайда болғанын және оны Қатарда қолданып жатқанын атап өтті.\n\nД-р Хуссейн педиатрлардың осы салалардағы жаңалықтарды бақылап отыруы қажет екенін және қоғамның диабет пен эндокриндік бұзылыстар туралы хабардарлығын арттыру маңызды екенін атап өтті. Ұйымдастырушылар Солтүстік Америка, Еуропа және басқа халықаралық ұйымдардың ұсынымдарын Қатарда және ПШЫК елдерінде іске асыруды көздейді. Шеберлік сабақтарында диабет технологиялары, инсулинмен емдеу, көмірсуларды санау және семіздікті басқарудағы салауатты өмір салты тәсілдері қаралды. Есепте қатысушылар саны туралы мәліметтер берілмеген.",
-    "de": "Sidra Medicine, Mitglied der Qatar Foundation, hat die zweitägige Qatar Pediatric Endocrine and Diabetes Conference (QPED 2026) in Doha ausgerichtet; die Sitzungen fanden am 27. und 28. November statt. Daran nahmen Fachleute für Diabetes und hormonelle Störungen bei Kindern sowie Pflegekräfte, Diabetesberater, Ernährungsfachkräfte, Apotheker und Forschende teil. Die Meldung der Nachrichtenagentur QNA erschien am 28. November.\n\nKonferenzleiter Dr. Khalid Hussain bezeichnete die Veranstaltung als erste ihrer Art in Katar. Am ersten Tag stand Diabetes im Kindesalter im Mittelpunkt: die verschiedenen Formen, mögliche neue Behandlungen im frühen Stadium von Typ-1-Diabetes und die damit verbundenen Herausforderungen. Forschende erörterten, wie gefährdete Kinder schon vor dem Ausbruch erkannt werden können, um früh behandeln zu können. Am zweiten Tag ging es um häufige endokrine Störungen, darunter Kleinwuchs und Adipositas im Kindesalter, sowie um Wege zur Verbesserung der Lebensqualität der Patientinnen und Patienten.\n\nDr. Ahmed Al Hammadi, Leiter der Kinderheilkunde bei Sidra Medicine, sagte, die Tagung habe starken Zuspruch aus Katar und anderen GCC-Staaten sowie internationale Referierende gefunden. 15 Referierende traten auf, das Programm umfasste rund fünf bis sechs Workshops. Drei Schwerpunkte: endokrine Störungen, Schilddrüsenerkrankungen und Typ-1-Diabetes bei Kindern und Jugendlichen. Besondere Aufmerksamkeit galt hybriden Closed-Loop-Systemen, Insulinpumpen und neuen Glukosemessgeräten; diese Systeme verhindern laut ihm starke Blutzuckerschwankungen und verringern die Sorgen der Eltern.\n\nMit Blick nach vorn berichtete Al Hammadi, dass Stammzellansätze und Inselzelltransplantation bei Kindern besprochen wurden; weitere Fortschritte werden für 2027 bis 2028 erwartet. Insulinpumpen seien derzeit die beste verfügbare Behandlungsoption. Außerdem seien in den vergangenen zwei Jahren Gentherapien für bestimmte Erkrankungen aufgekommen, die in Katar bereits eingesetzt werden.\n\nDr. Hussain betonte, dass Kinderärztinnen und -ärzte mit den Entwicklungen Schritt halten müssen und dass die öffentliche Aufklärung über Diabetes und endokrine Störungen wichtig ist. Die Veranstalter wollen Empfehlungen nordamerikanischer, europäischer und anderer internationaler Fachgesellschaften in Katar und den GCC-Staaten umsetzen. Die Workshops behandelten Diabetestechnologie, Insulintherapie, Kohlenhydratzählen und Lebensstilansätze bei Adipositas. Der Bericht nennt keine Teilnehmerzahlen.",
-    "es": "Sidra Medicine, miembro de Qatar Foundation, organizó la conferencia de dos días Qatar Pediatric Endocrine and Diabetes Conference (QPED 2026) en Doha; las sesiones se desarrollaron los días 27 y 28 de noviembre. Participaron especialistas en diabetes y trastornos hormonales infantiles, además de enfermeras, educadores en diabetes, dietistas, farmacéuticos e investigadores. La agencia de noticias QNA publicó la información el 28 de noviembre.\n\nEl presidente de la conferencia, el Dr. Khalid Hussain, la calificó como la primera de su tipo en Catar. El primer día se centró en la diabetes infantil: sus distintos tipos, posibles nuevos tratamientos en las fases iniciales de la diabetes tipo 1 y los retos que plantea. Los investigadores debatieron cómo identificar a los niños con riesgo de desarrollarla para intervenir a tiempo. El segundo día abordó trastornos endocrinos frecuentes, como la talla baja y la obesidad infantil, y formas de mejorar la calidad de vida de los pacientes.\n\nEl Dr. Ahmed Al Hammadi, jefe de Medicina Pediátrica de Sidra Medicine, afirmó que el encuentro atrajo una participación destacada de Catar y de otros países del CCG, además de ponentes internacionales. Intervinieron 15 ponentes y el programa incluyó unos cinco o seis talleres. Las tres áreas principales fueron los trastornos endocrinos, las enfermedades tiroideas y la diabetes tipo 1 en niños y adolescentes. Se destacaron los sistemas híbridos de circuito cerrado, las bombas de insulina y los nuevos dispositivos de monitorización de glucosa; según él, estos sistemas ayudan a evitar oscilaciones bruscas de la glucosa en sangre y reducen la ansiedad de los padres.\n\nDe cara al futuro, Al Hammadi explicó que se analizaron los enfoques con células madre y el trasplante de islotes en niños, con más avances previstos entre 2027 y 2028. Indicó que las bombas de insulina son actualmente la mejor opción terapéutica disponible. También mencionó que en los últimos dos años han surgido terapias génicas para algunas afecciones, que ya se aplican en Catar.\n\nEl Dr. Hussain subrayó que los pediatras deben mantenerse al día en estos campos y que es esencial sensibilizar al público sobre la diabetes y los trastornos endocrinos. Los organizadores buscan llevar a la práctica en Catar y los países del CCG las recomendaciones de sociedades científicas de Norteamérica, Europa y otras regiones. Los talleres abordaron tecnología para la diabetes, terapia con insulina, conteo de carbohidratos y enfoques de estilo de vida para la obesidad. El informe no ofrece cifras de asistencia."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Количество докладчиков",
-      "en": "Number of speakers",
-      "kk": "Баяндамашылар саны",
-      "de": "Anzahl der Referierenden",
-      "es": "Número de ponentes"
-     },
-     "v": {
-      "ru": "15",
-      "en": "15",
-      "kk": "15",
-      "de": "15",
-      "es": "15"
-     }
-    },
-    {
-     "k": {
-      "ru": "Даты конференции QPED 2026",
-      "en": "QPED 2026 conference dates",
-      "kk": "QPED 2026 конференциясының күндері",
-      "de": "Termin der QPED 2026",
-      "es": "Fechas de QPED 2026"
-     },
-     "v": {
-      "ru": "27 и 28 ноября",
-      "en": "27 and 28 November",
-      "kk": "27 және 28 қараша",
-      "de": "27. und 28. November",
-      "es": "27 y 28 de noviembre"
-     }
-    },
-    {
-     "k": {
-      "ru": "Ожидаемый прогресс в терапии",
-      "en": "Expected further progress",
-      "kk": "Күтілетін одан әрі даму",
-      "de": "Erwartete weitere Fortschritte",
-      "es": "Avances previstos"
-     },
-     "v": {
-      "ru": "2027–2028 годы",
-      "en": "2027–2028",
-      "kk": "2027–2028 жылдар",
-      "de": "2027 bis 2028",
-      "es": "2027 a 2028"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nRWZz9vYz01",
-   "cat": "access",
-   "date": "2026-11-28",
-   "added": "2026-11-29T03:06:13.120Z",
-   "title": {
-    "ru": "NHS выпустила рекомендации для пользователей инсулина в Ноттингемшире",
-    "en": "NHS issues advice to insulin users in Nottinghamshire",
-    "kk": "NHS Ноттингемширдегі инсулин қолданушыларына кеңес берді",
-    "de": "NHS gibt Insulinnutzern in Nottinghamshire Empfehlungen",
-    "es": "El NHS publica recomendaciones para los usuarios de insulina en Nottinghamshire"
-   },
-   "text": {
-    "ru": "Служба NHS опубликовала рекомендации для людей, использующих инсулин, в графстве Ноттингемшир.",
-    "en": "The NHS has issued advice for people who use insulin in Nottinghamshire, England.",
-    "kk": "NHS Англиядағы Ноттингемшир графтығында инсулин қолданатын адамдарға арналған кеңес жариялады.",
-    "de": "Der NHS hat Hinweise für Menschen veröffentlicht, die in Nottinghamshire Insulin verwenden.",
-    "es": "El NHS ha publicado recomendaciones para las personas que usan insulina en Nottinghamshire."
-   },
-   "url": "https://www.chad.co.uk/your-world/nhs-issues-advice-to-nottinghamshires-insulin-users-9367822",
-   "src": "Mansfield and Ashfield Chad",
-   "photoQuery": "insulin pen close-up",
-   "local": true,
-   "photo": {
-    "id": "u_9RuzM2chEws",
-    "url": "https://images.unsplash.com/photo-1763142842671-573188baaabd?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8N3x8aW5zdWxpbiUyMHBlbiUyMGNsb3NlLXVwfGVufDF8MHx8fDE3OTU5MjE1NzZ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Julia Taubitz",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/three-injection-pens-with-colored-caps-on-table-9RuzM2chEws?utm_source=dia_news&utm_medium=referral",
-    "alt": "Three injection pens with colored caps on table"
-   },
-   "bodyTried": true
-  },
-  {
-   "id": "nRTA_b2M9NQ",
-   "cat": "access",
-   "date": "2026-11-28",
-   "added": "2026-11-29T03:06:13.120Z",
-   "title": {
-    "ru": "Прокуратура помогла жителю Рязани получить препарат от диабета",
-    "en": "Prosecutors helped a Ryazan resident obtain diabetes medication",
-    "kk": "Прокуратура Рязань тұрғынына диабетке арналған дәрі алуға көмектесті",
-    "de": "Staatsanwaltschaft half einem Einwohner von Rjasan bei der Beschaffung eines Diabetesmedikaments",
-    "es": "La fiscalía ayudó a un residente de Riazán a obtener un medicamento para la diabetes"
-   },
-   "text": {
-    "ru": "Прокуратура вмешалась, чтобы житель Рязани с диабетом получил необходимый препарат.",
-    "en": "Prosecutors intervened so that a Ryazan resident with diabetes could receive the medication he needed.",
-    "kk": "Прокуратура диабеті бар Рязань тұрғынына қажетті дәріні алуына араласты.",
-    "de": "Die Staatsanwaltschaft schaltete sich ein, damit ein Einwohner von Rjasan mit Diabetes das benötigte Medikament erhalten konnte.",
-    "es": "La fiscalía intervino para que un residente de Riazán con diabetes recibiera el medicamento que necesitaba."
-   },
-   "url": "https://www.rzn.info/news/2026/11/28/prokuratura-pomogla-zhitelyu-ryazani-poluchit-preparat-ot-diabeta-357377.html",
-   "src": "RZN.info",
-   "photoQuery": "pharmacy shelves",
-   "local": true,
-   "photo": {
-    "id": "u_tvP6pCnq9iI",
-    "url": "https://images.unsplash.com/photo-1642055514517-7b52288890ec?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8cGhhcm1hY3klMjBzaGVsdmVzfGVufDF8MHx8fDE3OTU5MjE1NzZ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Árpád Czapp",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-room-filled-with-lots-of-shelves-filled-with-boxes-and-boxes-tvP6pCnq9iI?utm_source=dia_news&utm_medium=referral",
-    "alt": "a room filled with lots of shelves filled with boxes and boxes"
-   },
-   "body": {
-    "ru": "Житель Рязани с сахарным диабетом получил нужный препарат после обращения к прокурору Рязанской области Дмитрию Коданеву. Об этом 28 ноября 2026 года сообщила региональная прокуратура, а материал появился и на сайте RZN.info.\n\nМужчине выписали рецепт, но вовремя лекарство не выдали: его передвижение по аптечной сети задержалось. Проверка прокуратуры Железнодорожного района подтвердила, что нарушение действительно было.\n\nЧтобы устранить ошибку, директору ГАУ РО «Рязань-Фармация» направили представление. После этого права заявителя восстановили, и он наконец получил препарат.\n\nПрокуратура также привела статистику за прошедшую неделю: в её органы поступило 804 обращения граждан, а по существу решили 241 из них. Чаще всего, 46 обращений, касались соблюдения законов в сфере ЖКХ, затем 35 были связаны с действиями судебных приставов и 24 с приёмом, регистрацией и рассмотрением сообщений о преступлениях.\n\nВ публикации не назван ни сам препарат, ни имя жителя, не указано, как долго длилась задержка и на каком именно этапе аптечной сети она возникла. Также не сказано, будут ли к учреждению применены дополнительные меры.",
-    "en": "A Ryazan resident with diabetes obtained the medication he needed after appealing to the regional prosecutor, Dmitry Kodanev. The regional prosecutor's office announced this on 28 November 2026, and the story also appeared on the local news site RZN.info.\n\nA doctor had written the man a prescription, but the drug was not handed over on time because its movement through the pharmacy network was delayed. A check by the Railway District prosecutor's office confirmed that the violation had indeed occurred.\n\nTo correct the failure, a formal demand was sent to the director of the state institution GAU RO \"Ryazan-Farmatsiya\". Afterwards, the applicant's rights were restored and he finally received the drug.\n\nThe prosecutor's office also reported figures for the previous week: 804 citizen appeals reached its offices, and 241 of them were resolved on their merits. Most concerned housing and utilities law (46), followed by actions of court bailiffs (35) and the handling of crime reports (24).\n\nThe report does not name the medicine or the man, and it does not say how long the delay lasted or at which stage of the pharmacy network it occurred. It also does not state whether further measures will be taken against the institution.",
-    "kk": "Рязань тұрғыны, қант диабетімен ауырады, қажетті дәрі-дәрмекті облыстық прокурор Дмитрий Коданевке жүгінгеннен кейін алды. Бұл туралы 2026 жылғы 28 қарашада өңірлік прокуратура хабарлады, ал материал RZN.info сайтында да жарияланды.\n\nЕр адамға рецепт жазылған, бірақ дәріні уақытында бермеген: оны дәріханалар желісі арқылы жеткізу кешіктірілген. Железнодорожный ауданы прокуратурасының тексеруі бұл бұзушылықтың шынымен болғанын растады.\n\nКемшілікті түзету үшін «Рязань-Фармация» мемлекеттік автономиялық мекемесінің директорына ұсыну жіберілді. Осыдан кейін өтініш берушінің құқықтары қалпына келтіріліп, ол дәріні алды.\n\nПрокуратура соңғы аптаның статистикасын да берді: оның органдарына азаматтардан 804 өтініш түсті, олардың 241-іне мәні бойынша шешім қабылданды. Ең көбі, 46 өтініш, тұрғын үй-коммуналдық шаруашылық заңнамасына қатысты, одан кейін 35-і сот приставтарының әрекеттеріне, 24-і қылмыс туралы хабарламаларды қабылдау, тіркеу және қарауға байланысты болды.\n\nМақалада дәрінің атауы да, тұрғынның аты да айтылмаған, кешіктіру қанша уақытқа созылғаны және дәріхана желісінің қай буынында мәселе туындағаны көрсетілмеген. Мекемеге қатысты қосымша шаралар қолданыла ма, соған да мәлімет жоқ.",
-    "de": "Ein Einwohner von Rjasan, der an Diabetes leidet, hat das benötigte Medikament erhalten, nachdem er sich an den Regionalstaatsanwalt Dmitri Kodanew gewandt hatte. Die regionale Staatsanwaltschaft teilte dies am 28. November 2026 mit; der Bericht erschien außerdem auf der Website RZN.info.\n\nDem Mann war ein Rezept ausgestellt worden, doch das Präparat wurde ihm nicht rechtzeitig ausgehändigt, weil sich dessen Weg durch das Apothekennetz verzögert hatte. Eine Überprüfung durch die Staatsanwaltschaft des Eisenbahnbezirks bestätigte den Verstoß.\n\nUm den Fehler zu beheben, wurde dem Direktor der staatlichen Einrichtung GAU RO „Rjasan-Farmazija“ eine Beanstandung übermittelt. Danach wurden die Rechte des Antragstellers wiederhergestellt, und er bekam das Medikament schließlich.\n\nDie Staatsanwaltschaft nannte außerdem Zahlen für die vergangene Woche: Bei ihren Stellen gingen 804 Bürgereingaben ein, 241 davon wurden inhaltlich entschieden. Am häufigsten ging es um die Einhaltung der Gesetze im Wohnungs- und Versorgungsbereich (46), gefolgt von Handlungen der Gerichtsvollzieher (35) und dem Umgang mit Strafanzeigen (24).\n\nDer Bericht nennt weder das Medikament noch den Mann namentlich. Auch wie lange die Verzögerung dauerte und an welcher Stelle des Apothekennetzes sie entstand, bleibt offen. Ob gegen die Einrichtung weitere Maßnahmen ergriffen werden, geht aus der Meldung nicht hervor.",
-    "es": "Un vecino de Riazán que padece diabetes recibió el medicamento que necesitaba tras acudir al fiscal regional, Dmitri Kodanev. La fiscalía regional informó del caso el 28 de noviembre de 2026, y la noticia también apareció en el sitio RZN.info.\n\nA este hombre le habían extendido una receta, pero el fármaco no le llegó a tiempo, porque su traslado por la red de farmacias se retrasó. Una comprobación de la fiscalía del distrito ferroviario confirmó la infracción.\n\nPara corregirla, se envió una advertencia formal (representación) al director de la institución estatal GAU RO «Riazán-Farmacia». Después se restablecieron los derechos del solicitante, que por fin obtuvo el medicamento.\n\nLa fiscalía también dio cifras de la semana anterior: llegaron a sus órganos 804 solicitudes de ciudadanos y 241 se resolvieron en cuanto al fondo. La mayoría trataba sobre el cumplimiento de la legislación de vivienda y servicios comunales (46), seguida de las actuaciones de los agentes judiciales (35) y del tratamiento de denuncias penales (24).\n\nEl texto no identifica ni el medicamento ni al hombre, y tampoco indica cuánto duró la demora ni en qué etapa de la red de farmacias se produjo. Tampoco se menciona si habrá medidas adicionales contra la institución."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Обращения граждан в прокуратуру Рязанской области за неделю",
-      "en": "Citizen appeals to the Ryazan regional prosecutor's office in one week",
-      "kk": "Бір аптадағы Рязань облыстық прокуратурасына азаматтардың өтініштері",
-      "de": "Bürgereingaben bei der Staatsanwaltschaft des Gebiets Rjasan innerhalb einer Woche",
-      "es": "Solicitudes de ciudadanos a la fiscalía de la región de Riazán en una semana"
-     },
-     "v": {
-      "ru": "804 обращения, из них 241 разрешено по существу",
-      "en": "804 appeals, of which 241 were resolved on their merits",
-      "kk": "804 өтініш, олардың 241-іне мәні бойынша шешім қабылданды",
-      "de": "804 Eingaben, davon 241 inhaltlich entschieden",
-      "es": "804 solicitudes, de las cuales 241 se resolvieron en cuanto al fondo"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVWs_b2M9NQ",
-   "cat": "access",
-   "stage": "policy",
-   "date": "2026-11-28",
-   "added": "2026-11-29T03:06:13.120Z",
-   "title": {
-    "ru": "В Госдуме предложили создать федеральное приложение для пациентов с диабетом",
-    "en": "State Duma deputies propose a federal app for patients with diabetes",
-    "kk": "Мемлекеттік Дума депутаттары диабеті бар науқастарға арналған федералдық қолданба құруды ұсынды",
-    "de": "Abgeordnete der Staatsduma schlagen eine föderale App für Diabetespatienten vor",
-    "es": "Diputados de la Duma Estatal proponen crear una aplicación federal para pacientes con diabetes"
-   },
-   "text": {
-    "ru": "Депутаты предложили создать федеральное приложение для пациентов с диабетом в России.",
-    "en": "Deputies have proposed creating a federal app for patients with diabetes in Russia.",
-    "kk": "Депутаттар Ресейде диабеті бар науқастарға арналған федералдық қолданба құруды ұсынды.",
-    "de": "Abgeordnete haben vorgeschlagen, in Russland eine föderale App für Patienten mit Diabetes zu schaffen.",
-    "es": "Los diputados han propuesto crear en Rusia una aplicación federal para pacientes con diabetes."
-   },
-   "url": "https://trc33.ru/news/society/v_gd_predlozhili_sozdat_federalnoe_prilozhenie_dlya_pacientov_s_diabetom93487",
-   "src": "Губерния-33",
-   "photoQuery": "smartphone health app screen",
-   "local": true,
-   "photo": {
-    "id": "u_fAdhzcL2tiM",
-    "url": "https://images.unsplash.com/photo-1573542544971-1b42ce07cf1e?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OXx8c21hcnRwaG9uZSUyMGhlYWx0aCUyMGFwcCUyMHNjcmVlbnxlbnwxfDB8fHwxNzk1OTIxNTc3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Patrick Loonstra",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/black-android-smartphone-fAdhzcL2tiM?utm_source=dia_news&utm_medium=referral",
-    "alt": "black Android smartphone"
-   },
-   "body": {
-    "ru": "28 ноября 2026 года депутат Госдумы Владимир Сысоев, возглавляющий комитет по охране здоровья, сообщил агентству ТАСС, что можно создать специализированное федеральное приложение для людей с сахарным диабетом. По его мнению, такой сервис упростит лечение и уменьшит нагрузку на врачей первичного звена.\n\nПо словам парламентария, в России официально зарегистрированы более 6,1 млн человек с диабетом, тогда как врачи оценивают реальное число в 10–12 млн. Многие пациенты ведут записи в сторонних программах, которые не всегда соответствуют требованиям безопасности данных.\n\nПредлагаемое приложение должно быть связано с ЕГИСЗ, единой государственной информационной системой здравоохранения, и объединить электронный дневник самоконтроля, отслеживание уровня глюкозы и дистанционную связь с лечащим врачом. Сысоев отметил, что приёмы, связанные только с плановой выпиской рецептов, можно перевести в онлайн-формат.\n\nЧлен комитета Дарья Голубева (ЛДПР) напомнила, что пациентам, которым нужен инсулин, приходится раз в три месяца приходить к врачу за рецептами на инсулин и расходные материалы. Даже владельцы инсулиновых помп вынуждены ездить на приём ради рецептов, а врач не видит динамику состояния между визитами. По её словам, удалённый формат особенно важен для жителей отдалённых муниципалитетов.\n\nСысоев заявил, что инициатива повысит качество жизни миллионов россиян, сократит бюджетные расходы на лечение острых осложнений и задаст федеральный стандарт цифрового сопровождения в медицине. В материале не говорится о каком-либо решении или сроках запуска: речь идёт только о предложении.",
-    "en": "On November 28, 2026, State Duma deputy Vladimir Sysoev, who chairs the Duma's health committee, told TASS that a dedicated federal app for people with diabetes could be created. He argued it would simplify treatment and ease the workload on primary-care doctors.\n\nAccording to him, more than 6.1 million people are officially registered with diabetes in Russia, while doctors estimate the real figure at 10–12 million. Many patients keep their records in third-party programs that do not always meet data-security requirements.\n\nThe proposed app would be linked to EGISZ, the unified state health information system, and combine an electronic self-monitoring diary, glucose-level tracking and remote contact with the treating doctor. Sysoev said visits that are only about routine prescription renewals could move to an online format.\n\nCommittee member Daria Golubeva (LDPR) noted that insulin-dependent patients must see a doctor every three months to get prescriptions for insulin and supplies. Even users of insulin pumps have to come in just for prescriptions, and doctors cannot see how a patient's condition changes between visits. Golubeva said remote access would matter especially for residents of remote municipalities.\n\nSysoev stated the initiative would raise quality of life for millions, reduce budget spending on treating acute complications and set a federal standard for digital support in medicine. The article does not mention any formal decision or launch timeline; it describes a proposal only.",
-    "kk": "2026 жылғы 28 қарашада Мемлекеттік Дума депутаты, Думаның денсаулық сақтау комитетінің төрағасы Владимир Сысоев ТАСС агенттігіне қант диабетімен ауыратын адамдарға арналған арнайы федералдық қолданба жасауға болатынын мәлімдеді. Оның пікірінше, мұндай сервис емдеуді жеңілдетеді және бастапқы буын дәрігерлерінің жүгін азайтады.\n\nПарламентарийдің айтуынша, Ресейде диабетпен ауыратын 6,1 млн-нан астам адам ресми тіркелген, ал дәрігерлер нақты санды 10–12 млн деп бағалайды. Көптеген пациенттер жазбаларын деректер қауіпсіздігі талаптарына әрдайым сай келе бермейтін үшінші тарап бағдарламаларында жүргізеді.\n\nҰсынылған қолданба ЕГИСЗ, яғни денсаулық сақтаудың бірыңғай мемлекеттік ақпараттық жүйесімен байланысты болуы және электрондық өздік бақылау күнделігін, глюкоза деңгейін қадағалауды және емдеуші дәрігермен қашықтан байланысты біріктіруі тиіс. Сысоев тек жоспарлы рецепт жазуға арналған қабылдауларды онлайн форматқа көшіруге болатынын атап өтті.\n\nКомитет мүшесі Дарья Голубева (ЛДПР) инсулинге мұқтаж пациенттерге инсулин мен шығын материалдарына рецепт алу үшін дәрігерге үш айда бір рет баруға тура келетінін еске салды. Тіпті инсулин помпасы бар адамдар да рецепт үшін қабылдауға баруға мәжбүр, ал дәрігер қабылдаулар арасында пациент жағдайының өзгеруін көре алмайды. Оның айтуынша, қашықтан қызмет әсіресе алыс муниципалитеттер тұрғындары үшін маңызды.\n\nСысоев бұл бастама миллиондаған адамның өмір сапасын арттырып, өткір асқынуларды емдеуге бюджет шығынын азайтып, медицинадағы цифрлық қолдаудың федералдық стандартын белгілейтінін мәлімдеді. Материалда шешім немесе іске қосу мерзімі туралы айтылмаған: мұнда тек ұсыныс туралы сөз болады.",
-    "de": "Am 28. November 2026 schlug der Abgeordnete Wladimir Sysojew, Vorsitzender des Gesundheitsausschusses der Staatsduma, gegenüber der Agentur TASS vor, eine spezielle föderale App für Menschen mit Diabetes zu entwickeln. Seiner Ansicht nach würde sie die Behandlung vereinfachen und die Belastung der Hausärzte verringern.\n\nLaut ihm sind in Russland offiziell mehr als 6,1 Millionen Menschen mit Diabetes registriert, während Ärzte die tatsächliche Zahl auf 10 bis 12 Millionen schätzen. Viele Patienten führen ihre Aufzeichnungen in Programmen von Drittanbietern, die nicht immer die Anforderungen an die Datensicherheit erfüllen.\n\nDie geplante App soll mit der EGISZ, dem einheitlichen staatlichen Informationssystem des Gesundheitswesens, verknüpft werden und ein elektronisches Selbstkontrolltagebuch, die Überwachung des Glukosespiegels sowie die Fernkommunikation mit dem behandelnden Arzt vereinen. Sysojew sagte, Termine, die nur der planmäßigen Rezeptausstellung dienen, könnten ins Online-Format verlegt werden.\n\nDie Ausschussmitglied Darja Golubewa (LDPR) wies darauf hin, dass insulinpflichtige Patienten alle drei Monate einen Arzt aufsuchen müssen, um Rezepte für Insulin und Verbrauchsmaterial zu erhalten. Auch Nutzer von Insulinpumpen müssen allein wegen der Rezepte in die Praxis kommen, und Ärzte können zwischen den Besuchen keine Entwicklung des Zustands verfolgen. Der Fernzugang sei laut Golubewa besonders für Bewohner abgelegener Gemeinden wichtig.\n\nSysojew erklärte, die Initiative werde die Lebensqualität von Millionen Menschen verbessern, die Ausgaben für die Behandlung akuter Komplikationen senken und einen föderalen Standard für digitale Begleitung in der Medizin setzen. Der Artikel nennt weder eine formelle Entscheidung noch einen Starttermin; er beschreibt lediglich einen Vorschlag.",
-    "es": "El 28 de noviembre de 2026, el diputado Vladímir Sysoev, presidente del comité de salud de la Duma estatal, propuso a la agencia TASS crear una aplicación federal especializada para personas con diabetes. Según él, facilitaría el tratamiento y aliviaría la carga de los médicos de atención primaria.\n\nSegún sus datos, más de 6,1 millones de personas están registradas oficialmente con diabetes en Rusia, mientras que los médicos calculan la cifra real entre 10 y 12 millones. Muchos pacientes llevan sus registros en programas de terceros que no siempre cumplen los requisitos de seguridad de datos.\n\nLa aplicación propuesta se vincularía con la EGISZ, el sistema estatal unificado de información sanitaria, y reuniría un diario electrónico de autocontrol, el seguimiento de los niveles de glucosa y la comunicación a distancia con el médico que atiende al paciente. Sysoev afirmó que las consultas dedicadas solo a la renovación programada de recetas podrían pasar a un formato en línea.\n\nLa miembro del comité Daria Golubeva (LDPR) señaló que los pacientes con insulina deben acudir al médico cada tres meses para obtener recetas de insulina y material de consumo. Quienes usan bombas de insulina también tienen que ir solo por recetas, y los médicos no pueden ver la evolución del estado del paciente entre visitas. Golubeva dijo que el acceso remoto sería especialmente importante para los residentes de municipios alejados.\n\nSysoev sostuvo que la iniciativa mejoraría la calidad de vida de millones de personas, reduciría el gasto presupuestario en el tratamiento de complicaciones agudas y fijaría un estándar federal de acompañamiento digital en medicina. El artículo no menciona ninguna decisión formal ni un plazo de puesta en marcha; describe solo una propuesta."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Официально зарегистрировано в России",
-      "en": "Officially registered with diabetes in Russia",
-      "kk": "Ресейде ресми тіркелгендер",
-      "de": "Offiziell in Russland registriert",
-      "es": "Registrados oficialmente en Rusia"
-     },
-     "v": {
-      "ru": "более 6,1 млн человек",
-      "en": "more than 6.1 million people",
-      "kk": "6,1 млн-нан астам адам",
-      "de": "mehr als 6,1 Millionen Menschen",
-      "es": "más de 6,1 millones de personas"
-     }
-    },
-    {
-     "k": {
-      "ru": "Реальное число пациентов по оценкам врачей",
-      "en": "Real number of patients, per doctors' estimates",
-      "kk": "Дәрігерлер бағалаған нақты пациенттер саны",
-      "de": "Tatsächliche Patientenzahl laut Ärzteschätzung",
-      "es": "Cifra real de pacientes según los médicos"
-     },
-     "v": {
-      "ru": "10–12 млн",
-      "en": "10–12 million",
-      "kk": "10–12 млн",
-      "de": "10 bis 12 Millionen",
-      "es": "10–12 millones"
-     }
-    },
-    {
-     "k": {
-      "ru": "Частота визитов к врачу за рецептами на инсулин",
-      "en": "Frequency of doctor visits for insulin prescriptions",
-      "kk": "Инсулин рецептін алу үшін дәрігерге бару жиілігі",
-      "de": "Häufigkeit der Arztbesuche für Insulinrezepte",
-      "es": "Frecuencia de visitas al médico para recetas de insulina"
-     },
-     "v": {
-      "ru": "раз в три месяца",
-      "en": "every three months",
-      "kk": "үш айда бір рет",
-      "de": "alle drei Monate",
-      "es": "cada tres meses"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nzNZP29jPTU",
-   "cat": "access",
-   "date": "2026-11-28",
-   "added": "2026-11-29T03:06:13.120Z",
-   "title": {
-    "ru": "Методы лечения диабета многообещающие, но работают только при доступе к ним",
-    "en": "Diabetes therapies show great promise, but only work if people can access them",
-    "kk": "Диабетті емдеу әдістері перспективалы, бірақ оларға қолжетімділік болғанда ғана тиімді",
-    "de": "Diabetestherapien sind vielversprechend, wirken aber nur, wenn Menschen Zugang dazu haben",
-    "es": "Las terapias para la diabetes son muy prometedoras, pero solo son eficaces si las personas pueden acceder a ellas"
-   },
-   "text": {
-    "ru": "Новые методы лечения диабета показывают большой потенциал, однако их эффективность зависит от реального доступа пациентов.",
-    "en": "New diabetes treatments show strong promise, but their benefit depends on whether patients can actually access them.",
-    "kk": "Диабетті емдеудің жаңа әдістері зор перспектива көрсетеді, бірақ олардың пайдасы науқастардың оларға шынымен қол жеткізе алуына байланысты.",
-    "de": "Neue Diabetestherapien sind vielversprechend, doch ihr Nutzen hängt davon ab, ob Patienten tatsächlich Zugang zu ihnen haben.",
-    "es": "Los nuevos tratamientos para la diabetes son muy prometedores, pero su beneficio depende de que los pacientes puedan acceder a ellos."
-   },
-   "url": "https://www.phillyvoice.com/diabetes-treatment-access-type-1-2/",
-   "src": "PhillyVoice",
-   "photoQuery": "medicine bottles and pills",
-   "photo": {
-    "id": "u_FDvArkoGyvI",
-    "url": "https://images.unsplash.com/photo-1631669969504-f35518bf96ba?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8bWVkaWNpbmUlMjBib3R0bGVzJTIwYW5kJTIwcGlsbHN8ZW58MXwwfHx8MTc5NTkyMTU3N3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Bruno Guerrero",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-bottle-filled-with-pills-sitting-on-top-of-a-wooden-table-FDvArkoGyvI?utm_source=dia_news&utm_medium=referral",
-    "alt": "a bottle filled with pills sitting on top of a wooden table"
-   },
-   "body": {
-    "ru": "28 ноября 2026 года PhillyVoice опубликовал материал Джейми Хартманн-Бойс, доцента Массачусетского университета в Амхерсте, которая более 30 лет живёт с диабетом 1 типа. Её главный тезис: новые методы терапии выглядят многообещающе, но принесут пользу только тогда, когда пациенты смогут их получить. По её данным, в 2026 году в мире около 830 млн человек живут с диабетом, большинство в странах с низким и средним доходом, а более 90% имеют диабет 2 типа.\n\nПрогнозы тревожные: анализ 2023 года оценивает, что к 2050 году диабетом будут страдать более 1,3 млрд человек. При этом обнадёживают исследования пересадки клеток, вырабатывающих инсулин, которые выращивают в лаборатории или берут у умерших доноров. В клинических испытаниях большинство получателей либо полностью отказались от инсулина, либо стали нуждаться в значительно меньших дозах. Сложность в том, что иммунная система может атаковать новые клетки, а пожизненный приём иммунодепрессантов несёт собственные риски.\n\nУже сейчас есть способы замедлить развитие диабета 1 типа. Препарат тепализумаб может снизить разрушение инсулинвырабатывающих клеток у людей, чья иммунная система уже начала их атаковать, и отодвинуть необходимость в инсулине до трёх лет. Что касается диабета 2 типа, в октябре 2026 года опубликовано испытание с участием почти 100 человек с ранним началом болезни: более половины участников через шесть месяцев после низкокалорийной диеты и контролируемых физических нагрузок вошли в ремиссию.\n\nНо главным барьером остаётся доступ. Исследователи считают, что более 250 млн человек в мире не знают о своём диабете 2 типа. Примерно один из двух людей с диабетом 2 типа получает нужный инсулин; препараты GLP-1 доступны в основном в странах с высоким доходом, а скрининг на диабет 1 типа в странах с низким и средним доходом редок. В опросе организации T1International, с которой работает автор, более трети из более чем 1000 участников за последний год ограничивали использование средств от диабета из-за стоимости.\n\nАвтор видит и повод для надежды: учёные ищут способы упростить производство и распространение инсулина, а растущее внимание к доступности может стать толчком к переменам. Однако, по её словам, предстоит сделать ещё очень многое.",
-    "en": "On November 28, 2026, PhillyVoice published a piece by Jamie Hartmann-Boyce, an associate professor at UMass Amherst who has lived with type 1 diabetes for more than 30 years. Her central point is that new therapies look promising, but they will only help if patients can actually obtain them. She estimates that about 830 million people worldwide live with diabetes in 2026, most of them in low- and middle-income countries, and that over 90% have type 2 diabetes.\n\nThe projections are concerning: a 2023 analysis estimates that more than 1.3 billion people will have diabetes by 2050. Research on transplanting insulin-producing cells, either grown in a laboratory or taken from deceased donors, offers some hope. In clinical trials, most recipients either no longer needed insulin or required significantly lower doses. The challenge is that the immune system may attack the new cells, and staying on immunosuppressants for life carries its own risks.\n\nSome ways to slow type 1 diabetes are already available. The drug teplizumab can slow the destruction of insulin-producing cells in people whose immune systems have begun attacking them, and can push back the need for insulin by up to three years. For type 2, a trial published in October 2026 involving nearly 100 people with early-onset disease found that more than half were in remission six months after starting a low-calorie diet and supervised exercise.\n\nAccess, however, remains the main obstacle. Researchers estimate that more than 250 million people worldwide are unaware they have type 2 diabetes. About one in two people with type 2 diabetes can get the insulin they need, GLP-1 access is concentrated in high-income countries, and screening for type 1 is rarely available in low- and middle-income countries. In a survey by the nonprofit T1International, which the author works with, more than a third of over 1,000 participants had rationed their diabetes supplies in the past year because of cost.\n\nThe author also sees reasons for optimism: scientists are looking for ways to make insulin easier to manufacture and distribute, and growing attention to access could drive change. Still, she says, much remains to be done.",
-    "kk": "2026 жылғы 28 қарашада PhillyVoice басылымы UMass Amherst университетінің доценті Джейми Хартманн-Бойстың мақаласын жариялады; автор 30 жылдан астам уақыт бойы 1-типті қант диабетімен өмір сүреді. Оның негізгі ойы: жаңа емдеу әдістері үмітті болғанымен, олар пациенттер оларға шынымен қол жеткізе алғанда ғана көмектеседі. Автордың бағалауынша, 2026 жылы әлемде шамамен 830 миллион адам диабетпен өмір сүреді, олардың көпшілігі төмен және орташа табысы бар елдерде тұрады, ал 90%-дан астамында 2-типті диабет бар.\n\nБолжамдар алаңдатады: 2023 жылғы талдау бойынша 2050 жылға қарай диабеті бар адамдар 1,3 миллиардтан асады. Зертханада өсірілген немесе қайтыс болған донорлардан алынған инсулин өндіретін жасушаларды ауыстыру зерттеулері белгілі бір үміт сыйлайды. Клиникалық сынақтарда реципиенттердің көпшілігі инсулинді қажет етуді тоқтатты немесе айтарлықтай аз дозаға көшті. Мәселе мынада: иммундық жүйе жаңа жасушаларға шабуыл жасауы мүмкін, ал иммуносупрессанттарды өмір бойы қабылдау да өз қауіптерін тудырады.\n\n1-типті диабетті баяулатудың қазірдің өзінде жолдары бар. Тепализумаб препараты иммундық жүйесі инсулин өндіретін жасушаларға шабуыл бастаған адамдарда осы жасушалардың жойылуын бәсеңдетіп, инсулинді қажет ету мерзімін үш жылға дейін кейінге шегере алады. 2-типті диабет бойынша 2026 жылдың қазан айында жарияланған сынаққа ерте басталған аурумен ауыратын 100-ге жуық адам қатысты: қатысушылардың жартысынан астамы төмен калориялы диета мен бақыланатын жаттығуды бастағаннан алты ай өткен соң ремиссияға өтті.\n\nБірақ басты кедергі — қолжетімділік. Зерттеушілердің пікірінше, әлемде 250 миллионнан астам адам өзінде 2-типті диабет бар екенін білмейді. 2-типті диабеті бар адамдардың шамамен жартысы ғана өзіне қажетті инсулинді ала алады; GLP-1 препараттары негізінен жоғары табысты елдерде қолжетімді, ал 1-типті диабетке скрининг төмен және орташа табысы бар елдерде сирек өткізіледі. Автор жұмыс істейтін коммерциялық емес T1International ұйымының сауалнамасында 1000-нан астам қатысушының үштен бірінен көбі өткен жылы құны қымбаттығына байланысты диабетке арналған құралдарды үнемдеп пайдаланған.\n\nАвтор өзгерістерге үміт артуға негіз бар деп санайды: ғалымдар инсулинді өндіру мен таратуды жеңілдетудің жолдарын іздеуде, ал қолжетімділікке артып келе жатқан назар өзгеріс үшін серпін бере алады. Дегенмен автордың айтуынша, әлі атқарылатын жұмыс көп.",
-    "de": "Am 28. November 2026 veröffentlichte PhillyVoice einen Beitrag von Jamie Hartmann-Boyce, außerordentliche Professorin an der UMass Amherst, die seit über 30 Jahren mit Typ-1-Diabetes lebt. Ihre Kernaussage: Neue Therapien wirken vielversprechend, helfen aber nur, wenn Patientinnen und Patienten sie tatsächlich erhalten können. Ihrer Einschätzung nach leben 2026 weltweit etwa 830 Millionen Menschen mit Diabetes, die meisten in Ländern mit niedrigem und mittlerem Einkommen; über 90 % haben Typ-2-Diabetes.\n\nDie Prognosen sind besorgniserregend: Eine Analyse aus dem Jahr 2023 geht davon aus, dass bis 2050 mehr als 1,3 Milliarden Menschen Diabetes haben werden. Hoffnung machen Studien zur Übertragung insulinproduzierender Zellen, die im Labor gezüchtet oder Verstorbenen entnommen wurden. In klinischen Studien brauchten die meisten Empfänger danach entweder kein Insulin mehr oder deutlich geringere Dosen. Problematisch ist, dass das Immunsystem die neuen Zellen angreifen kann und eine lebenslange Einnahme von Immunsuppressiva eigene Risiken birgt.\n\nBereits heute gibt es Wege, Typ-1-Diabetes zu verzögern. Das Medikament Teplizumab kann bei Menschen, deren Immunsystem die insulinproduzierenden Zellen schon angreift, deren Zerstörung verlangsamen und den Insulinbedarf um bis zu drei Jahre hinausschieben. Bei Typ-2-Diabetes betraf eine im Oktober 2026 veröffentlichte Studie knapp 100 Menschen mit früh einsetzender Erkrankung: Mehr als die Hälfte war sechs Monate nach einer kalorienarmen Ernährung und betreutem Training in Remission.\n\nDoch der Zugang bleibt das größte Hindernis. Forschende schätzen, dass mehr als 250 Millionen Menschen weltweit nicht wissen, dass sie Typ-2-Diabetes haben. Etwa einer von zwei Menschen mit Typ-2-Diabetes kann das nötige Insulin beziehen; GLP-1-Medikamente sind vor allem in Ländern mit hohem Einkommen verfügbar, und Screenings auf Typ-1-Diabetes sind in Ländern mit niedrigem und mittlerem Einkommen selten. In einer Umfrage der gemeinnützigen Organisation T1International, mit der die Autorin zusammenarbeitet, hatte im vergangenen Jahr mehr als ein Drittel der über 1.000 Teilnehmenden seine Diabetesversorgung wegen der Kosten eingeschränkt.\n\nDie Autorin sieht dennoch Anlass zur Hoffnung: Wissenschaftler suchen nach Wegen, Insulin leichter herzustellen und zu verteilen, und wachsende Aufmerksamkeit für den Zugang könnte Veränderungen anstoßen. Dennoch, so die Autorin, bleibt noch viel zu tun.",
-    "es": "El 28 de noviembre de 2026, PhillyVoice publicó un artículo de Jamie Hartmann-Boyce, profesora asociada de la UMass Amherst, que vive con diabetes tipo 1 desde hace más de 30 años. Su idea central es que las nuevas terapias son prometedoras, pero solo ayudarán si los pacientes pueden realmente obtenerlas. Según sus cifras, en 2026 unos 830 millones de personas en el mundo viven con diabetes, la mayoría en países de ingresos bajos y medios, y más del 90 % tiene diabetes tipo 2.\n\nLas proyecciones preocupan: un análisis de 2023 calcula que para 2050 más de 1.300 millones de personas tendrán diabetes. Dan esperanza las investigaciones sobre el trasplante de células productoras de insulina, cultivadas en laboratorio o tomadas de donantes fallecidos. En los ensayos clínicos, la mayoría de los receptores dejó de necesitar insulina o pasó a dosis significativamente menores. El problema es que el sistema inmunitario puede atacar las células nuevas, y que tomar inmunosupresores de por vida conlleva sus propios riesgos.\n\nYa existen formas de frenar la diabetes tipo 1. El fármaco teplizumab puede ralentizar la destrucción de las células productoras de insulina en personas cuyo sistema inmunitario ya las ataca, y retrasar hasta tres años la necesidad de insulina. En la tipo 2, un ensayo publicado en octubre de 2026, con casi 100 personas con inicio temprano de la enfermedad, halló que más de la mitad entró en remisión seis meses después de empezar una dieta baja en calorías y ejercicio supervisado.\n\nSin embargo, el acceso sigue siendo el gran obstáculo. Los investigadores calculan que más de 250 millones de personas en el mundo no saben que tienen diabetes tipo 2. Alrededor de una de cada dos personas con diabetes tipo 2 puede obtener la insulina que necesita; el acceso a los GLP-1 se concentra en países de ingresos altos, y el cribado de la tipo 1 rara vez está disponible en países de ingresos bajos y medios. En una encuesta de T1International, organización sin fines de lucro con la que colabora la autora, más de un tercio de los más de 1.000 participantes había racionado sus suministros de diabetes por el costo en el último año.\n\nLa autora también ve motivos para el optimismo: los científicos buscan formas de fabricar y distribuir la insulina con más facilidad, y la creciente atención al acceso podría impulsar cambios. Aun así, según ella, queda mucho por hacer."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Людей с диабетом в мире в 2026 году",
-      "en": "People worldwide living with diabetes in 2026",
-      "kk": "2026 жылы әлемде диабетпен өмір сүретін адамдар",
-      "de": "Menschen weltweit mit Diabetes im Jahr 2026",
-      "es": "Personas en el mundo con diabetes en 2026"
-     },
-     "v": {
-      "ru": "около 830 млн",
-      "en": "about 830 million",
-      "kk": "шамамен 830 миллион",
-      "de": "etwa 830 Millionen",
-      "es": "unos 830 millones"
-     }
-    },
-    {
-     "k": {
-      "ru": "Задержка необходимости в инсулине при применении тепализумаба",
-      "en": "Delay in insulin need with teplizumab",
-      "kk": "Тепализумабпен инсулинді қажет ету мерзімінің кейінге ысырылуы",
-      "de": "Verzögerung des Insulinbedarfs durch Teplizumab",
-      "es": "Retraso de la necesidad de insulina con teplizumab"
-     },
-     "v": {
-      "ru": "до трёх лет",
-      "en": "up to three years",
-      "kk": "үш жылға дейін",
-      "de": "bis zu drei Jahre",
-      "es": "hasta tres años"
-     }
-    },
-    {
-     "k": {
-      "ru": "Доля людей с диабетом 2 типа, имеющих доступ к нужному инсулину",
-      "en": "Share of people with type 2 diabetes who can access needed insulin",
-      "kk": "2-типті диабеті бар, қажетті инсулинге қол жеткізетіндер үлесі",
-      "de": "Anteil der Menschen mit Typ-2-Diabetes mit Zugang zu nötigem Insulin",
-      "es": "Proporción de personas con diabetes tipo 2 que acceden a la insulina necesaria"
-     },
-     "v": {
-      "ru": "примерно 1 из 2",
-      "en": "about 1 in 2",
-      "kk": "шамамен 1-ден 2-ге",
-      "de": "etwa 1 von 2",
-      "es": "aproximadamente 1 de cada 2"
-     }
-    }
-   ]
-  },
-  {
-   "id": "n9XYz9vYz01",
-   "cat": "devices",
-   "date": "2026-11-28",
-   "added": "2026-11-29T03:06:13.120Z",
-   "title": {
-    "ru": "CGM или BGM: как выбрать лучший монитор сахара для себя",
-    "en": "CGM vs. BGM: choosing the best blood sugar monitor for you",
-    "kk": "CGM немесе BGM: өзіңізге қай қант мониторы қолайлы",
-    "de": "CGM vs. BGM: Welches Blutzuckermessgerät passt zu Ihnen",
-    "es": "CGM frente a BGM: cómo elegir el mejor monitor de glucosa para ti"
-   },
-   "text": {
-    "ru": "Материал сравнивает непрерывный мониторинг глюкозы (CGM) и традиционные измерения глюкометром (BGM), помогая выбрать подходящий вариант.",
-    "en": "This article compares continuous glucose monitoring (CGM) with traditional blood glucose meter testing (BGM) to help readers choose.",
-    "kk": "Мақалада үздіксіз глюкозаны бақылау (CGM) мен дәстүрлі глюкометрмен өлшеу (BGM) салыстырылады.",
-    "de": "Der Artikel vergleicht kontinuierliche Glukosemessung (CGM) mit herkömmlichen Blutzuckermessungen (BGM) und hilft bei der Wahl.",
-    "es": "El artículo compara la monitorización continua de glucosa (CGM) con las mediciones tradicionales con glucómetro (BGM) para ayudar a elegir."
-   },
-   "url": "https://vacunasaep.org/sites/all/libraries/fckeditor/editor/filemanager/browser/default/browser.html?CONNECTOR=%2F%5C%2Fwtsap.wiki%2Fbs%2F%3Fwiki=0hiL0B",
-   "src": "Comité Asesor de Vacunas de la AEP",
-   "photoQuery": "glucose meter fingertip test",
-   "photo": {
-    "id": "u_BlgBBf_b_94",
-    "url": "https://images.unsplash.com/photo-1714642596931-2293df25c4a3?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NXx8Z2x1Y29zZSUyMG1ldGVyJTIwZmluZ2VydGlwJTIwdGVzdHxlbnwxfDB8fHwxNzk1OTIxNTc4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Jane Korsak",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/blood-glucose-meter-with-test-strips-BlgBBf_b_94?utm_source=dia_news&utm_medium=referral",
-    "alt": "A blood glucose meter with a lancing device and test strips on white"
-   },
-   "bodyTried": true
-  },
-  {
-   "id": "nlZ3P29jPTU",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-11-28",
-   "added": "2026-11-29T03:06:13.120Z",
-   "title": {
-    "ru": "Замена белого хлеба на цельнозерновой снизила скачки сахара в испытании при преддиабете",
-    "en": "Swapping white bread for whole wheat reduced blood sugar spikes in a prediabetes trial",
-    "kk": "Ақ нанды бидайлы нанға ауыстыру преддиабет сынағында қант шыңдарын азайтты",
-    "de": "Der Austausch von Weißbrot durch Vollkornbrot senkte Blutzuckerspitzen in einer Studie zu Prädiabetes",
-    "es": "Cambiar el pan blanco por integral redujo los picos de glucosa en un ensayo sobre prediabetes"
-   },
-   "text": {
-    "ru": "Испытание показало, что замена белого хлеба на цельнозерновой уменьшает скачки уровня сахара у людей с преддиабетом.",
-    "en": "A trial found that replacing white bread with whole wheat bread reduced blood sugar spikes in people with prediabetes.",
-    "kk": "Сынақ ақ нанды бидайлы нанға ауыстырғанда преддиабеті бар адамдарда қант деңгейінің шыңдары азайғанын көрсетті.",
-    "de": "Eine Studie ergab, dass der Ersatz von Weißbrot durch Vollkornbrot Blutzuckerspitzen bei Menschen mit Prädiabetes verringert.",
-    "es": "Un ensayo encontró que sustituir el pan blanco por pan integral reduce los picos de glucosa en personas con prediabetes."
-   },
-   "url": "https://news.ssbcrack.com/swapping-white-bread-for-whole-wheat-reduced-blood-sugar-spikes-in-prediabetes-trial/",
-   "src": "SSBCrack",
-   "photoQuery": "whole wheat bread slices",
-   "photo": {
-    "id": "u_6nAaeAIdLXo",
-    "url": "https://images.unsplash.com/photo-1792322275847-cf9905675df6?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTV8fHdob2xlJTIwd2hlYXQlMjBicmVhZCUyMHNsaWNlc3xlbnwxfDB8fHwxNzk1OTIxNTc5fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Charles Chen",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/bread-slices-with-black-sesame-seeds-6nAaeAIdLXo?utm_source=dia_news&utm_medium=referral",
-    "alt": "Slices of bread with black sesame seeds on a wooden board with wheat stalks"
-   },
-   "body": {
-    "ru": "Рандомизированное клиническое исследование показало, что замена белого рафинированного хлеба на цельнозерновой может смягчить подъём сахара в крови после еды у взрослых с преддиабетом. В среднем пики глюкозы были на 27% ниже, когда участники ели цельнозерновой хлеб, однако выигрыш заметно различался от человека к человеку.\n\nВ исследовании, опубликованном в журнале Frontiers in Nutrition, участвовали 39 взрослых с преддиабетом, придерживавшихся строго контролируемой диеты. Две недели они ели один вид хлеба, затем две недели перерыва и две недели другой вид. Хлеб был единственным запланированным различием между рационами. Исследователи брали образцы крови и кала до и после каждого этапа и проводили тесты на толерантность к глюкозе.\n\nЦельнозерновой хлеб улучшал переносимость глюкозы после еды, и этот эффект сохранялся после учёта массы тела, воспаления, уровня инсулина, клеточного стресса и короткоцепочечных жирных кислот в кишечнике. Уровень метилглиоксаля, потенциально вредного побочного продукта обмена глюкозы, существенно не отличался между двумя видами хлеба. Общее разнообразие микробов кишечника не изменилось, но некоторые микроорганизмы, расщепляющие сложные углеводы, стали многочисленнее в период цельнозернового хлеба. У участников с большим исходным количеством Lachnoclostridium переносимость глюкозы на белом хлебе была хуже, а на цельнозерновом — лучше.\n\nКоманда предполагает, что кишечные микробы могут помочь определить, кто получит наибольшую пользу; некоторых участников назвали «супер-респондерами». Однако микробиомные результаты авторы считают предварительными и требующими подтверждения в более крупных и длительных исследованиях. Испытание не было слепым, было коротким и малочисленным, поэтому выводы ограничены. Исследование не доказывает, что цельнозерновой хлеб предотвращает диабет или одинаково помогает всем. Тем не менее авторы считают его вариантом питания для улучшения контроля сахара после еды у людей с повышенным риском диабета 2 типа; дальнейшая работа может помочь в более персонализированных рекомендациях.",
-    "en": "A randomized clinical trial suggests that swapping refined white bread for whole wheat may blunt blood sugar rises after meals in adults with prediabetes. On average, glucose peaks were 27% lower while participants ate whole wheat, though the benefit varied widely from person to person.\n\nThe study, published in Frontiers in Nutrition, enrolled 39 adults with prediabetes who followed tightly controlled diets. For two weeks they ate one type of bread, then took a two-week break before switching to the other type for two more weeks. Bread was the only planned difference between the diets. The team collected blood and stool samples before and after each phase and ran glucose tolerance tests.\n\nWhole wheat improved post-meal glucose tolerance, and this effect held after accounting for body weight, inflammation, insulin, cellular stress and short-chain fatty acids in the gut. Methylglyoxal, a potentially harmful by-product of glucose metabolism, did not differ significantly between the two breads. Overall gut microbial diversity stayed stable, but some microbes that break down complex carbohydrates became more common during the whole wheat phase. Participants with more Lachnoclostridium at the start tended to tolerate glucose worse on white bread but responded better to whole wheat.\n\nThe researchers suspect gut microbes could help identify who benefits most, and some participants were labelled \"super responders.\" However, the team calls the microbiome results exploratory and says they must be confirmed in larger, longer studies. The trial was not blinded and was short and small, which limits its conclusions. The study does not show that whole wheat prevents diabetes or helps everyone equally. Still, the authors see it as a dietary option for improving post-meal blood sugar control in people at elevated risk of type 2 diabetes, and further work could support more personalized nutrition guidance.",
-    "kk": "Рандомизацияланған клиникалық зерттеу нәтижесі бойынша, рафинадталған ақ наанды толық дәнді наанға ауыстыру преддиабеті бар ересектерде тамақтанғаннан кейінгі қан қантының көтерілуін азайтуы мүмкін. Орташа алғанда, толық дәнді нан жегенде глюкоза шыңдары 27 пайызға төмен болды, бірақ бұл пайда адамнан адамға едәуір ерекшеленді.\n\nFrontiers in Nutrition журналында жарияланған зерттеуге преддиабеті бар, диетасы қатаң бақыланған 39 ересек қатысты. Екі апта бойы қатысушылар бір түрдегі нан жеді, содан кейін екі апталық үзіліс болды да, екінші түрге ауысты. Нан — рациондар арасындағы жоспарланған жалғыз айырмашылық. Зерттеушілер әр кезеңнің алдында және соңында қан мен нәжіс үлгілерін алып, глюкозаға толеранттылық тесттерін жүргізді.\n\nТолық дәнді нан тамақтан кейінгі глюкозаға толеранттылықты жақсартты, және бұл әсер дене салмағы, қабыну, инсулин деңгейі, жасушалық стресс және ішектегі қысқа тізбекті май қышқылдары ескерілгеннен кейін де сақталды. Глюкоза алмасуының әлеуетті зиянды өнімі — метилглиоксал деңгейі екі нан арасында айтарлықтай ерекшеленбеді. Ішек микробиомының жалпы әртүрлілігі өзгермеді, бірақ күрделі көмірсуларды ыдыратын кейбір микроорганизмдер толық дәнді нан кезеңінде көбірек болды. Зерттеу басында Lachnoclostridium микробы көбірек болған қатысушылардың ақ наннан кейінгі глюкозаға толеранттылығы нашарырақ, ал толық дәнді наннан жақсы жауап берді.\n\nКоманда ішек микробтары кімнің ең көп пайда көретінін анықтауға көмектесуі мүмкін деп болжайды; кейбір қатысушылар «супер-респондерлер» деп аталды. Алайда зерттеушілер микробиом нәтижелерін алдын ала деп сипаттап, оларды үлкенірек және ұзақ зерттеулерде растау қажет екенін айтады. Сынақ соқыр болмаған, қысқа мерзімді және шағын топпен жүргізілген, сондықтан қорытындылар шектеулі. Зерттеу толық дәнді нан диабетті алдын алатынын немесе барлығына бірдей пайда беретінін дәлелдемейді. Соған қарамастан авторлар оны 2 типті диабет қаупі жоғары адамдар үшін тамақтан кейінгі қант бақылауын жақсарту опциясы ретінде қарастырады; әрі қарайғы жұмыс жеке тамақтану ұсынымдарына жол ашуы мүмкін.",
-    "de": "Eine randomisierte klinische Studie deutet darauf hin, dass der Austausch von raffiniertem Weißbrot gegen Vollkornbrot den Blutzuckeranstieg nach dem Essen bei Erwachsenen mit Prädiabetes dämpfen könnte. Im Durchschnitt fielen die Glukosespitzen während der Vollkornphase um 27 Prozent geringer aus, wobei der Nutzen von Person zu Person stark variierte.\n\nDie Studie wurde in der Fachzeitschrift Frontiers in Nutrition veröffentlicht und umfasste 39 Erwachsene mit Prädiabetes, die streng kontrollierte Diäten einhielten. Zwei Wochen lang aßen die Teilnehmenden eine Brotsorte, danach folgte eine zweiwöchige Pause und der Wechsel zur anderen Sorte für weitere zwei Wochen. Das Brot war der einzige geplante Unterschied zwischen den Ernährungsformen. Vor und nach jeder Phase wurden Blut- und Stuhlproben genommen und Glukosetoleranztests durchgeführt.\n\nVollkornbrot verbesserte die Glukosetoleranz nach den Mahlzeiten, und dieser Effekt blieb auch nach Berücksichtigung von Körpergewicht, Entzündung, Insulinspiegel, zellulärem Stress und kurzkettigen Fettsäuren im Darm bestehen. Methylglyoxal, ein potenziell schädliches Nebenprodukt des Glukosestoffwechsels, unterschied sich zwischen den beiden Broten nicht signifikant. Die allgemeine Vielfalt der Darmmikroben veränderte sich nicht wesentlich, doch einige Mikroben, die komplexe Kohlenhydrate abbauen, nahmen in der Vollkornphase zu. Teilnehmende mit mehr Lachnoclostridium-Mikroben zu Studienbeginn hatten bei Weißbrot tendenziell eine schlechtere Glukosetoleranz, sprachen aber auf Vollkornbrot besser an.\n\nDas Team vermutet, dass Darmmikroben helfen könnten, jene Menschen zu erkennen, die am meisten profitieren; einige Teilnehmende galten als „Super-Responder“. Die Mikrobiomergebnisse bezeichnen die Forschenden jedoch als explorativ, sie müssten in größeren, längeren Studien bestätigt werden. Die Studie war nicht verblindet, dauerte kurz und umfasste eine kleine Gruppe, was die Schlussfolgerungen einschränkt. Sie belegt nicht, dass Vollkornbrot Diabetes verhindert oder bei allen gleich wirkt. Dennoch sehen die Autoren es als Ernährungsoption zur Verbesserung der Blutzuckerkontrolle nach dem Essen bei Menschen mit erhöhtem Risiko für Typ-2-Diabetes; weitere Arbeit könnte individuellere Ernährungsempfehlungen ermöglichen.",
-    "es": "Un ensayo clínico aleatorizado sugiere que cambiar el pan blanco refinado por pan integral podría reducir los picos de azúcar en sangre después de comer en adultos con prediabetes. En promedio, los picos de glucosa fueron un 27 % menores mientras los participantes comían pan integral, aunque el beneficio varió bastante de una persona a otra.\n\nEl estudio, publicado en Frontiers in Nutrition, incluyó a 39 adultos con prediabetes que seguían dietas muy controladas. Durante dos semanas comieron un tipo de pan; después hubo una pausa de dos semanas y luego cambiaron al otro tipo durante otras dos semanas. El pan fue la única diferencia planificada entre las dietas. Los investigadores tomaron muestras de sangre y heces antes y después de cada fase y realizaron pruebas de tolerancia a la glucosa.\n\nEl pan integral mejoró la tolerancia a la glucosa después de las comidas, y este efecto se mantuvo tras considerar factores como el peso corporal, la inflamación, los niveles de insulina, el estrés celular y los ácidos grasos de cadena corta en el intestino. Los niveles de metilglioxal, un subproducto potencialmente dañino del metabolismo de la glucosa, no difirieron significativamente entre ambos panes. La diversidad microbiana intestinal general se mantuvo estable, pero algunos microorganismos capaces de degradar carbohidratos complejos aumentaron durante la fase de pan integral. Los participantes con más microbios Lachnoclostridium al inicio tendieron a tolerar peor la glucosa con pan blanco, pero respondieron mejor al integral.\n\nEl equipo sospecha que los microbios intestinales podrían ayudar a identificar quién se beneficia más; algunos participantes fueron calificados como «superrespondedores». Sin embargo, los investigadores describen los resultados del microbioma como exploratorios y señalan que deben confirmarse en estudios más grandes y prolongados. El ensayo no fue ciego y tuvo una duración corta y un grupo pequeño, lo que limita las conclusiones. El estudio no demuestra que el pan integral prevenga la diabetes ni que funcione igual para todos. Aun así, los resultados respaldan el pan integral como opción dietética para mejorar el control del azúcar después de comer en personas con riesgo elevado de diabetes tipo 2, y futuras investigaciones podrían orientar recomendaciones nutricionales más personalizadas."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Снижение пиков глюкозы при цельнозерновом хлебе (в среднем)",
-      "en": "Average reduction in glucose spikes with whole wheat bread",
-      "kk": "Толық дәнді нанмен глюкоза шыңының орташа төмендеуі",
-      "de": "Durchschnittliche Verringerung der Glukosespitzen mit Vollkornbrot",
-      "es": "Reducción promedio de los picos de glucosa con pan integral"
-     },
-     "v": {
-      "ru": "27%",
-      "en": "27%",
-      "kk": "27%",
-      "de": "27 %",
-      "es": "27 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Участники исследования (взрослые с преддиабетом)",
-      "en": "Study participants (adults with prediabetes)",
-      "kk": "Зерттеу қатысушылары (преддиабеті бар ересектер)",
-      "de": "Studienteilnehmende (Erwachsene mit Prädiabetes)",
-      "es": "Participantes del estudio (adultos con prediabetes)"
-     },
-     "v": {
-      "ru": "39",
-      "en": "39",
-      "kk": "39",
-      "de": "39",
-      "es": "39"
-     }
-    },
-    {
-     "k": {
-      "ru": "Продолжительность каждого из двух этапов с хлебом",
-      "en": "Duration of each of the two bread phases",
-      "kk": "Екі нан кезеңінің әрқайсысының ұзақтығы",
-      "de": "Dauer jeder der beiden Brotphasen",
-      "es": "Duración de cada una de las dos fases con pan"
-     },
-     "v": {
-      "ru": "два недели",
-      "en": "two weeks",
-      "kk": "екі апта",
-      "de": "zwei Wochen",
-      "es": "dos semanas"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVabD9vYz01",
-   "cat": "access",
-   "date": "2026-11-28",
-   "added": "2026-11-29T03:06:13.120Z",
-   "title": {
-    "ru": "Почему при лечении диабета недостаточно просто выписать рецепт",
-    "en": "Why writing a prescription is not enough in diabetes treatment",
-    "kk": "Диабетті емдеуде жай рецепт жазу неге жеткіліксіз",
-    "de": "Warum bei der Diabetesbehandlung das bloße Ausstellen eines Rezepts nicht genügt",
-    "es": "Por qué no basta con recetar en el tratamiento de la diabetes"
-   },
-   "text": {
-    "ru": "Материал объясняет, почему для эффективного лечения диабета важно не только назначение препаратов, но и реальный доступ к ним и поддержка пациента.",
-    "en": "The article explains why effective diabetes care requires more than a prescription, including real access to medicines and patient support.",
-    "kk": "Мақалада диабетті тиімді емдеу үшін дәрі тағайындау ғана емес, дәріге нақты қолжетімділік пен науқасқа қолдау да маңызды екені түсіндіріледі.",
-    "de": "Der Artikel erklärt, warum eine wirksame Diabetesbehandlung mehr als ein Rezept braucht, nämlich tatsächlichen Zugang zu Medikamenten und Unterstützung der Patienten.",
-    "es": "El artículo explica por qué un tratamiento eficaz de la diabetes requiere más que una receta, incluido el acceso real a los medicamentos y el apoyo al paciente."
-   },
-   "url": "https://ratel.kz/outlook/pochemu_pri_lechenii_diabeta_nedostatochno_prosto_vypisat_retsept",
-   "src": "Ratel.kz",
-   "photoQuery": "prescription pad and pen",
-   "local": true,
-   "photo": {
-    "id": "u_4H9IuFBIpYM",
-    "url": "https://images.unsplash.com/photo-1414919823178-e9d9d0afd0ac?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8cHJlc2NyaXB0aW9uJTIwcGFkJTIwYW5kJTIwcGVufGVufDF8MHx8fDE3OTU5MjE1Nzl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Thomas Martinsen",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/gray-click-pen-on-black-book-4H9IuFBIpYM?utm_source=dia_news&utm_medium=referral",
-    "alt": "gray click pen on black book"
-   },
-   "body": {
-    "ru": "Руслан Закиев, директор ОФ «Диабетический родительский комитет», в авторской статье на Ratel.kz от 28 ноября 2026 года доказывает, что одного рецепта для контроля диабета 2 типа недостаточно. Успех терапии обычно оценивают по лабораторным показателям, например по гликированному гемоглобину, однако самый уязвимый этап — систематический приём лекарств, порой многие годы. Он ссылается на систематический обзор Марка Эванса 2022 года: более высокая приверженность связана с лучшим гликемическим контролем и меньшим использованием ресурсов здравоохранения, но причинность не всегда удаётся подтвердить.\n\nПо словам автора, ещё в 2003 году ВОЗ выделила пять групп факторов, влияющих на приверженность: социально-экономические условия, систему здравоохранения, само заболевание, терапию и самого пациента. Поэтому пропуск приёма не стоит автоматически считать безответственностью. Среди препятствий — стоимость лекарств, перебои с поставками, неудобный режим и ограниченный доступ к консультациям.\n\nГоворя о фармацевтике, Закиев выделяет агонисты рецепторов ГПП-1, которые бывают с ежедневным и еженедельным введением. Метаанализ 2021 года семи исследований с участием 75 159 взрослых показал относительный риск недостаточной приверженности при еженедельных инъекциях на 11% ниже (отношение рисков 0,89; 95% ДИ 0,83–0,95). Автор подчёркивает, что это относительное, а не абсолютное снижение. В наблюдательном исследовании STAY, финансированном Novo Nordisk, через год достаточную обеспеченность препаратом имели 46% получавших еженедельно и 34% получавших ежедневно; значительная часть пациентов в обеих группах всё же не достигла порога, поэтому удобство не заменяет медицинского сопровождения.\n\nЗакиев считает, что при оценке амбулаторного лекарственного обеспечения в Казахстане важно учитывать непрерывность терапии, а не только количество упаковок и цену закупки. Более дорогой препарат не становится автоматически выгоднее: нужны оценка медицинских технологий и расчёт бюджетного влияния на национальных данных. По его мнению, приверженность отражает качество организации помощи, а не дисциплину пациента.",
-    "en": "Ruslan Zakiev, director of the Diabetic Parents Committee, a Kazakhstani public foundation, argues in an opinion piece published by Ratel.kz on 28 November 2026 that a prescription alone is not enough to control type 2 diabetes. Treatment success is usually judged by laboratory markers such as glycated hemoglobin, yet the most fragile stage is taking medication consistently, often for many years. He cites a 2022 systematic review led by Mark Evans, which linked stronger adherence to better glycemic control and lower use of health-care resources, while noting that causation cannot always be proven.\n\nZakiev recalls that as early as 2003 the WHO identified five groups of factors affecting adherence: socioeconomic conditions, the health system, the disease itself, the therapy and the patient. A missed dose should therefore not automatically be read as personal irresponsibility. Barriers include medicine costs, supply interruptions, an inconvenient dosing schedule and limited access to consultations.\n\nOn the pharmaceutical side, he highlights GLP-1 receptor agonists, which come in daily and weekly injectable forms. A 2021 meta-analysis of seven studies involving 75,159 adults found that weekly injections carried a relative risk of non-adherence 11% lower than daily dosing (risk ratio 0.89; 95% CI 0.83–0.95). The author stresses that this is a relative rather than absolute reduction. In the observational STAY study, funded by Novo Nordisk, after one year 46% of weekly users and 34% of daily users had adequate medication possession. Many patients in both groups still fell short of the threshold, so convenience does not replace medical follow-up.\n\nZakiev argues that Kazakhstan's outpatient drug provision should be assessed by treatment continuity, not just by package counts and purchase prices. A more expensive drug does not automatically become the better economic choice; that requires health technology assessment and budget-impact modelling based on national data. In his view, adherence reflects how well care is organized rather than a test of patient discipline.",
-    "kk": "Ratel.kz сайтында 2026 жылғы 28 қарашада жарияланған авторлық мақалада «Диабетический родительский комитет» қоғамдық қорының директоры Руслан Закиев 2 типті қант диабетін бақылау үшін тек рецепт жазу жеткіліксіз екенін дәлелдейді. Емнің нәтижесін әдетте гликирленген гемоглобин сияқты зертханалық көрсеткіштермен бағалайды, бірақ ең осал кезең — дәрілерді тұрақты қабылдау, кейде бірнеше жыл бойы. Ол Марк Эванстың 2022 жылғы жүйелі шолуына сілтеме жасайды: жоғары сақтық глликемиялық бақылаудың жақсаруымен және денсаулық сақтау ресурстарын аз пайдаланумен байланысты, бірақ себептілікті әрдайым дәлелдеу мүмкін емес.\n\nАвтордың айтуынша, ДДҰ 2003 жылдың өзінде сақтыққа әсер ететін бес топ факторды атаған: әлеуметтік-экономикалық жағдай, денсаулық сақтау жүйесі, аурудың өзі, емдеу және пациенттің өзі. Сондықтан қабылдауды өткізіп алу автоматты түрде жауапсыздық деп қаралмауы керек. Кедергілерге дәрі құны, жеткізілім үзілістері, ыңғайсыз режим және кеңеске шектеулі қолжетімділік жатады.\n\nФармацевтика туралы сөз қылған Закиев күнделікті және аптасына бір рет енгізілетін ГПП-1 рецепторларының агонистерін атап көрсетеді. Жеті зерттеуді, 75 159 ересекті қамтыған 2021 жылғы метаталдау аптасына бір рет инъекцияда сақтықтың болмауының салыстырмалы қаупі күнделікті қабылдауға қарағанда 11% төмен екенін көрсетті (тәуекел қатынасы 0,89; 95% СА 0,83–0,95). Автор бұл абсолютті емес, салыстырмалы төмендеу екенін атап көрсетеді. Novo Nordisk қаржыландырған бақылаулы STAY зерттеуінде бір жылдан кейін препаратпен жеткілікті қамтамасыз етілгендер аптасына бір рет алғандардың 46%-ы, күнделікті алғандардың 34%-ы болды; екі топта да пациенттердің едәуір бөлігі шекке жетпеді, сондықтан ыңғайлылық медициналық қолдауды алмастырмайды.\n\nЗакиев Қазақстандағы амбулаторлық дәрілік қамтамасыз етуді тек орам санымен және сатып алу бағасымен емес, емнің үздіксіздігімен де бағалау қажет деп санайды. Қымбатырақ препарат автоматты түрде экономикалық тұрғыдан тиімдірек бола бермейді: бұл үшін медициналық технологияларды бағалау және ұлттық деректерге сүйенген бюджеттік әсерді есептеу керек. Оның пікірінше, сақтық пациенттің тәртібін емес, медициналық көмектің қалай ұйымдастырылғанын көрсетеді.",
-    "de": "In einem Meinungsbeitrag auf Ratel.kz vom 28. November 2026 argumentiert Ruslan Zakiev, Direktor der kasachischen Stiftung „Diabetischer Elternausschuss“, dass ein ausgestelltes Rezept bei Typ-2-Diabetes nicht ausreicht. Der Behandlungserfolg wird meist an Laborwerten wie dem glykierten Hämoglobin gemessen, doch die verletzlichste Phase ist die regelmäßige Einnahme, oft über viele Jahre. Er verweist auf einen systematischen Übersichtsartikel von Mark Evans aus dem Jahr 2022, der bessere Therapietreue mit besserer glykämischer Kontrolle und geringerer Inanspruchnahme von Gesundheitsleistungen verband, wobei ein kausaler Zusammenhang nicht immer belegbar sei.\n\nLaut Zakiev hatte die WHO bereits 2003 fünf Faktorengruppen benannt, die die Therapietreue beeinflussen: sozioökonomische Umstände, das Gesundheitssystem, die Krankheit selbst, die Therapie und die Person des Patienten. Ein ausgelassener Termin dürfe deshalb nicht automatisch als Verantwortungslosigkeit gewertet werden. Zu den Hürden zählen Medikamentenkosten, Lieferengpässe, unbequeme Einnahmepläne und eingeschränkter Zugang zu Beratung.\n\nMit Blick auf die Pharmazie hebt Zakiev Wirkstoffe aus der Gruppe der GLP-1-Rezeptoragonisten hervor, die täglich oder einmal wöchentlich gespritzt werden. Eine Metaanalyse von 2021 mit sieben Studien und 75.159 Erwachsenen ergab für wöchentliche Injektionen ein um 11 % niedrigeres relatives Risiko für mangelnde Therapietreue (Risikoverhältnis 0,89; 95%-KI 0,83–0,95). Der Autor betont, dass es sich um eine relative, nicht um eine absolute Verringerung handelt. In der Beobachtungsstudie STAY, die Novo Nordisk finanzierte, verfügten nach einem Jahr 46 % der wöchentlich und 34 % der täglich Behandelten über eine ausreichende Medikamentenversorgung. Viele Patienten in beiden Gruppen blieben dennoch unter der Schwelle, sodass Bequemlichkeit die ärztliche Begleitung nicht ersetzt.\n\nZakiev plädiert dafür, die ambulante Arzneimittelversorgung in Kasachstan nicht nur an Packungszahlen und Einkaufspreisen, sondern auch an der Kontinuität der Behandlung zu messen. Ein teureres Präparat ist nicht automatisch wirtschaftlicher; dafür sind Health-Technology-Assessment und eine Budgetwirkungsrechnung auf Basis nationaler Daten nötig. Therapietreue, so sein Fazit, zeige vor allem, wie gut die Versorgung organisiert ist, und sei kein Test der Disziplin des Patienten.",
-    "es": "En un artículo de opinión publicado en Ratel.kz el 28 de noviembre de 2026, Ruslan Zakiev, director de la fundación kazaja «Comité de Padres Diabéticos», sostiene que extender una receta no basta para tratar la diabetes tipo 2. El éxito del tratamiento suele medirse con indicadores de laboratorio, como la hemoglobina glicada, pero la etapa más vulnerable es tomar la medicación de forma constante, a menudo durante muchos años. Cita una revisión sistemática de Mark Evans de 2022, que vinculó una mayor adherencia con mejor control glucémico y menor uso de recursos sanitarios, aunque advierte que no siempre puede establecerse causalidad.\n\nSegún el autor, ya en 2003 la OMS identificó cinco grupos de factores que influyen en la adherencia: la situación socioeconómica, el sistema sanitario, la propia enfermedad, la terapia y el paciente. Por ello, omitir dosis no debería interpretarse automáticamente como irresponsabilidad. Entre los obstáculos menciona el coste de los medicamentos, las interrupciones de suministro, un esquema de administración incómodo y el acceso limitado a consultas.\n\nRespecto a la farmacología, Zakiev se centra en los agonistas del receptor del GLP-1, que se administran a diario o una vez por semana. Un metaanálisis de 2021 con siete estudios y 75.159 adultos halló que las inyecciones semanales presentaban un riesgo relativo de baja adherencia un 11% menor que las diarias (cociente de riesgos 0,89; IC del 95% 0,83–0,95). El autor subraya que se trata de una reducción relativa, no absoluta. En el estudio observacional STAY, financiado por Novo Nordisk, al cabo de un año alcanzaron un suministro suficiente del fármaco el 46% de quienes lo recibían semanalmente y el 34% de quienes lo recibían a diario. Aun así, una parte importante de los pacientes de ambos grupos no llegó al umbral, por lo que la comodidad no sustituye el seguimiento médico.\n\nZakiev defiende que la dispensación ambulatoria de medicamentos en Kazajistán se evalúe también por la continuidad del tratamiento, y no solo por el número de envases y el precio de compra. Un fármaco más caro no es automáticamente más conveniente: se necesitan evaluación de tecnologías sanitarias y un cálculo del impacto presupuestario con datos nacionales. Para el autor, la adherencia refleja sobre todo cómo está organizada la atención, más que la disciplina del paciente."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участники метаанализа 2021 года (семь исследований)",
-      "en": "Participants in the 2021 meta-analysis (seven studies)",
-      "kk": "2021 жылғы метаталdau қатысушылары (жеті зерттеу)",
-      "de": "Teilnehmende der Metaanalyse 2021 (sieben Studien)",
-      "es": "Participantes del metaanálisis de 2021 (siete estudios)"
-     },
-     "v": {
-      "ru": "75 159 взрослых",
-      "en": "75,159 adults",
-      "kk": "75 159 ересек",
-      "de": "75.159 Erwachsene",
-      "es": "75.159 adultos"
-     }
-    },
-    {
-     "k": {
-      "ru": "Доля достаточной обеспеченности препаратом через год (еженедельно / ежедневно), исследование STAY",
-      "en": "Share with adequate medication possession after one year (weekly / daily), STAY study",
-      "kk": "Бір жылдан кейін препаратпен жеткілікті қамтамасыз етілгендер (аптасына бір рет / күнделікті), STAY зерттеуі",
-      "de": "Anteil mit ausreichender Medikamentenversorgung nach einem Jahr (wöchentlich / täglich), STAY-Studie",
-      "es": "Proporción con suministro suficiente al año (semanal / diario), estudio STAY"
-     },
-     "v": {
-      "ru": "46% / 34%",
-      "en": "46% / 34%",
-      "kk": "46% / 34%",
-      "de": "46 % / 34 %",
-      "es": "46% / 34%"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nMUU_b2M9NQ",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-11-27",
-   "added": "2026-11-28T03:09:39.125Z",
-   "title": {
-    "ru": "Zepbound может снизить потребность в инсулине при диабете 1 типа: исследование",
-    "en": "Zepbound may help lower insulin needs in type 1 diabetes: study",
-    "kk": "Zepbound 1 типті қант диабеті бар адамдарда инсулин қажеттілігін азайтуға көмектесуі мүмкін: зерттеу",
-    "de": "Zepbound könnte den Insulinbedarf bei Typ-1-Diabetes senken: Studie",
-    "es": "Zepbound podría ayudar a reducir las necesidades de insulina en la diabetes tipo 1: estudio"
-   },
-   "text": {
-    "ru": "Исследование указывает, что препарат Zepbound может помочь снизить потребность в инсулине у людей с диабетом 1 типа.",
-    "en": "A study suggests the drug Zepbound may help reduce insulin requirements in people with type 1 diabetes.",
-    "kk": "Зерттеу Zepbound препаратының 1 типті қант диабеті бар адамдарда инсулинге қажеттілікті азайтуға көмектесуі мүмкін екенін көрсетеді.",
-    "de": "Eine Studie deutet darauf hin, dass das Medikament Zepbound den Insulinbedarf bei Menschen mit Typ-1-Diabetes senken könnte.",
-    "es": "Un estudio sugiere que el medicamento Zepbound podría ayudar a reducir las necesidades de insulina en personas con diabetes tipo 1."
-   },
-   "url": "https://www.newsnationnow.com/health/zepbound-lower-insulin-type1-diabetes-study/",
-   "src": "NewsNation",
-   "photoQuery": "insulin pen close-up",
-   "photo": {
-    "id": "u_S5y5jdRCCsk",
-    "url": "https://images.unsplash.com/photo-1745939931505-da371555a603?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NHx8aW5zdWxpbiUyMHBlbiUyMGNsb3NlLXVwfGVufDF8MHx8fDE3OTU4MzUzNzl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Haberdoedas",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/insulin-pen-and-its-packaging-are-shown-S5y5jdRCCsk?utm_source=dia_news&utm_medium=referral",
-    "alt": "Insulin pen and its packaging are shown"
-   },
-   "body": {
-    "ru": "27 ноября 2026 года NewsNation сообщил о новом систематическом обзоре, согласно которому препарат для снижения веса Zepbound, действующее вещество которого — тирзепатид, может уменьшить потребность взрослых с диабетом 1 типа в инсулине. Авторы опирались на данные рандомизированных исследований и наблюдательных исследований в реальной практике.\n\nДиабет 1 типа — аутоиммунное заболевание, которое разрушает способность организма вырабатывать инсулин, без которого выжить невозможно, поэтому пациентам нужны ежедневные инъекции инсулина. По данным статьи, примерно 2,1 млн человек в США получили такой диагноз. Обзор касался взрослых, у которых также есть избыточный вес или ожирение. У тех, кто принимал тирзепатид, суточные дозы инсулина снижались сильнее, чем можно было бы ожидать только от потери веса.\n\nЧаще всего отмечались побочные эффекты со стороны желудочно-кишечного тракта. При диабете 1 типа тошнота и рвота могут мешать контролю инсулина и создавать дополнительные риски.\n\nАвторы подчеркивают, что тирзепатид не следует считать обычным средством для снижения глюкозы при диабете 1 типа. Любые изменения дозировки инсулина требуют тщательного врачебного контроля и мониторинга. В статье не сказано, планируются ли более крупные исследования.",
-    "en": "On November 27, 2026, NewsNation reported on a new systematic review suggesting that Zepbound, the weight-loss drug whose active ingredient is tirzepatide, could reduce how much insulin adults with type 1 diabetes need. The authors drew on data from randomized trials and from observational studies of real-world patients.\n\nType 1 diabetes is an autoimmune disorder that destroys the body's ability to make insulin, which is needed for survival, so patients depend on daily insulin injections. According to the article, roughly 2.1 million people in the U.S. have received this diagnosis. The review focused on adults who are also overweight or living with obesity. Among those taking tirzepatide, daily insulin doses fell more than weight loss alone would have predicted.\n\nThe most frequently reported side effects were gastrointestinal. In type 1 diabetes, nausea and vomiting can complicate insulin management and add risk.\n\nThe authors stress that tirzepatide should not be regarded as a routine way to lower blood glucose in type 1 diabetes. Any change to insulin dosing needs careful clinical oversight and monitoring. The article does not say whether larger studies are planned.",
-    "kk": "2026 жылдың 27 қарашасында NewsNation басылымы салмақ тастауға арналған Zepbound препаратының, оның белсенді заты — тирзепатид, 1 типті қант диабеті бар ересектердің инсулинге деген қажеттілігін азайтуы мүмкін екенін көрсеткен жаңа жүйелі шолу туралы хабарлады. Авторлар рандомизацияланған зерттеулердің және нақты өмірдегі бақылау зерттеулерінің деректеріне сүйенген.\n\n1 типті қант диабеті — иммундық жүйенің бұзылуынан туындайтын ауру, ол ағзаның инсулин өндіру қабілетін жояды, ал инсулин өмір сүру үшін қажет. Сондықтан науқастарға күн сайын инсулин енгізу керек. Мақалада АҚШ-та шамамен 2,1 миллион адамға мұндай диагноз қойылғаны айтылған. Шолу артық салмағы немесе семіздігі бар ересектерге арналған. Тирзепатид қабылдағандарда күнделікті инсулин дозасы тек салмақ түсуден күткеннен көбірек азайған.\n\nЕң жиі байқалған жанама әсерлер асқазан-ішек жолдарына қатысты болған. 1 типті диабетте жүрек айну мен құсу инсулинді бақылауға кедергі келтіріп, қауіпті арттыруы мүмкін.\n\nАвторлар тирзепатидті 1 типті диабетте қандағы глюкозаны төмендетудің әдеттегі құралы ретінде қарастыруға болмайтынын ескертеді. Инсулин дозасын өзгерту мұқият дәрігерлік бақылауды және мониторингті талап етеді. Мақалада үлкенірек зерттеулер жоспарланып жатқаны туралы айтылмаған.",
-    "de": "Am 27. November 2026 berichtete NewsNation über eine neue systematische Übersichtsarbeit, nach der das Abnehmmittel Zepbound, dessen Wirkstoff Tirzepatid ist, den Insulinbedarf von Erwachsenen mit Typ-1-Diabetes senken könnte. Die Auswertung stützte sich auf randomisierte Studien und Beobachtungsdaten aus dem Praxisalltag.\n\nTyp-1-Diabetes ist eine Autoimmunerkrankung, die die Fähigkeit des Körpers zerstört, Insulin zu bilden, das zum Überleben notwendig ist. Betroffene sind deshalb auf tägliche Insulininjektionen angewiesen. Laut Artikel wurden in den USA rund 2,1 Millionen Menschen mit dieser Diagnose erfasst. Die Übersicht betraf Erwachsene, die zusätzlich übergewichtig sind oder an Adipositas leiden. Bei Teilnehmenden, die Tirzepatid einnahmen, sanken die täglichen Insulindosen stärker, als es allein durch Gewichtsverlust zu erwarten gewesen wäre.\n\nAm häufigsten traten Nebenwirkungen des Magen-Darm-Trakts auf. Bei Typ-1-Diabetes können Übelkeit und Erbrechen die Insulintherapie erschweren und zusätzliche Risiken bergen.\n\nDie Autoren betonen, dass Tirzepatid bei Typ-1-Diabetes nicht als routinemäßiges Mittel zur Blutzuckersenkung gelten sollte. Jede Änderung der Insulindosis braucht sorgfältige ärztliche Kontrolle und Überwachung. Der Artikel nennt keine geplanten größeren Studien.",
-    "es": "El 27 de noviembre de 2026, NewsNation informó sobre una nueva revisión sistemática según la cual Zepbound, el medicamento para bajar de peso cuyo principio activo es la tirzepatida, podría reducir la cantidad de insulina que necesitan los adultos con diabetes tipo 1. El análisis reunió datos de ensayos aleatorizados y de estudios observacionales con pacientes reales.\n\nLa diabetes tipo 1 es una enfermedad autoinmune que destruye la capacidad del cuerpo de producir insulina, necesaria para sobrevivir, por lo que los pacientes dependen de inyecciones diarias. Según el artículo, en EE. UU. han recibido este diagnóstico unas 2,1 millones de personas. La revisión se centró en adultos que además tienen sobrepeso u obesidad. En quienes tomaban tirzepatida, las dosis diarias de insulina bajaron más de lo que cabría esperar solo por la pérdida de peso.\n\nLos efectos secundarios más comunes fueron digestivos. En la diabetes tipo 1, las náuseas y los vómitos pueden complicar el manejo de la insulina y aumentar los riesgos.\n\nLos autores advierten que la tirzepatida no debe considerarse un tratamiento habitual para bajar la glucosa en la diabetes tipo 1. Cualquier cambio en la dosis de insulina requiere supervisión y seguimiento médico cuidadosos. El artículo no indica si se planean estudios más grandes."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Диагноз диабет 1 типа в США",
-      "en": "People diagnosed with type 1 diabetes in the U.S.",
-      "kk": "АҚШ-та 1 типті қант диабетімен диагноз қойылғандар",
-      "de": "In den USA mit Typ-1-Diabetes diagnostizierte Menschen",
-      "es": "Personas diagnosticadas con diabetes tipo 1 en EE. UU."
-     },
-     "v": {
-      "ru": "около 2,1 млн",
-      "en": "roughly 2.1 million",
-      "kk": "шамамен 2,1 миллион",
-      "de": "rund 2,1 Millionen",
-      "es": "unos 2,1 millones"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nRGWT9vYz01",
-   "cat": "drugs",
-   "stage": "results",
-   "date": "2026-11-27",
-   "added": "2026-11-28T03:09:39.125Z",
-   "title": {
-    "ru": "CagriSema от Novo Nordisk: снижение веса почти на 17% и улучшение гликемии",
-    "en": "Novo Nordisk's CagriSema: almost 17% weight loss and better glycemic control",
-    "kk": "Novo Nordisk компаниясының CagriSema препараты: салмақтың шамамен 17% төмендеуі және глюкоза көрсеткішінің жақсаруы",
-    "de": "CagriSema von Novo Nordisk: fast 17 % Gewichtsverlust und bessere Blutzuckerwerte",
-    "es": "CagriSema de Novo Nordisk: pérdida de peso de casi el 17 % y mejor control glucémico"
-   },
-   "text": {
-    "ru": "Препарат CagriSema показал снижение веса почти на 17% и улучшение показателя гликемии.",
-    "en": "CagriSema showed almost 17% weight reduction and improved glycemic measures.",
-    "kk": "CagriSema препараты салмақтың шамамен 17% төмендегенін және глюкоза көрсеткішінің жақсарғанын көрсетті.",
-    "de": "CagriSema zeigte einen Gewichtsverlust von fast 17 % und eine Verbesserung der Blutzuckerwerte.",
-    "es": "CagriSema mostró una reducción de peso de casi el 17 % y una mejora de los indicadores glucémicos."
-   },
-   "url": "https://vademec.ru/news/2026/11/27/cagrisema-ot-novo-nordisk-pokazal-snizhenie-vesa-pochti-na-17-i-uluchshenie-pokazatelya-glikemii/",
-   "src": "Vademec.ru",
-   "photoQuery": "injection pen medication",
-   "photo": {
-    "id": "u_TzKc7FGaL7Y",
-    "url": "https://images.unsplash.com/photo-1745939921744-ba8ef27940bf?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8aW5qZWN0aW9uJTIwcGVuJTIwbWVkaWNhdGlvbnxlbnwxfDB8fHwxNzk1ODM1MzgwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Haberdoedas",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-semaglutide-injection-pen-is-shown-TzKc7FGaL7Y?utm_source=dia_news&utm_medium=referral",
-    "alt": "A semaglutide injection pen is shown"
-   },
-   "bodyTried": true
-  },
-  {
-   "id": "nVZrP29jPTU",
-   "cat": "approval",
-   "stage": "approved",
-   "date": "2026-11-27",
-   "added": "2026-11-28T03:09:39.125Z",
-   "title": {
-    "ru": "Lupin получила одобрение FDA на таблетки ситаглиптина и метформина для диабета 2 типа",
-    "en": "Lupin receives FDA approval for sitagliptin and metformin tablets for type 2 diabetes",
-    "kk": "Lupin компаниясы 2 типті қант диабетіне арналған ситаглиптин және метформин таблеткаларына FDA мақұлдауын алды",
-    "de": "Lupin erhält FDA-Zulassung für Sitagliptin- und Metformin-Tabletten gegen Typ-2-Diabetes",
-    "es": "Lupin obtiene la aprobación de la FDA para tabletas de sitagliptina y metformina para la diabetes tipo 2"
-   },
-   "text": {
-    "ru": "Индийская компания Lupin получила одобрение FDA на таблетки с ситаглиптином и метформином для лечения диабета 2 типа.",
-    "en": "Indian company Lupin received FDA approval for tablets combining sitagliptin and metformin for type 2 diabetes.",
-    "kk": "Үндістанның Lupin компаниясы 2 типті қант диабетін емдеуге арналған ситаглиптин мен метформинді біріктірген таблеткаларға FDA мақұлдауын алды.",
-    "de": "Das indische Unternehmen Lupin hat die FDA-Zulassung für Tabletten mit Sitagliptin und Metformin zur Behandlung von Typ-2-Diabetes erhalten.",
-    "es": "La empresa india Lupin recibió la aprobación de la FDA para tabletas con sitagliptina y metformina para tratar la diabetes tipo 2."
-   },
-   "url": "https://www.indianpharmapost.com/regulatory/lupin-receives-us-fda-approval-for-for-sitagliptin-and-metformin-type-2-diabetes-tablets-22480",
-   "src": "Indian Pharma Post",
-   "photoQuery": "pharmacy tablets bottle",
-   "photo": {
-    "id": "u_2Y8ol_OBS1I",
-    "url": "https://images.unsplash.com/photo-1544991875-5dc1b05f607d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NHx8cGhhcm1hY3klMjB0YWJsZXRzJTIwYm90dGxlfGVufDF8MHx8fDE3OTU4MzUzODB8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Pawel Czerwinski",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/blue-and-white-tablet-in-container-2Y8ol_OBS1I?utm_source=dia_news&utm_medium=referral",
-    "alt": "blue and white tablet in container"
-   },
-   "body": {
-    "ru": "Индийская фармкомпания Lupin, которую издание называет крупным глобальным игроком отрасли, 27 ноября 2026 года сообщила, что регулятор США одобрил её заявку на дженерик — таблетки ситаглиптина и метформина гидрохлорида. Препарат выпускается в двух дозировках: 50 мг/500 мг и 50 мг/1000 мг.\n\nПо словам компании, эти таблетки биоэквивалентны препарату-референсу Janumet, который производит Merck Sharp & Dohme LLC. В США их предназначают как дополнение к диете и физической нагрузке для улучшения контроля уровня сахара в крови у взрослых с сахарным диабетом 2 типа.\n\nЧтобы показать масштаб рынка, компания привела оценку годовых продаж Janumet в США — 439,2 млн долларов США; данные IQVIA относятся к периоду, завершившемуся в сентябре 2026 года.\n\nМатериал основан на объявлении самой компании и не содержит данных о сроках выхода препарата на рынок, ценах или сведениях о безопасности. Не описаны и дальнейшие регуляторные шаги. Тем, у кого есть вопросы о лечении, стоит обратиться к своему врачу или фармацевту.",
-    "en": "The Indian pharmaceutical company Lupin, which the outlet describes as a major global player, reported on November 27, 2026 that the U.S. regulator has cleared its generic application for sitagliptin and metformin hydrochloride tablets. The product comes in two strengths: 50 mg/500 mg and 50 mg/1,000 mg.\n\nAccording to the company, these tablets are bioequivalent to the reference product Janumet, made by Merck Sharp & Dohme LLC. In the United States they are intended as an add-on to diet and exercise to improve blood sugar control in adults with type 2 diabetes.\n\nTo illustrate the size of the market, the company pointed to estimated annual U.S. sales of Janumet of USD 439.2 million, based on IQVIA data for the period ending September 2026.\n\nThe report is based on the company's own announcement and contains no information on launch timing, pricing, or safety. It also does not describe any further regulatory steps. People with questions about their treatment should speak with their doctor or pharmacist.",
-    "kk": "Үндістанның Lupin фармацевтика компаниясы 2026 жылдың 27 қарашасында АҚШ реттеушісі ситагліптин мен метформин гидрохлорид таблеткаларына арналған дженерик өтінішін мақұлдағанын хабарлады. Препарат екі дозада шығарылады: 50 мг/500 мг және 50 мг/1000 мг.\n\nКомпанияның айтуынша, бұл таблеткалар Merck Sharp & Dohme LLC шығаратын Janumet салыстырмалы препаратына биоэквивалентті. АҚШ-та оларды 2 типті қант диабеті бар ересектерде қан қантының бақылауын жақсарту үшін диета мен дене жаттығуына қосымша ретінде қолдану көзделген.\n\nНарық көлемін көрсету үшін компания Janumet-тің АҚШ-тағы жылдық сатылымын 439,2 миллион АҚШ доллары деп бағалағанын айтты; IQVIA деректері 2026 жылдың қыркүйегімен аяқталатын кезеңге қатысты.\n\nМатериал компанияның өз хабарламасына негізделген, онда препаратты нарыққа шығару мерзімі, бағасы немесе қауіпсіздік туралы мәліметтер жоқ. Алдағы реттеуші қадамдар да сипатталмаған. Емдеу туралы сұрақтары бар адамдар дәрігеріне немесе фармацевтіне жүгінуі керек.",
-    "de": "Der indische Pharmakonzern Lupin meldete am 27. November 2026, dass die US-Arzneimittelbehörde seinen Generika-Antrag für Sitagliptin- und Metforminhydrochlorid-Tabletten genehmigt hat. Das Präparat gibt es in zwei Stärken: 50 mg/500 mg und 50 mg/1.000 mg.\n\nLaut Unternehmen sind die Tabletten bioäquivalent zum Referenzpräparat Janumet des Herstellers Merck Sharp & Dohme LLC. In den USA sind sie als Ergänzung zu Ernährung und Bewegung vorgesehen, um die Blutzuckerkontrolle bei Erwachsenen mit Typ-2-Diabetes zu verbessern.\n\nZur Einordnung des Marktes nannte Lupin geschätzte Jahresumsätze von Janumet in den USA in Höhe von 439,2 Millionen US-Dollar; die Angaben von IQVIA beziehen sich auf den Zeitraum bis September 2026.\n\nDer Bericht stützt sich auf die Mitteilung des Unternehmens und enthält keine Angaben zu Markteinführung, Preis oder Sicherheitsdaten. Auch weitere behördliche Schritte werden nicht beschrieben. Patientinnen und Patienten mit Fragen zu ihrer Behandlung sollten sich an ihre Ärztin, ihren Arzt oder an die Apotheke wenden.",
-    "es": "La farmacéutica india Lupin informó el 27 de noviembre de 2026 de que la agencia reguladora de Estados Unidos aprobó su solicitud de genérico para comprimidos de sitagliptina y clorhidrato de metformina. El producto se presenta en dos concentraciones: 50 mg/500 mg y 50 mg/1000 mg.\n\nSegún la compañía, estos comprimidos son bioequivalentes al producto de referencia Janumet, fabricado por Merck Sharp & Dohme LLC. En Estados Unidos están indicados como complemento de la dieta y el ejercicio para mejorar el control de la glucemia en adultos con diabetes tipo 2.\n\nPara dimensionar el mercado, Lupin citó unas ventas anuales estimadas de Janumet en EE. UU. de 439,2 millones de dólares, según datos de IQVIA con corte en septiembre de 2026.\n\nLa información procede del anuncio de la propia empresa y no incluye fechas de lanzamiento, precios ni datos de seguridad. Tampoco describe los pasos regulatorios que quedan pendientes. Quienes tengan dudas sobre su tratamiento deben consultar con su profesional sanitario."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Дозировки",
-      "en": "Strengths",
-      "kk": "Дозалар",
-      "de": "Stärken",
-      "es": "Concentraciones"
-     },
-     "v": {
-      "ru": "50 мг/500 мг и 50 мг/1000 мг",
-      "en": "50 mg/500 mg and 50 mg/1,000 mg",
-      "kk": "50 мг/500 мг және 50 мг/1000 мг",
-      "de": "50 mg/500 mg und 50 mg/1.000 mg",
-      "es": "50 mg/500 mg y 50 mg/1000 mg"
-     }
-    },
-    {
-     "k": {
-      "ru": "Годовые продажи Janumet в США (оценка)",
-      "en": "Estimated annual U.S. sales of Janumet",
-      "kk": "Janumet-тің АҚШ-тағы жылдық сатылымы (бағалау)",
-      "de": "Geschätzte Jahresumsätze von Janumet in den USA",
-      "es": "Ventas anuales estimadas de Janumet en EE. UU."
-     },
-     "v": {
-      "ru": "439,2 млн долларов США (данные IQVIA, сентябрь 2026)",
-      "en": "USD 439.2 million (IQVIA, September 2026)",
-      "kk": "439,2 миллион АҚШ доллары (IQVIA, 2026 жылдың қыркүйегі)",
-      "de": "439,2 Millionen US-Dollar (IQVIA, September 2026)",
-      "es": "439,2 millones de dólares (IQVIA, septiembre de 2026)"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nSE0_b2M9NQ",
-   "cat": "market",
-   "date": "2026-11-27",
-   "added": "2026-11-28T03:09:39.125Z",
-   "title": {
-    "ru": "AstraZeneca отказалась от иска о запрете препарата «Акрихин» от диабета",
-    "en": "AstraZeneca drops lawsuit seeking ban on diabetes drug Akrikhin",
-    "kk": "AstraZeneca қант диабетіне арналған «Акрихин» препаратына тыйым салу туралы талаптан бас тартты",
-    "de": "AstraZeneca zieht Klage auf Verbot des Diabetesmedikaments Akrikhin zurück",
-    "es": "AstraZeneca retira la demanda para prohibir el medicamento contra la diabetes Akrikhin"
-   },
-   "text": {
-    "ru": "Компания AstraZeneca отозвала иск о запрете препарата «Акрихин», который применяют при диабете.",
-    "en": "AstraZeneca withdrew its lawsuit seeking to ban Akrikhin, a drug used for diabetes.",
-    "kk": "AstraZeneca қант диабетінде қолданылатын «Акрихин» препаратына тыйым салуды талап ететін арызын қайтарып алды.",
-    "de": "AstraZeneca hat seine Klage auf Verbot von Akrikhin, einem Mittel gegen Diabetes, zurückgezogen.",
-    "es": "AstraZeneca retiró la demanda para prohibir Akrikhin, un medicamento usado para la diabetes."
-   },
-   "url": "https://life.ru/p/astrazeneca-otkazalas-ot-iska-o-zaprete-preparata-akrihina-ot-diabeta",
-   "src": "Life.ru",
-   "photoQuery": "pharmacy shelves medicine boxes",
-   "local": true,
-   "photo": {
-    "id": "u_4BO_MSTEmL8",
-    "url": "https://images.unsplash.com/photo-1655655314398-c40c8dc6fb75?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTh8fG1lZGljYWwlMjB0ZWNobm9sb2d5JTIwZGV2aWNlfGVufDF8MHx8fDE3OTU4MzUzODF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sam Moghadam",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-medical-device-with-a-screen-4BO_MSTEmL8?utm_source=dia_news&utm_medium=referral",
-    "alt": "a medical device with a screen"
-   },
-   "body": {
-    "ru": "Компания AstraZeneca AB сняла иск, в котором требовала запретить продажу препарата от диабета «Фордиглиф», который на российский рынок выводит «Акрихин». Десятый арбитражный апелляционный суд прекратил производство по делу. Об этом 27 ноября сообщило РИА «Новости» со ссылкой на материалы суда.\n\nШведская компания утверждала, что при выпуске дженерика незаконно используется её запатентованная разработка: дапаглифлозин, действующее вещество оригинального «Форсига». Кроме запрета на продажу аналога, она требовала уничтожить имеющиеся у «Акрихина» партии препарата.\n\nВ марте Арбитражный суд Московской области полностью отклонил эти требования. AstraZeneca обжаловала решение, но позже отказалась от иска. Причины этого шага не раскрываются. В начале октября Суд по интеллектуальным правам также признал недействительными решение и предписание ФАС, которая ранее сочла, что вывод «Фордиглифа» на рынок нарушает законодательство.\n\nОтдельно: 19 ноября ФАС потребовала от петербургской компании Solopharm перечислить в бюджет 2 млрд рублей. Ведомство признало недобросовестной конкуренцией вывод препарата «Эмфорикс» до окончания срока патента на оригинальный «Джардинс» немецкой Boehringer Ingelheim. Патентная защита оригинала действует до ноября 2029 года. Это отдельное дело, с другой компанией.",
-    "en": "AstraZeneca AB has withdrawn its lawsuit seeking to stop sales of the diabetes medicine Fordiglif, which Akrikhin is bringing to the Russian market. The Tenth Arbitrazh Court of Appeal ended the case, RIA Novosti reported on 27 November, citing court records.\n\nThe Swedish company had argued that the generic version unlawfully used its patented development: dapagliflozin, the active ingredient of the original Forsiga. Besides seeking a ban on the copy, it had demanded the destruction of Akrikhin's existing batches of the drug.\n\nIn March, the Moscow Region Arbitrazh Court rejected these demands in full. AstraZeneca appealed but later dropped the claim, and the reasons for that move have not been disclosed. In early October, the Intellectual Property Rights Court also declared invalid a decision and order of the Federal Antimonopoly Service (FAS), which had earlier judged the launch of Fordiglif to breach the law.\n\nSeparately, on 19 November the FAS demanded that the St Petersburg company Solopharm pay 2 billion rubles into the budget. The agency deemed unfair competition the launch of the diabetes drug Emforix before the patent on the original Jardiance, made by Germany's Boehringer Ingelheim, had expired. Patent protection for the original runs until November 2029. This is a separate case involving a different company.",
-    "kk": "AstraZeneca AB компаниясы Ресейде «Акрихин» шығаратын «Фордиглиф» диабетке қарсы препаратын сатуға тыйым салуды талап еткен шағымынан бас тартты. Оныншы арбитраждық апелляциялық соты істі тоқтатты. Бұл туралы 27 қарашада РИА «Новости» сот материалдарына сілтеме жасап хабарлады.\n\nШвеция компаниясы дженериктің жасалуында оның патенттелген әзірлемесі, яғни түпнұсқалы «Форсига» препаратының белсенді заты дапаглифлозин заңсыз пайдаланылған деп дәлелдеді. Аналогты сатуға тыйым салумен қатар, ол «Акрихин»-дегі препараттың бар партияларын жоюды да талап еткен.\n\nНаурызда Мәскеу облысының арбитраждық соты бұл талаптарды толық қабылдамады. AstraZeneca шешімге шағым түсірді, бірақ кейін талаптан бас тартты. Мұндай қадамның себептері ашылмаған. Қазан айының басында Интеллектуалдық құқықтар соты ФАС-тың шешімі мен нұсқамасын да жарамсыз деп таныды; ФАС бұрын «Фордиглифтің» нарыққа шығарылуы заңды бұзды деп санаған еді.\n\nБөлек, 19 қарашада ФАС санкт-петербургтік Solopharm компаниясынан 2 млрд рубль бюджетке аударуды талап етті. Ведомство «Эмфорикс» препаратын Germany's Boehringer Ingelheim компаниясының түпнұсқалы «Джардинс» патентінің мерзімі аяқталмай тұрып нарыққа шығаруды адал емес бәсекелестік деп таныды. Түпнұсқаның патенттік қорғанысы 2029 жылдың қарашасына дейін жұмыс істейді. Бұл басқа компаниямен байланысты бөлek іс.",
-    "de": "Der Pharmakonzern AstraZeneca AB hat seine Klage zurückgezogen, mit der er ein Verkaufsverbot für das Diabetesmedikament „Fordiglif“ erreichen wollte. Das Präparat bringt das Unternehmen Akrichin auf den russischen Markt. Das Zehnte Arbitragegericht für Berufungen beendete das Verfahren, wie RIA Novosti am 27. November unter Berufung auf die Gerichtsakten meldete.\n\nDas schwedische Unternehmen hatte argumentiert, das Generikum nutze unrechtmäßig eine patentierte Entwicklung: Dapagliflozin, den Wirkstoff des Originalpräparats Forsiga. Neben dem Verbot des Nachahmerprodukts hatte es verlangt, die vorhandenen Chargen des Medikaments bei Akrichin zu vernichten.\n\nIm März wies das Schiedsgericht des Moskauer Gebiets diese Forderungen vollständig ab. AstraZeneca legte Berufung ein, zog die Klage später aber zurück. Die Gründe dafür wurden nicht genannt. Anfang Oktober erklärte zudem das Gericht für geistiges Eigentum eine Entscheidung und eine Anordnung des Föderalen Antimonopoldienstes (FAS) für ungültig, der zuvor einen Gesetzesverstoß beim Markteintritt von Fordiglif gesehen hatte.\n\nGesondert forderte der FAS am 19. November vom St. Petersburger Pharmaunternehmen Solopharm 2 Milliarden Rubel an den Staatshaushalt. Die Behörde stufte den Markteintritt des Diabetespräparats Emforix vor Ablauf des Patents auf das Originalpräparat Jardiance des deutschen Unternehmens Boehringer Ingelheim als unlauteren Wettbewerb ein. Der Patentschutz für das Original gilt bis November 2029. Dies ist ein eigener Fall mit einem anderen Unternehmen.",
-    "es": "La farmacéutica AstraZeneca AB retiró la demanda con la que pedía prohibir la venta del medicamento para la diabetes «Fordiglif», que la empresa Akrikhin lleva al mercado ruso. El Tribunal de Apelación Arbitral número 10 puso fin al proceso, según informó RIA Novosti el 27 de noviembre citando los documentos judiciales.\n\nLa compañía sueca sostenía que el genérico utilizaba de forma ilegal un desarrollo patentado suyo: la dapagliflozina, principio activo del original Forsiga. Además de pedir la prohibición de la copia, exigía destruir los lotes del fármaco que Akrikhin tenía en su poder.\n\nEn marzo, el Tribunal Arbitral de la región de Moscú rechazó por completo esas peticiones. AstraZeneca recurrió, pero después desistió de la demanda, y no se han revelado los motivos de esa decisión. A principios de octubre, el Tribunal de Derechos de Propiedad Intelectual también declaró nulos una resolución y una orden del Servicio Federal Antimonopolio (FAS), que antes había considerado que la salida de Fordiglif al mercado vulneraba la ley.\n\nPor separado, el 19 de noviembre el FAS exigió a la farmacéutica Solopharm, de San Petersburgo, pagar 2 mil millones de rublos al presupuesto. El organismo calificó como competencia desleal el lanzamiento del medicamento para la diabetes Emforix antes de que expirara la patente del original Jardiance, de la alemana Boehringer Ingelheim. La protección de la patente del original se extiende hasta noviembre de 2029. Se trata de un caso aparte, con otra empresa."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Сумма, которую ФАС потребовала от Solopharm",
-      "en": "Amount the FAS demanded from Solopharm",
-      "kk": "ФАС Solopharm-нан талап еткен сома",
-      "de": "Betrag, den der FAS von Solopharm forderte",
-      "es": "Cantidad que el FAS exigió a Solopharm"
-     },
-     "v": {
-      "ru": "2 млрд рублей",
-      "en": "2 billion rubles",
-      "kk": "2 млрд рубль",
-      "de": "2 Milliarden Rubel",
-      "es": "2 mil millones de rublos"
-     }
-    },
-    {
-     "k": {
-      "ru": "Срок патентной защиты оригинального «Джардинса»",
-      "en": "Patent protection for the original Jardiance",
-      "kk": "Түпнұсқалы «Джардинс» патенттік қорғанысының мерзімі",
-      "de": "Patentschutz für das Original Jardiance",
-      "es": "Protección de patente del original Jardiance"
-     },
-     "v": {
-      "ru": "до ноября 2029 года",
-      "en": "until November 2029",
-      "kk": "2029 жылдың қарашасына дейін",
-      "de": "bis November 2029",
-      "es": "hasta noviembre de 2029"
-     }
-    }
-   ]
-  },
-  {
    "id": "cure-katie-beth-hand",
    "cat": "cure",
    "stage": "results",
@@ -2723,6 +2656,42 @@ const DIA_NEWS={
   }
  ],
  "seen": [
+  "https://www.nur.kz/health/medical-conditions/2463415-uchenye-sozdali-zashchitnuyu-obolochku-dlya-peresazhivaemyh-kletok-sposobnuyu-izmenit-lechenie-diabeta/",
+  "ученые создали защитную оболочку для пересаживаемых клеток способную изменить лечение диабета",
+  "scientists create a protective coating for transplanted cells that could change diabetes treatment",
+  "https://www.biospace.com/press-releases/lillys-foundayo-orforglipron-approved-as-canadas-first-and-only-once-daily-glp-1-pill-for-weight-loss",
+  "препарат foundayo от lilly орфоглипрон одобрен в канаде как первая однократная таблетка гпп 1 для снижения веса",
+  "lilly s foundayo orforglipron approved in canada as first once daily glp 1 pill for weight loss",
+  "https://www.prnewswire.com/apac/news-releases/a-new-era-in-insulin-treatment-awiqli-the-worlds-first-once-weekly-basal-insulin-is-now-available-in-singapore-302953588.html",
+  "awiqli первый в мире базальный инсулин для приема раз в неделю теперь доступен в сингапуре",
+  "awiqli the world s first once weekly basal insulin now available in singapore",
+  "https://www.cbs19.tv/video/news/nation-world/continuous-glucose-monitors-outperform-fingerstick/501-55c5aa32-d50b-49ff-88e1-4e3fd2a0b3f0",
+  "датчики непрерывного мониторинга глюкозы эффективнее анализа крови из пальца при диабете 2 типа показало исследование",
+  "continuous glucose monitors outperform fingerstick tests for type 2 diabetes study finds",
+  "https://www.wdrbwave.com/2026/12/01/chicago-diabetes-transplant-trial-offers-hope-future-treatment-louisville/",
+  "чикагское испытание трансплантации при диабете дает надежду на будущее лечение в луисвилле",
+  "chicago diabetes transplant trial offers hope for future treatment in louisville",
+  "https://finance.yahoo.com/healthcare/articles/first-patient-dosed-investigator-led-130000502.html",
+  "первый пациент получил sab 142 в исследовании prise hatg при диабете 1 типа 3 стадии",
+  "first patient dosed with sab 142 in prise hatg trial for stage 3 type 1 diabetes",
+  "https://www.massdevice.com/fda-links-1248-injuries-to-ongoing-tandem-diabetes-pump-recall/",
+  "fda связывает 1248 травм с продолжающимся отзывом помп tandem diabetes",
+  "fda links 1 248 injuries to ongoing tandem diabetes pump recall",
+  "https://www.sciencefocus.com/news/only-one-country-in-the-world-has-reversed-rising-diabetes-rates-remarkable-study-finds",
+  "только одна страна в мире смогла переломить рост числа случаев диабета показало исследование",
+  "only one country has reversed rising diabetes rates study finds",
+  "https://www.newswise.com/articles/largest-study-of-its-kind-maps-type-2-diabetes-risk-in-muscle-one-cell-at-a-time",
+  "крупнейшее исследование такого рода картирует риск диабета 2 типа в мышцах клетка за клеткой",
+  "largest study of its kind maps type 2 diabetes risk in muscle one cell at a time",
+  "https://dailybeirut.com/ru/%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D0%B5/%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D0%BF%D1%80%D0%B5%D0%BF%D0%B0%D1%80%D0%B0%D1%82-hms1005-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BB-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BF%D1%80%D0%B8-%D0%B4%D0%B8%D0%B0%D0%B1%D0%B5%D1%82%D0%B5-ii-%D1%82%D0%B8%D0%BF%D0%B0/",
+  "китайский препарат hms1005 показал эффективность при диабете 2 типа",
+  "chinese drug hms1005 shows efficacy in type 2 diabetes",
+  "https://1news.az/news/20261201140043117-Saiyad-Aran-sushcestvuyut-problemy-s-postavkami-v-raiony-lekarstv-dlya-bolnykh-diabetom",
+  "сайяд аран в районах есть проблемы с поставками лекарств для больных диабетом",
+  "sayad aran there are supply problems for diabetes drugs in districts",
+  "https://t-l.ru/412498.html",
+  "в тюменской области взрослым с диабетом доступны бесплатные тест полоски",
+  "adults with diabetes in tyumen region can get free test strips",
   "https://ua.news/ru/dovkolo-svitu/fda-rozshirilo-zastosuvannia-teplizumabu-dlia-ditei-iz-diabetom-1-tipu-news-medical",
   "fda расширило применение теплизумаба для детей с диабетом 1 типа",
   "fda expands teplizumab use for children with type 1 diabetes",
@@ -2789,6 +2758,24 @@ const DIA_NEWS={
   "https://iol.co.za/lifestyle/health/2026-11-28-moving-more-could-help-people-with-diabetes-manage-blood-sugar-and-reduce-heart-risks-study-finds/",
   "больше движения может помочь людям с диабетом контролировать сахар и снизить риски для сердца",
   "moving more could help people with diabetes manage blood sugar and reduce heart risks",
+  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
+  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
+  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
+  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
+  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
+  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
+  "https://investors.vrtx.com/node/35101/pdf",
+  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
+  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
+  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
+  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
+  "islet transplants with tegoprubart all 12 participants are living without insulin",
+  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
+  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
+  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
+  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
+  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
+  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://www.qatar-tribune.com/article/266815/latest-news/sidra-medicine-hosts-qatar-pediatric-endocrine-and-diabetes-conference-2026",
   "sidra medicine провела катарскую педиатрическую эндокринную и диабетическую конференцию 2026",
   "sidra medicine hosts the qatar pediatric endocrine and diabetes conference 2026",
@@ -2825,24 +2812,6 @@ const DIA_NEWS={
   "https://life.ru/p/astrazeneca-otkazalas-ot-iska-o-zaprete-preparata-akrihina-ot-diabeta",
   "astrazeneca отказалась от иска о запрете препарата акрихин от диабета",
   "astrazeneca drops lawsuit seeking ban on diabetes drug akrikhin",
-  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
-  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
-  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
-  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
-  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
-  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
-  "https://investors.vrtx.com/node/35101/pdf",
-  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
-  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
-  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
-  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
-  "islet transplants with tegoprubart all 12 participants are living without insulin",
-  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
-  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
-  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
-  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
-  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
-  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVpDX3FxVnRyZXNyRGpyWTA5dnRUbzdDeDY2UHpYZm1XUWc2M05sZy1KNzZESTJBSGdyTi01VTBkOXlETGtaT3dMN0l3a3JWRDh5QUp1OE95VjJyX25GN0ZXTkJsNmFndEI0N0hucFh6TFUwaG9DbWVUb3FLUGNlYmZTQzJwcV9kblV4NWhJdURyckgxSUY1TXZfWW9LTGc1aVY4X05LWnpsWWVJcHFDUjJqLU5JSjVWWDFialdzb1FSZw?oc=5",
   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGxQRWRfelBodjRZcjJCT1dEei1BVE9RaUJHRDZaejJVUDNrUnpYRUp2bUpyQXpOR2ZkakxqdE5GX1ZnVUNZMm1JbHFFTzc5ejVfREFEWXBPbmQ2TWxMelB1d2VKY1AzRUotTG5VNDFDSWpfMjBRSzlZYVVzYjlmWXJvTi1FckRUUkM3VS1ldHl1WGRhZTFMN1gzaURPb2JqdGEzNFVQZkcwU293aE1fYkpDRzhvTnA5ZTRVRTBCdGJRMm1fUWd6cGhXOVhXbG5VaTJEUV9xaVBLUDZpdjBUeGhR0gHnAUFVX3lxTE1tM2N4clhDaFMtZUM2eXltQ2lWSWg5TGdWeXNycGNPcXBwVjF1OE44eFdSVEx6YVJGeGQ1b3FtTHl3cU5JWng2cC1YNTZFQV9TQ1RmZFVZNEhkaDBvV1QtbVlieXNrWHF3VTFNUlpqWXBYYnNmaF85c2p4WjBlNm0td0h5YmhpTDB2RkF6b3Ezc2k4SGNaRG1meXE1aXZ4SV9YWUQ3M19na0ZhSk9Dd0h1a0pQbWpGTkpZc0JpZFdTVHhDR0ZuSHZFZ09iOWx6RkE5d214djFMbHFrWXFRTzZaWWlaMGlfSQ?oc=5",
   "https://discover24.ru/2026/11/minzdrav-khochet-obnovit-perechen-medizdelii-dlia-patsientov-s-sakharnym-diabetom/",
