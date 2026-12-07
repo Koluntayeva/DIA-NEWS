@@ -7,8 +7,266 @@
    events[]: {name, start, end?, place?, url?}: the conference calendar. Empty hides it. */
 const DIA_NEWS={
  "demo": false,
- "updated": "2026-12-05T03:19:05.163Z",
+ "updated": "2026-12-07T11:39:43.071Z",
  "items": [
+  {
+   "id": "nRFRT9vYz01",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "Минздрав РФ предложил объединить субсидии на мониторинг глюкозы для детей и беременных"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://medvestnik.ru/content/news/minzdrav-rf-predlojil-obedinit-subsidii-na-monitoring-glukozy-dlya-detei-i-beremennyh.html",
+   "src": "Medvestnik",
+   "photoQuery": "",
+   "photo": {
+    "id": "u_jUPOXXRNdcA",
+    "url": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8aGVhbHRoeSUyMGJyZWFrZmFzdCUyMHZlZ2V0YWJsZXN8ZW58MXwwfHx8MTc5NjY0MzU4M3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Brooke Lark",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/poached-egg-with-vegetables-and-tomatoes-on-blue-plate-jUPOXXRNdcA?utm_source=dia_news&utm_medium=referral",
+    "alt": "poached egg with vegetables and tomatoes on blue plate"
+   },
+   "bodyTries": 1
+  },
+  {
+   "id": "na0U_b2M9NQ",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "Врач Мясников предупредил, что каши быстрого приготовления провоцируют диабет"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://vfokuse.mail.ru/articles/69654682-vrach-myasnikov-predupredil-chto-kashi-byistrogo-prigotovleniya-provotsiruyut-diabet/",
+   "src": "ВФокусе Mail",
+   "photoQuery": "",
+   "photo": {
+    "id": "u_KUZnfk-2DSQ",
+    "url": "https://images.unsplash.com/photo-1518843875459-f738682238a6?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8aGVhbHRoeSUyMGJyZWFrZmFzdCUyMHZlZ2V0YWJsZXN8ZW58MXwwfHx8MTc5NjY0MzU4M3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sharon Pittaway",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/assorted-vegetables-KUZnfk-2DSQ?utm_source=dia_news&utm_medium=referral",
+    "alt": "assorted vegetables"
+   },
+   "bodyTries": 1
+  },
+  {
+   "id": "nVYzP29jPTU",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "Мясников: каши быстрого приготовления повышают риск диабета"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://www.osnmedia.ru/sport/myasnikov-kashi-bystrogo-prigotovleniya-povyshayut-risk-diabeta/",
+   "src": "Общественная служба новостей",
+   "photoQuery": "",
+   "photo": {
+    "id": "u_09HGdZzkP-Q",
+    "url": "https://images.unsplash.com/photo-1513442542250-854d436a73f2?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NHx8aGVhbHRoeSUyMGJyZWFrZmFzdCUyMHZlZ2V0YWJsZXN8ZW58MXwwfHx8MTc5NjY0MzU4M3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Chris Ralston",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/vegetable-salad-served-on-plate-09HGdZzkP-Q?utm_source=dia_news&utm_medium=referral",
+    "alt": "vegetable salad served on plate"
+   },
+   "bodyTries": 1
+  },
+  {
+   "id": "ndsbj9vYz01",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "Врач назвал продукт, который является одним из главных провокаторов диабета"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://abnews.ru/news/2026/12/7/vrach-nazval-produkt-kotoryj-yavlyaetsya-od",
+   "src": "АБН24",
+   "photoQuery": "",
+   "photo": {
+    "id": "u_nTZOILVZuOg",
+    "url": "https://images.unsplash.com/photo-1494390248081-4e521a5940db?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NXx8aGVhbHRoeSUyMGJyZWFrZmFzdCUyMHZlZ2V0YWJsZXN8ZW58MXwwfHx8MTc5NjY0MzU4M3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Brooke Lark",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/breakfast-bowl-with-fruit-and-coffee-nTZOILVZuOg?utm_source=dia_news&utm_medium=referral",
+    "alt": "A bowl of yogurt with fruit and a cup of coffee for breakfast"
+   },
+   "bodyTries": 1
+  },
+  {
+   "id": "nMVI_b2M9NQ",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "Мясников раскрыл углеводы в кашах с риском диабета"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://glavny.tv/last-news/zdorove/vrach-myasnikov-zayavil-chto-kashi-bystrogo-prigotovleniya-grozyat-diabetom/",
+   "src": "Главный Региональный",
+   "photoQuery": "",
+   "photo": {
+    "id": "u_8q0pxI-3dQg",
+    "url": "https://images.unsplash.com/photo-1596723419840-c7767821fc11?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTF8fGhlYWx0aHklMjBicmVha2Zhc3QlMjB2ZWdldGFibGVzfGVufDF8MHx8fDE3OTY2NDM1ODN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Abbie Whiddett",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/sliced-carrots-and-green-vegetable-on-white-ceramic-plate-8q0pxI-3dQg?utm_source=dia_news&utm_medium=referral",
+    "alt": "sliced carrots and green vegetable on white ceramic plate"
+   },
+   "bodyTries": 1
+  },
+  {
+   "id": "n2hSP29jPTU",
+   "cat": "access",
+   "stage": "policy",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "Глава Союза композиторов Бурятии оценил лечение диабета в РКБ им. Семашко"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://ulanmedia.ru/news/2705127/",
+   "src": "UlanMedia",
+   "photoQuery": "",
+   "photo": {
+    "id": "u_747NDboAWNY",
+    "url": "https://images.unsplash.com/photo-1576602976047-174e57a47881?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8cGhhcm1hY3klMjBzaGVsdmVzfGVufDF8MHx8fDE3OTY2NDM1ODR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Nathaniel Yeo",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/stationery-store-interior-with-greeting-cards-747NDboAWNY?utm_source=dia_news&utm_medium=referral",
+    "alt": "A bright stationery store interior with shelves of greeting cards and office supplies"
+   },
+   "bodyTries": 1
+  },
+  {
+   "id": "nbEU_b2M9NQ",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "456 будущих мам в Якутии получили системы непрерывного мониторинга глюкозы в 2026 году - Yakutia-Daily.ru"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://yakutia-daily.ru/456-budushhih-mam-v-yakutii-poluchili-sistemy-nepreryvnogo-monitoringa-glyukozy-v-2026-godu/",
+   "src": "Yakutia-Daily.ru",
+   "photoQuery": "",
+   "photoTried": true,
+   "bodyTries": 1
+  },
+  {
+   "id": "nGR3P29jPTU",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "Назван провоцирующий диабет продукт"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://lenta.news/news/2026/12/07/nazvan-provotsiruyuschiy-diabet-produkt/",
+   "src": "Lenta News",
+   "photoQuery": "",
+   "photoTried": true,
+   "bodyTries": 1
+  },
+  {
+   "id": "nbmM_b2M9NQ",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "Доктор Мясников назвал популярный завтрак, провоцирующий развитие диабета"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://news.ru/society/doktor-myasnikov-nazval-populyarnyj-zavtrak-provociruyushij-razvitie-diabeta",
+   "src": "NEWS.ru",
+   "photoQuery": "",
+   "photoTried": true,
+   "bodyTries": 1
+  },
+  {
+   "id": "nVmc_b2M9NQ",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "В Канаде разработали систему для раннего прогноза осложнений диабета"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://prokazan.ru/ne-u-nas/view/v-kanade-razrabotali-sistemu-dla-rannego-prognoza-osloznenij-diabeta",
+   "src": "ProKazan.ru",
+   "photoQuery": "",
+   "photoTried": true,
+   "bodyTries": 1
+  },
+  {
+   "id": "nVRUT9vYz01",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "ИИ против ампутаций: канадская модель предскажет риск осложнений диабета"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://runews24.ru/science/07/12/2026/ii-protiv-amputaczij-kanadskaya-model-predskazhet-risk-oslozhnenij-diabeta",
+   "src": "RuNews24",
+   "photoQuery": "",
+   "photoTried": true,
+   "bodyTries": 1
+  },
+  {
+   "id": "nVUU_b2M9NQ",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-07",
+   "added": "2026-12-07T11:39:43.071Z",
+   "title": {
+    "ru": "Диспансеризация с 2027 года изменится: как будут искать рак, диабет и гепатит"
+   },
+   "text": {
+    "ru": ""
+   },
+   "url": "https://pnz.ru/health/dispanserizacziya-s-2027-goda-izmenitsya-kak-budut-iskat-rak-diabet-i-gepatit/",
+   "src": "PNZ.RU",
+   "photoQuery": "",
+   "photoTried": true,
+   "bodyTries": 1
+  },
   {
    "id": "nRzg_b2M9NQ",
    "cat": "research",
@@ -1392,805 +1650,6 @@ const DIA_NEWS={
    ]
   },
   {
-   "id": "nWpBP29jPTU",
-   "cat": "access",
-   "stage": "policy",
-   "date": "2026-12-03",
-   "added": "2026-12-04T03:48:36.026Z",
-   "title": {
-    "ru": "В России расширили диагностику диабета. Как государство борется с болезнью?",
-    "en": "Russia expands diabetes diagnostics: how the state is fighting the disease",
-    "kk": "Ресейде қант диабетін диагностикалау кеңейтілді. Мемлекет ауруға қарсы қалай күреседі?",
-    "de": "Russland erweitert Diabetes-Diagnostik: Wie der Staat die Krankheit bekämpft",
-    "es": "Rusia amplía el diagnóstico de la diabetes: cómo el Estado combate la enfermedad"
-   },
-   "text": {
-    "ru": "В России расширили возможности диагностики диабета; материал описывает, как государство борется с болезнью.",
-    "en": "Russia has expanded diabetes diagnostic services, and the article looks at the government's approach to the disease.",
-    "kk": "Ресейде диабетті диагностикалау мүмкіндіктері кеңейтілді; материалда мемлекеттің ауруға қарсы күресі сипатталады.",
-    "de": "In Russland wurde die Diabetes-Diagnostik ausgeweitet; der Beitrag beschreibt, wie der Staat die Krankheit bekämpft.",
-    "es": "Rusia ha ampliado la diagnóstica de la diabetes; el artículo explica cómo el Estado combate la enfermedad."
-   },
-   "url": "https://lenta.ru/articles/2026/12/03/v-rossii-rasshirili-diagnostiku-diabeta/",
-   "src": "Lenta News",
-   "photoQuery": "blood test laboratory tubes",
-   "local": true,
-   "photo": {
-    "id": "u_KWb_41kG0GE",
-    "url": "https://images.unsplash.com/photo-1599556147783-7edf67c327e0?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8Ymxvb2QlMjB0ZXN0JTIwbGFib3JhdG9yeSUyMHR1YmVzfGVufDF8MHx8fDE3OTYzNTYxMjJ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Testalize.me",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/white-and-orange-plastic-tube-KWb_41kG0GE?utm_source=dia_news&utm_medium=referral",
-    "alt": "white and orange plastic tube"
-   },
-   "body": {
-    "ru": "3 декабря 2026 года «Лента.ру» сообщила, что в России расширяют диагностику и лечение диабета в рамках нацпроекта «Продолжительная и активная жизнь». На учёте состоят более 6,1 миллиона пациентов, около 5,7 миллиона из них — с диабетом II типа. В Минздраве считают, что столько же людей живут со скрытой формой болезни и не знают о ней.\n\nЧтобы выявлять болезнь раньше, наращивают масштабы диспансеризации. В прошлом году через неё прошли 6,2 миллиона человек с диабетом II типа, а в этом году прогнозируется рост до 8,7 миллиона. Вице-премьер Татьяна Голикова заявила, что для выявления предрисков важнее всего возрастные группы 26–35 и 36–45 лет, а своевременные меры способны отсрочить заболевание на 15 лет и более.\n\nНаблюдение после постановки диагноза тоже расширяется. Более 58 тысяч детей от двух до 17 лет с диабетом I типа и свыше 35 тысяч женщин с гестационным диабетом получили системы непрерывного мониторинга глюкозы. Планируется обеспечить все беременные и нуждающиеся дети во втором полугодии 2026 года и в первом полугодии 2027-го. Мобильная помощь доходит и до отдалённых районов: плавучая поликлиника в Хабаровском крае за 15 дней 14-го рейса приняла почти 900 человек.\n\nОбучению тоже уделяют внимание. В Кировской области работают 16 амбулаторных «Школ диабета», где за первые четыре месяца года занимались почти пять тысяч жителей, а в Краснодарском крае такие школы действуют в 86 медицинских организациях. В Забайкальском крае единый эндокринологический центр ведёт диагностику, лечение и наблюдение: за два года помощь получили более 6,5 тысячи человек, а по полису ОМС она бесплатна.\n\nМатериал рассматривает эти меры на фоне тревожной ситуации: в марте Голикова предупреждала, что болезнь угрожает превратиться в эпидемию, а федеральный центр назвал ситуацию неинфекционной пандемией. Отмечается также, что сама по себе постановка диагноза и лечение не гарантируют выздоровления, поэтому важно дальнейшее наблюдение.",
-    "en": "On 3 December 2026, Lenta.ru reported that Russia is expanding diabetes screening and care under the national project \"Longevity and Active Life.\" More than 6.1 million people are registered with the disease, about 5.7 million of them with type 2. The Ministry of Health estimates that a similar number live with a hidden form and do not know it.\n\nTo catch the disease earlier, preventive check-ups are being scaled up. Last year 6.2 million people with type 2 diabetes went through this process; this year the figure is forecast to reach 8.7 million. Deputy Prime Minister Tatyana Golikova said that people aged 26–35 and 36–45 matter most for spotting pre-risk, and that early action could delay illness by 15 years or more.\n\nMonitoring after diagnosis is also expanding. More than 58,000 children aged 2–17 with type 1 diabetes and over 35,000 women with gestational diabetes have received continuous glucose monitors. The plan is to supply all pregnant women and children who need them in the second half of 2026 and the first half of 2027. Mobile care reaches remote areas too: a floating clinic in Khabarovsk Krai saw nearly 900 people in 15 days on its 14th voyage.\n\nEducation is part of the strategy. Kirov Region runs 16 outpatient diabetes schools that trained nearly 5,000 residents in the first four months of the year, and Krasnodar Krai has such schools in 86 medical organizations. In Zabaikalsky Krai, one endocrine center offers diagnosis, treatment and follow-up, serving over 6,500 people in two years, with care free under compulsory health insurance.\n\nThe report places these steps against a worsening picture: in March, Golikova warned the disease risks becoming an epidemic, and a federal endocrinology center described it as a non-infectious pandemic. It also stresses that diagnosis and treatment do not guarantee recovery, so follow-up remains essential.",
-    "kk": "2026 жылдың 3 желтоқсанында «Lenta.ru» Ресейде «Ұзақ және белсенді өмір» ұлттық жобасы аясында қант диабетін диагностикалау мен емдеу мүмкіндіктерінің кеңейіп жатқанын хабарлады. Тіркеуде 6,1 миллионнан астам адам тұр, олардың шамамен 5,7 миллионы II типті диабетпен ауырады. Денсаулық сақтау министрлігінің бағалауынша, дәл осындай адамдар ауруының жасырын түрімен өмір сүреді және бұл туралы білмейді.\n\nАуруды ерте анықтау үшін профилактикалық тексерулер көлемі ұлғайтылуда. Өткен жылы осы тексеруден II типті диабеті бар 6,2 миллион адам өтті, ал биыл көрсеткіштің 8,7 миллионға жетуі болжанып отыр. Вице-премьер Татьяна Голикова алдын ала қауіп белгілерін анықтауда 26–35 және 36–45 жас топтарының ең маңызды екенін, уақытылы қолданылған шаралар ауруды 15 жылға немесе одан да көп уақытқа кейінге ысыра алатынын айтты.\n\nДиагноз қойылғаннан кейінгі бақылау да кеңеюде. I типті диабеті бар 2–17 жas аралығындағы 58 мыңнан астам бала мен гестациялық диабеті бар 35 мыңнан астам әйел үздіксіз глюкоза мониторингі құрылғыларын алды. Қажет ететін барлық жүкті әйелдер мен балаларды 2026 жылдың екінші жартыжылдығында және 2027 жылдың бірінші жартыжылдығында қамтамасыз ету жоспарланған. Қол жеткізу қиын аудандарға мобильді көмек те жетеді: Хабаровск өлкесіндегі жүзбелі емхана 14-рейсінде 15 күнде 900-ге жуық адамды қабылдады.\n\nБілім беру де стратегияның бөлігі. Кіров облысында 16 амбулаторлық «Диабет мектебі» жұмыс істейді, олар жылдың алғашқы төрт айында 5 мыңдай тұрғынды оқытты, ал Краснодар өлкесінде мұндай мектептер 86 медициналық ұйымда бар. Забайкаль өлкесінде бірыңғай эндокринологиялық орталық диагностика, емдеу және бақылауды жүргізеді: екі жылда 6,5 мыңнан астам адамға көмек көрсетілген, ал міндетті медициналық сақтандыру бойынша қызмет тегін.\n\nМатериал бұл шараларды нашарлап бара жатқан жағдаймен байланыстырады: наурызда Голикова ауруың эпидемияға айналу қаупі бар екенін ескерткен, ал федералды эндокринология орталығы жағдайды инфекциялық емес пандемия деп атаған. Сондай-ақ диагноз қою мен емдеу сауығуға кепілдік бермейтіні, сондықтан үнемі бақылау маңызды екені атап өтіледі.",
-    "de": "Am 3. Dezember 2026 berichtete Lenta.ru, dass Russland im Rahmen des nationalen Projekts „Langes und aktives Leben“ die Diagnostik und Behandlung von Diabetes ausbaut. Mehr als 6,1 Millionen Menschen sind mit der Krankheit registriert, rund 5,7 Millionen davon mit Typ-2-Diabetes. Das Gesundheitsministerium geht davon aus, dass eine ähnlich große Zahl mit einer verborgenen Form lebt und nichts davon weiß.\n\nUm die Krankheit früher zu erkennen, werden die Vorsorgeuntersuchungen ausgeweitet. Im vergangenen Jahr nahmen 6,2 Millionen Menschen mit Typ-2-Diabetes daran teil; für dieses Jahr wird ein Anstieg auf 8,7 Millionen erwartet. Vize-Ministerpräsidentin Tatjana Golikowa sagte, Menschen im Alter von 26–35 und 36–45 Jahren seien für das Erkennen von Vorstufen am wichtigsten, und rechtzeitige Maßnahmen könnten den Ausbruch um 15 Jahre oder mehr hinauszögern.\n\nAuch die Betreuung nach der Diagnose wird ausgebaut. Mehr als 58.000 Kinder im Alter von 2 bis 17 Jahren mit Typ-1-Diabetes und über 35.000 Frauen mit Schwangerschaftsdiabetes haben kontinuierliche Glukosemessgeräte erhalten. Geplant ist, im zweiten Halbjahr 2026 und im ersten Halbjahr 2027 alle Schwangeren und Kinder zu versorgen, die sie benötigen. Mobile Angebote erreichen auch abgelegene Gebiete: Ein schwimmendes Krankenhaus in der Region Chabarowsk versorgte auf seiner 14. Fahrt in 15 Tagen fast 900 Menschen.\n\nBildung gehört ebenfalls zur Strategie. Die Region Kirow betreibt 16 ambulante Diabetesschulen, die in den ersten vier Monaten des Jahres fast 5.000 Einwohner geschult haben; in der Region Krasnodar gibt es solche Schulen in 86 medizinischen Einrichtungen. In der Region Transbaikalien kümmert sich ein einziges Endokrinologiezentrum um Diagnose, Behandlung und Nachsorge, hat in zwei Jahren mehr als 6.500 Menschen betreut, und die Versorgung ist über die gesetzliche Krankenversicherung kostenlos.\n\nDer Bericht stellt diese Schritte in einen sich verschlechternden Zusammenhang: Im März warnte Golikowa, die Krankheit drohe zur Epidemie zu werden, und ein föderales Endokrinologiezentrum bezeichnete die Lage als nicht infektiöse Pandemie. Zudem wird betont, dass Diagnose und Behandlung keine Heilung garantieren, weshalb die laufende Überwachung unverzichtbar bleibt.",
-    "es": "El 3 de diciembre de 2026, Lenta.ru informó de que Rusia está ampliando el diagnóstico y el tratamiento de la diabetes dentro del proyecto nacional «Vida prolongada y activa». Más de 6,1 millones de personas están registradas con la enfermedad, unas 5,7 millones con diabetes tipo 2. El Ministerio de Salud calcula que una cifra similar vive con una forma oculta y no lo sabe.\n\nPara detectar la enfermedad antes, se están ampliando los chequeos preventivos. El año pasado 6,2 millones de personas con diabetes tipo 2 pasaron por este proceso; este año se prevé que la cifra llegue a 8,7 millones. La vicepresidenta del Gobierno Tatiana Golikova afirmó que las edades de 26–35 y 36–45 años son las más importantes para identificar prerriesgos, y que actuar a tiempo podría retrasar la enfermedad 15 años o más.\n\nEl seguimiento tras el diagnóstico también crece. Más de 58 000 niños de 2 a 17 años con diabetes tipo 1 y más de 35 000 mujeres con diabetes gestacional han recibido monitores continuos de glucosa. El plan es dotar, en el segundo semestre de 2026 y el primero de 2027, a todas las embarazadas y niños que los necesiten. La atención móvil llega también a zonas remotas: un barco-clínica en el Krai de Jabárovsk atendió a casi 900 personas en 15 días en su 14.º viaje.\n\nLa educación forma parte de la estrategia. La región de Kirov tiene 16 escuelas ambulatorias de diabetes, que formaron a casi 5000 residentes en los primeros cuatro meses del año, y el Krai de Krasnodar cuenta con ese tipo de escuelas en 86 organizaciones médicas. En el Krai de Transbaikalia, un único centro endocrinológico se encarga del diagnóstico, el tratamiento y el seguimiento, con más de 6500 pacientes atendidos en dos años, y la atención es gratuita con el seguro médico obligatorio.\n\nEl texto sitúa estas medidas en un panorama que empeora: en marzo, Golikova advirtió de que la enfermedad amenaza con convertirse en epidemia, y un centro federal de endocrinología la describió como una pandemia no infecciosa. También subraya que el diagnóstico y el tratamiento no garantizan la recuperación, por lo que el seguimiento continuo sigue siendo esencial."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Диспансеризация пациентов с диабетом II типа: прогноз на текущий год",
-      "en": "Check-ups for people with type 2 diabetes: forecast for this year",
-      "kk": "II типті диабеті бар пациенттердің диспансеризациясы: ағымдағы жылға болжам",
-      "de": "Vorsorgeuntersuchungen bei Typ-2-Diabetes: Prognose für dieses Jahr",
-      "es": "Chequeos de personas con diabetes tipo 2: previsión para este año"
-     },
-     "v": {
-      "ru": "8,7 миллиона",
-      "en": "8.7 million",
-      "kk": "8,7 миллион",
-      "de": "8,7 Millionen",
-      "es": "8,7 millones"
-     }
-    },
-    {
-     "k": {
-      "ru": "Диспансеризация пациентов с диабетом II типа: прошлый год",
-      "en": "Check-ups for people with type 2 diabetes: last year",
-      "kk": "II типті диабеті бар пациенттердің диспансеризациясы: өткен жыл",
-      "de": "Vorsorgeuntersuchungen bei Typ-2-Diabetes: vergangenes Jahr",
-      "es": "Chequeos de personas con diabetes tipo 2: año pasado"
-     },
-     "v": {
-      "ru": "6,2 миллиона",
-      "en": "6.2 million",
-      "kk": "6,2 миллион",
-      "de": "6,2 Millionen",
-      "es": "6,2 millones"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVU0_b2M9NQ",
-   "cat": "research",
-   "stage": "report",
-   "date": "2026-12-03",
-   "added": "2026-12-04T03:48:36.026Z",
-   "title": {
-    "ru": "Тенденции состояния зрения у людей с диабетом изучены за два десятилетия",
-    "en": "Vision health trends in people with diabetes examined over two decades",
-    "kk": "Қант диабеті бар адамдардағы көру денсаулығының үрдістері екі онжылдық ішінде зерттелді",
-    "de": "Entwicklung der Sehgesundheit bei Diabetes über zwei Jahrzehnte untersucht",
-    "es": "Se analizan las tendencias de la salud visual en la diabetes durante dos décadas"
-   },
-   "text": {
-    "ru": "Исследование рассматривает тенденции состояния зрения у людей с диабетом за последние два десятилетия.",
-    "en": "A study looks at vision health trends among people with diabetes over the past two decades.",
-    "kk": "Зерттеу соңғы екі онжылдықта қант диабеті бар адамдардың көру денсаулығындағы үрдістерді қарастырады.",
-    "de": "Eine Studie untersucht Trends der Sehgesundheit bei Menschen mit Diabetes in den letzten zwei Jahrzehnten.",
-    "es": "Un estudio analiza las tendencias de salud visual en personas con diabetes durante las últimas dos décadas."
-   },
-   "url": "https://www.healthday.com/healthpro-news/eye-care/study-explores-vision-health-trends-in-diabetes-over-two-decades",
-   "src": "HealthDay",
-   "photoQuery": "eye examination equipment",
-   "photo": {
-    "id": "u_Y0D5L-qKUcw",
-    "url": "https://images.unsplash.com/photo-1757386320806-e3f03c9f41e8?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8ZXllJTIwZXhhbWluYXRpb24lMjBlcXVpcG1lbnR8ZW58MXwwfHx8MTc5NjM1NjEyMnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Judy Beth Morris",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/patient-looking-through-an-eye-examination-machine-Y0D5L-qKUcw?utm_source=dia_news&utm_medium=referral",
-    "alt": "Patient looking through an eye examination machine"
-   },
-   "body": {
-    "ru": "Исследование, опубликованное онлайн 25 ноября в JAMA Ophthalmology, проследило, как часто взрослые американцы с диабетом сообщают о проблемах со зрением почти за три десятилетия. HealthDay рассказал о результатах 3 декабря 2026 года. Команду под руководством Джона Д. Омуры, доктора медицины, из Центров по контролю и профилактике заболеваний США в Атланте изучила национальные данные за период с 1997 по 2024 год.\n\nИсследователи проанализировали ответы из Национального опроса о состоянии здоровья населения. С 1997 по 2006 год доля людей с диабетом, сообщавших о трудностях со зрением, снизилась с 23,8% до 17,1%. За весь этот период средний процент изменения составил −3,4%.\n\nПосле 2006 года показатель оставался практически без изменений вплоть до 2024 года. Исследование также рассмотрело, как люди с диабетом пользовались услугами офтальмологической помощи.\n\nПо словам авторов, результаты могут помочь определить пути расширения доступа к уходу за глазами и его использования среди взрослых с диабетом в США. Работа представляет собой поперечный анализ, то есть сравнение данных, собранных в разные моменты, а не наблюдение за одними и теми же людьми во времени.",
-    "en": "A study published online on November 25 in JAMA Ophthalmology tracked how often U.S. adults with diabetes report trouble with their vision over almost three decades. HealthDay covered the findings on December 3, 2026. The team, led by John D. Omura, MD, of the U.S. Centers for Disease Control and Prevention in Atlanta, looked at national data covering 1997 to 2024.\n\nThe researchers analyzed responses from the National Health Interview Survey. Between 1997 and 2006, the share of people with diabetes who reported vision difficulty fell from 23.8 percent to 17.1 percent. Across that period, the average percent change was −3.4 percent.\n\nAfter 2006, the figure stayed essentially unchanged through 2024. The study also examined how people with diabetes used eye care services, alongside the vision trends.\n\nThe authors say their results could help identify ways to support access to eye care and its use among adults with diabetes in the United States. The work is a cross-sectional analysis, meaning it compares data gathered at different points in time rather than following the same people over the years.",
-    "kk": "Исследование, 25 қарашада JAMA Ophthalmology журналында онлайн жарияланған, АҚШ-та диабеті бар ересектердің көру қабілетіне байланысты қиындықтарды қанша жиі айтатынын бірнеше онжылдық бойы бақылаған. HealthDay мәліметі бойынша, нәтижелер туралы 2026 жылғы 3 желтоқсанда хабарланды. Атланта қаласындағы АҚШ Аурулардың алдын алу және бақылау орталығының дәрігері Джон Д. Омура бастаған топ 1997 жылдан 2024 жылға дейінгі ұлттық деректерді зерттеді.\n\nЗерттеушілер Ұлттық денсаулық сұрау сауалнамасының жауаптарын талдады. 1997–2006 жылдар аралығында диабеті бар адамдар арасында көру қиындығын атаған үлес 23,8 пайыздан 17,1 пайызға дейін төмендеді. Осы кезең ішінде орташа пайыздық өзгеріс −3,4 пайыз болды.\n\n2006 жылдан кейін көрсеткіш 2024 жылға дейін іс жүзінде өзгеріссіз қалды. Зерттеу сонымен қатар диабеті бар адамдардың көз күтімі қызметтерін пайдалану тәсілдерін де қарастырды.\n\nАвторлардың айтуынша, нәтижелер АҚШ-та диабеті бар ересектер үшін көз күтімі қызметтеріне қолжетімділікті және оны пайдалануды қолдайтын жолдарды анықтауға көмектесуі мүмкін. Жұмыс кесінді талдау болып табылады, яғни уақыт бойынша бірдей адамдарды бақылаудың орнына әртүрлі сәттерде жиналған деректерді салыстырады.",
-    "de": "Eine Studie, die am 25. November online in JAMA Ophthalmology erschien, hat untersucht, wie häufig erwachsene US-Amerikaner mit Diabetes über fast drei Jahrzehnte hinweg Sehprobleme angeben. HealthDay berichtete am 3. Dezember 2026 über die Ergebnisse. Das Team unter Leitung von John D. Omura, MD, vom US-amerikanischen Centers for Disease Control and Prevention in Atlanta analysierte nationale Daten für den Zeitraum von 1997 bis 2024.\n\nDie Forschenden werteten Antworten aus der National Health Interview Survey aus. Zwischen 1997 und 2006 sank der Anteil der Menschen mit Diabetes, die über Sehschwierigkeiten berichteten, von 23,8 Prozent auf 17,1 Prozent. Über diesen Zeitraum hinweg betrug die durchschnittliche prozentuale Veränderung −3,4 Prozent.\n\nNach 2006 blieb der Wert bis 2024 praktisch unverändert. Die Untersuchung betrachtete zusätzlich, wie Menschen mit Diabetes Augenbehandlungen in Anspruch nahmen.\n\nDie Autorinnen und Autoren erklären, dass die Ergebnisse helfen könnten, Wege zu finden, den Zugang zur Augenversorgung und deren Nutzung bei Erwachsenen mit Diabetes in den USA zu unterstützen. Die Arbeit ist eine Querschnittsanalyse, das heißt, sie vergleicht Daten, die zu verschiedenen Zeitpunkten erhoben wurden, statt dieselben Personen über die Jahre zu verfolgen.",
-    "es": "Un estudio publicado en línea el 25 de noviembre en JAMA Ophthalmology ha seguido durante casi tres décadas con qué frecuencia los adultos estadounidenses con diabetes reportan problemas de visión. HealthDay informó sobre los resultados el 3 de diciembre de 2026. El equipo, dirigido por John D. Omura, MD, de los Centros para el Control y la Prevención de Enfermedades de EE. UU. en Atlanta, analizó datos nacionales de 1997 a 2024.\n\nLos investigadores examinaron las respuestas de la Encuesta Nacional de Entrevistas de Salud. Entre 1997 y 2006, la proporción de personas con diabetes que declaró dificultades visuales bajó del 23,8 % al 17,1 %. En todo ese periodo, el cambio porcentual promedio fue de −3,4 %.\n\nDespués de 2006, la cifra se mantuvo prácticamente sin cambios hasta 2024. El estudio también analizó cómo las personas con diabetes utilizaban los servicios de atención ocular.\n\nSegún los autores, los resultados podrían ayudar a identificar formas de apoyar el acceso a la atención ocular y su uso entre los adultos con diabetes en Estados Unidos. El trabajo es un análisis transversal, es decir, compara datos recogidos en distintos momentos en lugar de seguir a las mismas personas a lo largo del tiempo."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Доля взрослых с диабетом, сообщавших о трудностях со зрением (1997 → 2006)",
-      "en": "Share of U.S. adults with diabetes reporting vision difficulty (1997 → 2006)",
-      "kk": "Көру қиындығын атаған диабеті бар ересектер үлесі (1997 → 2006)",
-      "de": "Anteil erwachsener US-Amerikaner mit Diabetes mit Sehschwierigkeiten (1997 → 2006)",
-      "es": "Proporción de adultos estadounidenses con diabetes que reportan dificultades visuales (1997 → 2006)"
-     },
-     "v": {
-      "ru": "23,8% → 17,1%",
-      "en": "23.8% → 17.1%",
-      "kk": "23,8% → 17,1%",
-      "de": "23,8 % → 17,1 %",
-      "es": "23,8 % → 17,1 %"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nxUWT9vYz01",
-   "cat": "research",
-   "stage": "report",
-   "date": "2026-12-03",
-   "added": "2026-12-03T04:38:35.764Z",
-   "title": {
-    "ru": "Диабет, ожирение и депрессия: новое исследование выявляет различные риски для здоровья у латиноамериканцев",
-    "en": "Diabetes, obesity and depression: new study reveals different health risks among Latinos",
-    "kk": "Диабет, семіздік және депрессия: жаңа зерттеу латын америкалықтарында әртүрлі денсаулық қаупін көрсетті",
-    "de": "Diabetes, Adipositas und Depression: Neue Studie zeigt unterschiedliche Gesundheitsrisiken bei Latinos",
-    "es": "Diabetes, obesidad y depresión: un nuevo estudio revela riesgos de salud distintos entre los latinos"
-   },
-   "text": {
-    "ru": "Новое исследование показывает, что у latinos риски диабета, ожирения и депрессии различаются между подгруппами.",
-    "en": "A new study finds that health risks for diabetes, obesity and depression differ among Latino groups.",
-    "kk": "Жаңа зерттеу латын америкалықтары арасында диабет, семіздік және депрессия қаупі әртүрлі екенін көрсетеді.",
-    "de": "Eine neue Studie zeigt, dass die Risiken für Diabetes, Adipositas und Depression innerhalb der Latino-Gruppen unterschiedlich sind.",
-    "es": "Un nuevo estudio revela que los riesgos de diabetes, obesidad y depresión varían entre los distintos grupos latinos."
-   },
-   "url": "https://www.parriva.com/diabetes-obesity-depression-latino-health-study/",
-   "src": "Parriva",
-   "photoQuery": "diabetes blood test kit",
-   "photo": {
-    "id": "u_SBtNby0IiG0",
-    "url": "https://images.unsplash.com/photo-1683727186226-910f31a9da45?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NHx8ZGlhYmV0ZXMlMjBibG9vZCUyMHRlc3QlMjBraXR8ZW58MXwwfHx8MTc5NjI3MjcxNnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sweet Life",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-person-blood-glucose-testing-using-gluco-meter-SBtNby0IiG0?utm_source=dia_news&utm_medium=referral",
-    "alt": "a person blood glucose testing using gluco-meter"
-   },
-   "bodyTried": true
-  },
-  {
-   "id": "nnBCP29jPTU",
-   "cat": "cure",
-   "stage": "results",
-   "date": "2026-12-02",
-   "added": "2026-12-03T04:38:35.764Z",
-   "title": {
-    "ru": "Завершение индукционной терапии до трансплантации связано с 10-летней независимостью от инсулина в когорте островковых клеток",
-    "en": "Completing pre-transplant induction linked to 10 years of insulin independence in islet cohort",
-    "kk": "Трансплантацияға дейінгі индукцияның аяқталуы аралдық жасушалар когортасында 10 жыл бойы инсулинсіз өмірмен байланысты",
-    "de": "Abschluss der Induktionstherapie vor der Transplantation mit 10 Jahren Insulinunabhängigkeit in einer Inselzellkohorte assoziiert",
-    "es": "La finalización de la inducción previa al trasplante se asocia con 10 años de independencia de la insulina en una cohorte de islotes"
-   },
-   "text": {
-    "ru": "Исследование когорты пациентов с трансплантацией островковых клеток связывает завершение индукционной терапии до пересадки с длительной, до 10 лет, жизнью без инсулина.",
-    "en": "A cohort study of islet transplant patients links completing pre-transplant induction therapy with insulin independence lasting up to 10 years.",
-    "kk": "Аралдық жасуша трансплантациясы алған пациенттер когортасына жүргізілген зерттеу трансплантацияға дейінгі индукция емінің аяқталуын 10 жылға дейін созылатын инсулинсіз өмірмен байланыстырады.",
-    "de": "Eine Kohortenstudie mit Patienten nach Inseltransplantation verbindet den Abschluss der Induktionstherapie vor der Transplantation mit bis zu 10 Jahren Insulinunabhängigkeit.",
-    "es": "Un estudio de cohorte con pacientes trasplantados de islotes relaciona completar la terapia de inducción previa al trasplante con hasta 10 años de independencia de la insulina."
-   },
-   "url": "https://bioengineer.org/pre-transplant-induction-completion-associated-with-10-year-insulin-independence-in-islet-cohort/",
-   "src": "Bioengineer.org",
-   "photoQuery": "laboratory cell culture microscope",
-   "photo": {
-    "id": "u_JxoWb7wHqnA",
-    "url": "https://images.unsplash.com/photo-1630959305790-4c956ce6c0b6?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8bGFib3JhdG9yeSUyMGNlbGwlMjBjdWx0dXJlJTIwbWljcm9zY29wZXxlbnwxfDB8fHwxNzk2MjcyNzE2fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "National Cancer Institute",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/scientist-using-microscope-in-laboratory-JxoWb7wHqnA?utm_source=dia_news&utm_medium=referral",
-    "alt": "A person in a white lab coat looking through a microscope in a laboratory"
-   },
-   "body": {
-    "ru": "Исследователи из больницы Нигуарда в Милане (Италия) проанализировали серию клинических случаев в одном центре: 28 пациентов с сахарным диабетом 1 типа, которым пересадили островки поджелудочной железы. Результаты, опубликованные в журнале Frontiers in Clinical Diabetes and Healthcare, показывают, что через десять лет без инсулиновых инъекций оставались 28% реципиентов.\n\nГруппа под руководством Марианджелы Риццо, Басилио Пинтаudi и Федерико Бертуцци изучила пациентов, леченных по программе, запущенной в 2009 году. Независимость от инсулина составила 54% через год, 35% через три года и 28% через пять, семь и десять лет.\n\nСреди всех изученных переменных выделилась одна: завершение первой дозы индукционной иммуносупрессивной терапии — антитимоцитарным глобулином или базиликсимабом — в тот же день, непосредственно перед инфузией. Именно этот фактор оказался единственным, значимо связанным с полноценной функцией трансплантата через десять лет. В подгруппе из 11 пациентов, наблюдавшихся на долгий срок, пять из шести, завершивших дозу, сохранили независимость от инсулина, тогда как все пятеро, не завершивших её, ее утратили.\n\nАвторы подчёркивают ограничения: выборка мала, а число конечных событий слишком низкое для многофакторного моделирования, поэтому связь нельзя считать доказанной причинной зависимостью. По их предположению, объяснением может быть иммунная кинетика: клеточные агрегаты более уязвимы для иммунной атаки, чем целые органы. Связь требует подтверждения в более крупных когортах, а долговечность трансплантата остаётся ключевым вопросом.",
-    "en": "Researchers at Niguarda Hospital in Milan, Italy, reviewed a single-center case series of 28 patients with type 1 diabetes who received pancreatic islet transplants. Their findings, published in Frontiers in Clinical Diabetes and Healthcare, show that 28% of recipients still required no insulin injections a decade after the procedure.\n\nA team led by Mariangela Rizzo, Basilio Pintaudi and Federico Bertuzzi looked at patients treated through a program that began in 2009. Insulin independence was 54% at one year, 35% at three years, and 28% at five, seven and ten years.\n\nAmong all the variables examined, one stood out: whether patients completed the first dose of induction immunosuppressive therapy, with anti-thymocyte globulin or basiliximab, on the same day just before the infusion. This was the only factor significantly tied to full graft function at ten years. In the 11-patient subgroup followed for long-term outcomes, five of the six who finished the dose stayed insulin-independent, while all five who had not finished it lost that independence.\n\nThe authors point to clear limits: the sample was small, and too few outcome events occurred to support multivariable modeling, so the link cannot be treated as proven cause. They suggest that immune kinetics may explain the pattern, since cell clusters are more exposed to immune attack than whole organs. The association needs confirmation in larger cohorts, and long-term graft durability remains a key open question.",
-    "kk": "Миланның Нигуарда ауруханасының зерттеушілері (Италия) бір орталықтағы клиникалық жағдайлар сериясын талдады: 1 типті қант диабеті бар, ұйқы безінің аралдық жасушаларын трансплантациялаған 28 пациент. Frontiers in Clinical Diabetes and Healthcare журналында жарияланған нәтижелер бойынша, он жылдан кейін инсулин инъекцияларынсыз 28% реципиент қалған.\n\nМариангела Риццо, Басилио Пинтауди және Федерико Бертуцци басқарған топ 2009 жылы іске қосылған бағдарлама бойынша емделген пациенттерді зерттеді. Инсулиннен тәуелсіздік бір жылда 54%, үш жылда 35%, ал бес, жеті және он жылда 28% болды.\n\nЗерттелген айнымалылардың ішінде біреуі ерекше көзге түсті: иммуносупрессивті индукциялық терапияның бірінші дозасын — антитимоциттік глобулинмен немесе базиликсимабпен — инфузиядан тура бұрын, сол күні аяқтау. Дәл осы фактор он жыл бойынша трансплантаттың толық функциясымен елеулі байланысқан жалғыз фактор болды. Ұзақ мерзімді нәтижелер бақыланған 11 пациенттің шағын топшасында дозаны аяқтаған алты пациенттің бесеуі инсулиннен тәуелсіздігін сақтады, ал аяқтамаған бес пациенттің барлығы оны жоғалтты.\n\nАвторлар шектеулерді атап өтеді: үлгі шағын, ал нәтижелік оқиғалар саны көп айнымалылы модельдеуге жеткіліксіз, сондықтан байланысты дәлелденген себеп-салдар деп санауға болмайды. Олардың болжамынша, түсіндіруі иммундық кинетикада болуы мүмкін: жасушалық агрегаттар бүкіл ағзаларға қарағанда иммундық шабуылға көбірек ұшырайды. Байланысты үлкен топтарда растау қажет, ал трансплантаттың ұзақ уақыт жұмыс істеуі негізгі сұрақ болып қала береді.",
-    "de": "Forscher des Krankenhauses Niguarda in Mailand (Italien) werteten eine Fallserie aus einem einzigen Zentrum aus: 28 Patienten mit Typ-1-Diabetes, denen Inselzellen der Bauchspeicheldrüse transplantiert wurden. Laut einer Veröffentlichung in Frontiers in Clinical Diabetes and Healthcare blieben zehn Jahre nach dem Eingriff 28 % der Empfänger ohne Insulinpflicht.\n\nDas Team um Mariangela Rizzo, Basilio Pintaudi und Federico Bertuzzi betrachtete Patienten, die im Rahmen eines 2009 gestarteten Programms behandelt wurden. Die Insulinunabhängigkeit lag nach einem Jahr bei 54 %, nach drei Jahren bei 35 % und nach fünf, sieben und zehn Jahren bei 28 %.\n\nUnter den untersuchten Faktoren stach einer hervor: ob die erste Dosis der immunsuppressiven Induktionstherapie – mit Anti-Thymozyten-Globulin oder Basiliximab – am selben Tag unmittelbar vor der Infusion abgeschlossen wurde. Nur dieser Faktor stand signifikant mit einer vollen Transplantatfunktion nach zehn Jahren in Verbindung. In der Untergruppe von 11 Patienten mit Langzeitdaten behielten fünf von sechs, die die Dosis abgeschlossen hatten, ihre Insulinunabhängigkeit, während alle fünf, die dies nicht getan hatten, sie verloren.\n\nDie Autoren nennen klare Grenzen: Die Stichprobe ist klein, und es gab zu wenige Ergebnisereignisse für multivariable Modelle, weshalb der Zusammenhang nicht als belegte Ursache gelten kann. Als Erklärung kommen eher immunologische Abläufe infrage, da Zellaggregate Immunangriffen stärker ausgesetzt sind als ganze Organe. Der Zusammenhang muss in größeren Kohorten bestätigt werden; die Langzeithaltbarkeit des Transplantats bleibt eine zentrale offene Frage.",
-    "es": "Investigadores del Hospital Niguarda de Milán (Italia) analizaron una serie de casos clínicos de un solo centro: 28 pacientes con diabetes tipo 1 a los que se trasplantaron islotes pancreáticos. Según un estudio publicado en Frontiers in Clinical Diabetes and Healthcare, el 28 % de los receptores seguía sin necesitar insulina diez años después del procedimiento.\n\nEl equipo, dirigido por Mariangela Rizzo, Basilio Pintaudi y Federico Bertuzzi, examinó a pacientes tratados en un programa iniciado en 2009. La independencia de la insulina fue del 54 % al año, del 35 % a los tres años y del 28 % a los cinco, siete y diez años.\n\nEntre todas las variables analizadas, destacó una: haber completado la primera dosis de la terapia de inducción inmunosupresora —con globulina antitimocítica o basiliximab— el mismo día, justo antes de la infusión. Fue la única variable asociada de forma significativa con la plena función del injerto a los diez años. En el subgrupo de 11 pacientes con seguimiento a largo plazo, cinco de los seis que completaron la dosis siguieron sin insulina, mientras que los cinco que no la completaron perdieron esa independencia.\n\nLos autores señalan limitaciones claras: la muestra es pequeña y hubo muy pocos eventos de resultado para modelos multivariables, por lo que la asociación no puede considerarse una causa demostrada. Sugieren que la explicación podría ser inmunológica, ya que los agregados celulares están más expuestos a reacciones inmunes que los órganos completos. La asociación necesita confirmarse en cohortes más grandes, y la durabilidad del injerto a largo plazo sigue siendo una cuestión clave."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Доля пациентов, сохранивших независимость от инсулина через 10 лет",
-      "en": "Share of patients insulin-independent at 10 years",
-      "kk": "10 жылдан кейін инсулиннен тәуелсіз пациенттер үлесі",
-      "de": "Anteil der Patienten ohne Insulinbedarf nach 10 Jahren",
-      "es": "Proporción de pacientes sin necesidad de insulina a los 10 años"
-     },
-     "v": {
-      "ru": "28%",
-      "en": "28%",
-      "kk": "28%",
-      "de": "28 %",
-      "es": "28 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Независимость от инсулина через 1 год",
-      "en": "Insulin independence at 1 year",
-      "kk": "Бір жылдан кейін инсулиннен тәуелсіздік",
-      "de": "Insulinunabhängigkeit nach 1 Jahr",
-      "es": "Independencia de la insulina al año"
-     },
-     "v": {
-      "ru": "54%",
-      "en": "54%",
-      "kk": "54%",
-      "de": "54 %",
-      "es": "54 %"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nM0k_b2M9NQ",
-   "cat": "access",
-   "stage": "report",
-   "date": "2026-12-02",
-   "added": "2026-12-03T04:38:35.764Z",
-   "title": {
-    "ru": "Дети с диабетом в Газе выживают благодаря нелегальной сети поставок инсулина",
-    "en": "Children with diabetes in Gaza survive thanks to a clandestine insulin network",
-    "kk": "Газадағы диабеті бар балалар жасырын инсулин желісінің арқасында аман қалуда",
-    "de": "Kinder mit Diabetes in Gaza überleben dank eines geheimen Insulinnetzwerks",
-    "es": "Niños con diabetes en Gaza sobreviven gracias a una red clandestina de insulina"
-   },
-   "text": {
-    "ru": "Семьи в Газе получают инсулин через неофициальную сеть, так как альтернативы нет.",
-    "en": "Families in Gaza rely on an informal network to obtain insulin, as there is no alternative.",
-    "kk": "Газадағы отбасылар инсулинді ресми емес желі арқылы алады, себебі баламасы жоқ.",
-    "de": "Familien im Gazastreifen beziehen Insulin über ein inoffizielles Netzwerk, da es keine Alternative gibt.",
-    "es": "Las familias en Gaza obtienen insulina a través de una red informal, porque no hay alternativa."
-   },
-   "url": "https://english.elpais.com/international/2026-12-02/children-with-diabetes-in-gaza-survive-thanks-to-a-clandestine-insulin-network-there-is-no-alternative.html",
-   "src": "EL PAÍS English",
-   "photoQuery": "insulin pens refrigerator",
-   "local": true,
-   "photo": {
-    "id": "u_747NDboAWNY",
-    "url": "https://images.unsplash.com/photo-1576602976047-174e57a47881?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8cGhhcm1hY3klMjBzaGVsdmVzfGVufDF8MHx8fDE3OTYyNzI3MTZ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Nathaniel Yeo",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/stationery-store-interior-with-greeting-cards-747NDboAWNY?utm_source=dia_news&utm_medium=referral",
-    "alt": "A bright stationery store interior with shelves of greeting cards and office supplies"
-   },
-   "body": {
-    "ru": "В лагере беженцев Нусейрат в центре Газы 40-летняя Самар просыпается ночью, чтобы проверить уровень сахара в крови у своей восьмилетней дочери, у которой диабет 1 типа. Девочке диагностировали болезнь в октябре 2025 года, после трёх месяцев недомогания. Она входит в число около 3 500 человек в Газе с этим заболеванием, по данным Палестинского центра по правам человека.\n\nИнсулин стал дефицитным и дорогим. Международная федерация диабета заявляет, что из-за ограничений на доставку помощи поиски инсулина и шприц-ручек превратились для семей в ежедневную борьбу. КОГАТ, израильский орган, координирующий гуманитарную помощь, утверждает, что лекарства, включая инсулиновые ручки, поступают в Газу с июня 2026 года без количественных ограничений. Однако доктор Башар Мурад из Палестинского Красного Полумесяца говорит, что последняя партия ручек, согласованная с ВОЗ, прибыла около года назад, хватило её на полгода, и с тех пор ничего не поступало. Он винит отказ Израиля согласовывать поставки, повреждённые склады, нападения на медучреждения и слабое электроснабжение, не позволяющее хранить инсулин в холоде.\n\nНеформальная сеть матерей, фармацевтов и путешественников теперь передаёт ручки из рук в руки, и многие из них просрочены. Часть доз Самар получает от Амаль, 49 лет, у которой сыновья 17 и 22 лет тоже больны диабетом 1 типа. В аптеке «Назарет» в Нусейрате просроченная ручка стоит 80–100 шекелей (27–34 доллара), а ручки, оставшиеся после умерших родственников, раздают бесплатно. Последняя ручка Самар с длительно действующим Левемиром уже была просрочена, когда она её купила в сентябре 2026 года, а быстродействующий NovoRapid она не может найти около полугода.\n\nНе хватает также глюкометров, тест-полосок и чистых игл, поэтому Самар проверяет дочь реже, чем следовало бы, и использует иглы повторно. Отключения электроэнергии затрудняют хранение в холодильнике. Доктор Ясер аль-Мадждалауи предупреждает, что просроченные ручки или ручки, хранившиеся в неподходящих условиях, работают не так, как должны.\n\nНи Самар, ни Амаль не знают, где найдут лекарства, нужные их детям. Аль-Мадждалауи говорит, что замены инсулину нет и что жизни детей находятся под серьёзной угрозой, если нехватка продолжится.",
-    "en": "In Nuseirat refugee camp in central Gaza, 40-year-old Samar wakes at night to check the blood sugar of her eight-year-old daughter, who has type 1 diabetes. The girl was diagnosed in October 2025, after three months of illness. She is one of about 3,500 people in Gaza living with the condition, according to the Palestinian Centre for Human Rights.\n\nInsulin has become scarce and expensive. The International Diabetes Federation says aid restrictions have turned the search for insulin and pens into a daily struggle for families. COGAT, the Israeli body that coordinates aid, says medicines including insulin pens have entered Gaza since June 2026 without quantitative limits. Dr Bashar Murad of the Palestine Red Crescent Society disagrees: he says the last WHO-coordinated pen shipment arrived about a year ago, lasted six months, and nothing has come since. He blames Israel's refusal to coordinate deliveries, damaged warehouses, attacks on health facilities and power too weak to keep insulin cold.\n\nAn informal network of mothers, pharmacists and travellers now passes pens from hand to hand, and many are out of date. Samar receives some of her doses from Amal, 49, whose sons aged 17 and 22 also have type 1 diabetes. At the Nazareth pharmacy in Nuseirat, an expired pen sells for 80 to 100 shekels ($27 to $34), while pens left by dead relatives are given away free. Samar's last pen, a long-acting Levemir, was already expired when she bought it in September 2026, and she has been unable to find the fast-acting NovoRapid for about six months.\n\nGlucose meters, test strips and clean needles are also in short supply, so Samar checks her daughter less often than she should and reuses needles. Power cuts make refrigeration hard. Dr Yasser al-Majdalawi warns that expired pens, or pens stored in the wrong conditions, do not work as they should.\n\nNeither Samar nor Amal knows where they will find the medicines their children need. Al-Majdalawi says insulin has no alternative and that children's lives are at serious risk if the shortages continue.",
-    "kk": "Орталық Газадағы Нусейрат босқындар лагерінде 40 жастағы Самар түнде сегіз жасар қызының қан қантын тексеру үшін оянады. Қызында 1-типті диабет бар. Оған 2025 жылдың қазан айында, үш ай ауырғаннан кейін диагноз қойылған. Палестина адам құқықтары орталығының мәліметінше, ол Газадағы осы ауруымен өмір сүретін шамамен 3 500 адамның бірі.\n\nИнсулин тапшы әрі қымбат болып кетті. Халықаралық диабет федерациясы көмек жеткізуге қойылған шектеулер инсулин мен қаламсап табуды отбасылар үшін күнделікті күреске айналдырғанын айтады. Көмекті үйлестіретін израиль органы КОГАТ сандық шектеусіз инсулин қаламсаптарын қоса алғанда, дәрілер 2026 жылдың маусымынан бері Газаға кіріп жатқанын мәлімдейді. Бірақ Палестина Қызыл Жарты Ай қоғамының дәрігері Башар Мурад соңғы ДДҰ үйлестірген қаламсап жеткізілімі шамамен бір жыл бұрын келгенін, алты айға жеткенін және содан бері ештеңе келмегенін айтады. Ол мұның себебін Израильдің жеткізілімдерді үйлестіруден бас тартуында, қоймалардың зақымдалуында, медициналық мекемелерге шабуылдарда және инсулинді салқын сақтауға жеткіліксіз электр қуатында деп түсіндіреді.\n\nАта-аналар, фармацевттер және саяхатшылардан тұратын бейресми желі қаламсаптарды қолдан қолға береді, олардың көбі мерзімі өткен. Самар кейбір дозаларды 49 жастағы Амальдан алады; оның 17 және 22 жастағы ұлдарында да 1-типті диабет бар. Нусейраттағы «Назарет» дәріханасында мерзімі өткен қаламсап 80–100 шекельге (27–34 доллар) сатылады, ал қайтыс болған туыстарынан қалған қаламсаптар тегін таратылады. Самардың соңғы қаламсабы — ұзақ әсер ететін Levemir — ол оны 2026 жылдың қыркүйегінде сатып алғанда-ақ мерзімі өткен болатын, ал жылдам әсер ететін NovoRapid-ті ол шамамен алты айдан бері таба алмай жүр.\n\nГлюкометрлер, тест-жолақтар және таза инелер де жетіспейді, сондықтан Самар қызының қан қантын қажетінен сирегірек тексереді және инелерді қайта пайдаланады. Электр өшулері салқындатып сақтауды қиындатады. Дәрігер Ясер әл-Мадждалауи мерзімі өткен немесе дұрыс емес жағдайда сақталған қаламсаптардың дұрыс жұмыс істемейтінін ескертеді.\n\nСамар мен Амаль балаларына қажетті дәрілерді қайдан табатынын білмейді. Әл-Мадждалауи инсулиннің балама жоқ екенін және жетіспеушілік жалғаса берсе, балалардың өмірі елеулі қауіпте болатынын айтады.",
-    "de": "Im Flüchtlingslager Nuseirat im Zentrum des Gazastreifens wacht die 40-jährige Samar nachts auf, um den Blutzucker ihrer achtjährigen Tochter zu messen, die Typ-1-Diabetes hat. Bei dem Mädchen wurde die Krankheit im Oktober 2025 nach drei Monaten Unwohlsein diagnostiziert. Sie gehört zu rund 3.500 Menschen im Gazastreifen, die mit dieser Erkrankung leben, laut dem Palästinensischen Zentrum für Menschenrechte.\n\nInsulin ist knapp und teuer geworden. Die Internationale Diabetes Föderation erklärt, dass Einschränkungen bei der Hilfslieferung die Suche nach Insulin und Pens für Familien zu einem täglichen Kampf gemacht haben. COGAT, die israelische Stelle, die Hilfe koordiniert, behauptet, dass Medikamente, darunter Insulin-Pens, seit Juni 2026 ohne mengenmäßige Beschränkungen nach Gaza gelangen. Dr. Bashar Murad vom Palästinensischen Roten Halbmond widerspricht dem: Die letzte von der WHO abgestimmte Pen-Lieferung sei vor etwa einem Jahr angekommen, habe sechs Monate gereicht, und seitdem sei nichts mehr eingetroffen. Er führt dies auf Israels Weigerung zurück, Lieferungen abzustimmen, auf beschädigte Lager, Angriffe auf Gesundheitseinrichtungen und eine zu schwache Stromversorgung, um Insulin kühl zu halten.\n\nEin informelles Netzwerk aus Müttern, Apothekern und Reisenden gibt Pens von Hand zu Hand weiter, und viele davon sind abgelaufen. Einen Teil ihrer Dosen bekommt Samar von Amal, 49, deren Söhne im Alter von 17 und 22 Jahren ebenfalls Typ-1-Diabetes haben. In der Nazareth-Apotheke in Nuseirat kostet ein abgelaufener Pen 80 bis 100 Schekel (27 bis 34 Dollar), während Pens verstorbener Angehöriger kostenlos abgegeben werden. Samars letzter Pen, ein langwirksames Levemir, war bereits abgelaufen, als sie ihn im September 2026 kaufte; das schnell wirkende NovoRapid findet sie seit etwa sechs Monaten nicht.\n\nAuch Blutzuckermessgeräte, Teststreifen und saubere Nadeln sind knapp, daher prüft Samar den Blutzucker ihrer Tochter seltener als nötig und verwendet Nadeln mehrfach. Stromausfälle erschweren die Kühlung. Dr. Yasser al-Majdalawi warnt, dass abgelaufene Pens oder Pens, die unter falschen Bedingungen gelagert wurden, nicht wie vorgesehen wirken.\n\nWeder Samar noch Amal wissen, wo sie die Medikamente für ihre Kinder finden werden. Al-Majdalawi sagt, Insulin habe keine Alternative, und das Leben der Kinder sei ernsthaft gefährdet, wenn die Engpässe anhalten.",
-    "es": "En el campo de refugiados de Nuseirat, en el centro de Gaza, Samar, de 40 años, se despierta por la noche para medir el azúcar en sangre de su hija de ocho años, que tiene diabetes tipo 1. A la niña le diagnosticaron la enfermedad en octubre de 2025, tras tres meses de malestar. Es una de unas 3.500 personas en Gaza que viven con esta afección, según el Centro Palestino de Derechos Humanos.\n\nLa insulina se ha vuelto escasa y cara. La Federación Internacional de Diabetes afirma que las restricciones a la ayuda han convertido la búsqueda de insulina y plumas en una lucha diaria para las familias. COGAT, el organismo militar israelí que coordina la ayuda, afirma que medicamentos, incluidas las plumas de insulina, han entrado en Gaza desde junio de 2026 sin límites cuantitativos. Sin embargo, el doctor Bashar Murad, de la Media Luna Roja Palestina, discrepa: dice que el último envío de plumas coordinado con la OMS llegó hace aproximadamente un año, duró seis meses y desde entonces no ha llegado nada. Atribuye la situación a la negativa de Israel a coordinar las entregas, a almacenes dañados, a ataques contra centros sanitarios y a una red eléctrica demasiado débil para conservar la insulina fría.\n\nUna red informal de madres, farmacéuticos y viajeros pasa las plumas de mano en mano, y muchas están caducadas. Samar recibe parte de sus dosis de Amal, de 49 años, cuyos hijos de 17 y 22 años también tienen diabetes tipo 1. En la farmacia Nazareth de Nuseirat, una pluma caducada cuesta entre 80 y 100 séqueles (27 a 34 dólares), mientras que las plumas que dejaron familiares fallecidos se entregan gratis. La última pluma de Samar, de Levemir de acción prolongada, ya estaba caducada cuando la compró en septiembre de 2026, y lleva unos seis meses sin encontrar NovoRapid, la insulina de acción rápida.\n\nLos glucómetros, las tiras reactivas y las agujas limpias también escasean, así que Samar controla el azúcar de su hija con menos frecuencia de la que debería y reutiliza las agujas. Los cortes de electricidad dificultan la refrigeración. El doctor Yasser al-Majdalawi advierte de que las plumas caducadas, o almacenadas en malas condiciones, no funcionan como deberían.\n\nNi Samar ni Amal saben dónde encontrarán los medicamentos que necesitan sus hijos. Al-Majdalawi afirma que la insulina no tiene alternativa y que la vida de los niños corre un grave peligro si la escasez continúa."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Люди с диабетом 1 типа в Газе",
-      "en": "People with type 1 diabetes in Gaza",
-      "kk": "Газадағы 1-типті диабеті бар адамдар",
-      "de": "Menschen mit Typ-1-Diabetes im Gazastreifen",
-      "es": "Personas con diabetes tipo 1 en Gaza"
-     },
-     "v": {
-      "ru": "около 3 500",
-      "en": "about 3,500",
-      "kk": "шамамен 3 500",
-      "de": "rund 3.500",
-      "es": "unas 3.500"
-     }
-    },
-    {
-     "k": {
-      "ru": "Цена просроченной ручки с инсулином в аптеке Нусейрата",
-      "en": "Price of an expired insulin pen at a Nuseirat pharmacy",
-      "kk": "Нусейраттағы дәріханада мерзімі өткен қаламсаптың бағасы",
-      "de": "Preis eines abgelaufenen Insulin-Pens in einer Apotheke in Nuseirat",
-      "es": "Precio de una pluma de insulina caducada en una farmacia de Nuseirat"
-     },
-     "v": {
-      "ru": "80–100 шекелей ($27–$34)",
-      "en": "80–100 shekels ($27–$34)",
-      "kk": "80–100 шекель (27–34 доллар)",
-      "de": "80–100 Schekel (27–34 Dollar)",
-      "es": "80–100 séqueles (27–34 dólares)"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nbFI_b2M9NQ",
-   "cat": "market",
-   "date": "2026-12-02",
-   "added": "2026-12-03T04:38:35.764Z",
-   "title": {
-    "ru": "Sequel и Dexcom объявили о партнёрстве по системе инсулинотерапии при диабете",
-    "en": "Sequel and Dexcom partner on diabetes insulin system",
-    "kk": "Sequel және Dexcom диабетке арналған инсулин жүйесі бойынша серіктестік жасауда",
-    "de": "Sequel und Dexcom kooperieren bei einem System zur Insulintherapie",
-    "es": "Sequel y Dexcom se asocian en un sistema de administración de insulina para diabetes"
-   },
-   "text": {
-    "ru": "Компании Sequel и Dexcom объявили о партнёрстве по системе для инсулинотерапии при диабете.",
-    "en": "Sequel and Dexcom have announced a partnership on an insulin system for diabetes.",
-    "kk": "Sequel және Dexcom компаниялары диабетке арналған инсулинтерапия жүйесі бойынша серіктестігін жариялады.",
-    "de": "Sequel und Dexcom haben eine Partnerschaft für ein System zur Insulintherapie bei Diabetes angekündigt.",
-    "es": "Sequel y Dexcom han anunciado una asociación para un sistema de insulina para la diabetes."
-   },
-   "url": "https://wisevoter.com/world/us/2026/12/02/sequel-dexcom-partner-twiist-insulin-system",
-   "src": "Wisevoter",
-   "photoQuery": "insulin pump device",
-   "photo": {
-    "id": "u_ZJaK9jQXeDA",
-    "url": "https://images.unsplash.com/photo-1624454002429-40ed87a5ec04?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8aW5zdWxpbiUyMHB1bXAlMjBkZXZpY2V8ZW58MXwwfHx8MTc5NjI3MjcxN3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Towfiqu barbhuiya",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/white-digital-device-beside-white-pen-ZJaK9jQXeDA?utm_source=dia_news&utm_medium=referral",
-    "alt": "white digital device beside white pen"
-   },
-   "body": {
-    "ru": "2 декабря 2026 года компании Sequel Med Tech и Dexcom объявили о партнёрстве, которое позволит людям с диабетом подключать мониторы глюкозы Dexcom G7 и Dexcom G7 15 Day к системе автоматизированной подачи инсулина twiist. По словам компаний, это даст пациентам больше возможностей выбирать технологию мониторинга, подходящую их потребностям и образу жизни.\n\nСистема twiist производится Sequel Med Tech и в США доступна по рецепту. Она уже совместима с CGM от Abbott, Dexcom и Senseonics. Система непрерывно корректирует базальную подачу инсулина под индивидуальные потребности в дозировании и работает на алгоритме twiist Loop, основанном на сообществом разработанном Tidepool Loop.\n\nСистема twiist одобрена для людей с диабетом 1 типа в возрасте от 6 лет и с диабетом 2 типа от 18 лет. Ограниченный запуск интегрированных систем на iOS ожидается до конца 2026 года, а совместимость с Android прогнозируется на начало 2027 года. Цены и покрытие страховкой для связки не раскрыты.\n\nDexcom, основанная в 1999 году и котирующаяся на NASDAQ под тикером DXCM, является компанией, занимающейся непрерывным мониторингом глюкозы. Статья рассматривает соглашение как часть более широкого движения к взаимосовместимым диабетическим устройствам. Тем, кто использует монитор или помпу, стоит проверить совместимость устройств и заранее уточнить у лечащей команды рецепт и покрытие до запуска.",
-    "en": "On December 2, 2026, Sequel Med Tech and Dexcom announced a partnership that will let people with diabetes link Dexcom G7 and Dexcom G7 15 Day glucose monitors to the twiist automated insulin delivery system. According to the companies, this gives patients more room to pick the monitoring technology that fits their needs and daily life.\n\nThe twiist system is made by Sequel Med Tech and is available by prescription in the United States. It already works with CGMs from Abbott, Dexcom and Senseonics. The system continuously adjusts basal insulin delivery to each person's dosing needs and runs on the twiist Loop algorithm, which is built on the community-developed Tidepool Loop.\n\nThe twiist system is approved for people with type 1 diabetes aged 6 and older and for people with type 2 diabetes aged 18 and older. A limited launch of the combined systems on iOS is expected by the end of 2026, while Android compatibility is projected for early 2027. Pricing and insurance coverage for the combined setup have not been disclosed.\n\nDexcom, founded in 1999 and listed on NASDAQ under the ticker DXCM, is a continuous glucose monitoring company. The report places the agreement within a broader movement toward diabetes devices that can be combined. Anyone using a monitor or pump should check device compatibility and confirm prescription and coverage with their care team before the launch.",
-    "kk": "2026 жылдың 2 желтоқсанында Sequel Med Tech және Dexcom серіктестік туралы жариялады. Бұл серіктестік диабеті бар адамдарға Dexcom G7 және Dexcom G7 15 Day глюкоза мониторларын twiist автоматты инсулин жеткізу жүйесімен жалғауға мүмкіндік береді. Компаниялардың айтуынша, бұл өзгеріс пациенттерге өз қажеттілігі мен күнделікті тіршілігіне сай бақылау технологиясын таңдау мүмкіндігін береді.\n\ntwiist жүйесін Sequel Med Tech шығарады, ол АҚШ-та рецепт бойынша сатылады. Ол қазірдің өзінде Abbott, Dexcom және Senseonics CGM жүйелерімен үйлесімді. Жүйе инсулиннің базальды жеткізілуін адамның дозалау қажеттілігіне қарай үздіксіз реттейді және қоғамдық жобаға негізделген Tidepool Loop алгоритмінің негізіндегі twiist Loop алгоритмімен жұмыс істейді.\n\ntwiist жүйесі 1 типті диабеті бар 6 жастан асқан және 2 типті диабеті бар 18 жастан асқан адамдарға арналған. Біріктірілген жүйелердің iOS-та шектеулі іске қосылуы 2026 жылдың соңына дейін күтілуде, ал Android-пен үйлесімділік 2027 жылдың басында жоспарланған. Бірге қолданылатын жүйенің бағасы мен сақтандыру жабылуы әлі жарияланбаған.\n\n1999 жылы құрылған және NASDAQ-та DXCM белгісімен тіркелген Dexcom — үздіксіз глюкоза мониторингі саласындағы компания. Мақалада бұл келісім құрылғыларды біріктіруге бағытталған кеңірек бағыттың бөлігі ретінде сипатталады. Мониторды немесе помпаны қолданатын адамдар іске қосар алдында құрылғылардың үйлесімділігін тексеріп, рецепт пен сақтандыру туралы емдеуші тобымен нақтылаған жөн.",
-    "de": "Am 2. Dezember 2026 gaben Sequel Med Tech und Dexcom eine Partnerschaft bekannt, die Menschen mit Diabetes ermöglicht, die Glukosemessgeräte Dexcom G7 und Dexcom G7 15 Day mit dem automatischen Insulinabgabesystem twiist zu koppeln. Nach Angaben der Unternehmen erhalten Patienten dadurch mehr Spielraum, die Überwachungstechnik zu wählen, die zu ihren Bedürfnissen und ihrem Alltag passt.\n\nDas twiist-System stammt von Sequel Med Tech und ist in den USA auf Rezept erhältlich. Es ist bereits mit CGM-Systemen von Abbott, Dexcom und Senseonics kompatibel. Es passt die basale Insulinabgabe laufend an den individuellen Dosisbedarf an und arbeitet mit dem Algorithmus twiist Loop, der auf dem von einer Community entwickelten Tidepool Loop aufbaut.\n\nZugelassen ist twiist für Menschen mit Typ-1-Diabetes ab 6 Jahren und mit Typ-2-Diabetes ab 18 Jahren. Die integrierten Systeme sollen Ende 2026 zunächst in einem begrenzten Start für iOS verfügbar werden; die Android-Kompatibilität ist für Anfang 2027 vorgesehen. Preise und die Kostenübernahme durch Versicherungen für die Kombination wurden nicht genannt.\n\nDexcom wurde 1999 gegründet, ist an der NASDAQ unter dem Kürzel DXCM gelistet und ist ein Anbieter kontinuierlicher Glukosemessung. Der Bericht ordnet die Vereinbarung in einen breiteren Trend zu miteinander kombinierbaren Diabetesgeräten ein. Betroffene, die ein Messgerät oder eine Pumpe nutzen, sollten die Kompatibilität prüfen und Rezept sowie Kostenübernahme vor dem Start mit ihrem Behandlungsteam klären.",
-    "es": "El 2 de diciembre de 2026, Sequel Med Tech y Dexcom anunciaron una alianza que permite a personas con diabetes vincular los monitores de glucosa Dexcom G7 y Dexcom G7 15 Day con el sistema automatizado de administración de insulina twiist. Según las empresas, el cambio busca dar a los pacientes más libertad para elegir la tecnología de monitoreo que mejor se adapte a sus necesidades y rutina.\n\nEl sistema twiist es fabricado por Sequel Med Tech y se obtiene con receta en Estados Unidos. Ya es compatible con sensores de glucosa de Abbott, Dexcom y Senseonics. Ajusta de forma continua la administración basal de insulina según las necesidades de dosificación de cada persona y funciona con el algoritmo twiist Loop, basado en el Tidepool Loop, desarrollado por la comunidad.\n\nEl sistema twiist está aprobado para personas con diabetes tipo 1 de 6 años en adelante y con diabetes tipo 2 de 18 años en adelante. Se espera que los sistemas integrados tengan un lanzamiento limitado en iOS a finales de 2026, mientras que la compatibilidad con Android está prevista para comienzos de 2027. No se han revelado el precio ni la cobertura del seguro para la combinación.\n\nDexcom, fundada en 1999 y cotizada en el NASDAQ con el símbolo DXCM, es una empresa de monitoreo continuo de glucosa. El artículo presenta el acuerdo como parte de un impulso más amplio hacia dispositivos de diabetes interoperables. Quienes usan un monitor o una bomba deben verificar la compatibilidad de sus equipos y consultar con su equipo de atención la receta y la cobertura antes del lanzamiento."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Ограниченный запуск на iOS",
-      "en": "Limited iOS launch",
-      "kk": "iOS-та шектеулі іске қосу",
-      "de": "Eingeschränkter iOS-Start",
-      "es": "Lanzamiento limitado en iOS"
-     },
-     "v": {
-      "ru": "до конца 2026 года",
-      "en": "by the end of 2026",
-      "kk": "2026 жылдың соңына дейін",
-      "de": "bis Ende 2026",
-      "es": "a finales de 2026"
-     }
-    },
-    {
-     "k": {
-      "ru": "Совместимость с Android",
-      "en": "Android compatibility",
-      "kk": "Android-пен үйлесімділік",
-      "de": "Android-Kompatibilität",
-      "es": "Compatibilidad con Android"
-     },
-     "v": {
-      "ru": "начало 2027 года",
-      "en": "early 2027",
-      "kk": "2027 жылдың басы",
-      "de": "Anfang 2027",
-      "es": "comienzos de 2027"
-     }
-    },
-    {
-     "k": {
-      "ru": "Минимальный возраст для диабета 1 типа",
-      "en": "Minimum age for type 1 diabetes",
-      "kk": "1 типті диабетте ең төменгі жас",
-      "de": "Mindestalter bei Typ-1-Diabetes",
-      "es": "Edad mínima para diabetes tipo 1"
-     },
-     "v": {
-      "ru": "6 лет",
-      "en": "6 years",
-      "kk": "6 жас",
-      "de": "6 Jahre",
-      "es": "6 años"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nZHc_b2M9NQ",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-02",
-   "added": "2026-12-03T04:38:35.764Z",
-   "title": {
-    "ru": "Бариатрическая операция может привести к ремиссии диабета 2 типа, показало долгосрочное исследование",
-    "en": "Weight-loss surgery can put type 2 diabetes into remission, long-term study finds",
-    "kk": "Салмақ жоғалтуға арналған операция 2 типті диабетті ремиссияға апаруы мүмкін, ұзақ мерзімді зерттеу көрсетті",
-    "de": "Gewichtsreduzierende Operation kann Typ-2-Diabetes in Remission bringen, zeigt Langzeitstudie",
-    "es": "La cirugía bariátrica puede llevar la diabetes tipo 2 a remisión, según un estudio a largo plazo"
-   },
-   "text": {
-    "ru": "Долгосрочное исследование показывает, что операции для снижения веса могут привести к ремиссии диабета 2 типа.",
-    "en": "A long-term study finds that weight-loss surgery can lead to remission of type 2 diabetes.",
-    "kk": "Ұзақ мерзімді зерттеу салмақ жоғалтуға арналған операциялар 2 типті диабеттің ремиссиясына әкелуі мүмкін екенін көрсетті.",
-    "de": "Eine Langzeitstudie zeigt, dass Operationen zur Gewichtsreduktion zu einer Remission von Typ-2-Diabetes führen können.",
-    "es": "Un estudio a largo plazo indica que las cirugías para bajar de peso pueden provocar la remisión de la diabetes tipo 2."
-   },
-   "url": "https://pphealthmalaysia.com/2026/12/02/weight-loss-surgery-can-put-type-2-diabetes-into-remission-long-term-study-finds/",
-   "src": "Newswav",
-   "photoQuery": "surgical instruments operating room",
-   "photo": {
-    "id": "u_L2R8hKBXFak",
-    "url": "https://images.unsplash.com/photo-1776104501583-3c83f2adfc3d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OXx8c3VyZ2ljYWwlMjBpbnN0cnVtZW50cyUyMG9wZXJhdGluZyUyMHJvb218ZW58MXwwfHx8MTc5NjI3MjcxN3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Navy Medicine",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/surgeon-in-mask-operating-robotic-surgical-equipment-in-operating-room-L2R8hKBXFak?utm_source=dia_news&utm_medium=referral",
-    "alt": "Surgeon in mask operating robotic surgical equipment in operating room"
-   },
-   "body": {
-    "ru": "2 декабря 2026 года в журнале Diabetes Care опубликованы результаты долгосрочного клинического исследования. Оно показало, что бариатрическая операция, которую также называют метаболической, может надолго перевести сахарный диабет 2 типа в ремиссию у многих пациентов. По итогам многолетнего наблюдения эффект оказался заметно выше, чем у интенсивного медикаментозного лечения с поддержкой образа жизни.\n\nАнализ выполнен в рамках исследования ARMMS-T2D, которое авторы называют самым крупным и самым длительным рандомизированным исследованием метаболической хирургии при диабете 2 типа. В нем участвовали 262 взрослых: 166 были направлены на операцию, а 96 получали интенсивную медицинскую помощь и поддержку образа жизни. Ремиссии достигли 58% участников хирургической группы и 3% из группы медикаментозного и бытового ведения. Наблюдение длилось в среднем (медиана) 11 лет, отдельных пациентов — до 14 лет. Ремиссией считали уровень HbA1c ниже 6,5% без препаратов, снижающих глюкозу.\n\nИсследователи также выявили признаки, связанные с большей вероятностью ремиссии: меньшую длительность диабета до лечения, отсутствие инсулина в начале исследования, меньшее число типов сахароснижающих препаратов и более существенное снижение веса в первый год. Большая продолжительность диабета и больше принимаемых препаратов были связаны с более высоким риском возврата болезни. Авторы подчеркивают, что ремиссия может закончиться, операция подходит не всем, а выборка из 262 человек ограничена.\n\nЭксперты считают, что хирургию стоит рассматривать раньше, а не как крайний вариант после многолетнего лечения лекарствами, но решение должно опираться на индивидуальную оценку: массу тела, ИМТ, длительность диабета, использование инсулина, состояние сердца и почек. Доступ к операции остается неравномерным из-за правил отбора, очередей и страхового покрытия. Операция требует подготовки, контроля питания и пожизненного наблюдения.",
-    "en": "On 2 December 2026, the journal Diabetes Care published findings from a long-term clinical study. It indicates that bariatric surgery, also called metabolic surgery, can bring type 2 diabetes into remission for an extended period in many patients. After years of follow-up, the effect was clearly higher than that of intensive drug treatment combined with lifestyle support.\n\nThe analysis comes from the ARMMS-T2D research alliance, which the researchers describe as the largest and longest randomised study of metabolic surgery for type 2 diabetes. It enrolled 262 adults: 166 were assigned to surgery, and 96 received intensive medical care and lifestyle support. Remission was reached by 58% of the surgical group and by 3% of the group given medical and lifestyle management. Participants were followed for a median of 11 years, with some monitored for up to 14 years. Remission was defined as an HbA1c below 6.5% without blood sugar-lowering medication.\n\nThe researchers also identified factors linked to a greater chance of remission: a shorter time living with diabetes before treatment, no insulin use at the start, fewer types of blood sugar-lowering medicine beforehand, and greater weight loss in the first year. A longer diabetes history and more medications were associated with a higher risk of the disease returning. The authors stress that remission can end, that surgery is not suitable for everyone, and that the group of 262 people is limited in size.\n\nExperts argue that surgery should be considered earlier, rather than as a last resort after years of drug therapy. However, the decision should rest on individual assessment of body weight, BMI, diabetes duration, insulin use, and heart and kidney health. Access to the operation remains uneven because of eligibility rules, waiting lists and insurance coverage. The procedure requires preparation, nutritional monitoring and lifelong follow-up.",
-    "kk": "2026 жылдың 2 желтоқсанында Diabetes Care журналында ұзақ мерзімді клиникалық зерттеудің нәтижелері жарияланды. Онда бариатриялық операцияның, метаболикалық деп те аталатын емнің, көптеген науқаста 2 типті қант диабетін ұзақ уақытқа ремиссияға апара алатыны көрсетілген. Көпжылдық бақылаудан кейін бұл әсер қарқынды дәрілік емнен және өмір салты қолдауынан анық жоғары болды.\n\nТалдау ARMMS-T2D зерттеу альянсынан шыққан; зерттеушілер оны 2 типті қант диабетінде метаболикалық хирургияны зерттейтін ең ірі және ең ұзақ рандомизацияланған сынақ деп сипаттайды. Оған 262 ересек қатысты: 166-сы операцияға бөлінді, ал 96-сы қарқынды медициналық көмек пен өмір салты қолдауын алды. Хирургиялық топтың 58%-ы, ал дәрілік және өмір салты басқаруын алған топтың 3%-ы ремиссияға жетті. Бақылау медиана бойынша 11 жыл, кейбір адамдарда 14 жылға дейін жалғасты. Ремиссия қан қантын төмендететін дәрісіз HbA1c деңгейінің 6,5%-дан төмен болуы ретінде анықталды.\n\nЗерттеушілер ремиссия ықтималдығын арттыратын белгілерді де анықтады: емге дейін диабетпен өмір сүру ұзақтығының қысқа болуы, зерттеу басында инсулин қолданбауы, бұрын қабылданған қант деңгейін төмендететін дәрі түрлерінің азырақ болуы және бірінші жылдағы салмақтың көбірек түсуі. Диабеттің ұзақ тарихы мен дәрілердің көптігі ауру қайта оралу қаупінің жоғарылауымен байланысты болды. Авторлар ремиссияның аяқталуы мүмкін екенін, операцияның барлығына лайық емес екенін және 262 адамдық топтың шағын екенін атап көрсетеді.\n\nСарапшылар хирургияны ұзақ жылдар дәрі қабылдағаннан кейінгі соңғы амал ретінде емес, ертерек қарастыру керек дейді. Бірақ шешім дене салмағы, дене салмағының индексі, диабет ұзақтығы, инсулин қолдану, жүрек пен бүйрек жағдайы сияқты жеке бағалауға негізделуі тиіс. Операцияға қолжетімділік ережелерге, кезекке және сақтандыру жабылуына байланысты әлі де біркелкі емес. Операция дайындықты, тамақтану бақылауын және өмір бойы қадағалауды талап етеді.",
-    "de": "Am 2. Dezember 2026 veröffentlichte die Fachzeitschrift Diabetes Care die Ergebnisse einer langfristigen klinischen Studie. Demnach kann eine bariatrische Operation, die auch metabolische Chirurgie genannt wird, bei vielen Betroffenen einen Typ-2-Diabetes für längere Zeit in die Remission bringen. Nach mehrjähriger Beobachtung lag dieser Effekt deutlich über dem einer intensiven medikamentösen Behandlung in Verbindung mit Lebensstilunterstützung.\n\nDie Auswertung stammt von der ARMMS-T2D-Forschungsallianz, die die Beteiligten als größte und am längsten laufende randomisierte Untersuchung metabolischer Chirurgie bei Typ-2-Diabetes beschreiben. Daran nahmen 262 Erwachsene teil: 166 wurden einer Operation zugeteilt, 96 erhielten intensive medizinische Versorgung und Unterstützung beim Lebensstil. Eine Remission erreichten 58 % der Operationsgruppe und 3 % der Gruppe mit medizinischer und Lebensstil-Behandlung. Die Nachbeobachtung dauerte im Median 11 Jahre, bei einzelnen Personen bis zu 14 Jahre. Remission wurde als HbA1c unter 6,5 % ohne blutzuckersenkende Medikamente definiert.\n\nDie Forschenden ermittelten außerdem Merkmale, die mit einer größeren Remissionschance einhergingen: eine kürzere Diabetesdauer vor der Behandlung, keine Insulinnutzung zu Studienbeginn, weniger Arten blutzuckersenkender Medikamente vorab sowie stärkere Gewichtsabnahme im ersten Jahr. Eine längere Diabetesdauer und mehr Medikamente waren mit einem höheren Rückfallrisiko verbunden. Die Autorinnen und Autoren betonen, dass eine Remission enden kann, die Operation nicht für alle geeignet ist und die Gruppe mit 262 Personen begrenzt ist.\n\nFachleute sprechen sich dafür aus, die Operation früher in Betracht zu ziehen, statt sie erst nach jahrelanger medikamentöser Therapie als letzte Option zu sehen. Die Entscheidung sollte jedoch auf einer individuellen Einschätzung von Körpergewicht, BMI, Diabetesdauer, Insulinbedarf sowie Herz- und Nierengesundheit beruhen. Der Zugang bleibt wegen Zulassungsregeln, Wartelisten und Kostenübernahme ungleich. Der Eingriff erfordert Vorbereitung, Ernährungskontrolle und lebenslange Nachsorge.",
-    "es": "El 2 de diciembre de 2026, la revista Diabetes Care publicó los resultados de un estudio clínico de larga duración. Según sus hallazgos, la cirugía bariátrica, también llamada cirugía metabólica, puede llevar a la diabetes tipo 2 a una remisión prolongada en muchas personas. Tras años de seguimiento, el efecto fue claramente superior al del tratamiento farmacológico intensivo combinado con apoyo al estilo de vida.\n\nEl análisis procede de la alianza de investigación ARMMS-T2D, que los autores describen como el ensayo aleatorizado más grande y de mayor duración sobre cirugía metabólica en diabetes tipo 2. Participaron 262 adultos: 166 fueron asignados a cirugía y 96 recibieron atención médica intensiva y apoyo para el estilo de vida. Alcanzaron la remisión el 58 % del grupo quirúrgico y el 3 % del grupo con manejo médico y de estilo de vida. El seguimiento tuvo una mediana de 11 años, y algunos participantes fueron controlados hasta 14 años. La remisión se definió como una HbA1c inferior al 6,5 % sin medicamentos para bajar la glucosa.\n\nLos investigadores también identificaron factores vinculados a una mayor probabilidad de remisión: menos años viviendo con diabetes antes del tratamiento, no usar insulina al inicio, tomar menos tipos de fármacos para la glucosa previamente y una mayor pérdida de peso durante el primer año. Una historia más larga de diabetes y más medicamentos se relacionaron con un mayor riesgo de recaída. Los autores advierten de que la remisión puede terminar, de que la cirugía no es adecuada para todos y de que el grupo de 262 personas es limitado.\n\nLos expertos sostienen que la cirugía debería considerarse antes, en lugar de reservarla como último recurso tras años de medicación. Sin embargo, la decisión debe basarse en una valoración individual del peso corporal, el IMC, la duración de la diabetes, el uso de insulina y la salud cardiaca y renal. El acceso sigue siendo desigual por las reglas de elegibilidad, las listas de espera y la cobertura de los seguros. La intervención exige preparación, control nutricional y seguimiento de por vida."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Доля участников хирургической группы, достигших ремиссии",
-      "en": "Share of surgical-group participants who reached remission",
-      "kk": "Хирургиялық топ қатысушыларының ремиссияға жеткен үлесі",
-      "de": "Anteil der Teilnehmenden der Operationsgruppe mit Remission",
-      "es": "Proporción del grupo quirúrgico que logró la remisión"
-     },
-     "v": {
-      "ru": "58%",
-      "en": "58%",
-      "kk": "58%",
-      "de": "58 %",
-      "es": "58 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Доля участников группы медикаментозного и бытового лечения, достигших ремиссии",
-      "en": "Share of medical and lifestyle group participants who reached remission",
-      "kk": "Дәрілік және өмір салты емін алған топ қатысушыларының ремиссияға жеткен үлесі",
-      "de": "Anteil der Teilnehmenden der medizinischen und Lebensstil-Gruppe mit Remission",
-      "es": "Proporción del grupo de manejo médico y de estilo de vida que logró la remisión"
-     },
-     "v": {
-      "ru": "3%",
-      "en": "3%",
-      "kk": "3%",
-      "de": "3 %",
-      "es": "3 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Число взрослых участников исследования",
-      "en": "Number of adult participants in the study",
-      "kk": "Зерттеуге қатысқан ересектер саны",
-      "de": "Anzahl erwachsener Teilnehmender der Studie",
-      "es": "Número de adultos participantes en el estudio"
-     },
-     "v": {
-      "ru": "262",
-      "en": "262",
-      "kk": "262",
-      "de": "262",
-      "es": "262"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nnpRP29jPTU",
-   "cat": "research",
-   "stage": "early",
-   "date": "2026-12-02",
-   "added": "2026-12-03T04:38:35.764Z",
-   "title": {
-    "ru": "ПЭТ/КТ может помочь оценить массу бета-клеток и progression диабета 1 типа",
-    "en": "PET/CT imaging may help assess beta-cell mass and type 1 diabetes progression",
-    "kk": "ПЭТ/КТ бета-жасушалар массасын және 1 типті диабеттің дамуын бағалауға көмектесуі мүмкін",
-    "de": "PET/CT-Bildgebung könnte helfen, Beta-Zellmasse und Fortschreiten von Typ-1-Diabetes zu beurteilen",
-    "es": "La imagen por PET/TC podría ayudar a evaluar la masa de células beta y la progresión de la diabetes tipo 1"
-   },
-   "text": {
-    "ru": "Исследование изучает, может ли ПЭТ/КТ-визуализация помочь оценить массу бета-клеток и развитие диабета 1 типа.",
-    "en": "A study explores whether PET/CT imaging could help assess beta-cell mass and the progression of type 1 diabetes.",
-    "kk": "Зерттеу ПЭТ/КТ бейнелеуі бета-жасушалар массасын және 1 типті диабеттің дамуын бағалауға көмектесе ала ма, соны зерттейді.",
-    "de": "Eine Studie untersucht, ob die PET/CT-Bildgebung helfen kann, die Beta-Zellmasse und das Fortschreiten von Typ-1-Diabetes zu beurteilen.",
-    "es": "Un estudio explora si la imagen por PET/TC puede ayudar a evaluar la masa de células beta y la progresión de la diabetes tipo 1."
-   },
-   "url": "https://medicaldialogues.in/diabetes-endocrinology/news/petct-imaging-may-help-assess-beta-cell-mass-and-type-1-diabetes-progression-study-184373",
-   "src": "Medical Dialogues",
-   "photoQuery": "PET scanner hospital room",
-   "photo": {
-    "id": "u_cTH0dAHdqtQ",
-    "url": "https://images.unsplash.com/photo-1778151270757-f3793f65e2de?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OXx8UEVUJTIwc2Nhbm5lciUyMGhvc3BpdGFsJTIwcm9vbXxlbnwxfDB8fHwxNzk2MjcyNzE4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Irshad Pathan",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/hospital-room-with-three-beds-and-medical-equipment-cTH0dAHdqtQ?utm_source=dia_news&utm_medium=referral",
-    "alt": "Hospital room with three beds and medical equipment"
-   },
-   "body": {
-    "ru": "2 декабря 2026 года Medical Dialogues опубликовало материал об исследовании в The Journal of Nuclear Medicine. Работа проверяет, можно ли с помощью ПЭТ/КТ оценить, сколько инсулин-продуцирующих бета-клеток остаётся в поджелудочной железе, и как со временем развивается диабет 1 типа.\n\nИсследователи сравнили людей, живущих с диабетом 1 типа менее семи лет, и тех, у кого болезнь длится семь лет и больше. Каждому участнику делали ПЭТ/КТ с меткой [68Ga]Ga-NODAGA-exendin-4, которая показывает общую массу бета-клеток, и смешанный тест на толерантность к пище, отражающий функцию бета-клеток.\n\nУ группы с меньшей длительностью болезни общая масса бета-клеток была выше: 4,4 ± 1,8 против 2,8 ± 1,3 кБк/МБк (P = 0,012). У этих пациентов также был больше объём поджелудочной железы, меньше жира внутри неё и лучше функция бета-клеток.\n\nАвторы дополнительно рассчитали корреляции массы и функции бета-клеток с объёмом поджелудочной железы и индексом массы тела (ИМТ). В материале не описаны шаги, которые последуют после публикации.",
-    "en": "On 2 December 2026, Medical Dialogues reported on a study in The Journal of Nuclear Medicine. The research tests whether PET/CT scanning can estimate how many insulin-producing beta cells remain in the pancreas, and how type 1 diabetes progresses over time.\n\nThe investigators compared people who had lived with type 1 diabetes for under seven years with those whose disease had lasted seven years or longer. Each participant received a PET/CT scan using the tracer [68Ga]Ga-NODAGA-exendin-4, which measures total beta-cell mass, plus a mixed-meal tolerance test, which reflects beta-cell function.\n\nThe group with the shorter disease duration had higher total beta-cell mass: 4.4 ± 1.8 versus 2.8 ± 1.3 kBq/MBq (P = 0.012). These patients also had a larger pancreatic volume, less fat inside the pancreas, and better beta-cell function.\n\nThe authors also calculated correlations linking beta-cell mass and function with pancreatic volume and body mass index (BMI). The report does not describe any steps that will follow the publication.",
-    "kk": "2026 жылдың 2 желтоқсанында Medical Dialogues The Journal of Nuclear Medicine журналында жарияланған зерттеу туралы хабарлады. Жұмыс ПЭТ/КТ арқылы ұйқы безіндегі инсулин өндіретін бета-жасушалардың қанша қалғанын бағалауға бола ма, соны және 1 типті қант диабетінің уақыт өте қалай дамитынын тексереді.\n\nЗерттеушілер 1 типті қант диабетімен жеті жылдан аз өмір сүрген адамдарды, ауруы жеті жыл немесе одан ұзақ болғандармен салыстырды. Әр қатысушыға бета-жасушалардың жалпы массасын көрсететін [68Ga]Ga-NODAGA-exendin-4 белгісімен ПЭТ/КТ тексеруі, сонымен қатар бета-жасушалардың қызметін бағалайтын аралас тамаққа толеранттылық сынағы жасалды.\n\nАурудың қысқа ұзақтығы бар топта бета-жасушалардың жалпы массасы жоғары болды: 4,4 ± 1,8 қарсы 2,8 ± 1,3 кБк/МБк (P = 0,012). Бұл пациенттердің ұйқы безінің көлемі де үлкенірек, ішіндегі майы аз және бета-жасушалардың қызметі жақсырақ болды.\n\nАвторлар бета-жасушалар массасы мен қызметінің ұйқы безінің көлемі және дене массасының индексі (BMI) арасындағы байланысты да есептеді. Материалда жарияланғаннан кейінгі келесі қадамдар сипатталмаған.",
-    "de": "Am 2. Dezember 2026 berichtete Medical Dialogues über eine Studie im Journal of Nuclear Medicine. Untersucht wird, ob PET/CT abschätzen kann, wie viele insulinproduzierende Beta-Zellen in der Bauchspeicheldrüse noch vorhanden sind, und wie sich Typ-1-Diabetes im Zeitverlauf entwickelt.\n\nDie Forschenden verglichen Menschen, die seit weniger als sieben Jahren mit Typ-1-Diabetes lebten, mit Personen, bei denen die Erkrankung sieben Jahre oder länger bestand. Jede teilnehmende Person erhielt eine PET/CT-Untersuchung mit dem Tracer [68Ga]Ga-NODAGA-exendin-4, der die gesamte Beta-Zell-Masse misst, sowie einen Mixed-Meal-Toleranztest, der die Beta-Zell-Funktion widerspiegelt.\n\nIn der Gruppe mit kürzerer Krankheitsdauer war die gesamte Beta-Zell-Masse höher: 4,4 ± 1,8 gegenüber 2,8 ± 1,3 kBq/MBq (P = 0,012). Diese Patientinnen und Patienten hatten außerdem ein größeres Pankreasvolumen, weniger Fett innerhalb der Bauchspeicheldrüse und eine bessere Beta-Zell-Funktion.\n\nDie Autorinnen und Autoren berechneten zusätzlich Zusammenhänge zwischen Beta-Zell-Masse und -Funktion einerseits sowie Pankreasvolumen und Body-Mass-Index (BMI) andererseits. Der Bericht beschreibt keine Schritte, die auf die Veröffentlichung folgen werden.",
-    "es": "El 2 de diciembre de 2026, Medical Dialogues informó sobre un estudio publicado en The Journal of Nuclear Medicine. La investigación evalúa si la PET/TC puede estimar cuántas células beta productoras de insulina quedan en el páncreas y cómo avanza la diabetes tipo 1 con el tiempo.\n\nLos investigadores compararon a personas que llevaban menos de siete años con diabetes tipo 1 con otras cuya enfermedad duraba siete años o más. A cada participante se le hizo una PET/TC con el trazador [68Ga]Ga-NODAGA-exendin-4, que mide la masa total de células beta, y una prueba de tolerancia a una comida mixta, que refleja la función de estas células.\n\nEl grupo con menor duración de la enfermedad tenía una masa total de células beta más alta: 4,4 ± 1,8 frente a 2,8 ± 1,3 kBq/MBq (P = 0,012). Esas personas presentaban además un volumen pancreático mayor, menos grasa dentro del páncreas y mejor función de las células beta.\n\nLos autores calcularon también correlaciones entre la masa y la función de las células beta, por un lado, y el volumen pancreático y el índice de masa corporal (IMC), por otro. El informe no describe los pasos que seguirán a la publicación."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Общая масса бета-клеток: диабет короче 7 лет против 7 лет и более",
-      "en": "Total beta-cell mass: diabetes under 7 years vs 7 years or more",
-      "kk": "Бета-жасушалардың жалпы массасы: диабет 7 жылдан аз против 7 жыл және одан ұзақ",
-      "de": "Gesamte Beta-Zell-Masse: Diabetes unter 7 Jahren vs. 7 Jahre oder länger",
-      "es": "Masa total de células beta: diabetes de menos de 7 años frente a 7 años o más"
-     },
-     "v": {
-      "ru": "4,4 ± 1,8 против 2,8 ± 1,3 кБк/МБк (P = 0,012)",
-      "en": "4.4 ± 1.8 vs 2.8 ± 1.3 kBq/MBq (P = 0.012)",
-      "kk": "4,4 ± 1,8 қарсы 2,8 ± 1,3 кБк/МБк (P = 0,012)",
-      "de": "4,4 ± 1,8 gegenüber 2,8 ± 1,3 kBq/MBq (P = 0,012)",
-      "es": "4,4 ± 1,8 frente a 2,8 ± 1,3 kBq/MBq (P = 0,012)"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nZHc_b2M9NQ",
-   "cat": "devices",
-   "date": "2026-12-02",
-   "added": "2026-12-03T04:38:35.764Z",
-   "title": {
-    "ru": "Университет Окленда проверит ИИ-помощника по диабету в клиническом испытании",
-    "en": "University of Auckland puts AI diabetes coach to trial",
-    "kk": "Окленд университеті диабет бойынша ЖИ көмекшісін сынаққа салуда",
-    "de": "Universität Auckland testet KI-Diabetes-Coach in einer Studie",
-    "es": "La Universidad de Auckland pone a prueba un entrenador de diabetes con IA"
-   },
-   "text": {
-    "ru": "Университет Окленда начинает испытание ИИ-помощника, который помогает людям с диабетом.",
-    "en": "The University of Auckland is starting a trial of an AI coach for people with diabetes.",
-    "kk": "Окленд университеті диабеті бар адамдарға көмектесетін ЖИ көмекшісінің сынағын бастауда.",
-    "de": "Die Universität Auckland startet eine Studie zu einem KI-Coach für Menschen mit Diabetes.",
-    "es": "La Universidad de Auckland inicia un ensayo de un entrenador con IA para personas con diabetes."
-   },
-   "url": "https://www.mobihealthnews.com/news/anz/university-auckland-puts-ai-diabetes-coach-trial",
-   "src": "MobiHealthNews",
-   "photoQuery": "smartphone health app screen",
-   "local": true,
-   "photo": {
-    "id": "u_hOGKh5qHNAE",
-    "url": "https://images.unsplash.com/photo-1603539947678-cd3954ed515d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8c21hcnRwaG9uZSUyMGhlYWx0aCUyMGFwcCUyMHNjcmVlbnxlbnwxfDB8fHwxNzk2MjcyNzE4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "CARTIST",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/black-smartphone-showing-white-medication-pill-hOGKh5qHNAE?utm_source=dia_news&utm_medium=referral",
-    "alt": "black smartphone showing white medication pill"
-   },
-   "body": {
-    "ru": "Исследователи Оклендского университета испытывают цифрового помощника по здоровью на основе ИИ, который призван помогать людям с диабетом 2 типа придерживаться схемы лечения между визитами к врачу. Материал MobiHealthNews о проекте опубликован 1 декабря 2026 года.\n\nИнструмент под названием DiNa разработан в Оклендском институте биоинженерии. Он формирует персональные рекомендации, сопоставляя данные непрерывного мониторинга глюкозы с записями о приёмах пищи, физической активности и приёме лекарств.\n\nПилотное рандомизированное контролируемое исследование длится три месяца и включает 10 участников. Половина из них использует DiNa, другая половина — mySugr, коммерческое приложение для контроля диабета без функции коучинга. Обе группы получают одинаковые устройства CGM и смарт-часы, чтобы исследователи могли выделить эффект ИИ-коучинга.\n\nВ материале отмечено и ограничение: нынешнее испытание не проверяет прогнозирующие возможности цифрового двойника и не формирует персональные прогнозы уровня глюкозы.\n\nПилот — первый из трёх запланированных этапов испытаний. Более крупные исследования намечены на 2027 год; их результаты должны помочь в разработке как цифрового помощника, так и моделей цифрового двойника.",
-    "en": "Researchers at the University of Auckland are testing an AI-powered digital health coach intended to help people with type 2 diabetes keep to their treatment plans between medical appointments. MobiHealthNews reported on the project on 1 December 2026.\n\nThe tool, called DiNa, was developed at the Auckland Bioengineering Institute. It produces personalised guidance by pairing continuous glucose monitor readings with records of meals, physical activity and medication use.\n\nThe study is an ongoing three-month pilot randomised controlled trial with 10 participants. Half use DiNa, while the other half use mySugr, a commercial diabetes app that offers no coaching. Both groups receive the same CGM devices and smartwatches, so the researchers can isolate the effects of the AI coaching.\n\nThe article also notes a limitation: the current trial does not test DiNa's predictive digital twin capabilities, and it does not generate personalised glucose forecasts.\n\nThis pilot is the first of three planned trial rounds. Larger studies are scheduled for 2027, and their results are expected to inform the development of both the digital coach and the digital twin models.",
-    "kk": "Оклен университетінің зерттеушілері диабеттің 2-түрі бар адамдарға дәрігерге баралар арасында емдеу жоспарын сақтауға көмектесуге арналған, жасанды интеллект негізіндегі цифрлық денсаулық жаттықтырушысын сынап жатыр. MobiHealthNews басылымы жоба туралы материалды 2026 жылғы 1 желтоқсанда жариялады.\n\nDiNa деп аталатын құрал Оклендтегі биоинженерия институтында әзірленді. Ол үздіксіз глюкоза мониторингінің деректерін тамақтану, дене белсенділігі және дәрі-дәрмек қабылдау жазбаларымен біріктіріп, жеке кеңестер береді.\n\nБұл үш айлық рандомизацияланған бақыланатын пилоттық зерттеу, оған 10 қатысушы қатысады. Қатысушылардың жартысы DiNa қолданады, ал қалған жартысы mySugr қолданады — бұл жаттықтыру функциясы жоқ коммерциялық диабетті басқару қосымшасы. Екі топқа да бірдей CGM құрылғылары мен смарт-сағаттар беріледі, сондықтан зерттеушілер жасанды интеллект жаттықтыруының әсерін бөліп көрсете алады.\n\nМатериалда шектеу де атап өтілген: ағымдағы сынақта DiNa-ның болжамдық цифрлық егіз мүмкіндіктері тексерілмейді және жеке глюкоза болжамдары жасалмайды.\n\nБұл пилот — жоспарланған үш сынақ кезеңінің бірінші. Ірі зерттеулер 2027 жылға жоспарланған; олардың нәтижелері цифрлық жаттықтырушыны да, цифрлық егіз модельдерін де әзірлеуге көмектеседі.",
-    "de": "Forschende der University of Auckland testen einen KI-gestützten digitalen Gesundheitscoach, der Menschen mit Typ-2-Diabetes helfen soll, ihren Behandlungsplan zwischen Arztterminen einzuhalten. Über das Projekt berichtete MobiHealthNews am 1. Dezember 2026.\n\nDas Werkzeug mit dem Namen DiNa wurde am Auckland Bioengineering Institute entwickelt. Es erstellt individuelle Empfehlungen, indem es Daten aus der kontinuierlichen Glukosemessung mit Aufzeichnungen zu Mahlzeiten, körperlicher Aktivität und Medikamenteneinnahme kombiniert.\n\nDie laufende Studie ist eine dreimonatige randomisierte kontrollierte Pilotstudie mit 10 Teilnehmenden. Die Hälfte nutzt DiNa, die andere Hälfte die App mySugr, eine kommerzielle Diabetes-App ohne Coaching-Funktion. Beide Gruppen erhalten identische CGM-Geräte und Smartwatches, damit sich die Wirkung des KI-Coachings von anderen Einflüssen trennen lässt.\n\nDer Bericht nennt auch eine Grenze: Die aktuelle Studie prüft nicht die prognostischen Fähigkeiten des digitalen Zwillings und erstellt keine persönlichen Glukoseprognosen.\n\nDie Pilotstudie ist die erste von drei geplanten Studienrunden. Größere Untersuchungen sind für 2027 vorgesehen; ihre Ergebnisse sollen sowohl die Entwicklung des digitalen Coaches als auch der Modelle des digitalen Zwillings voranbringen.",
-    "es": "Investigadores de la Universidad de Auckland están probando un asistente digital de salud basado en inteligencia artificial, diseñado para ayudar a personas con diabetes tipo 2 a seguir sus planes de tratamiento entre citas médicas. MobiHealthNews informó sobre el proyecto el 1 de diciembre de 2026.\n\nLa herramienta, llamada DiNa, fue desarrollada en el Instituto de Bioingeniería de Auckland. Ofrece orientación personalizada combinando los datos del monitoreo continuo de glucosa con registros de comidas, actividad física y uso de medicamentos.\n\nEl estudio es un ensayo piloto aleatorizado y controlado de tres meses, en curso, con 10 participantes. La mitad usa DiNa y la otra mitad usa mySugr, una aplicación comercial para el manejo de la diabetes que no ofrece coaching. Ambos grupos reciben los mismos dispositivos de monitoreo continuo y relojes inteligentes, para que los investigadores puedan aislar los efectos del coaching con IA.\n\nEl artículo señala también una limitación: el ensayo actual no evalúa las capacidades predictivas del gemelo digital de DiNa ni genera pronósticos personalizados de glucosa.\n\nEste piloto es la primera de tres rondas de ensayos previstas. Se programaron estudios más amplios para 2027, cuyos resultados servirán para desarrollar tanto el coach digital como los modelos de gemelo digital."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участники пилотного исследования",
-      "en": "Pilot study participants",
-      "kk": "Пилоттық зерттеудің қатысушылары",
-      "de": "Teilnehmende der Pilotstudie",
-      "es": "Participantes del estudio piloto"
-     },
-     "v": {
-      "ru": "10 человек",
-      "en": "10 people",
-      "kk": "10 адам",
-      "de": "10 Personen",
-      "es": "10 personas"
-     }
-    },
-    {
-     "k": {
-      "ru": "Продолжительность пилотного исследования",
-      "en": "Pilot study duration",
-      "kk": "Пилоттық зерттеудің ұзақтығы",
-      "de": "Dauer der Pilotstudie",
-      "es": "Duración del estudio piloto"
-     },
-     "v": {
-      "ru": "3 месяца",
-      "en": "three months",
-      "kk": "3 ай",
-      "de": "drei Monate",
-      "es": "tres meses"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVp3P29jPTU",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-02",
-   "added": "2026-12-03T04:38:35.764Z",
-   "title": {
-    "ru": "Исследование ECU сравнивает методы лечения гестационного диабета",
-    "en": "ECU study compares gestational diabetes treatments",
-    "kk": "ECU зерттеуі гестациялық диабетті емдеу әдістерін салыстырады",
-    "de": "ECU-Studie vergleicht Behandlungen bei Schwangerschaftsdiabetes",
-    "es": "Estudio de ECU compara tratamientos para la diabetes gestacional"
-   },
-   "text": {
-    "ru": "Исследовательская группа ECU сравнивает различные методы лечения гестационного диабета.",
-    "en": "An ECU research team compares different treatments for gestational diabetes.",
-    "kk": "ECU зерттеу тобы гестациялық диабетті емдеудің әртүрлі әдістерін салыстырады.",
-    "de": "Ein Forscherteam der ECU vergleicht verschiedene Behandlungen von Schwangerschaftsdiabetes.",
-    "es": "Un equipo de investigación de ECU compara distintos tratamientos para la diabetes gestacional."
-   },
-   "url": "https://wisevoter.com/world/us/nc/greenville/2026/12/02/ecu-study-insulin-metformin-gestational-diabetes",
-   "src": "Wisevoter",
-   "photoQuery": "glucose tolerance test tubes",
-   "photo": {
-    "id": "u_0jE8ynV4mis",
-    "url": "https://images.unsplash.com/photo-1606206591513-adbfbdd7a177?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8Z2x1Y29zZSUyMHRvbGVyYW5jZSUyMHRlc3QlMjB0dWJlc3xlbnwxfDB8fHwxNzk2MjcyNzE4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Testalize.me",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/blood-collection-tubes-in-laboratory-rack-0jE8ynV4mis?utm_source=dia_news&utm_medium=referral",
-    "alt": "Rows of medical blood collection tubes with colorful caps in a laboratory rack"
-   },
-   "body": {
-    "ru": "2 декабря 2026 года издание Wisevoter рассказало об исследовании Восточно-Каролинского университета (ECU) в Гринвилле, штат Северная Каролина. Учёные сравнивают два препарата, которые применяют при гестационном диабете: инсулин и метформин. Проект возглавляет доктор Ник Брускей, работа идёт в лаборатории изучения физической работоспособности человека при университете.\n\nИсследователи хотят понять, как каждый из препаратов влияет на плаценту и на клеточный обмен веществ у младенцев. По замыслу авторов, результаты могут помочь врачам выбирать лекарство, которое лучше защищает мать и при этом меньше влияет на ребёнка нежелательным образом. Гестационный диабет возникает только во время беременности и связан с гормональными изменениями, генетикой и избыточным весом.\n\nНациональные институты здравоохранения США (NIH) выделили 3,32 млн долларов на пять лет. Детей обследуют при рождении, в шесть недель, в шесть месяцев и в один год. По анализам крови составляют профиль метаболического здоровья, а также измеряют состав тела и скорость обмена веществ в покое. Над проектом вместе с ECU работают Tufts Medical Center и Oregon Health and Science University.\n\nРезультатов пока нет, и исследование не установило, дают ли инсулин и метформин разные исходы для младенцев. Работа не меняет действующих рекомендаций по лечению. Беременным с гестационным диабетом стоит обсудить варианты лекарств со своим врачом, а будущие данные могут уточнить выбор терапии.",
-    "en": "On December 2, 2026, Wisevoter reported on a study at East Carolina University in Greenville, North Carolina, that is weighing two medicines used against gestational diabetes: insulin and metformin. The project is led by Dr. Nick Broskey and run through the university's Human Performance Lab.\n\nThe researchers want to learn how each drug affects the placenta and the cellular metabolism of infants. According to the team, the findings could help physicians pick the pregnancy medication that best protects the mother while limiting possible side effects for the child. Gestational diabetes appears only during pregnancy and is tied to hormonal shifts, genetics and excess body weight.\n\nThe National Institutes of Health has committed $3.32 million over five years. Babies are checked at birth, at six weeks, at six months and at one year. Blood tests build a metabolic health profile for each child, and the team also measures body composition and resting metabolic rate. ECU is working on the project with Tufts Medical Center and Oregon Health and Science University.\n\nNo results have been published yet, and the study has not determined whether insulin or metformin leads to different outcomes for infants. The work does not change current treatment recommendations. Pregnant patients with gestational diabetes are advised to discuss medication options with their doctors, while future findings may refine how treatments are chosen.",
-    "kk": "2026 жылдың 2 желтоқсанында Wisevoter басылымы Солтүстік Каролина штатының Гринвилл қаласындағы Шығыс Каролина университетінің (ECU) зерттеуі туралы хабарлады. Ғалымдар гестациялық диабетте қолданылатын екі препаратты салыстырып жатыр: инсулин мен метформин. Жобаны доктор Ник Брускей басқарады, жұмыс университеттің адам физикалық жұмысқабілеттілігін зерттеу зертханасында жүріп жатыр.\n\nЗерттеушілер әр препараттың плацентаға және нәрестелердің жасушалық зат алмасуына қалай әсер ететінін білгісі келеді. Авторлардың айтуынша, нәтижелер дәрігерлерге анасын жақсы қорғайтын, әрі балаға зиянды әсері аз дәрі таңдауға көмектесуі мүмкін. Гестациялық диабет тек жүктілік кезінде пайда болады және гормон өзгерістерімен, гендермен және артық салмақпен байланысты.\n\nАҚШ Ұлттық денсаулық сақтау институттары (NIH) бес жылға 3,32 миллион доллар бөлуге уәде берген. Нәрестелер туылғанда, алты аптада, алты айда және бір жаста тексеріледі. Қан анализдері арқылы әр баланың метаболикалық денсаулық профилі жасалады, дене құрамы мен тыныштық күйдегі зат алмасу жылдамдығы да өлшенеді. ECU бұл жобада Tufts Medical Center және Oregon Health and Science University ұйымдарымен бірге жұмыс істейді.\n\nНәтижелер әлі жарияланбаған, ал инсулин мен метформиннің нәрестелерде әртүрлі нәтиже беретіні зерттеу арқылы анықталмаған. Бұл жұмыс қазіргі емдеу ұсынымдарын өзгертпейді. Гестациялық диабетпен жүкті пациенттерге дәрі нұсқалары туралы дәрігерімен кеңесу ұсынылады, ал болашақ деректер таңдауды нақтылауы мүмкін.",
-    "de": "Am 2. Dezember 2026 berichtete das Portal Wisevoter über eine Studie der East Carolina University in Greenville im US-Bundesstaat North Carolina. Die Forschenden vergleichen zwei Medikamente, die bei Schwangerschaftsdiabetes eingesetzt werden: Insulin und Metformin. Geleitet wird das Projekt von Dr. Nick Broskey, durchgeführt im Human Performance Lab der Universität.\n\nZiel ist es herauszufinden, wie sich beide Wirkstoffe auf die Plazenta und den Zellstoffwechsel der Säuglinge auswirken. Die Ergebnisse könnten Ärztinnen und Ärzten helfen, ein Präparat zu wählen, das der Mutter den größten Nutzen bringt und mögliche unerwünschte Effekte beim Kind verringert. Schwangerschaftsdiabetes tritt nur während der Schwangerschaft auf und hängt mit hormonellen Veränderungen, genetischen Faktoren und Übergewicht zusammen.\n\nDie National Institutes of Health (NIH) haben über fünf Jahre 3,32 Millionen US-Dollar zugesagt. Die Kinder werden bei der Geburt, nach sechs Wochen, nach sechs Monaten und nach einem Jahr untersucht. Aus Blutproben wird ein Stoffwechselprofil erstellt; zudem messen die Teams die Körperzusammensetzung und den Grundumsatz. Partner des Projekts sind das Tufts Medical Center und die Oregon Health and Science University.\n\nBislang liegen keine Ergebnisse vor, und die Studie hat noch nicht geklärt, ob Insulin oder Metformin zu unterschiedlichen Verläufen bei Säuglingen führt. Die aktuellen Behandlungsempfehlungen ändern sich durch die Untersuchung nicht. Schwangere mit Schwangerschaftsdiabetes sollten Medikamentenoptionen mit ihrer Ärztin oder ihrem Arzt besprechen; künftige Erkenntnisse könnten die Auswahl verfeinern.",
-    "es": "El 2 de diciembre de 2026, el medio Wisevoter informó sobre un estudio de la Universidad Estatal de East Carolina (ECU) en Greenville, Carolina del Norte. Los investigadores comparan dos medicamentos usados para la diabetes gestacional: insulina y metformina. El proyecto lo dirige el doctor Nick Broskey desde el Laboratorio de Rendimiento Humano de la universidad.\n\nEl equipo quiere saber cómo influye cada fármaco en la placenta y en el metabolismo celular de los bebés. Según los autores, los resultados podrían ayudar a los médicos a elegir la medicación que mejor proteja a la madre y que reduzca posibles efectos no deseados en el niño. La diabetes gestacional solo aparece durante el embarazo y se relaciona con cambios hormonales, genética y exceso de peso.\n\nLos Institutos Nacionales de Salud (NIH) han comprometido 3,32 millones de dólares a lo largo de cinco años. Los bebés se evalúan al nacer, a las seis semanas, a los seis meses y al año. Con análisis de sangre se elabora un perfil de salud metabólica, y también se miden la composición corporal y la tasa metabólica en reposo. ECU trabaja en el proyecto junto con el Tufts Medical Center y la Oregon Health and Science University.\n\nTodavía no hay resultados publicados, y el estudio no ha determinado si la insulina o la metformina producen desenlaces distintos en los bebés. El trabajo no cambia las recomendaciones de tratamiento vigentes. Las embarazadas con diabetes gestacional deben hablar con su médico sobre las opciones de medicamento, ya que las investigaciones siguen en curso."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Финансирование NIH",
-      "en": "NIH funding",
-      "kk": "NIH қаржыландыруы",
-      "de": "NIH-Finanzierung",
-      "es": "Financiación de los NIH"
-     },
-     "v": {
-      "ru": "3,32 млн долларов на пять лет",
-      "en": "$3.32 million over five years",
-      "kk": "бес жылға 3,32 миллион доллар",
-      "de": "3,32 Mio. US-Dollar über fünf Jahre",
-      "es": "3,32 millones de dólares a lo largo de cinco años"
-     }
-    },
-    {
-     "k": {
-      "ru": "Этапы наблюдения за младенцами",
-      "en": "Infant check-ins",
-      "kk": "Нәрестелерді тексеру кезеңдері",
-      "de": "Untersuchungszeitpunkte der Säuglinge",
-      "es": "Momentos de evaluación de los bebés"
-     },
-     "v": {
-      "ru": "рождение, 6 недель, 6 месяцев, 1 год",
-      "en": "Birth, six weeks, six months, one year",
-      "kk": "туылу, 6 апта, 6 ай, 1 жас",
-      "de": "Geburt, sechs Wochen, sechs Monate, ein Jahr",
-      "es": "Al nacer, a las seis semanas, a los seis meses y al año"
-     }
-    }
-   ]
-  },
-  {
-   "id": "n1kcz9vYz01",
-   "cat": "research",
-   "stage": "report",
-   "date": "2026-12-02",
-   "added": "2026-12-03T04:38:35.764Z",
-   "title": {
-    "ru": "На Урале выросло число детей с диабетом первого типа",
-    "en": "Number of children with type 1 diabetes rises in the Urals",
-    "kk": "Орал өңірінде 1 типті диабеті бар балалар саны өсті",
-    "de": "Zahl der Kinder mit Typ-1-Diabetes im Ural steigt",
-    "es": "Aumenta el número de niños con diabetes tipo 1 en los Urales"
-   },
-   "text": {
-    "ru": "Сообщается о росте числа детей с диабетом первого типа в Уральском регионе.",
-    "en": "Reports show a rise in the number of children with type 1 diabetes in the Ural region.",
-    "kk": "Орал өңірінде 1 типті диабеті бар балалар санының өскені туралы хабарланды.",
-    "de": "Berichte zufolge steigt die Zahl der Kinder mit Typ-1-Diabetes in der Region Ural.",
-    "es": "Se informa de un aumento del número de niños con diabetes tipo 1 en la región de los Urales."
-   },
-   "url": "https://glavny.tv/last-news/zdorove/na-urale-chislo-detey-s-diabetom-pervogo-tipa-vyroslo-pochti-vdvoe-za-desyat-let/",
-   "src": "Главный Региональный",
-   "photoQuery": "child glucose sensor",
-   "local": true,
-   "photo": {
-    "id": "u_gKUC4TMhOiY",
-    "url": "https://images.unsplash.com/photo-1518152006812-edab29b069ac?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8bGFib3JhdG9yeSUyMG1pY3Jvc2NvcGV8ZW58MXwwfHx8MTc5NjI3MjcxOXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Ousa Chea",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/white-microscope-on-top-of-black-table-gKUC4TMhOiY?utm_source=dia_news&utm_medium=referral",
-    "alt": "white microscope on top of black table"
-   },
-   "body": {
-    "ru": "Число детей с диабетом первого типа на Урале за последние десять лет почти удвоилось. Об этом сообщила Дарья Мартьянова, главный внештатный детский эндокринолог Минздрава России в Уральском федеральном округе. По ее словам, в 2014 году диагноз был у 2 879 несовершеннолетних, а в 2024-м — у 5 656.\n\nЭксперт выступила на Евразийском международном медицинском форуме и подчеркнула, что болезнь важно выявлять вовремя. Многие родители узнают о диабете лишь тогда, когда ребенку требуется экстренная помощь из-за диабетического кетоацидоза, тяжелого осложнения. Мартьянова предложила более простой и дешевый способ обследования: анализ на гликированный гемоглобин.\n\nВрачи хотят добавить этот показатель в плановые осмотры детей. Анализ планируют делать в возрасте одного, трех, шести, десяти, пятнадцати, шестнадцати и семнадцати лет. Новую кровь брать не придется, так как используется та же проба, что и для общего анализа. По предложенной схеме результат ниже 5,7% не требует дополнительных проверок. Показатель от 5,7% до 6,4% служит поводом сдать дополнительные анализы на сахар и антитела, а выше 6,5% означает направление в больницу.\n\nСпособ сначала протестируют в Свердловской области. Врачи надеются заметить болезнь до появления жалоб и ухудшения самочувствия, что поможет уберечь детей от опасных осложнений, например комы. Специалисты отмечают, что число заболевших детей растет по всей стране. Ученые не связывают это с наследственностью, ведь гены поколения за десять лет не могли так сильно измениться. Сейчас исследуют другие факторы: перенесенные вирусы, питание в раннем детстве и состояние кишечной микрофлоры.\n\nВ статье не сказано, когда этот метод могут внедрить шире пилотного проекта.",
-    "en": "The number of children with type 1 diabetes in the Urals has nearly doubled over the past decade, according to Darya Martyanova, the chief external pediatric endocrinologist of the Russian Ministry of Health for the Ural Federal District. She said 2,879 minors had this diagnosis in 2014, while the figure reached 5,656 in 2024.\n\nMartyanova spoke at the Eurasian International Medical Forum and stressed that the disease must be caught early. Many parents only learn about diabetes when their child urgently needs care for diabetic ketoacidosis, a serious complication. She proposed a simpler and cheaper screening method: testing glycated hemoglobin.\n\nDoctors want to add this measurement to routine check-ups for children, at ages one, three, six, ten, fifteen, sixteen and seventeen. No new blood sample would be needed, since the test would use the same sample taken for a general blood test. Under the proposed scheme, a result below 5.7% requires no further checks. A result between 5.7% and 6.4% would lead to extra tests for blood sugar and antibodies, while a result above 6.5% would mean referral to a hospital.\n\nThe method will first be tested in Sverdlovsk Region. Doctors hope to spot the disease before a child has complaints or feels unwell, which could help prevent dangerous complications such as coma. Specialists say the number of affected children is rising across the country. Scientists do not believe heredity is the cause, since a population's genes could not change so much in ten years. Researchers are now examining other factors, including past viral infections, nutrition in early childhood and the state of the gut microbiota.\n\nThe article does not say when the method could be introduced beyond the pilot.",
-    "kk": "Үрал өңірінде 1-типті қант диабетімен ауыратын балалар саны соңғы он жыл ішінде дерлік екі есеге өсті. Бұл туралы Ресей Денсаулық сақтау министрлігінің Урал федералды округі бойынша бас сыртқы балалар эндокринологі Дарья Мартьянова хабарлады. Оның айтуынша, 2014 жылы бұл диагноз 2 879 кәмелетке толмаған адамда болған, ал 2024 жылы бұл көрсеткіш 5 656-ға жеткен.\n\nМартьянова Еуразиялық халықаралық медициналық форумда сөйлеп, ауруды уақытында анықтаудың маңыздылығын атап өтті. Көптеген ата-ана диабетті баласына диабеттік кетоацидоз сияқты ауыр асқыныс салдарынан шұғыл көмек қажет болғанда ғана біледі. Ол қарапайым әрі арзан тексеру әдісін ұсынды: гликирленген гемоглобинге талдау жасау.\n\nДәрігерлер бұл көрсеткішті балаларды жоспарлы тексеруге қосқысы келеді. Талдау бір, үш, алты, он, он бес, он алты және он жеті жаста жасалмақ. Жаңа қан алудың қажеті жоқ, себебі жалпы талдау үшін алынған сол үлгі пайдаланылады. Ұсынылған схема бойынша нәтиже 5,7%-дан төмен болса, қосымша тексерулер қажет емес. 5,7%-дан 6,4%-ға дейінгі көрсеткіш қант пен антиденелерге қосымша талдау тапсыруға себеп болады, ал 6,5%-дан жоғары нәтиже ауруханаға жолдаманы білдіреді.\n\nӘдіс алдымен Свердлов облысында сыналады. Дәрігерлер баланың шағымы мен нашар самопсезімі пайда болмай тұрып ауруды байқауға үміттенеді, бұл кома сияқты қауіпті асқынулардың алдын алуға көмектеседі. Мамандар ауырған балалар санының елде барлық жерде өсіп жатқанын айтады. Ғалымдар мұның себебін тұқым қуалаушылықтан деп есептемейді, өйткені бір ұрпақтың гендері он жылда мұншалықты өзгере алмайды. Қазір зерттеушілер басқа факторларды тексеріп жатыр: өткен вирустық инфекциялар, ерте балалық шақтағы тамақтану және ішек микрофлорасының жағдайы.\n\nМақалада бұл әдіс пилоттық жобадан кейін қашан кеңінен енгізілетіні айтылмаған.",
-    "de": "Die Zahl der Kinder mit Typ-1-Diabetes im Ural hat sich in den vergangenen zehn Jahren nahezu verdoppelt. Das berichtete Darja Martjanowa, die leitende externe Kinderendokrinologin des russischen Gesundheitsministeriums für den Uralischen Föderationskreis. Ihren Angaben zufolge hatten 2014 insgesamt 2.879 Minderjährige diese Diagnose, im Jahr 2024 waren es 5.656.\n\nMartjanowa sprach auf dem Eurasischen Internationalen Medizinforum und betonte, wie wichtig es sei, die Krankheit rechtzeitig zu erkennen. Viele Eltern erfahren erst von der Erkrankung, wenn ihr Kind wegen einer diabetischen Ketoazidose, einer schweren Komplikation, dringend versorgt werden muss. Sie schlug eine einfachere und günstigere Untersuchung vor: die Bestimmung des glykierten Hämoglobins.\n\nÄrzte wollen diesen Wert in die regulären Vorsorgeuntersuchungen von Kindern aufnehmen. Die Analyse soll im Alter von einem, drei, sechs, zehn, fünfzehn, sechzehn und siebzehn Jahren erfolgen. Es wird kein neues Blut abgenommen, denn verwendet wird dieselbe Probe wie für den allgemeinen Bluttest. Nach dem vorgeschlagenen Schema sind bei einem Wert unter 5,7 Prozent keine weiteren Untersuchungen nötig. Liegt der Wert zwischen 5,7 und 6,4 Prozent, sollen zusätzliche Tests auf Blutzucker und Antikörper folgen. Bei einem Wert über 6,5 Prozent wird das Kind in ein Krankenhaus überwiesen.\n\nDas Verfahren soll zunächst im Gebiet Swerdlowsk erprobt werden. Die Ärzte hoffen, die Krankheit zu erkennen, bevor das Kind Beschwerden hat oder sich schlecht fühlt, und so gefährliche Komplikationen wie ein Koma zu verhindern. Fachleute berichten, dass die Zahl erkrankter Kinder landesweit steigt. Wissenschaftler führen dies nicht auf Vererbung zurück, da sich das Erbgut einer Bevölkerung in zehn Jahren nicht so stark verändern könne. Derzeit werden andere Faktoren untersucht, etwa überstandene Virusinfektionen, die Ernährung in der frühen Kindheit und der Zustand der Darmflora.\n\nDer Artikel nennt keinen Zeitpunkt, zu dem das Verfahren über das Pilotprojekt hinaus eingeführt werden könnte.",
-    "es": "El número de niños con diabetes tipo 1 en los Urales casi se ha duplicado en la última década, según Daria Martiánova, la principal endocrinóloga pediátrica externa del Ministerio de Salud de Rusia para el Distrito Federal de los Urales. Según indicó, en 2014 había 2.879 menores con este diagnóstico, mientras que en 2024 la cifra llegó a 5.656.\n\nMartiánova habló en el Foro Médico Internacional Euroasiático y subrayó que es importante detectar la enfermedad a tiempo. Muchos padres solo se enteran de la diabetes cuando su hijo necesita atención urgente por una cetoacidosis diabética, una complicación grave. Propuso un método de cribado más sencillo y barato: el análisis de la hemoglobina glicosilada.\n\nLos médicos quieren añadir esta medición a los controles rutinarios de los niños, a las edades de uno, tres, seis, diez, quince, dieciséis y diecisiete años. No haría falta extraer sangre nueva, ya que se usaría la misma muestra que para el análisis general de sangre. Según el esquema propuesto, un resultado por debajo del 5,7 % no requiere más pruebas. Entre el 5,7 % y el 6,4 % se harían análisis adicionales de azúcar en sangre y de anticuerpos, y por encima del 6,5 % el niño sería derivado a un hospital.\n\nEl método se probará primero en la región de Sverdlovsk. Los médicos esperan detectar la enfermedad antes de que el niño tenga molestias o se sienta mal, lo que podría ayudar a evitar complicaciones peligrosas como el coma. Los especialistas afirman que el número de niños afectados aumenta en todo el país. Los científicos no creen que la causa sea la herencia, ya que los genes de una población no podrían cambiar tanto en diez años. Los investigadores estudian ahora otros factores, como infecciones virales previas, la alimentación en la primera infancia y el estado de la microbiota intestinal.\n\nEl artículo no indica cuándo podría aplicarse el método más allá del proyecto piloto."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Дети с диагнозом диабет первого типа на Урале в 2014 году",
-      "en": "Children with type 1 diabetes in the Urals, 2014",
-      "kk": "2014 жылы Үралдағы 1-типті диабеті бар балалар",
-      "de": "Kinder mit Typ-1-Diabetes im Ural, 2014",
-      "es": "Niños con diabetes tipo 1 en los Urales, 2014"
-     },
-     "v": {
-      "ru": "2 879",
-      "en": "2,879",
-      "kk": "2 879",
-      "de": "2.879",
-      "es": "2.879"
-     }
-    },
-    {
-     "k": {
-      "ru": "Дети с диагнозом диабет первого типа на Урале в 2024 году",
-      "en": "Children with type 1 diabetes in the Urals, 2024",
-      "kk": "2024 жылы Үралдағы 1-типті диабеті бар балалар",
-      "de": "Kinder mit Typ-1-Diabetes im Ural, 2024",
-      "es": "Niños con diabetes tipo 1 en los Urales, 2024"
-     },
-     "v": {
-      "ru": "5 656",
-      "en": "5,656",
-      "kk": "5 656",
-      "de": "5.656",
-      "es": "5.656"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nRWQj9vYz01",
-   "cat": "community",
-   "stage": "community",
-   "date": "2026-12-02",
-   "added": "2026-12-03T04:38:35.764Z",
-   "title": {
-    "ru": "Более 8500 якутян прошли обучение в «Школах для сахарного диабета» с начала года",
-    "en": "Over 8,500 residents of Yakutia have attended diabetes schools since the start of the year",
-    "kk": "Жылдың басынан бері Якутия тұрғындарының 8500-ден астамы «Қант диабеті мектептерінен» өтті",
-    "de": "Über 8.500 Einwohner Jakutiens haben seit Jahresbeginn an »Diabetesschulen« teilgenommen",
-    "es": "Más de 8.500 habitantes de Yakutia han asistido a las «Escuelas de diabetes» desde principios de año"
-   },
-   "text": {
-    "ru": "С начала года более 8500 жителей Якутии прошли обучение в школах для пациентов с сахарным диабетом.",
-    "en": "Since the start of the year, more than 8,500 residents of Yakutia have completed training at diabetes schools.",
-    "kk": "Жылдың басынан бері Якутияның 8500-ден астam тұрғыны қант диабеті мектептерінен оқуды аяқтады.",
-    "de": "Seit Jahresbeginn haben mehr als 8.500 Einwohner Jakutiens Schulungen an Diabetesschulen absolviert.",
-    "es": "Desde principios de año, más de 8.500 residentes de Yakutia han completado la formación en las escuelas de diabetes."
-   },
-   "url": "https://yk24.ru/2026/12/bolee-8500-yakutyan-proshli-obuchenie-v-shkolah-dlya-saharnogo-diabeta-s-nachala-goda/",
-   "src": "Якутия24",
-   "photoQuery": "school classroom desks",
-   "local": true,
-   "photo": {
-    "id": "u_Qw6wa96IvvQ",
-    "url": "https://images.unsplash.com/photo-1740635341299-3b8e3490f546?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8c2Nob29sJTIwY2xhc3Nyb29tJTIwZGVza3N8ZW58MXwwfHx8MTc5NjI3MjcxOXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Nathan Cima",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-classroom-filled-with-lots-of-desks-and-chairs-Qw6wa96IvvQ?utm_source=dia_news&utm_medium=referral",
-    "alt": "A classroom filled with lots of desks and chairs"
-   },
-   "bodyTried": true
-  },
-  {
    "id": "cure-katie-beth-hand",
    "cat": "cure",
    "stage": "results",
@@ -2672,6 +2131,30 @@ const DIA_NEWS={
   }
  ],
  "seen": [
+  "https://medvestnik.ru/content/news/minzdrav-rf-predlojil-obedinit-subsidii-na-monitoring-glukozy-dlya-detei-i-beremennyh.html",
+  "минздрав рф предложил объединить субсидии на мониторинг глюкозы для детей и беременных",
+  "https://vfokuse.mail.ru/articles/69654682-vrach-myasnikov-predupredil-chto-kashi-byistrogo-prigotovleniya-provotsiruyut-diabet/",
+  "врач мясников предупредил что каши быстрого приготовления провоцируют диабет",
+  "https://www.osnmedia.ru/sport/myasnikov-kashi-bystrogo-prigotovleniya-povyshayut-risk-diabeta/",
+  "мясников каши быстрого приготовления повышают риск диабета",
+  "https://abnews.ru/news/2026/12/7/vrach-nazval-produkt-kotoryj-yavlyaetsya-od",
+  "врач назвал продукт который является одним из главных провокаторов диабета",
+  "https://glavny.tv/last-news/zdorove/vrach-myasnikov-zayavil-chto-kashi-bystrogo-prigotovleniya-grozyat-diabetom/",
+  "мясников раскрыл углеводы в кашах с риском диабета",
+  "https://ulanmedia.ru/news/2705127/",
+  "глава союза композиторов бурятии оценил лечение диабета в ркб им семашко",
+  "https://yakutia-daily.ru/456-budushhih-mam-v-yakutii-poluchili-sistemy-nepreryvnogo-monitoringa-glyukozy-v-2026-godu/",
+  "456 будущих мам в якутии получили системы непрерывного мониторинга глюкозы в 2026 году yakutia daily ru",
+  "https://lenta.news/news/2026/12/07/nazvan-provotsiruyuschiy-diabet-produkt/",
+  "назван провоцирующий диабет продукт",
+  "https://news.ru/society/doktor-myasnikov-nazval-populyarnyj-zavtrak-provociruyushij-razvitie-diabeta",
+  "доктор мясников назвал популярный завтрак провоцирующий развитие диабета",
+  "https://prokazan.ru/ne-u-nas/view/v-kanade-razrabotali-sistemu-dla-rannego-prognoza-osloznenij-diabeta",
+  "в канаде разработали систему для раннего прогноза осложнений диабета",
+  "https://runews24.ru/science/07/12/2026/ii-protiv-amputaczij-kanadskaya-model-predskazhet-risk-oslozhnenij-diabeta",
+  "ии против ампутаций канадская модель предскажет риск осложнений диабета",
+  "https://pnz.ru/health/dispanserizacziya-s-2027-goda-izmenitsya-kak-budut-iskat-rak-diabet-i-gepatit/",
+  "диспансеризация с 2027 года изменится как будут искать рак диабет и гепатит",
   "https://thesouthfirst.com/health/vegetarian-diets-offer-no-clear-advantage-against-diabetes-hypertension-or-heart-disease-study-finds/",
   "вегетарианская диета не даёт явного преимущества против диабета гипертонии и болезней сердца",
   "vegetarian diets offer no clear advantage against diabetes hypertension or heart disease",
@@ -2738,6 +2221,24 @@ const DIA_NEWS={
   "https://www.stapravda.ru/20261203/v_pyatigorskoy_bolnitse_otkryli_shkolu_diabeta_251939.html",
   "в пятигорской больнице открыли школу диабета",
   "diabetes school opens at pyatigorsk hospital",
+  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
+  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
+  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
+  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
+  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
+  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
+  "https://investors.vrtx.com/node/35101/pdf",
+  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
+  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
+  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
+  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
+  "islet transplants with tegoprubart all 12 participants are living without insulin",
+  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
+  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
+  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
+  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
+  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
+  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://lenta.ru/articles/2026/12/03/v-rossii-rasshirili-diagnostiku-diabeta/",
   "в россии расширили диагностику диабета как государство борется с болезнью",
   "russia expands diabetes diagnostics how the state is fighting the disease",
@@ -2773,24 +2274,6 @@ const DIA_NEWS={
   "https://yk24.ru/2026/12/bolee-8500-yakutyan-proshli-obuchenie-v-shkolah-dlya-saharnogo-diabeta-s-nachala-goda/",
   "более 8500 якутян прошли обучение в школах для сахарного диабета с начала года",
   "over 8 500 residents of yakutia have attended diabetes schools since the start of the year",
-  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
-  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
-  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
-  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
-  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
-  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
-  "https://investors.vrtx.com/node/35101/pdf",
-  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
-  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
-  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
-  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
-  "islet transplants with tegoprubart all 12 participants are living without insulin",
-  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
-  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
-  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
-  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
-  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
-  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://gorsite.ru/news/nauka/novosibirskie_uchyenye_sozdali_platformu_dlya_issledovaniy_terapii_diabeta/",
   "новосибирские учёные создали платформу для исследований терапии диабета",
   "novosibirsk scientists create platform for diabetes therapy research",
