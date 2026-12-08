@@ -45,6 +45,15 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 .sections .in::-webkit-scrollbar{display:none}
 .sections button{--c:var(--navy);flex:none;font-family:var(--ui);font-weight:800;font-stretch:85%;font-size:.86rem;text-transform:uppercase;letter-spacing:.03em;color:var(--fg);background:transparent;border:0;border-top:4px solid var(--c);padding:9px 14px 8px;cursor:pointer;white-space:nowrap}
 .sections button[aria-pressed="true"]{background:var(--c);color:#fff}
+.sections button .n{font-family:var(--mono);font-weight:500;font-size:.68rem;letter-spacing:0;margin-left:6px;opacity:.6;vertical-align:1px}
+.sections button[aria-pressed="true"] .n{opacity:.85}
+.sections button:focus-visible{outline:3px solid var(--link);outline-offset:-3px}
+.sections{--fl:0px;--fr:0px}
+.sections.fade-l{--fl:28px}.sections.fade-r{--fr:28px}
+.sections .in{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%)}
+.cat-chip{--c:var(--navy);display:inline-block;background:var(--c);color:#fff;font-family:var(--ui);font-weight:800;font-stretch:85%;text-transform:uppercase;letter-spacing:.03em;padding:3px 9px;border-radius:3px}
+.cat-x{font:inherit;color:var(--link);background:none;border:0;padding:2px 4px;margin-left:6px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.cat-x:focus-visible{outline:2px solid var(--link);outline-offset:2px}
 .sections button:hover:not([aria-pressed="true"]){background:color-mix(in srgb,var(--c) 12%,transparent)}
 
 /* breaking ticker */

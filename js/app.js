@@ -43,10 +43,24 @@ function renderChrome(){
   const F=$("filters");F.replaceChildren();
   const present=new Set(items.map(i=>i.cat));
   for(const key of ["all",...CATS.filter(k=>present.has(k))]){
+    const n=key==="all"?items.length:items.filter(i=>i.cat===key).length;
     const b=el("button",null,key==="all"?u.all:u.cats[key]);b.type="button";b.style.setProperty("--c",key==="all"?"var(--navy)":cvar(key));
+    b.append(el("span","n",String(n)));
     b.setAttribute("aria-pressed",key===cat);b.onclick=()=>setCat(key);F.append(b)}
+  const on=F.querySelector('[aria-pressed="true"]');
+  if(on){const fr=F.getBoundingClientRect(),br=on.getBoundingClientRect();if(br.left<fr.left||br.right>fr.right)F.scrollLeft+=br.left-fr.left-(fr.width-br.width)/2}
+  navFade();
 }
-function setCat(k){cat=k;render();window.scrollTo({top:0,behavior:"smooth"})}
+function navFade(){const F=$("filters"),nav=F.parentElement;nav.classList.toggle("fade-l",F.scrollLeft>4);nav.classList.toggle("fade-r",F.scrollLeft+F.clientWidth<F.scrollWidth-4)}
+$("filters").addEventListener("scroll",navFade,{passive:true});addEventListener("resize",navFade);
+/* a section is the page's address (#research), so it can be shared and the Back button returns to the previous one */
+const catFromHash=()=>{const h=decodeURIComponent(location.hash.slice(1));return CATS.includes(h)?h:"all"};
+function toFeedTop(){const t=document.querySelector(".meta-line");const nav=document.querySelector(".sections").offsetHeight;
+  window.scrollTo({top:t.getBoundingClientRect().top+scrollY-nav-8,behavior:"smooth"})}
+function setCat(k){
+  if(k!==cat){cat=k;open.clear();const h=k==="all"?" ":"#"+k;history.pushState(null,"",h===" "?location.pathname+location.search:h);render()}
+  toFeedTop()}
+addEventListener("popstate",()=>{const k=catFromHash();if(k!==cat){cat=k;open.clear();render();toFeedTop()}});
 
 const ownPhoto=it=>it.photo&&typeof it.photo==="object"&&it.photo.url?it.photo:null;
 function media(it){
@@ -213,7 +227,10 @@ function render(){
     feed.append(box);$("t-count").textContent="";$("t-upd").textContent="";return}
   ticker();
   const list=items.filter(i=>cat==="all"||i.cat===cat);
-  $("t-count").textContent=u.count(list.length);
+  const tc=$("t-count");tc.replaceChildren();
+  if(cat!=="all"){const chip=el("span","cat-chip",u.cats[cat]||cat);chip.style.setProperty("--c",cvar(cat));
+    const x=el("button","cat-x","✕ "+u.all);x.type="button";x.onclick=()=>setCat("all");tc.append(chip,document.createTextNode(" "+u.count(list.length)+" "),x)}
+  else tc.textContent=u.count(list.length);
   const latest=items.reduce((m,i)=>i.added&&i.added>m?i.added:m,"");
   $("t-upd").textContent=latest?`${u.upd}: ${fmtDate(latest.slice(0,10))}`:"";
   const layout=el("div","layout");const main=el("div","maincol");
@@ -256,4 +273,6 @@ posts=[...DIA_NEWS.posts].sort(byDate);
 events=DIA_NEWS.events;
 stats=DIA_NEWS.stats;
 state="ready";
+cat=catFromHash();
 render();
+if(cat!=="all")setTimeout(toFeedTop,0);
