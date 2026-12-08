@@ -259,14 +259,14 @@ async function writeBody(it) {
 Story: "${t}" (outlet: ${it.src}, date: ${it.date})
 Link: ${it.url}
 
-1. Read the original article. Fetch the link; if it is a Google News link or does not open, search the web for the headline and outlet and fetch the original article page.
+1. Read the original article. Fetch the link; if it is a Google News link or does not open (paywall, blocked, error), search the web for the headline and outlet and fetch the original article page. If the original still cannot be read, find a reliable outlet's report on the SAME event (same announcement, study or decision) and use it instead; give its address in "url".
 2. Retell it IN YOUR OWN WORDS (never copy sentences, no quotes longer than a few words): 180–320 words in 3–5 short paragraphs separated by a blank line. Neutral news style: what happened and when, who, the key details and numbers, caveats or limitations, what happens next. Use ONLY facts from the article; give numbers, doses, phases and dates exactly as in the article. No medical advice.
 3. Give the same text in 5 languages: ru, en, kk (Kazakh, Cyrillic), de, es.
 4. Optionally 1–3 key figures from the article as facts: [{"k":{"ru","en","kk","de","es"},"v":{"ru","en","kk","de","es"}}].
 5. If you found the original article at a different address than the link, put it in "url".
 6. A faithful headline (no clickbait) and a 1–2 sentence summary, each in the same 5 languages.
 
-If you cannot open the article or it is not about this story, reply only <none/>.
+Reply only <none/> if no readable report on this story exists at all.
 Otherwise reply at the very end in exactly this format (plain text inside the tags, no JSON, no markdown):
 <url>original article address</url>
 <ru>текст</ru>
@@ -315,7 +315,7 @@ Otherwise reply at the very end in exactly this format (plain text inside the ta
 async function addBodies(items) {
   if (!process.env.ANTHROPIC_API_KEY) return 0;
   const order = [...items].sort((a, b) => String(b.added || "").localeCompare(String(a.added || "")))
-    .filter((it) => !it.body && !it.bodyTried && (it.bodyTries || 0) < MAX_TRIES).slice(0, MAX_BODIES);
+    .filter((it) => !it.body && (it.bodyTries || 0) < MAX_TRIES).slice(0, MAX_BODIES);
   let done = 0, next = 0;
   async function worker() {
     while (next < order.length) {
@@ -332,7 +332,7 @@ async function addBodies(items) {
             if (res.sum && res.sum[l] && !(it.text && String(it.text[l] || "").trim())) it.text = { ...it.text, [l]: res.sum[l] };
           }
           delete it.bodyTries; done++;
-        } else it.bodyTried = true;
+        } else { delete it.bodyTried; it.bodyTries = (it.bodyTries || 0) + 1; }
       } catch (e) { log(`full text "${(it.title.ru || it.title.en || "").slice(0, 40)}": ${e.message}`); it.bodyTries = (it.bodyTries || 0) + 1; }
     }
   }

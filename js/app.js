@@ -248,8 +248,8 @@ async function loadOlder(){
 
 /* Content comes from data/news.js; swap that file (or generate it) to publish a new feed. */
 const byDate=(a,b)=>String(b.date||"").localeCompare(String(a.date||""));
-/* a story is shown only when it can be read here: a full retelling, or at least a summary */
-const readable=x=>{const has=o=>o&&typeof o==="object"?Object.values(o).some(v=>typeof v==="string"&&v.trim()):typeof o==="string"&&o.trim();return x.title&&(has(x.body)||has(x.text))};
+/* a story is shown only when it can be read in full here: it has the editors' retelling ("Read more" opens it in place) */
+const readable=x=>{const has=o=>o&&typeof o==="object"?Object.values(o).some(v=>typeof v==="string"&&v.trim()):typeof o==="string"&&o.trim();return !!(x.title&&has(x.body))};
 const rankKey=x=>{const d=String(x.date||"");return d>todayISO()?String(x.added||d):d};
 items=DIA_NEWS.items.map(x=>Object.assign({},x,{_id:x.id})).filter(readable).sort((a,b)=>rankKey(b).localeCompare(rankKey(a)));
 posts=[...DIA_NEWS.posts].sort(byDate);
