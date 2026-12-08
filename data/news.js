@@ -7,8 +7,280 @@
    events[]: {name, start, end?, place?, url?}: the conference calendar. Empty hides it. */
 const DIA_NEWS={
  "demo": false,
- "updated": "2026-12-08T10:23:15.980Z",
+ "updated": "2026-12-08T13:19:48.542Z",
  "items": [
+  {
+   "id": "nVkdz9vYz01",
+   "cat": "market",
+   "stage": "report",
+   "date": "2026-12-08",
+   "added": "2026-12-08T13:19:48.542Z",
+   "title": {
+    "ru": "Рынок контрольных образцов глюкозы: прогноз до 2035 года",
+    "en": "Glucose control samples market forecast to 2035",
+    "kk": "Глюкоза бақылау үлгілерінің нарығы: 2035 жылға дейінгі болжам",
+    "de": "Markt für Glukose-Kontrollproben: Prognose bis 2035",
+    "es": "Pronóstico del mercado de muestras de control de glucosa hasta 2035"
+   },
+   "text": {
+    "ru": "Аналитический обзор прогнозирует рост рынка контрольных образцов глюкозы на фоне распространённости диабета и тестирования у постели пациента.",
+    "en": "An analytical report projects growth in the glucose control samples market, driven by diabetes prevalence and point-of-care testing.",
+    "kk": "Талдау шолуында диабет таралуы және науқас жанындағы тестілеу есебінен глюкоза бақылау үлгілері нарығының өсуі болжанады.",
+    "de": "Ein Analysebericht prognostiziert Wachstum im Markt für Glukose-Kontrollproben, angetrieben durch die Verbreitung von Diabetes und Point-of-Care-Tests.",
+    "es": "Un informe analítico prevé el crecimiento del mercado de muestras de control de glucosa, impulsado por la prevalencia de la diabetes y las pruebas en el lugar de atención."
+   },
+   "url": "https://www.indexbox.io/ru/blog/glucose-control-specimens-market-forecast-to-2035-demand-accelerates-on-rising-diabetes-prevalence-and-point-of-care-testing-expansion/",
+   "src": "IndexBox",
+   "photoQuery": "blood glucose meter test strips",
+   "photo": {
+    "id": "u_BlgBBf_b_94",
+    "url": "https://images.unsplash.com/photo-1714642596931-2293df25c4a3?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8Ymxvb2QlMjBnbHVjb3NlJTIwbWV0ZXIlMjB0ZXN0JTIwc3RyaXBzfGVufDF8MHx8fDE3OTY3MzU5ODl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Jane Korsak",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/blood-glucose-meter-with-test-strips-BlgBBf_b_94?utm_source=dia_news&utm_medium=referral",
+    "alt": "A blood glucose meter with a lancing device and test strips on white"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "8 декабря 2026 года IndexBox опубликовал прогноз мирового рынка контрольных образцов глюкозы, то есть материалов, с помощью которых лаборатории и производители приборов проверяют точность глюкометров и анализаторов. По оценке, рынок будет расти на 5–7% в год в 2026–2035 годах, а его индекс вырастет со 100 в 2025 году до 180 к 2035 году.\n\nГлавным фактором назван рост числа людей с диабетом: по данным отчёта, в мире более 500 млн взрослых. Спрос также подпитывают распространение тестирования у постели пациента, которое требует частых проверок качества, и ужесточение требований, в частности европейского регламента IVDR и стандарта ISO 15197:2013.\n\nПо структуре расходные материалы, включая жидкие и лиофилизированные контрольные растворы, по оценкам, дают 60–70% стоимости, а интегрированные системы контроля качества набирают популярность. Растут и мультианалитные контроли, которые сочетают глюкозу с HbA1c, лактатом и кетонами. Крупнейший сегмент по конечному использованию — клиническая диагностика (оценочно 35%), далее хирургия и процедурная помощь (15%). Азиатско-Тихоокеанский регион, как ожидается, останется крупнейшим и быстрее всех растущим, а Северная Америка и Европа сохранят лидерство по спросу, связанному с регулированием.\n\nСреди ограничений отчёт называет уязвимость цепочек поставок специализированного сырья, ценовое давление со стороны закупочных организаций, расхождения в регуляторных путях крупных рынков, ограниченное возмещение расходов на контроль качества в ряде регионов и сложность разработки стабильных мультианалитных контролей. Цифры являются прогнозом базового сценария, а не измеренными результатами.",
+    "en": "On December 8, 2026, IndexBox published a forecast for the global glucose control specimen market, the materials that laboratories and device makers use to check how accurately glucose meters and analyzers measure. The market is estimated to grow 5–7% a year over 2026–2035, with its index rising from 100 in 2025 to 180 by 2035.\n\nThe main driver cited is the growing number of people with diabetes, which the report puts at more than 500 million adults worldwide. Demand is also being pushed by the spread of point-of-care testing, which requires frequent quality checks, and by tougher requirements, including the EU's IVDR regulation and the ISO 15197:2013 standard.\n\nBy product, consumables such as liquid and freeze-dried control solutions are estimated to make up 60–70% of value, while integrated quality-control systems are gaining popularity. Multi-analyte controls that combine glucose with HbA1c, lactate and ketones are also growing. By end use, clinical diagnostics is the largest segment, estimated at 35%, followed by surgical and procedural care at 15%. Asia-Pacific is expected to remain the largest and fastest-growing region, while North America and Europe keep their lead in regulation-driven demand.\n\nThe report names several constraints: vulnerable supply chains for specialized raw materials, price pressure from purchasing organizations, diverging regulatory paths in major markets, limited reimbursement for quality control in some regions, and the technical difficulty of making stable multi-analyte controls. The figures are base-case forecasts, not measured results.",
+    "kk": "2026 жылдың 8 желтоқсанында IndexBox глюкоза бақылау үлгілерінің әлемдік нарығы туралы болжам жариялады. Бұл — зертханалар мен құрылғы өндірушілер глюкозаметр мен талдауыштардың өлшеу дәлдігін тексеру үшін пайдаланатын материалдар. Болжам бойынша нарық 2026–2035 жылдары жылына 5–7%-ға өседі, ал оның индексі 2025 жылғы 100-ден 2035 жылға қарай 180-ге дейін көтеріледі.\n\nНегізгі фактор — диабетпен ауыратын адамдар санының артуы; есепте әлемде 500 миллионнан астам ересек адам көрсетілген. Сұранысты пациент жанындағы тестілеудің (point-of-care) таралуы да арттырып отыр, ал мұнда жиі сапа тексерулері қажет. Сонымен қатар талаптар қатаюда: оның ішінде ЕО-ның IVDR регламенті мен ISO 15197:2013 стандарты бар.\n\nҚұрылым бойынша сұйық және лиофилизацияланған бақылау ерітінділері сияқты шығын материалдары шамамен 60–70% құнын құрайды деп бағаланып отыр, ал интеграцияланған сапа бақылау жүйелері танымалдыққа ие болуда. Глюкозаны HbA1c, лактат және кетондармен біріктіретін мультианалиттік бақылаулар да өсуде. Қолдану салası бойынша ең үлкен сегмент — клиникалық диагностика (шамамен 35%), одан кейін хирургия және процедуралық көмек (15%). Азия-Тынық мұхиты аймағы ең ірі әрі ең жылдам өсетін аймақ болып қалады деп күтілуде, ал Солтүстік Америка мен Еуропа реттеуге байланысты сұраныста көш бастайды.\n\nЕсепте бірнеше шектеу аталған: арнайы шикізат жеткізу тізбегінің осалдығы, сатып алу ұйымдарының баға қысымы, ірі нарықтардағы реттеу жолдарының әртүрлілігі, кейбір аймақтарда сапа бақылауына өтемақының шектеулілігі және тұрақты мультианалиттік бақылауларды жасаудың техникалық қиындығы. Сандар — базалық сценарий бойынша болжам, өлшенген нәтижелер емес.",
+    "de": "Am 8. Dezember 2026 veröffentlichte IndexBox eine Prognose für den weltweiten Markt für Glukose-Kontrollproben, also Materialien, mit denen Labore und Gerätehersteller prüfen, wie genau Blutzuckermessgeräte und Analysegeräte messen. Der Markt soll von 2026 bis 2035 jährlich um 5–7 % wachsen; sein Index steigt von 100 im Jahr 2025 auf 180 bis 2035.\n\nAls wichtigster Treiber wird die wachsende Zahl von Menschen mit Diabetes genannt, die der Bericht weltweit auf mehr als 500 Millionen Erwachsene beziffert. Die Nachfrage wird außerdem durch die Ausbreitung des Point-of-Care-Testings angetrieben, das häufige Qualitätsprüfungen erfordert, sowie durch strengere Vorgaben, darunter die EU-Verordnung IVDR und der Standard ISO 15197:2013.\n\nNach Produkt machen Verbrauchsmaterialien wie flüssige und gefriergetrocknete Kontrolllösungen schätzungsweise 60–70 % des Werts aus, während integrierte Qualitätskontrollsysteme an Bedeutung gewinnen. Auch Multianalyt-Kontrollen, die Glukose mit HbA1c, Laktat und Ketonen kombinieren, wachsen. Nach Endanwendung ist die klinische Diagnostik mit geschätzten 35 % das größte Segment, gefolgt von Chirurgie und Eingriffen mit 15 %. Der asiatisch-pazifische Raum dürfte die größte und am schnellsten wachsende Region bleiben, während Nordamerika und Europa bei regulierungsbedingter Nachfrage vorn liegen.\n\nDer Bericht nennt außerdem Bremsfaktoren: anfällige Lieferketten für spezialisierte Rohstoffe, Preisdruck durch Einkaufsorganisationen, voneinander abweichende Zulassungswege in großen Märkten, eingeschränkte Erstattung von Qualitätskontrollen in einigen Regionen sowie die technische Schwierigkeit, stabile Multianalyt-Kontrollen herzustellen. Die Zahlen sind Prognosen eines Basisszenarios und keine gemessenen Ergebnisse.",
+    "es": "El 8 de diciembre de 2026, IndexBox publicó una previsión para el mercado mundial de muestras de control de glucosa, los materiales que laboratorios y fabricantes de equipos usan para comprobar la exactitud de glucómetros y analizadores. Se estima que el mercado crezca entre un 5 % y un 7 % anual entre 2026 y 2035, y que su índice pase de 100 en 2025 a 180 en 2035.\n\nEl principal impulsor citado es el aumento de personas con diabetes, que el informe sitúa en más de 500 millones de adultos en todo el mundo. La demanda también crece con la expansión de las pruebas en el punto de atención, que exigen controles de calidad frecuentes, y con normas más estrictas, como el reglamento europeo IVDR y la norma ISO 15197:2013.\n\nPor productos, los consumibles, como las soluciones de control líquidas y liofilizadas, representarían entre el 60 % y el 70 % del valor, mientras que los sistemas integrados de control de calidad ganan terreno. También crecen los controles multianalito, que combinan glucosa con HbA1c, lactato y cetonas. Por uso final, el diagnóstico clínico es el segmento más grande, con una estimación del 35 %, seguido de la cirugía y los procedimientos, con un 15 %. Se prevé que Asia-Pacífico siga siendo la región más grande y de mayor crecimiento, mientras que Norteamérica y Europa mantienen el liderazgo en la demanda impulsada por la regulación.\n\nEl informe también señala limitaciones: cadenas de suministro vulnerables para materias primas especializadas, presión sobre los precios por parte de las organizaciones compradoras, rutas regulatorias divergentes en grandes mercados, reembolso limitado del control de calidad en algunas regiones y la dificultad técnica de fabricar controles multianalito estables. Las cifras son previsiones de un escenario base, no resultados medidos."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Прогнозируемый среднегодовой рост рынка, 2026–2035",
+      "en": "Forecast average annual market growth, 2026–2035",
+      "kk": "Нарықтың болжамды жылдық орташа өсуі, 2026–2035",
+      "de": "Prognostiziertes jährliches Marktwachstum, 2026–2035",
+      "es": "Crecimiento anual previsto del mercado, 2026–2035"
+     },
+     "v": {
+      "ru": "5–7%",
+      "en": "5–7%",
+      "kk": "5–7%",
+      "de": "5–7 %",
+      "es": "5–7 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Оценочная доля расходных материалов в стоимости рынка",
+      "en": "Estimated share of consumables in market value",
+      "kk": "Нарық құнындағы шығын материалдарының бағаланған үлесі",
+      "de": "Geschätzter Anteil der Verbrauchsmaterialien am Marktwert",
+      "es": "Cuota estimada de los consumibles en el valor del mercado"
+     },
+     "v": {
+      "ru": "60–70%",
+      "en": "60–70%",
+      "kk": "60–70%",
+      "de": "60–70 %",
+      "es": "60–70 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Число взрослых с диабетом в мире (по отчёту)",
+      "en": "Adults with diabetes worldwide (per the report)",
+      "kk": "Әлемдегі диабеті бар ересектер саны (есеп бойынша)",
+      "de": "Erwachsene mit Diabetes weltweit (laut Bericht)",
+      "es": "Adultos con diabetes en el mundo (según el informe)"
+     },
+     "v": {
+      "ru": "более 500 млн",
+      "en": "more than 500 million",
+      "kk": "500 миллионнан астам",
+      "de": "mehr als 500 Millionen",
+      "es": "más de 500 millones"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nUm4_b2M9NQ",
+   "cat": "access",
+   "stage": "campaign",
+   "date": "2026-12-08",
+   "added": "2026-12-08T13:19:48.542Z",
+   "title": {
+    "ru": "Salvați Copiii призывает направить 20% налога на прибыль на строительство первой клиники детского диабета",
+    "en": "Salvați Copiii urges companies to direct 20% of profit tax to finishing the first children's diabetes clinic",
+    "kk": "Salvați Copiii компанияларды пайда салығының 20%-ын балалар диабетіне арналған алғашқы клиниканың құрылысын аяқтауға бағыттауға шақырады",
+    "de": "Salvați Copiii ruft Unternehmen auf, 20 % der Gewinnsteuer für den Bau der ersten Kinderdiabetes-Klinik zu verwenden",
+    "es": "Salvați Copiii pide a las empresas destinar el 20 % del impuesto sobre beneficios a terminar la primera clínica de diabetes infantil"
+   },
+   "text": {
+    "ru": "Благотворительная организация призывает компании направить часть налога на прибыль на завершение строительства первой клиники детского диабета.",
+    "en": "The charity calls on companies to direct part of their profit tax to complete construction of the first children's diabetes clinic.",
+    "kk": "Қайырымдылық ұйымы компанияларды пайда салығының бір бөлігін балалар диабетіне арналған алғашқы клиниканың құрылысын аяқтауға жұмсауға шақырады.",
+    "de": "Die Organisation ruft Unternehmen auf, einen Teil ihrer Gewinnsteuer für den Abschluss des Baus der ersten Kinderdiabetes-Klinik bereitzustellen.",
+    "es": "La organización benéfica pide a las empresas destinar parte de su impuesto sobre beneficios a completar la construcción de la primera clínica de diabetes infantil."
+   },
+   "url": "https://informat.ro/actualitate/salvati-copiii-diabet-zaharat-bucuresti-spitalul-clinic-cf2-151490",
+   "src": "Informat.ro",
+   "photoQuery": "children's hospital building exterior",
+   "local": true,
+   "photo": {
+    "id": "u_sWdaAZ5fXU8",
+    "url": "https://images.unsplash.com/photo-1671108503276-1d3d5ab23a3a?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTB8fHBoYXJtYWN5JTIwc2hlbHZlc3xlbnwxfDB8fHwxNzk2NzM1OTkwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Jeff Trierweiler",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-shelf-filled-with-lots-of-white-and-orange-medicine-bottles-sWdaAZ5fXU8?utm_source=dia_news&utm_medium=referral",
+    "alt": "a shelf filled with lots of white and orange medicine bottles"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "8 декабря 2026 года румынская организация Salvați Copiii обратилась к компаниям в Бухаресте с публичным призывом. Бизнесу предлагается направить до 20% налога на прибыль на завершение строительства первой в стране университетской интегрированной клиники для детей с диабетом, нарушениями питания и метаболическими болезнями. Призыв прозвучал на фоне роста числа детей с диабетом и ожирением.\n\nПо данным организации, в Румынии более 4000 детей живут с диабетом 1 типа, а примерно у трёх из десяти детей наблюдается детское ожирение. Ребёнок с диагнозом диабет 1 типа, поставленным в раннем возрасте, до 18 лет может перенести до 75 000 уколов. Специалисты прогнозируют, что без конкретных мер к 2030 году ожирением могут страдать 500 000 детей в Румынии.\n\nКлиника строится в партнёрстве с клинической больницей CF2 в Бухаресте и Университетом медицины и фармации «Carol Davila»; оценочные инвестиции составляют свыше 1,5 млн евро. После завершения работ в одном месте будут оказывать помощь по нескольким специальностям, а ежегодно клиника сможет обслуживать от 1000 до 1500 детей с диабетом. В отремонтированных помещениях разместится также отделение эндокринологии. По словам организации, работы уже начались: ведутся работы со стенами и электропроводкой.\n\nСогласно румынскому налоговому кодексу, суммы спонсорства вычитаются из налога на прибыль в пределах меньшей из величин: 0,75% оборота или 20% начисленного налога. Компании могут скачать договор спонсорства на сайте организации. Кампания была анонсирована 3 ноября.",
+    "en": "On 8 December 2026, the Romanian organisation Salvați Copiii made a public appeal to companies in Bucharest. It asks businesses to direct up to 20% of their profit tax toward completing the first university-linked integrated clinic for children with diabetes, nutritional and metabolic diseases in Romania. The appeal comes as the number of children with diabetes and obesity keeps rising.\n\nAccording to the organisation, more than 4,000 children in Romania live with type 1 diabetes, and roughly three in ten children are affected by paediatric obesity. A child diagnosed with type 1 diabetes at an early age may have to endure up to 75,000 injections before turning 18. Specialists estimate that, without concrete measures, 500,000 children in Romania will be affected by obesity by 2030.\n\nThe clinic is being built with the C.F.2 Clinical Hospital in Bucharest and the \"Carol Davila\" University of Medicine and Pharmacy, with an estimated investment of over 1.5 million euros. Once finished, it will bring several specialties together in one place and can treat between 1,000 and 1,500 children with diabetes a year. The renovated spaces will also house an endocrinology unit. The organisation says work has already started, including wall and electrical installation work.\n\nUnder Romanian tax rules, sponsorship amounts can be deducted from profit tax, up to the lower of 0.75% of turnover or 20% of the tax due. Companies can download a sponsorship contract from the organisation's website. The campaign was first announced on 3 November.",
+    "kk": "2026 жылғы 8 желтоқсанда румын «Salvați Copiii» ұйымы Бухарестте компанияларға қоғамдық үндеу жасады. Бизнестен табыс салығының 20%-ына дейінгі соманы Румыниядағы қант диабеті, тамақтану және метаболизм аурулары бар балаларға арналған алғашқы университетпен байланысқан интеграцияланған клиниканы аяқтауға бағыттауды сұрайды. Үндеу балалар арасында диабет пен семіздіктің артып келе жатқан кезінде жасалды.\n\nҰйымның мәліметінше, Румыниядағы 4 000-нан астам бала 1-типті қант диабетімен өмір сүреді, ал шамамен он баланың үшеуінде балалар семіздігі байқалады. Ерте жастта 1-типті диабет диагнозы қойылған бала 18 жасқа дейін 75 000-ға дейін инъекцияға төтеп беруі мүмкін. Мамандар шаралар қабылданбаса, 2030 жылға қарай Румыниядағы 500 000 бала семіздікпен ауыратынын болжайды.\n\nКлиника Бухарестегі C.F.2 клиникалық ауруханасымен және «Carol Davila» медицина және фармация университетімен бірлесіп салынуда; болжамды инвестиция 1,5 миллион еуродан асады. Аяқталғаннан кейін бір орында бірнеше мамандық бойынша көмек көрсетіледі және жылына 1000-нан 1500-ге дейін диабетпен ауыратын баланы қабылдай алады. Жаңартылған үй-жайларда эндокринология бөлімі де орналасады. Ұйым мәлімдегенше, жұмыстар басталып кетті: қабырғалар мен электр жүйелерінде жұмыстар жүріп жатыр.\n\nРумын салық ережесіне сәйкес, демеушілік сомалары табыс салығынан айналымның 0,75%-ы немесе есептелген салықтың 20%-ы, қайсысы аз болса, соның шегінде азайтылады. Компаниялар демеушілік шартын ұйымның сайтынан жүктеп ала алады. Науқан туралы алғаш рет 3 қарашада хабарланған.",
+    "de": "Am 8. Dezember 2026 hat die rumänische Organisation Salvați Copiii in Bukarest einen öffentlichen Aufruf an Unternehmen gerichtet. Sie bittet darum, bis zu 20 % der Gewinnsteuer in den Abschluss der ersten universitär angebundenen, integrierten Klinik für Kinder mit Diabetes, Ernährungs- und Stoffwechselerkrankungen in Rumänien zu lenken. Der Aufruf kommt in einer Zeit, in der die Zahl der Kinder mit Diabetes und Adipositas weiter steigt.\n\nLaut der Organisation leben in Rumänien mehr als 4.000 Kinder mit Typ-1-Diabetes, und etwa drei von zehn Kindern sind von Adipositas im Kindesalter betroffen. Ein Kind, bei dem früh Typ-1-Diabetes diagnostiziert wurde, muss unter Umständen bis zum 18. Lebensjahr bis zu 75.000 Injektionen ertragen. Fachleute schätzen, dass bis 2030 ohne konkrete Maßnahmen 500.000 Kinder in Rumänien an Adipositas leiden werden.\n\nDie Klinik entsteht in Partnerschaft mit dem Klinikum C.F.2 in Bukarest und der Universität für Medizin und Pharmazie „Carol Davila“; die geschätzte Investition beträgt über 1,5 Millionen Euro. Nach Fertigstellung sollen mehrere Fachrichtungen unter einem Dach zusammengeführt werden; jährlich könnten 1.000 bis 1.500 Kinder mit Diabetes behandelt werden. Die sanierten Räume beherbergen zudem eine Abteilung für Endokrinologie. Laut Organisation haben die Arbeiten bereits begonnen, darunter Wand- und Elektroinstallationsarbeiten.\n\nNach rumänischem Steuerrecht können Sponsoringbeträge von der Gewinnsteuer abgezogen werden, und zwar höchstens in Höhe des niedrigeren Werts von 0,75 % des Umsatzes oder 20 % der geschuldeten Steuer. Unternehmen können den Sponsoringvertrag auf der Website der Organisation herunterladen. Die Kampagne war bereits am 3. November angekündigt worden.",
+    "es": "El 8 de diciembre de 2026, la organización rumana Salvați Copiii lanzó en Bucarest un llamamiento público a las empresas. Les pide destinar hasta el 20 % de su impuesto sobre beneficios a terminar la primera clínica universitaria integrada de diabetes, nutrición y enfermedades metabólicas infantiles de Rumanía. La petición llega en un momento de aumento de los casos de diabetes y obesidad infantil.\n\nSegún la organización, más de 4.000 niños en Rumanía viven con diabetes tipo 1, y aproximadamente tres de cada diez niños padecen obesidad pediátrica. Un menor diagnosticado de diabetes tipo 1 a una edad temprana puede llegar a recibir hasta 75.000 inyecciones antes de cumplir 18 años. Los especialistas calculan que, sin medidas concretas, 500.000 niños de Rumanía sufrirán obesidad en 2030.\n\nLa clínica se construye junto al Hospital Clínico C.F.2 de Bucarest y la Universidad de Medicina y Farmacia «Carol Davila»; la inversión estimada supera los 1,5 millones de euros. Una vez terminada, reunirá varias especialidades en un mismo lugar y podrá atender entre 1.000 y 1.500 niños con diabetes al año. Los espacios renovados albergarán también una unidad de endocrinología. Según la organización, las obras ya han comenzado, con trabajos en paredes e instalaciones eléctricas.\n\nSegún la normativa fiscal rumana, las cantidades patrocinadas pueden restarse del impuesto sobre beneficios, hasta el menor de estos importes: 0,75 % de la cifra de negocios o 20 % del impuesto debido. Las empresas pueden descargar el contrato de patrocinio desde la web de la organización. La campaña se anunció por primera vez el 3 de noviembre."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Дети с диабетом 1 типа в Румынии",
+      "en": "Children with type 1 diabetes in Romania",
+      "kk": "Румыниядағы 1-типті диабеті бар балалар",
+      "de": "Kinder mit Typ-1-Diabetes in Rumänien",
+      "es": "Niños con diabetes tipo 1 en Rumanía"
+     },
+     "v": {
+      "ru": "более 4000",
+      "en": "more than 4,000",
+      "kk": "4 000-нан астам",
+      "de": "mehr als 4.000",
+      "es": "más de 4.000"
+     }
+    },
+    {
+     "k": {
+      "ru": "Оценочные инвестиции в клинику",
+      "en": "Estimated investment in the clinic",
+      "kk": "Клиниканың болжамды инвестициясы",
+      "de": "Geschätzte Investition in die Klinik",
+      "es": "Inversión estimada en la clínica"
+     },
+     "v": {
+      "ru": "свыше 1,5 млн евро",
+      "en": "over 1.5 million euros",
+      "kk": "1,5 миллион еуродан асады",
+      "de": "über 1,5 Millionen Euro",
+      "es": "más de 1,5 millones de euros"
+     }
+    },
+    {
+     "k": {
+      "ru": "Лимит вычета спонсорства из налога на прибыль",
+      "en": "Cap on sponsorship deduction from profit tax",
+      "kk": "Демеушілік сомасын табыс салығынан азайтудың шегі",
+      "de": "Obergrenze des Sponsoringabzugs von der Gewinnsteuer",
+      "es": "Límite de deducción de patrocinio del impuesto sobre beneficios"
+     },
+     "v": {
+      "ru": "меньшая из величин: 0,75% оборота или 20% начисленного налога",
+      "en": "the lower of 0.75% of turnover or 20% of tax due",
+      "kk": "айналымның 0,75%-ы немесе салықтың 20%-ы, қайсысы аз болса",
+      "de": "der niedrigere Wert aus 0,75 % des Umsatzes oder 20 % der geschuldeten Steuer",
+      "es": "el menor entre 0,75 % de la cifra de negocios o 20 % del impuesto debido"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nFZIP29jPTU",
+   "cat": "access",
+   "stage": "campaign",
+   "date": "2026-12-08",
+   "added": "2026-12-08T13:19:48.542Z",
+   "title": {
+    "ru": "Какие обследования на рак, диабет и болезни сердца можно пройти бесплатно в Алматы",
+    "en": "Free screening for cancer, diabetes and heart disease in Almaty",
+    "kk": "Алматыда онкологияны, диабетті және жүрек ауруларын тегін тексеруден өту мүмкіндігі",
+    "de": "Kostenlose Untersuchungen auf Krebs, Diabetes und Herzkrankheiten in Almaty",
+    "es": "Chequeos gratuitos de cáncer, diabetes y enfermedades cardíacas en Almatý"
+   },
+   "text": {
+    "ru": "Жители Алматы могут бесплатно пройти часть обследований на рак, диабет и болезни сердца.",
+    "en": "Residents of Almaty can get some screening tests for cancer, diabetes and heart disease free of charge.",
+    "kk": "Алматы тұрғындары онкологияға, диабетке және жүрек ауруларына арналған кейбір тексерулерден тегін өте алады.",
+    "de": "Einwohner von Almaty können einige Untersuchungen auf Krebs, Diabetes und Herzkrankheiten kostenlos in Anspruch nehmen.",
+    "es": "Los residentes de Almatý pueden realizarse gratis algunas pruebas de detección de cáncer, diabetes y enfermedades cardíacas."
+   },
+   "url": "https://centralmedia24.kz/rak-diabet-i-bolezni-serdtsa-kakie-obsledovaniya-mozhno-proyti-besplatno-v-almaty/",
+   "src": "Central Media 24/7",
+   "photoQuery": "medical screening clinic reception",
+   "local": true,
+   "photo": {
+    "id": "u_nMyM7fxpokE",
+    "url": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8bWVkaWNhbCUyMHNjcmVlbmluZyUyMGNsaW5pYyUyMHJlY2VwdGlvbnxlbnwxfDB8fHwxNzk2NzM1OTk1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Martha Dominguez de Gouveia",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/hospital-lobby-reception-with-signage-nMyM7fxpokE?utm_source=dia_news&utm_medium=referral",
+    "alt": "hospital lobby reception with signage"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Жители Алматы могут бесплатно проверить состояние сердца, сосудов и зрения, а также выявить некоторые онкологические заболевания до появления первых симптомов, сообщает Central Media 24/7 8 декабря 2026 года. Разъяснения дала врач городской поликлиники № 11 Салтанат Долдаева: она рассказала, какие исследования доступны мужчинам и женщинам, с какого возраста их назначают и требуется ли полис медицинского страхования.\n\nСкрининг, по её словам, нужен для раннего выявления болезней, когда человек ещё не замечает изменений самочувствия. Набор обследований зависит от возраста и пола. Мужчины и женщины от 40 до 76 лет могут проверить давление, ишемическую болезнь сердца, сахарный диабет и глаукому. Женщинам также положены онкоскрininги: на рак шейки матки – с 30 до 74 лет, на рак молочной железы – с 40 до 76 лет.\n\nЛюди от 50 до 76 лет могут пройти проверку на колоректальный рак, а мужчинам этой же группы доступно выявление нарушений мозгового кровообращения. Отдельно предусмотрено обследование на вирусные гепатиты B и C для групп риска: медработников, беременных, пациентов на гемодиализе, а также тех, кто лечится в онкологических, гематологических и трансплантологических отделениях.\n\nПройти скрининг можно в прикреплённой поликлинике. Записаться помогут регистратура, call-центр или цифровые сервисы; сотрудники поликлиник также сами звонят пациентам и приглашают их. Для онкоскринингов полис не нужен: они входят в гарантированный объём бесплатной медицинской помощи (ГОБМП).\n\nДолдаева призвала не откладывать обследование до появления жалоб, поскольку многие болезни на ранних стадиях себя не проявляют. Работнику, который проходит скрининг, предоставляется до трёх дней с сохранением места работы и зарплаты.",
+    "en": "Residents of Almaty can get free checks of the heart, blood vessels and eyesight, and screening for some cancers before the first symptoms appear, Central Media 24/7 reported on 8 December 2026. Saltanat Doldaeva, a doctor at City Polyclinic No. 11, explained which tests are open to men and women, from what age they are offered, and whether a medical insurance policy is required.\n\nAccording to her, screening is meant to catch diseases early, when a person may not yet notice any change in how they feel. The set of tests depends on age and sex. Men and women aged 40 to 76 can be checked for arterial hypertension, coronary heart disease, diabetes mellitus and glaucoma. Women also have separate cancer screenings: for cervical cancer between the ages of 30 and 74, and for breast cancer between 40 and 76.\n\nPeople aged 50 to 76 can be tested for colorectal cancer, and men in the same age group can also be screened for early detection of cerebrovascular disorders. Separately, tests for hepatitis B and C are available to people in risk groups: medical workers, pregnant women, patients on hemodialysis, and those being treated in oncology, hematology or transplant departments.\n\nScreening can be done at the polyclinic to which a patient is assigned. Appointments can be made at the registration desk, through a call center or via digital services; clinic staff also call patients directly to invite them. No medical insurance is needed for oncology screenings, because they fall within the guaranteed volume of free medical care (GOBMP).\n\nDoldaeva urged people not to wait for complaints before getting tested, since many diseases show no signs in their early stages. An employee undergoing screening is entitled to up to three days off, with their job and salary preserved.",
+    "kk": "Алматы тұрғындары жүрек, қан тамырлары мен көру қабілетін, сондай-ақ кейбір онкологиялық ауруларды алғашқы белгілер пайда болғанға дейін тегін тексере алады, деп хабарлайды Central Media 24/7 2026 жылғы 8 желтоқсанда. Қала емханасы № 11 дәрігері Салтанат Долдаева қандай зерттеулер ер және әйел адамдарға қолжетімді екенін, қай жастан бастап ұсынылатынын және медициналық сақтандыру полисі қажет пе, соны түсіндірді.\n\nОның айтуынша, скрининг ауруларды ерте кезеңде анықтауға арналған, сол кезде адам өз денсаулығындағы өзгерісті әлі байқамауы мүмкін. Зерттеулер жиыны жас пен жынысқа байланысты. 40-тан 76 жасқа дейінгі ер және әйел адамдар артериялық гипертония, ишемиялық жүрек ауруы, қант диабеті және глаукоманы тексерте алады. Әйелдерге онкологиялық скрининг бөлек көзделген: жатыр мойны обырына – 30-дан 74 жасқа дейін, сүт безі обырына – 40-тан 76 жасқа дейін.\n\n50-ден 76 жасқа дейінгі адамдар ішек обырына тексеріле алады, ал осы жас тобындағы ер адамдарға ми қан айналымының бұзылыстарын ерте анықтау да қолжетімді. Бөлек, В және С вирустық гепатиттеріне тексеру қауіп тобындағы адамдарға ұсынылады: медицина қызметкерлері, жүкті әйелдер, гемодиализдегі науқастар, сондай-ақ онкологиялық, гематологиялық және трансплантация бөлімдерінде емделетіндер.\n\nСкринингтен пациент бекітілген емханада өтуге болады. Жазылуға тіркеу бөлімі, call-орталық немесе цифрлық сервистер көмектеседі; емхана қызметкерлері науқастарға өздері қоңырау шалып, тексеруге шақырады. Онкологиялық скринингке медициналық сақтандыру қажет емес, себебі олар тегін медициналық көмектің кепілдік берілген көлемі (ГОБМП) аясына кіреді.\n\nДолдаева шағымдар пайда болғанға дейін тексеруді кейінге қалдырмауға шақырды, себебі көптеген аурулар ерте кезеңде білінбейді. Скринингтен өтетін қызметкер жұмыс орны мен жалақысы сақталған күйде үш күнге дейін демалыс алуға құқылы.",
+    "de": "Einwohner von Almaty können laut Central Media 24/7 vom 8. Dezember 2026 Herz, Blutgefäße und Sehkraft kostenlos überprüfen lassen sowie einige Krebsarten erkennen lassen, noch bevor erste Symptome auftreten. Die Ärztin der städtischen Poliklinik Nr. 11, Saltanat Doldaeva, erläuterte, welche Untersuchungen Männern und Frauen offenstehen, ab welchem Alter sie angeboten werden und ob dafür eine Krankenversicherung nötig ist.\n\nDas Screening soll Erkrankungen in einem frühen Stadium aufspüren, in dem man Veränderungen am eigenen Befinden oft noch nicht bemerkt. Welche Untersuchungen infrage kommen, hängt von Alter und Geschlecht ab. Männer und Frauen zwischen 40 und 76 Jahren können sich auf arterielle Hypertonie, koronare Herzkrankheit, Diabetes mellitus und Glaukom untersuchen lassen. Frauen haben zusätzlich Anspruch auf Krebsvorsorge: auf Gebärmutterhalskrebs zwischen 30 und 74 Jahren, auf Brustkrebs zwischen 40 und 76 Jahren.\n\nMenschen zwischen 50 und 76 Jahren können auf Darmkrebs getestet werden; Männer derselben Altersgruppe können zudem auf frühe Störungen der Hirndurchblutung untersucht werden. Gesondert werden Tests auf die Hepatitis-Viren B und C für Risikogruppen angeboten: medizinisches Personal, Schwangere, Dialysepatienten sowie Menschen, die in onkologischen, hämatologischen oder Transplantationsabteilungen behandelt werden.\n\nDas Screening ist in der Poliklinik möglich, der man zugeordnet ist. Termine vereinbaren die Anmeldung, das Call-Center oder digitale Dienste; Klinikmitarbeiter rufen Patienten außerdem selbst an und laden sie ein. Für Krebsvorsorge ist keine Krankenversicherung nötig, da sie zum garantierten Umfang kostenloser medizinischer Hilfe (GOBMP) gehört.\n\nDoldaeva rät, Untersuchungen nicht bis zum Auftreten von Beschwerden aufzuschieben, weil viele Krankheiten im Frühstadium keine Anzeichen zeigen. Beschäftigte, die sich untersuchen lassen, erhalten bis zu drei Tage frei, wobei Arbeitsplatz und Gehalt erhalten bleiben.",
+    "es": "Los residentes de Almaty pueden hacerse gratis controles del corazón, de los vasos sanguíneos y de la vista, así como detectar algunos tipos de cáncer antes de que aparezcan los primeros síntomas, según informó Central Media 24/7 el 8 de diciembre de 2026. La médica de la policlínica municipal n.º 11, Saltanat Doldaeva, explicó qué estudios están disponibles para hombres y mujeres, a partir de qué edad se ofrecen y si hace falta un seguro médico.\n\nSegún ella, el cribado sirve para detectar enfermedades en una etapa temprana, cuando la persona quizá todavía no nota cambios en su estado. Qué pruebas corresponden depende de la edad y el sexo. Hombres y mujeres de 40 a 76 años pueden someterse a exámenes de hipertensión arterial, cardiopatía isquémica, diabetes mellitus y glaucoma. Las mujeres cuentan además con cribados oncológicos: de cáncer de cuello uterino entre los 30 y los 74 años, y de cáncer de mama entre los 40 y los 76.\n\nLas personas de 50 a 76 años pueden hacerse pruebas de cáncer colorrectal; los hombres de ese mismo grupo también pueden acceder a una evaluación para la detección temprana de trastornos de la circulación cerebral. Por separado, las pruebas de hepatitis B y C se ofrecen a grupos de riesgo: personal sanitario, embarazadas, pacientes en hemodiálisis y quienes reciben tratamiento en servicios de oncología, hematología o trasplantes.\n\nEl cribado se puede realizar en la policlínica a la que está adscrito el paciente. Las citas se piden en recepción, por el centro de llamadas o mediante servicios digitales; además, el personal de las policlínicas llama directamente a los pacientes para invitarlos. Para los cribados oncológicos no hace falta seguro médico, ya que están incluidos en el volumen garantizado de atención médica gratuita (GOBMP).\n\nDoldaeva pide no esperar a tener molestias para hacerse el examen, porque muchas enfermedades no dan señales en las fases iniciales. A quienes se someten al cribado se les concede hasta tres días laborables con conservación de su puesto y de su salario."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Возраст для скрининга на диабет, гипертонию и глаукому",
+      "en": "Age range for screening for diabetes, hypertension and glaucoma",
+      "kk": "Қант диабеті, гипертония және глаукома скринингінің жас аралығы",
+      "de": "Altersspanne für Screening auf Diabetes, Hypertonie und Glaukom",
+      "es": "Rango de edad para el cribado de diabetes, hipertensión y glaucoma"
+     },
+     "v": {
+      "ru": "От 40 до 76 лет (мужчины и женщины)",
+      "en": "40 to 76 years (men and women)",
+      "kk": "40-тан 76 жасқа дейін (ер және әйел адамдар)",
+      "de": "40 bis 76 Jahre (Männer und Frauen)",
+      "es": "De 40 a 76 años (hombres y mujeres)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Возраст для скрининга на рак шейки матки",
+      "en": "Age range for cervical cancer screening",
+      "kk": "Жатыр мойны обырына скринингтің жас аралығы",
+      "de": "Altersspanne für das Gebärmutterhalskrebs-Screening",
+      "es": "Rango de edad para el cribado de cáncer de cuello uterino"
+     },
+     "v": {
+      "ru": "С 30 до 74 лет (женщины)",
+      "en": "30 to 74 years (women)",
+      "kk": "30-дан 74 жасқа дейін (әйелдер)",
+      "de": "30 bis 74 Jahre (Frauen)",
+      "es": "De 30 a 74 años (mujeres)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Отпуск для работника, проходящего скрининг",
+      "en": "Leave for an employee undergoing screening",
+      "kk": "Скринингтен өтетін қызметкерге берілетін демалыс",
+      "de": "Freistellung für Beschäftigte bei einer Untersuchung",
+      "es": "Permiso para el trabajador que se somete al cribado"
+     },
+     "v": {
+      "ru": "До трёх дней с сохранением места работы и зарплаты",
+      "en": "Up to three days, with job and salary preserved",
+      "kk": "Үш күнге дейін, жұмыс орны мен жалақысы сақталады",
+      "de": "Bis zu drei Tage, Arbeitsplatz und Gehalt bleiben erhalten",
+      "es": "Hasta tres días, con conservación del puesto y del salario"
+     }
+    }
+   ]
+  },
   {
    "id": "nFJSP29jPTU",
    "cat": "community",
@@ -147,7 +419,16 @@ const DIA_NEWS={
       "es": "al menos el 50 % de los pacientes tratados con hipertensión y diabetes alcanzan las metas de control"
      }
     }
-   ]
+   ],
+   "photo": {
+    "id": "u_FpcSmxE-ug8",
+    "url": "https://images.unsplash.com/photo-1758206523670-67343d3b27eb?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTd8fGJsb29kJTIwcHJlc3N1cmUlMjBtb25pdG9yJTIwY2xpbmljfGVufDF8MHx8fDE3OTY3MzU5OTl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Navy Medicine",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/medical-professional-taking-a-sailors-blood-pressure-FpcSmxE-ug8?utm_source=dia_news&utm_medium=referral",
+    "alt": "Medical professional taking a sailor's blood pressure"
+   },
+   "photoV": 2
   },
   {
    "id": "n2NnP29jPTU",
@@ -196,7 +477,16 @@ const DIA_NEWS={
       "es": "75 %; riesgo de por vida estimado en 90 %"
      }
     }
-   ]
+   ],
+   "photo": {
+    "id": "u_gE6Q1y_OPBg",
+    "url": "https://images.unsplash.com/photo-1737719435022-7329822e7bd6?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8YnJhaW4lMjByZXNlYXJjaCUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5NjczNjAwMXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Ibrahim Jonathan",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-red-brain-sitting-on-top-of-a-metal-tray-gE6Q1y_OPBg?utm_source=dia_news&utm_medium=referral",
+    "alt": "A red brain sitting on top of a metal tray"
+   },
+   "photoV": 2
   },
   {
    "id": "nZjZz9vYz01",
@@ -277,7 +567,16 @@ const DIA_NEWS={
       "es": "restauró la secreción de glucagón, por encima de la de animales sanos"
      }
     }
-   ]
+   ],
+   "photo": {
+    "id": "u_0jE8ynV4mis",
+    "url": "https://images.unsplash.com/photo-1606206591513-adbfbdd7a177?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8bGFib3JhdG9yeSUyMHRlc3QlMjB0dWJlc3xlbnwxfDB8fHwxNzk2NzM2MDAzfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Testalize.me",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/blood-collection-tubes-in-laboratory-rack-0jE8ynV4mis?utm_source=dia_news&utm_medium=referral",
+    "alt": "Rows of medical blood collection tubes with colorful caps in a laboratory rack"
+   },
+   "photoV": 2
   },
   {
    "id": "nRkSj9vYz01",
@@ -303,12 +602,12 @@ const DIA_NEWS={
    "src": "UA.NEWS",
    "photoQuery": "injection pen medication close-up",
    "photo": {
-    "id": "u_TzKc7FGaL7Y",
-    "url": "https://images.unsplash.com/photo-1745939921744-ba8ef27940bf?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8aW5qZWN0aW9uJTIwcGVuJTIwbWVkaWNhdGlvbiUyMGNsb3NlLXVwfGVufDF8MHx8fDE3OTY3MjQzODZ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Haberdoedas",
+    "id": "u_9RuzM2chEws",
+    "url": "https://images.unsplash.com/photo-1763142842671-573188baaabd?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8aW5qZWN0aW9uJTIwcGVuJTIwbWVkaWNhdGlvbiUyMGNsb3NlLXVwfGVufDF8MHx8fDE3OTY3MzYwMjF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Julia Taubitz",
     "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-semaglutide-injection-pen-is-shown-TzKc7FGaL7Y?utm_source=dia_news&utm_medium=referral",
-    "alt": "A semaglutide injection pen is shown"
+    "link": "https://unsplash.com/photos/three-injection-pens-with-colored-caps-on-table-9RuzM2chEws?utm_source=dia_news&utm_medium=referral",
+    "alt": "Three injection pens with colored caps on table"
    },
    "body": {
     "ru": "Исследователи из Case Western Reserve University (США) связали начало приема препаратов GLP-1 со снижением на 22% риска смерти или госпитализации из-за сердечной недостаточности. Результаты опубликованы в Journal of the American Heart Association. Речь идет о ветеранах с диабетом 2 типа, ожирением и сердечной недостаточностью с сохраненной фракцией выброса, при которой сердце перекачивает кровь нормально, но недостаточно наполняется ею.\n\nУченые использовали медицинские записи больничной системы Министерства по делам ветеранов США, в которую входят около 170 учреждений. Они изучили данные более 179 тысяч ветеранов с перечисленными состояниями, а за пациентами наблюдали примерно 18 месяцев.\n\nДля сравнения отобрали пациентов с ожирением, которые начинали новое лечение диабета: 1 024 человека начали принимать GLP-1, а 796 — другие распространенные таблетки от диабета. По мнению исследователей, возможная польза для сердца может быть связана не только со снижением веса.\n\nОграничения: 96% участников были мужчинами, средний возраст составлял около 70 лет, поэтому выводы могут не в равной степени относиться к женщинам. В статье не описаны дальнейшие шаги или изменения рекомендаций по лечению.",
@@ -366,7 +665,8 @@ const DIA_NEWS={
       "es": "unos 18 meses"
      }
     }
-   ]
+   ],
+   "photoV": 2
   },
   {
    "id": "nVVE_b2M9NQ",
@@ -392,12 +692,12 @@ const DIA_NEWS={
    "photoQuery": "smartphone glucose monitoring app",
    "local": true,
    "photo": {
-    "id": "u_LVE7Ao6YXqE",
-    "url": "https://images.unsplash.com/photo-1627242469445-0fdd1ecfdfcc?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NXx8c21hcnRwaG9uZSUyMGdsdWNvc2UlMjBtb25pdG9yaW5nJTIwYXBwfGVufDF8MHx8fDE3OTY3MjQzODZ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Maccy",
+    "id": "u_fAdhzcL2tiM",
+    "url": "https://images.unsplash.com/photo-1573542544971-1b42ce07cf1e?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OXx8c21hcnRwaG9uZSUyMGdsdWNvc2UlMjBtb25pdG9yaW5nJTIwYXBwfGVufDF8MHx8fDE3OTY3MzYwMjR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Patrick Loonstra",
     "license": "Unsplash",
-    "link": "https://unsplash.com/photos/black-android-smartphone-on-brown-wooden-table-LVE7Ao6YXqE?utm_source=dia_news&utm_medium=referral",
-    "alt": "black android smartphone on brown wooden table"
+    "link": "https://unsplash.com/photos/black-android-smartphone-fAdhzcL2tiM?utm_source=dia_news&utm_medium=referral",
+    "alt": "black Android smartphone"
    },
    "bodyTried": true,
    "body": {
@@ -456,7 +756,8 @@ const DIA_NEWS={
       "es": "hasta 500 000 sistemas al mes"
      }
     }
-   ]
+   ],
+   "photoV": 2
   },
   {
    "id": "n9YYz9vYz01",
@@ -482,12 +783,12 @@ const DIA_NEWS={
    "src": "Market.us Media",
    "photoQuery": "tubeless insulin pump device",
    "photo": {
-    "id": "u_0rXHOonM9Ug",
-    "url": "https://images.unsplash.com/photo-1683027611367-055941a0380d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8dHViZWxlc3MlMjBpbnN1bGluJTIwcHVtcCUyMGRldmljZXxlbnwxfDB8fHwxNzk2NzI0Mzg2fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sweet Life",
+    "id": "u_qYqmbQwwXJo",
+    "url": "https://images.unsplash.com/photo-1630531210843-d6f343ad1f90?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTB8fG1lZGljYWwlMjB0ZWNobm9sb2d5JTIwZGV2aWNlfGVufDF8MHx8fDE3OTY3MzYwMjl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Stephen Andrews",
     "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-person-holding-an-insulin-injection-0rXHOonM9Ug?utm_source=dia_news&utm_medium=referral",
-    "alt": "a person holding an insulin injection"
+    "link": "https://unsplash.com/photos/white-digital-device-at-2-00-qYqmbQwwXJo?utm_source=dia_news&utm_medium=referral",
+    "alt": "white digital device at 2 00"
    },
    "body": {
     "ru": "Аналитическая компания Market.us Media 7 декабря 2026 года опубликовала прогноз, согласно которому мировой рынок безтрубочных инсулиновых помп может вырасти примерно до 15,2 млрд долларов к 2035 году. По оценке, в 2025 году объём рынка составлял 2,9 млрд долларов, а среднегодовой темп роста в 2026–2035 годах ожидается на уровне 18,1%.\n\nТакие устройства носятся на коже и подают инсулин через небольшую канюлю под кожу, без внешних трубок. Обычно система состоит из одноразового модуля и беспроводного контроллера или приложения на смартфоне; некоторые модели совместимы с датчиками непрерывного мониторинга глюкозы и могут автоматически корректировать доставку инсулина.\n\nВ 2025 году Северная Америка занимала более 45,9% рынка с выручкой около 1,3 млрд долларов. Одноразовые патч-помпы составили 56,2% сегмента по типу, пациенты с диабетом 1 типа — 64,2% по применению, а домашний уход лидировал среди конечных пользователей с долей 42,5%.\n\nВ отчёте упоминается рандомизированное исследование с участием 194 взрослых с диабетом 1 типа: время пребывания в целевом диапазоне глюкозы оказалось больше при безтрубочной автоматизированной доставке, чем при обычной помповой терапии с мониторингом. Также указано, что рекомендации Американской диабетической ассоциации на 2026 год называют автоматизированную доставку инсулина предпочтительным методом для нескольких групп.\n\nВажно учитывать, что цифры — прогнозы коммерческой исследовательской компании, а не официальная статистика. Срок ношения и подходящность зависят от модели, одобренных показаний и рекомендаций врача; например, модуль Omnipod 5 рассчитан примерно на 72 часа. Авторы ожидают дальнейшего роста, при этом доступность по цене, совместимость устройств и общий доступ могут расширить применение.",
@@ -527,6 +828,81 @@ const DIA_NEWS={
       "kk": "45,9%-дан астам, табысы шамамен 1,3 млрд доллар",
       "de": "über 45,9 %, Umsatz etwa 1,3 Mrd. US-Dollar",
       "es": "más del 45,9 %, con ingresos de unos 1.300 millones de dólares"
+     }
+    }
+   ],
+   "photoV": 2
+  },
+  {
+   "id": "nGxOP29jPTU",
+   "cat": "community",
+   "stage": "policy",
+   "date": "2026-12-07",
+   "added": "2026-12-08T13:19:48.542Z",
+   "title": {
+    "ru": "Суд признал незаконным заключение о годности мужчины с диабетом, мобилизованного после ВВК",
+    "en": "Court rules fitness conclusion for man with diabetes and stomach ulcer unlawful",
+    "kk": "Сот қант диабеті мен асқазан жарасы бар ер адамға қатысты жарамдылық қорытындысын заңсыз деп таныды",
+    "de": "Gericht erklärt Tauglichkeitsgutachten für Mann mit Diabetes und Magengeschwür für rechtswidrig",
+    "es": "Un tribunal declara ilegal el dictamen de aptitud de un hombre con diabetes y úlcera gástrica"
+   },
+   "text": {
+    "ru": "Суд признал незаконным заключение о годности мужчины с диабетом и язвой желудка, который был мобилизован на следующий день после ВВК.",
+    "en": "A court found unlawful the fitness conclusion for a man with diabetes and a stomach ulcer, who was mobilized the day after a medical commission.",
+    "kk": "Сот қант диабеті мен асқазан жарасы бар ер адамды медициналық комиссиядан кейінгі күні жұмылдырғанын және оның жарамдылық қорытындысын заңсыз деп таныды.",
+    "de": "Ein Gericht hat das Tauglichkeitsgutachten für einen Mann mit Diabetes und Magengeschwür als rechtswidrig eingestuft; er wurde am Tag nach der ärztlichen Untersuchung mobilisiert.",
+    "es": "Un tribunal declaró ilegal el dictamen de aptitud de un hombre con diabetes y úlcera gástrica, que fue movilizado al día siguiente de la comisión médica."
+   },
+   "url": "https://sud.ua/ru/news/sudova-praktyka/379684-cholovika-z-tsukrovym-diabetom-i-vyrazkoiu-shlunku-mobilizuvaly-nastupnoho-dnia-pislia-vlk-sud-vyznav-nezakonnym-vysnovok-pro-prydatnist",
+   "src": "Судово-юридична газета",
+   "photoQuery": "medical examination document",
+   "photo": {
+    "id": "u_8WYkI3cEZm8",
+    "url": "https://images.unsplash.com/photo-1758691461990-03b49d969495?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8bWVkaWNhbCUyMGV4YW1pbmF0aW9uJTIwZG9jdW1lbnR8ZW58MXwwfHx8MTc5NjczNTk5Nnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Vitaly Gariev",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/doctor-writing-on-a-patients-chart-8WYkI3cEZm8?utm_source=dia_news&utm_medium=referral",
+    "alt": "Doctor writing on a patient's chart"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Черниговский окружной административный суд частично удовлетворил иск мужчины, которого призвали на службу на следующий день после ВВК. По описанию, его сначала остановила полиция и направили на ВВК, а на следующий день мобилизовали.\n\nСправка ВВК от 11 февраля 2026 года содержала два диагноза: сахарный диабет 2-го типа без осложнений и без нарушения функций, а также хроническую язву двенадцатиперстной кишки без кровотечения или перфорации и без нарушения функций.\n\nСуд признал медицинское обследование ненадлежащим и отменил справку ВВК. Он также признал противоправными действия внештатной ВВК городской больницы № 3 при проведении обследования и определении годности к военной службе.\n\nНа этом этапе суд не отменил приказ о призыве, сославшись на правовую позицию Верховного Суда. Дело № 620/3006/26.",
+    "en": "The Chernihiv District Administrative Court partly upheld the claim of a man who was called up for service the day after a military medical commission (VVK). According to the report, police first stopped him and sent him to a VVK, and the next day he was mobilized.\n\nA VVK certificate dated 11 February 2026 listed two diagnoses: type 2 diabetes mellitus without complications and without functional disturbances, and a chronic duodenal ulcer without bleeding or perforation and without functional impairment.\n\nThe court found the medical examination improper and annulled the VVK certificate. It also ruled unlawful the actions of the non-staff VVK at City Hospital No. 3 in conducting the examination and determining fitness for military service.\n\nAt this stage, the court did not cancel the mobilization order, citing a legal position of the Supreme Court. Case No. 620/3006/26.",
+    "kk": "Чернигов окружной әкімшілік соты әскерге шақырылған бір адамның талабын ішінара қанағаттандырды. Ол ВВК-дан кейін келесі күні жұмылдырылған. Баяндамаға сәйкес, оны алдымен полиция тоқтатып, ВВК-ға жіберген, ал келесі күні мобилизациялаған.\n\n2026 жылғы 11 ақпандағы ВВК анықтамасында екі диагноз көрсетілген: асқынусыз және функция бұзылыссыз 2-типті қант диабеті, сондай-ақ қан кетусіз немесе перфорациясыз, функция бұзылыссыз созылмалы он екіелі ішек жарасы.\n\nСот медициналық тексеруді дұрыс емес деп тауып, ВВК анықтамасын жойды. Сонымен қатар ол Қала ауруханасы № 3-тің сыртқы ВВК-сының тексеру жүргізу және әскери қызметке жарамдылығын анықтау әрекеттерін заңсыз деп таныды.\n\nБұл кезеңде сот Жоғарғы Соттың құқықтық ұстанымына сілтеме жасап, жұмылдыру бұйрығын жойған жоқ. Іс № 620/3006/26.",
+    "de": "Das Bezirksverwaltungsgericht Tschernihiw hat der Klage eines Mannes teilweise stattgegeben, der am Tag nach einer Militärärztlichen Kommission (VVK) zum Dienst einberufen wurde. Dem Bericht zufolge hielt ihn zunächst die Polizei an und schickte ihn zur VVK; am folgenden Tag wurde er mobilisiert.\n\nEine VVK-Bescheinigung vom 11. Februar 2026 nannte zwei Diagnosen: Diabetes mellitus Typ 2 ohne Komplikationen und ohne Funktionsstörungen sowie ein chronisches Zwölffingerdarmgeschwür ohne Blutung oder Perforation und ohne Funktionseinschränkung.\n\nDas Gericht befand die medizinische Untersuchung für unzulänglich und hob die VVK-Bescheinigung auf. Außerdem erklärte es das Handeln der externen VVK des Stadtkrankenhauses Nr. 3 bei Durchführung der Untersuchung und Feststellung der Tauglichkeit für rechtswidrig.\n\nDas Gericht hob die Einberufungsanordnung in dieser Phase nicht auf und berief sich dabei auf eine Rechtsauffassung des Obersten Gerichtshofs. Aktenzeichen: 620/3006/26.",
+    "es": "El Tribunal Administrativo de Distrito de Chernígov admitió en parte la demanda de un hombre que fue llamado a filas al día siguiente de una comisión médico-militar (VVK). Según el informe, primero lo detuvo la policía y lo envió a la VVK; al día siguiente fue movilizado.\n\nUn certificado de la VVK con fecha del 11 de febrero de 2026 recogía dos diagnósticos: diabetes mellitus tipo 2 sin complicaciones y sin alteraciones funcionales, y una úlcera crónica de duodeno sin sangrado ni perforación y sin deterioro funcional.\n\nEl tribunal consideró inadecuado el examen médico y anuló el certificado de la VVK. También declaró ilegales las actuaciones de la VVK no permanente del Hospital Municipal n.º 3 al realizar el examen y determinar la aptitud para el servicio militar.\n\nEn esta fase, el tribunal no anuló la orden de movilización, citando una posición jurídica del Tribunal Supremo. Caso n.º 620/3006/26."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Дата справки ВВК",
+      "en": "Date of the VVK certificate",
+      "kk": "ВВК анықтамасының күні",
+      "de": "Datum der VVK-Bescheinigung",
+      "es": "Fecha del certificado de la VVK"
+     },
+     "v": {
+      "ru": "11 февраля 2026 года",
+      "en": "11 February 2026",
+      "kk": "2026 жылғы 11 ақпан",
+      "de": "11. Februar 2026",
+      "es": "11 de febrero de 2026"
+     }
+    },
+    {
+     "k": {
+      "ru": "Номер дела",
+      "en": "Case number",
+      "kk": "Іс нөмірі",
+      "de": "Aktenzeichen",
+      "es": "Número de caso"
+     },
+     "v": {
+      "ru": "№ 620/3006/26",
+      "en": "No. 620/3006/26",
+      "kk": "№ 620/3006/26",
+      "de": "620/3006/26",
+      "es": "n.º 620/3006/26"
      }
     }
    ]
@@ -594,7 +970,16 @@ const DIA_NEWS={
       "es": "1.606 adultos, 68 semanas"
      }
     }
-   ]
+   ],
+   "photo": {
+    "id": "u_b9CaYHNfmho",
+    "url": "https://images.unsplash.com/photo-1588802060188-ee08afc87823?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8cHJlc2NyaXB0aW9uJTIwcGlsbCUyMGJvdHRsZXxlbnwxfDB8fHwxNzk2NzM2MDA1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Olga DeLawrence",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/orange-and-white-prescription-bottle-b9CaYHNfmho?utm_source=dia_news&utm_medium=referral",
+    "alt": "orange and white prescription bottle"
+   },
+   "photoV": 2
   },
   {
    "id": "nGRRP29jPTU",
@@ -674,7 +1059,16 @@ const DIA_NEWS={
       "es": "solo el peso corporal al inicializar la bomba"
      }
     }
-   ]
+   ],
+   "photo": {
+    "id": "u_bPRZiasA8SM",
+    "url": "https://images.unsplash.com/photo-1684157127180-f7ffd7b67db9?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8aW5zdWxpbiUyMHB1bXAlMjBkZXZpY2V8ZW58MXwwfHx8MTc5NjczNjAwOHww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-person-testing-blood-sugar-bPRZiasA8SM?utm_source=dia_news&utm_medium=referral",
+    "alt": "a person testing blood sugar"
+   },
+   "photoV": 2
   },
   {
    "id": "nNXI_b2M9NQ",
@@ -755,7 +1149,16 @@ const DIA_NEWS={
       "es": "entre un 10 y un 20 por ciento (según los cocientes de riesgo)"
      }
     }
-   ]
+   ],
+   "photo": {
+    "id": "u_ezeC8-clZSs",
+    "url": "https://images.unsplash.com/photo-1534723452862-4c874018d66d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OXx8Z3JvY2VyeSUyMGZvb2QlMjBwcm9kdWN0c3xlbnwxfDB8fHwxNzk2NzM2MDExfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Fikri Rasyid",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/grocery-store-aisle-with-food-products-ezeC8-clZSs?utm_source=dia_news&utm_medium=referral",
+    "alt": "A grocery store aisle with metal shelves stocked with various packaged food products"
+   },
+   "photoV": 2
   },
   {
    "id": "n5aTj9vYz01",
@@ -837,7 +1240,16 @@ const DIA_NEWS={
       "es": "R6.683 por centro para la puesta en marcha y R30 al mes para funcionar"
      }
     }
-   ]
+   ],
+   "photo": {
+    "id": "u_GBVRyE4PRLk",
+    "url": "https://images.unsplash.com/photo-1463367620918-d4824d05ce0e?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTd8fGdsdWNvc2UlMjBtZXRlciUyMHRlc3QlMjBzdHJpcHN8ZW58MXwwfHx8MTc5NjczNjAxNnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Kate",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/white-one-touch-at-67-remote-GBVRyE4PRLk?utm_source=dia_news&utm_medium=referral",
+    "alt": "white One Touch at 6.7 remote"
+   },
+   "photoV": 2
   },
   {
    "id": "ndtYz9vYz01",
@@ -917,7 +1329,16 @@ const DIA_NEWS={
       "es": "7,3 meses"
      }
     }
-   ]
+   ],
+   "photo": {
+    "id": "u_hOGKh5qHNAE",
+    "url": "https://images.unsplash.com/photo-1603539947678-cd3954ed515d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8c21hcnRwaG9uZSUyMGhlYWx0aCUyMGFwcCUyMHNjcmVlbnxlbnwxfDB8fHwxNzk2NzM2MDE5fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "CARTIST",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/black-smartphone-showing-white-medication-pill-hOGKh5qHNAE?utm_source=dia_news&utm_medium=referral",
+    "alt": "black smartphone showing white medication pill"
+   },
+   "photoV": 2
   },
   {
    "id": "nWmk_b2M9NQ",
@@ -944,12 +1365,12 @@ const DIA_NEWS={
    "photoQuery": "clinical research laboratory",
    "local": true,
    "photo": {
-    "id": "u_NaqHdUS5mno",
-    "url": "https://images.unsplash.com/photo-1576669801838-1b1c52121e6a?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8Y2xpbmljYWwlMjByZXNlYXJjaCUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5NjcyNDM4N3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "National Cancer Institute",
+    "id": "u_rj5sk6eSdhE",
+    "url": "https://images.unsplash.com/photo-1787338718257-acd30301069b?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTR8fGNsaW5pY2FsJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTY3MzYwMzJ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Navy Medicine",
     "license": "Unsplash",
-    "link": "https://unsplash.com/photos/desktop-monitor-beside-computer-tower-on-inside-room-NaqHdUS5mno?utm_source=dia_news&utm_medium=referral",
-    "alt": "desktop monitor beside computer tower on inside room"
+    "link": "https://unsplash.com/photos/medical-vials-with-pink-caps-rj5sk6eSdhE?utm_source=dia_news&utm_medium=referral",
+    "alt": "A group of small glass medical vials with pink caps on a surface"
    },
    "body": {
     "ru": "Служба по коммерциализации Университета Бирмингема (University of Birmingham Enterprise) запустила T1D-Connect, коммерческий сервис, который позволяет фармацевтическим и биотехнологическим компаниям системно выходить на Британский консорциум исследований диабета 1 типа. Национальная координация работы этого консорциума теперь базируется в Бирмингеме. Об этом сообщило издание News-Medical 7 декабря 2026 года.\n\nСервис создал профессор Колин Дайан из кафедры иммунологии и иммунотерапии университета. Его задача — устранить практические проблемы, которые мешают проводить клинические испытания иммунотерапий. Такие методы могли бы сократить, отсрочить или вовсе исключить необходимость в инсулиновом лечении при диабете 1 типа. Новые иммунотерапии нацелены на то, чтобы замедлить болезнь на самых ранних стадиях, пока иммунная система не нанесла серьёзного ущерба. Когда инсулинпродуцирующие бета-клетки уже разрушены, пациенты зависят от внешнего инсулина. Примерно 3 000 человек в год получают этот диагноз, поэтому центры испытаний должны согласовывать работу, чтобы не конкурировать за одних и тех же участников.\n\nT1D-Connect обеспечивает быстрый подбор площадок, организацию испытаний и помощь в наборе участников. Сервис распределяет испытания так, чтобы центры не были ни перегружены, ни простаивали, подбирает недавно диагностированных пациентов к подходящему исследованию и ускоряет заключение договоров с промышленными партнёрами. Он опирается на работу консорциума — национальной сети из 30 центров клинических испытаний, созданной в 2015 году при финансировании организаций Diabetes UK и Breakthrough T1D. Сеть также объединяет лаборатории, которые отслеживают иммунологические показатели, чтобы понять, как действуют препараты и кому они могут помочь.\n\nКоманда T1D-Connect уже работает с четырьмя компаниями, проверяя, могут ли иммунотерапии отсрочить начало болезни или замедлить её развитие. Круг возможных участников британских испытаний в будущем может расшириться: исследование ELSA-1, которое также провели под руководством Бирмингемского университета, показало, что тест на диагностику по капле крови из пальца, который можно сделать дома, осуществим и эффективен. Это закладывает основу для общенациональной программы скрининга. Профессор Дайан отметил, что новый сервис дополняет уже существующие в городе проекты и что Бирмингем стремится стать крупнейшим центром в Великобритании, а возможно, и в Европе, для программ, которые объединяют диагностику и лечение.",
@@ -1007,7 +1428,8 @@ const DIA_NEWS={
       "es": "4"
      }
     }
-   ]
+   ],
+   "photoV": 2
   },
   {
    "id": "n16UT9vYz01",
@@ -1034,12 +1456,12 @@ const DIA_NEWS={
    "photoQuery": "insulin pump supplies on table",
    "local": true,
    "photo": {
-    "id": "u_iIDY3j_Gnjc",
-    "url": "https://images.unsplash.com/photo-1682342287771-ba352ea7e315?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8aW5zdWxpbiUyMHB1bXAlMjBzdXBwbGllcyUyMG9uJTIwdGFibGV8ZW58MXwwfHx8MTc5NjcyNDM4N3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sweet Life",
+    "id": "u_ZJaK9jQXeDA",
+    "url": "https://images.unsplash.com/photo-1624454002429-40ed87a5ec04?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8aW5zdWxpbiUyMHB1bXAlMjBzdXBwbGllcyUyMG9uJTIwdGFibGV8ZW58MXwwfHx8MTc5NjczNjAzM3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Towfiqu barbhuiya",
     "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-plate-of-food-and-a-glucometer-on-a-table-iIDY3j_Gnjc?utm_source=dia_news&utm_medium=referral",
-    "alt": "a plate of food and a Glucometer on a table"
+    "link": "https://unsplash.com/photos/white-digital-device-beside-white-pen-ZJaK9jQXeDA?utm_source=dia_news&utm_medium=referral",
+    "alt": "white digital device beside white pen"
    },
    "body": {
     "ru": "7 декабря 2026 года BurgasMedia сообщила, что Национальная касса медицинского страхования Болгарии (НЗОК) впервые заложила в бюджет на 2027 год отдельные 3 млн евро на бесплатные инсулиновые системы для детей до 18 лет с диабетом 1 типа. Об этом проинформировали в Министерстве здравоохранения. Эти средства позволят получить системы нового поколения 339 детям.\n\nБюджетная комиссия Народного собрания одобрила это предложение во втором чтении. По данным публикации, касса и сейчас оплачивает такие системы, однако отдельная строка в бюджете должна сделать их доступнее. Министерство хочет, чтобы современное лечение получали больше детей независимо от доходов семьи.\n\nПредставители ведомства пояснили, что новые устройства постоянно измеряют уровень сахара в крови и сами регулируют количество поступающего в организм инсулина. По их словам, это облегчает контроль над болезнью и снижает риск опасных скачков сахара.\n\nКроме того, бюджет НЗОК на 2027 год направляет 10,2 млн евро на амбулаторную помощь по профилактике и ранней диагностике: 3,5 млн евро пойдут на работу семейных врачей, 6,7 млн евро — на диагностические обследования. Эта сумма не новая: она перераспределена из уже запланированного бюджета кассы.\n\nВ материале не указана сумма на одного ребёнка и не описаны дальнейшие этапы после одобрения комиссией во втором чтении.",
@@ -1081,7 +1503,8 @@ const DIA_NEWS={
       "es": "3 millones de euros"
      }
     }
-   ]
+   ],
+   "photoV": 2
   },
   {
    "id": "nbGs_b2M9NQ",
@@ -1107,12 +1530,12 @@ const DIA_NEWS={
    "src": "RZNonline.ru",
    "photoQuery": "diabetic foot care examination",
    "photo": {
-    "id": "u_nhEIkQVj0iI",
-    "url": "https://images.unsplash.com/photo-1675159364615-38e1f6b62282?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8ZGlhYmV0aWMlMjBmb290JTIwY2FyZSUyMGV4YW1pbmF0aW9ufGVufDF8MHx8fDE3OTY3MjQzODd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Oswald Elsaboath",
+    "id": "u_gKUC4TMhOiY",
+    "url": "https://images.unsplash.com/photo-1518152006812-edab29b069ac?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8bGFib3JhdG9yeSUyMG1pY3Jvc2NvcGV8ZW58MXwwfHx8MTc5NjczNjAzNnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Ousa Chea",
     "license": "Unsplash",
-    "link": "https://unsplash.com/photos/foot-massage-with-oil-nhEIkQVj0iI?utm_source=dia_news&utm_medium=referral",
-    "alt": "Hands massaging a foot with oil on a white towel"
+    "link": "https://unsplash.com/photos/white-microscope-on-top-of-black-table-gKUC4TMhOiY?utm_source=dia_news&utm_medium=referral",
+    "alt": "white microscope on top of black table"
    },
    "body": {
     "ru": "Канадские исследователи создали компьютерную модель, которая прогнозирует риск серьезных осложнений со стороны ног у людей с диабетом. Система помогает находить пациентов, у которых выше вероятность язв, инфекций и гангрены — состояний, способных привести к ампутации. Итоги работы опубликованы в журнале Journal of Clinical Epidemiology.\n\nДанные для разработки взяли из 29 больниц канадской провинции Онтарио за период с 2016 по 2023 год. Учёные изучили более 107 тысяч случаев госпитализации людей с диабетом. В течение года после выписки осложнения стоп фиксировались у 2,7% пациентов.\n\nСоздано два алгоритма: один основан на статистических методах, другой — на машинном обучении. Их эффективность оказалась сопоставимой, но статистическая модель точнее определяла индивидуальную вероятность осложнения. Расчёт учитывает 16 параметров, среди которых возраст, сопутствующие заболевания и условия проживания.\n\nВ пилотном испытании оценили состояние 160 пациентов с диабетом. По телефону удалось связаться со 107 из них, а 44 согласились обратиться в профильную клинику за профилактической помощью. Авторы надеются, что модель поможет вовремя направлять пациентов группы риска на профилактические процедуры и уменьшить число ампутаций нижних конечностей. В материале не сообщается, снизилось ли число ампутаций по итогам пилота.",
@@ -1170,7 +1593,8 @@ const DIA_NEWS={
       "es": "44 de 160"
      }
     }
-   ]
+   ],
+   "photoV": 2
   },
   {
    "id": "nTUE_b2M9NQ",
@@ -1243,7 +1667,8 @@ const DIA_NEWS={
       "es": "70–140 mg/dl"
      }
     }
-   ]
+   ],
+   "photoV": 2
   },
   {
    "id": "nUVE_b2M9NQ",
@@ -1269,12 +1694,12 @@ const DIA_NEWS={
    "src": "Science Daily",
    "photoQuery": "heart health stethoscope",
    "photo": {
-    "id": "u_Y-3Dt0us7e0",
-    "url": "https://images.unsplash.com/photo-1624727828489-a1e03b79bba8?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NHx8aGVhcnQlMjBoZWFsdGglMjBzdGV0aG9zY29wZXxlbnwxfDB8fHwxNzk2NzI0Mzg4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Patty Brito",
+    "id": "u_2nV0wnVubAA",
+    "url": "https://images.unsplash.com/photo-1690785884403-2bff26562857?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTB8fGhlYXJ0JTIwaGVhbHRoJTIwc3RldGhvc2NvcGV8ZW58MXwwfHx8MTc5NjczNjA0NXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Marek Studzinski",
     "license": "Unsplash",
-    "link": "https://unsplash.com/photos/woman-in-scrubs-holding-heart-shaped-stethoscope-Y-3Dt0us7e0?utm_source=dia_news&utm_medium=referral",
-    "alt": "woman in scrubs holding heart shaped stethoscope"
+    "link": "https://unsplash.com/photos/a-stethoscope-with-a-heart-on-top-of-it-2nV0wnVubAA?utm_source=dia_news&utm_medium=referral",
+    "alt": "a stethoscope with a heart on top of it"
    },
    "body": {
     "ru": "Исследователи из Michigan Medicine (Мичиганский университет) сообщают, что препарат соталифлозин, одобренный FDA и продающийся под названием Inpefa, возможно защищает от инфарктов и инсультов, сдерживая чрезмерную активацию тромбоцитов — клеточных фрагментов крови, которые могут образовывать тромбы. Работа опубликована в Journal of Clinical Investigation; пресс-релиз университета датирован 6 декабря 2026 года.\n\nСоталифлозин относится к семейству ингибиторов SGLT. Большинство препаратов этого класса действуют преимущественно на белки SGLT2 в почках, а соталифлозин дополнительно блокирует белки SGLT1, встречающиеся в других органах. Клинические исследования уже связывали его со снижением ишемических событий, включая инфаркты и инсульты. Чтобы выяснить причину, команда сравнила его с эмпаглифлозином (Jardiance). В образцах крови здоровых добровольцев и людей с диабетом 2 типа соталифлозин подавлял активацию тромбоцитов, тогда как эмпаглифлозин почти не давал измеримого эффекта.\n\nУ мышей с повреждениями кровеносных сосудов соталифлозин снизил образование тромбов примерно на 60%, а эмпаглифлозин — лишь на 5–10%. Генетическое удаление SGLT1 из тромбоцитов уменьшило свертывание примерно на 40%, однако ни это, ни селективный по SGLT1 препарат мизаглифлозин не воспроизвели полного эффекта соталифлозина. Исследователи предполагают, что роль может играть SGLT1 в эндотелиальных клетках, выстилающих сосуды, но для проверки нужны дополнительные исследования.\n\nКоманда планирует изучить препарат у пациентов с хронической болезнью почек и фибрилляцией предсердий. Соталифлозин уже одобрен для взрослых с сердечной недостаточностью, диабетом 2 типа, хронической болезнью почек и другими факторами сердечно-сосудистого риска. Ограничения: данные о тромбах получены на мышах и в лабораторных тестах; два соавтора консультируют Lexicon Pharmaceuticals, которая также финансировала работу.",
@@ -1316,7 +1741,8 @@ const DIA_NEWS={
       "es": "5–10 %"
      }
     }
-   ]
+   ],
+   "photoV": 2
   },
   {
    "id": "nNVUT9vYz01",
@@ -1342,12 +1768,12 @@ const DIA_NEWS={
    "src": "Medscape",
    "photoQuery": "glucose sensor patch close-up",
    "photo": {
-    "id": "u_SBtNby0IiG0",
-    "url": "https://images.unsplash.com/photo-1683727186226-910f31a9da45?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8Z2x1Y29zZSUyMHNlbnNvciUyMHBhdGNoJTIwY2xvc2UtdXB8ZW58MXwwfHx8MTc5NjcyNDM4OXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sweet Life",
+    "id": "u_tIEsUnmLaKY",
+    "url": "https://images.unsplash.com/photo-1776761916500-f639da084b7b?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8Z2x1Y29zZSUyMHNlbnNvciUyMHBhdGNoJTIwY2xvc2UtdXB8ZW58MXwwfHx8MTc5NjczNjA0N3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Salahuddin Ahmed",
     "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-person-blood-glucose-testing-using-gluco-meter-SBtNby0IiG0?utm_source=dia_news&utm_medium=referral",
-    "alt": "a person blood glucose testing using gluco-meter"
+    "link": "https://unsplash.com/photos/a-yellow-medical-sensor-attached-to-a-persons-arm-tIEsUnmLaKY?utm_source=dia_news&utm_medium=referral",
+    "alt": "A yellow medical sensor attached to a person's arm"
    },
    "bodyTried": true,
    "body": {
@@ -1374,7 +1800,8 @@ const DIA_NEWS={
       "es": "50 mujeres con diabetes gestacional; el 88 % prefirió la CGM a la automonitorización"
      }
     }
-   ]
+   ],
+   "photoV": 2
   },
   {
    "id": "nU0E_b2M9NQ",
@@ -2148,245 +2575,6 @@ const DIA_NEWS={
    ]
   },
   {
-   "id": "nVmc_b2M9NQ",
-   "cat": "community",
-   "stage": "community",
-   "date": "2026-12-07",
-   "added": "2026-12-07T11:39:43.071Z",
-   "title": {
-    "ru": "В Канаде разработали систему для раннего прогноза осложнений диабета",
-    "en": "Canadian system aims to flag diabetes complications early",
-    "kk": "Канадада диабет асқынуларын ерте болжайтын жүйе жасалды",
-    "de": "Kanadisches System soll Diabetes-Komplikationen früh vorhersagen",
-    "es": "Un sistema canadiense busca predecir antes las complicaciones de la diabetes"
-   },
-   "text": {
-    "ru": "Канадские исследователи представили компьютерную систему, которая оценивает риск серьезных осложнений диабета, в том числе со стопами. В пилотном проекте 44 из 107 связанных с пациентами людей согласились прийти на профилактическое обследование.",
-    "en": "Canadian researchers have presented a computer system that estimates the risk of serious diabetes complications, including foot problems. In a pilot project, 44 of the 107 patients contacted agreed to attend a preventive check-up.",
-    "kk": "Канадалық зерттеушілер диабеттің, соның ішінде аяқ асқынуларының қаупін бағалайтын компьютерлік жүйе ұсынды. Пилоттық жобада байланысқа шыққан 107 науқастың 44-і профилактикалық тексеруге келісті.",
-    "de": "Kanadische Forschende haben ein System vorgestellt, das das Risiko schwerer Diabetes-Komplikationen, darunter Fußprobleme, abschätzt. In einer Pilotstudie stimmten 44 der 107 kontaktierten Patientinnen und Patienten einer vorbeugenden Untersuchung zu.",
-    "es": "Investigadores canadienses han presentado un sistema que estima el riesgo de complicaciones graves de la diabetes, incluidos los problemas de pies. En un estudio piloto, 44 de los 107 pacientes contactados aceptaron acudir a una revisión preventiva."
-   },
-   "url": "https://prokazan.ru/ne-u-nas/view/v-kanade-razrabotali-sistemu-dla-rannego-prognoza-osloznenij-diabeta",
-   "src": "ProKazan.ru",
-   "photoQuery": "",
-   "photoTried": true,
-   "body": {
-    "ru": "Канадские исследователи создали компьютерную систему, которая оценивает вероятность серьезных осложнений у людей с диабетом. Ее задача — помочь врачам заранее находить пациентов, которым нужна профилактика язв на стопах, инфекций и гангрены.\n\nДля разработки применили архив из более чем 107 тысяч госпитализаций пациентов с диабетом в 29 медицинских учреждениях провинции Онтарио за 2016–2023 годы. По итогам анализа, у 2,7% выписанных в течение года возникли осложнения, связанные со стопами.\n\nАвторы сравнили два метода прогноза: статистический алгоритм и алгоритм машинного обучения. Точнее оценивать индивидуальный риск оказался статистический алгоритм. Система учитывает 16 факторов, в том числе возраст, сопутствующие болезни и бытовые условия.\n\nВ пилотном проекте специалисты изучили данные 160 пациентов. Связаться удалось с 107 из них, а 44 человека согласились прийти на профилактическое обследование в специализированную клинику.\n\nРазработчики рассчитывают, что технология поможет замечать угрозу осложнений на ранней стадии и со временем сократит тяжелые последствия диабета, включая ампутации. Подробностей о более широкой проверке и публикации работы в материале нет, поэтому пользу пока можно считать ожидаемой.",
-    "en": "Canadian researchers have presented a computer system that estimates how likely a person with diabetes is to develop serious complications. Its purpose is to help doctors identify early the patients who need preventive measures against foot ulcers, infections and gangrene.\n\nThe tool was built on records covering more than 107,000 hospital admissions of people with diabetes at 29 medical facilities in Ontario, Canada, between 2016 and 2023. In that analysis, 2.7% of discharged patients developed foot-related complications within the following year.\n\nThe team compared two forecasting approaches: a statistical algorithm and a machine-learning algorithm. For estimating individual risk, the statistical algorithm proved more accurate. The system weighs 16 factors, including age, other existing illnesses and living conditions.\n\nIn a pilot project, specialists reviewed information on 160 patients. Contact was made with 107 of them, and 44 people agreed to attend a specialised clinic for a preventive check-up.\n\nThe developers expect the technology to flag the threat of complications at an early stage and, over time, to reduce severe consequences of diabetes, including amputations. The report gives no details of wider testing or publication of the work, so the benefit remains a projection for now.",
-    "kk": "Канадалық зерттеушілер диабеті бар адамның ауыр асқынулар туындау ықтималдығын бағалайтын компьютерлік жүйе ұсынды. Оның мақсаты — дәрігерлерге язва, инфекция және гангрена алдын ала сақтандыруды қажет ететін науқастарды ерте кезеңде анықтауға көмектесу.\n\nҚұрал Канаданың Онтарио провинциясындағы 29 медициналық мекемеде 2016–2023 жылдар аралығында диабеті бар адамдардың 107 мыңнан астам госпитализациясы туралы деректерге сүйенді. Осы талдауда шығарылған науқастардың 2,7%-ында келесі бір жыл ішінде аяққа байланысты асқынулар пайда болды.\n\nЗерттеушілер болжаудың екі тәсілін салыстырды: статистикалық алгоритм және машиналық оқыту алгоритмі. Жеке тәуекелді бағалауда статистикалық алгоритм дәлірек нәтиже көрсетті. Жүйе жасты, қатар жүретін аурулар мен тұрмыстық жағдайды қоса алғанда, 16 факторды ескереді.\n\nПилоттық жобада мамандар 160 науқас туралы мәліметті қарап шықты. Олардың 107-сімен байланысуға мүмкіндік болды, ал 44 адам арнайы клиникаға профилактикалық тексеруге баруға келісті.\n\nӘзірлеушілер бұл технологияның асқыну қаупін ерте кезеңде байқауға көмектесетіне және уақыт өте келе диабеттің ауыр салдарын, соның ішінде ампутацияны азайтатынына үміттенеді. Материалда жұмыстың кеңірек тексерілуі немесе жариялануы туралы мәлімет жоқ, сондықтан бұл пайда әзірге болжам күйінде қалып отыр.",
-    "de": "Kanadische Forschende haben ein computergestütztes System vorgestellt, das abschätzt, wie wahrscheinlich bei Menschen mit Diabetes schwere Komplikationen sind. Es soll Ärztinnen und Ärzte dabei unterstützen, frühzeitig Patientinnen und Patienten zu erkennen, die vorbeugende Maßnahmen gegen Fußgeschwüre, Infektionen und Gangrän benötigen.\n\nGrundlage waren Daten aus über 107.000 Krankenhausaufenthalten von Menschen mit Diabetes in 29 Einrichtungen der kanadischen Provinz Ontario zwischen 2016 und 2023. In der Auswertung entwickelten 2,7 % der entlassenen Patientinnen und Patienten innerhalb des folgenden Jahres fußbezogene Komplikationen.\n\nGetestet wurden zwei Vorhersagemethoden, ein statistischer Algorithmus und ein Algorithmus des maschinellen Lernens. Bei der Einschätzung individueller Risiken war der statistische Ansatz genauer. Das System berücksichtigt insgesamt 16 Faktoren, darunter Alter, Begleiterkrankungen und Lebensumstände.\n\nIn einer Pilotstudie wurden Angaben zu 160 Patientinnen und Patienten ausgewertet. Mit 107 von ihnen konnte Kontakt aufgenommen werden; 44 Personen erklärten sich bereit, zu einer vorbeugenden Untersuchung in eine spezialisierte Klinik zu kommen.\n\nDie Entwickler hoffen, dass die Technik Gefahren frühzeitig sichtbar macht und künftig schwere Folgen des Diabetes, etwa Amputationen, seltener werden. Angaben zu einer breiteren Überprüfung oder zur Veröffentlichung der Arbeit enthält der Bericht nicht; der Nutzen bleibt daher vorerst eine Erwartung.",
-    "es": "Investigadores canadienses han presentado un sistema informático que estima la probabilidad de que una persona con diabetes desarrolle complicaciones graves. Su objetivo es ayudar a los médicos a detectar con antelación a los pacientes que necesitan medidas preventivas frente a úlceras en los pies, infecciones y gangrena.\n\nLa herramienta se basó en datos de más de 107 000 hospitalizaciones de personas con diabetes en 29 centros médicos de la provincia canadiense de Ontario entre 2016 y 2023. En ese análisis, el 2,7 % de los pacientes dados de alta presentó complicaciones relacionadas con los pies durante el año siguiente.\n\nSe compararon dos métodos de predicción: un algoritmo estadístico y otro de aprendizaje automático. Para estimar riesgos individuales, el estadístico resultó más preciso. El sistema evalúa 16 factores, entre ellos la edad, las enfermedades concomitantes y las condiciones de vida.\n\nEn un estudio piloto se revisaron datos de 160 pacientes. Se logró contactar con 107 de ellos, y 44 aceptaron acudir a una clínica especializada para una revisión preventiva.\n\nLos desarrolladores esperan que la tecnología permita detectar las amenazas de complicaciones en una fase temprana y que, con el tiempo, reduzca las consecuencias graves de la diabetes, incluidas las amputaciones. El texto no aporta detalles sobre una validación más amplia ni sobre la publicación del trabajo, por lo que el beneficio sigue siendo una previsión."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Доля выписанных пациентов с осложнениями, связанными со стопами, в течение года",
-      "en": "Share of discharged patients with foot-related complications within one year",
-      "kk": "Бір жыл ішінде аяққа байланысты асқынулар пайда болған шығарылған науқастардың үлесі",
-      "de": "Anteil entlassener Patientinnen und Patienten mit fußbezogenen Komplikationen innerhalb eines Jahres",
-      "es": "Proporción de pacientes dados de alta con complicaciones en los pies en el plazo de un año"
-     },
-     "v": {
-      "ru": "2,7%",
-      "en": "2.7%",
-      "kk": "2,7%",
-      "de": "2,7 %",
-      "es": "2,7 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Количество факторов, которые анализирует система",
-      "en": "Number of factors analysed by the system",
-      "kk": "Жүйе талдайтын факторлар саны",
-      "de": "Anzahl der vom System berücksichtigten Faktoren",
-      "es": "Número de factores que analiza el sistema"
-     },
-     "v": {
-      "ru": "16",
-      "en": "16",
-      "kk": "16",
-      "de": "16",
-      "es": "16"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVRUT9vYz01",
-   "cat": "community",
-   "stage": "community",
-   "date": "2026-12-07",
-   "added": "2026-12-07T11:39:43.071Z",
-   "title": {
-    "ru": "ИИ против ампутаций: канадская модель предскажет риск осложнений диабета",
-    "en": "Canadian computer model aims to flag diabetes patients at risk of foot complications",
-    "kk": "Канадалық компьютерлік модель қант диабетінде аяқ асқыну қаупін анықтауға бағытталған",
-    "de": "Kanadisches Computermodell soll Diabetiker mit Fußkomplikationsrisiko erkennen",
-    "es": "Un modelo informático canadiense busca detectar el riesgo de complicaciones en los pies en diabetes"
-   },
-   "text": {
-    "ru": "Канадские исследователи создали компьютерную модель для раннего выявления пациентов с диабетом, которым грозят язвы, инфекции и гангрена ног. В пилотном испытании 44 из 107 связавшихся по телефону пациентов согласились на визит в профилактическую клинику.",
-    "en": "Canadian researchers built a computer model to flag diabetes patients at risk of foot ulcers, infections and gangrene early. In a pilot, 44 of 107 people reached by phone agreed to attend a preventive clinic.",
-    "kk": "Канадалық зерттеушілер қант диабеті бар адамдарда аяқ жарасы, инфекция және гангрена қаупін ерте анықтауға арналған компьютерлік модель жасады. Пилоттық зерттеуде телефон арқылы хабарласқан 107 адамның 44-і профилактикалық клиникаға баруға келісті.",
-    "de": "Kanadische Forschende haben ein computergestütztes Modell entwickelt, das Diabetes-Patienten mit einem Risiko für Fußgeschwüre, Infektionen und Gangrän früh erkennen soll. In einer Pilotstudie willigten 44 von 107 telefonisch erreichten Personen ein, eine vorbeugende Klinik aufzusuchen.",
-    "es": "Investigadores canadienses crearon un modelo informático para detectar pronto a pacientes con diabetes en riesgo de úlceras, infecciones y gangrena en los pies. En un estudio piloto, 44 de 107 personas contactadas por teléfono aceptaron acudir a una clínica preventiva."
-   },
-   "url": "https://runews24.ru/science/07/12/2026/ii-protiv-amputaczij-kanadskaya-model-predskazhet-risk-oslozhnenij-diabeta",
-   "src": "RuNews24",
-   "photoQuery": "",
-   "photoTried": true,
-   "body": {
-    "ru": "Исследователи из Канады создали компьютерную модель, которая помогает заранее определить людей с диабетом, у которых выше вероятность язв, инфекций и гангрены нижних конечностей. Сообщение об этой разработке появилось 7 декабря 2026 года.\n\nДля работы использовали данные о более чем 107 тысячах госпитализаций пациентов с диабетом в 29 больницах канадской провинции Онтарио в период с 2016 по 2023 год. В течение года после выписки осложнения со стороны стоп фиксировались в 2,7 процента случаев, а такие проблемы нередко заканчиваются ампутацией. На этой основе создали две модели: одну на классической статистике и другую на машинном обучении. Результаты обеих оказались сопоставимыми, но статистическая точнее оценивала вероятность осложнений для конкретного человека. Она учитывает 16 показателей, включая возраст, сопутствующие болезни и условия проживания.\n\nВ пилотном исследовании риски проверили у 160 пациентов. Из 107 человек, с которыми удалось связаться по телефону, 44 согласились прийти в специализированную клинику за профилактической помощью. Авторы считают, что внедрение такой системы в практику поможет своевременно направлять людей на профилактику и потенциально сократит число ампутаций.\n\nИсследователи отмечают ограничения: у них не было полных данных о стаже курения и других поведенческих факторах, поэтому вопрос о влиянии образа жизни на риск остается открытым.",
-    "en": "Researchers in Canada have built a computer model that aims to identify, in advance, people with diabetes who are more likely to develop ulcers, infections and gangrene in the lower limbs. The report on this work appeared on 7 December 2026.\n\nThe team drew on data covering more than 107,000 hospital admissions of patients with diabetes at 29 hospitals in the Canadian province of Ontario between 2016 and 2023. Within a year of discharge, foot complications were recorded in 2.7 percent of cases, and such problems often end in amputation. Two models were built from this material: one using classical statistics and another using machine learning. Their results were comparable, but the statistical version estimated an individual's probability of complications more accurately. It takes 16 indicators into account, including age, coexisting illnesses and living conditions.\n\nIn a pilot study, risks were checked in 160 patients. Of the 107 people reached by phone, 44 agreed to attend a specialised clinic for preventive care. The authors believe that using such a system in practice could help direct people to prevention in time and potentially reduce the number of amputations.\n\nThe researchers acknowledge limitations: they lacked complete data on smoking history and other behavioural factors, so the question of how lifestyle affects risk remains open.",
-    "kk": "Канадалық зерттеушілер қант диабеті бар адамдардың төменгі аяқ-қолында жара, инфекция және гангрена туындау ықтималдығы жоғарысын алдын ала анықтауға арналған компьютерлік модель жасады. Бұл жұмыс туралы хабар 2026 жылғы 7 желтоқсанда шықты.\n\nЗерттеушілер Канададағы Онтарио провинциясының 29 ауруханасында 2016–2023 жылдар аралығында диабеті бар пациенттердің 107 мыңнан астам госпитализациясы туралы деректерге сүйенді. Ауруханадан шыққаннан кейінгі бір жыл ішінде аяқ асқынулары жағдайлардың 2,7 пайызында тіркелген, ал мұндай мәселелер жиі ампутациямен аяқталады. Осы деректер негізінде екі модель жасалды: біреуі классикалық статистикаға, екіншісі машиналық оқытуға негізделген. Екеуінің нәтижелері салыстырмалы болды, бірақ статистикалық нұсқа нақты адамның асқыну ықтималдығын дәлірек бағалады. Ол жас, қатар жүретін аурулар және тұрмыс жағдайы сияқты 16 көрсеткішті ескереді.\n\nПилоттық зерттеуде қауып 160 пациентте тексерілді. Телефон арқылы хабарласқан 107 адамның 44-і профилактикалық көмек алу үшін мамандандырылған клиникаға баруға келісті. Авторлардың пікірінше, мұндай жүйені тәжірибеге енгізу адамдарды уақтылы профилактикаға бағыттауға және ампутация санын азайтуға ықпал етуі мүмкін.\n\nЗерттеушілер шектеулерді атап өтеді: олардың темекі тарту тарихы және басқа мінез-құлық факторлары туралы толық деректері болмаған, сондықтан өмір салтының қауыпке әсері әлі ашық сұрақ күйінде қалып отыр.",
-    "de": "Kanadische Forschende haben ein computergestütztes Modell entwickelt, das Menschen mit Diabetes frühzeitig erkennen soll, bei denen Geschwüre, Infektionen oder Gangrän an den Beinen wahrscheinlicher sind. Der Bericht dazu erschien am 7. Dezember 2026.\n\nDas Team stützte sich auf Daten zu mehr als 107.000 Krankenhausaufenthalten von Patientinnen und Patienten mit Diabetes in 29 Kliniken der kanadischen Provinz Ontario zwischen 2016 und 2023. Innerhalb eines Jahres nach der Entlassung wurden in 2,7 Prozent der Fälle Komplikationen an den Füßen registriert; solche Probleme enden häufig in einer Amputation. Aus diesen Angaben entstanden zwei Modelle: eines auf Basis klassischer Statistik und eines auf Basis maschinellen Lernens. Beide Ergebnisse waren vergleichbar, doch das statistische Modell schätzte die individuelle Wahrscheinlichkeit von Komplikationen genauer ein. Es berücksichtigt 16 Merkmale, darunter Alter, Begleiterkrankungen und Wohnbedingungen.\n\nIn einer Pilotstudie wurden die Risiken bei 160 Patientinnen und Patienten überprüft. Von den 107 Personen, die telefonisch erreicht wurden, willigten 44 ein, eine spezialisierte Klinik für vorbeugende Versorgung aufzusuchen. Die Autorinnen und Autoren meinen, dass der Einsatz eines solchen Systems in der Praxis helfen könnte, Betroffene rechtzeitig zur Prävention zu leiten, und die Zahl der Amputationen senken könnte.\n\nDie Forschenden nennen Grenzen ihrer Arbeit: Ihnen fehlten vollständige Angaben zur Raucherhistorie und zu anderen Verhaltensfaktoren. Wie sich der Lebensstil auf das Risiko auswirkt, bleibt daher offen.",
-    "es": "Investigadores canadienses han creado un modelo informático que busca detectar con antelación a las personas con diabetes más propensas a sufrir úlceras, infecciones y gangrena en las extremidades inferiores. La información sobre este trabajo se publicó el 7 de diciembre de 2026.\n\nEl equipo utilizó datos de más de 107.000 hospitalizaciones de pacientes con diabetes en 29 hospitales de la provincia canadiense de Ontario entre 2016 y 2023. En el año posterior al alta, se registraron complicaciones en los pies en el 2,7 por ciento de los casos, problemas que a menudo terminan en amputación. Con estos datos se elaboraron dos modelos: uno basado en estadística clásica y otro en aprendizaje automático. Ambos arrojaron resultados comparables, aunque la versión estadística estimó con mayor exactitud la probabilidad de complicaciones de cada persona. Tiene en cuenta 16 indicadores, entre ellos la edad, las enfermedades concurrentes y las condiciones de vivienda.\n\nEn un estudio piloto se verificaron los riesgos de 160 pacientes. De las 107 personas con las que se logró contacto telefónico, 44 accedieron a acudir a una clínica especializada para recibir atención preventiva. Los autores opinan que incorporar un sistema así a la práctica podría orientar a las personas hacia la prevención a tiempo y, potencialmente, reducir el número de amputaciones.\n\nLos investigadores reconocen limitaciones: no disponían de datos completos sobre el historial de tabaquismo ni sobre otros factores de conducta, por lo que queda abierta la cuestión de cómo influye el estilo de vida en el riesgo."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Данные по госпитализациям",
-      "en": "Hospitalization data",
-      "kk": "Госпитализация деректері",
-      "de": "Krankenhausdaten",
-      "es": "Datos de hospitalización"
-     },
-     "v": {
-      "ru": "более 107 тысяч госпитализаций пациентов с диабетом в 29 больницах Онтарио, 2016–2023",
-      "en": "more than 107,000 hospital admissions of diabetes patients at 29 hospitals in Ontario, 2016–2023",
-      "kk": "Онтарио провинциясының 29 ауруханасында, 2016–2023 жылдар, диабеті бар пациенттердің 107 мыңнан астам госпитализациясы",
-      "de": "mehr als 107.000 Krankenhausaufenthalte von Diabetes-Patienten in 29 Kliniken in Ontario, 2016–2023",
-      "es": "más de 107.000 hospitalizaciones de pacientes con diabetes en 29 hospitales de Ontario, 2016–2023"
-     }
-    },
-    {
-     "k": {
-      "ru": "Осложнения стоп в течение года после выписки",
-      "en": "Foot complications within one year of discharge",
-      "kk": "Выпискадан кейін бір жыл ішіндегі аяқ асқынулары",
-      "de": "Fußkomplikationen innerhalb eines Jahres nach Entlassung",
-      "es": "Complicaciones en los pies en el año posterior al alta"
-     },
-     "v": {
-      "ru": "2,7 процента случаев",
-      "en": "2.7 percent of cases",
-      "kk": "2,7 пайыз жағдай",
-      "de": "2,7 Prozent der Fälle",
-      "es": "2,7 por ciento de los casos"
-     }
-    },
-    {
-     "k": {
-      "ru": "Пилотное испытание",
-      "en": "Pilot study",
-      "kk": "Пилоттық зерттеу",
-      "de": "Pilotstudie",
-      "es": "Estudio piloto"
-     },
-     "v": {
-      "ru": "44 из 107 связавшихся по телефону пациентов согласились посетить специализированную клинику",
-      "en": "44 of 107 people reached by phone agreed to visit a specialised clinic",
-      "kk": "телефон арқылы хабарласқан 107 адамның 44-і мамандандырылған клиникаға баруға келісті",
-      "de": "44 von 107 telefonisch erreichten Personen willigten ein, eine spezialisierte Klinik aufzusuchen",
-      "es": "44 de 107 personas contactadas por teléfono aceptaron acudir a una clínica especializada"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVUU_b2M9NQ",
-   "cat": "community",
-   "stage": "community",
-   "date": "2026-12-07",
-   "added": "2026-12-07T11:39:43.071Z",
-   "title": {
-    "ru": "Диспансеризация с 2027 года изменится: как будут искать рак, диабет и гепатит"
-   },
-   "text": {
-    "ru": ""
-   },
-   "url": "https://pnz.ru/health/dispanserizacziya-s-2027-goda-izmenitsya-kak-budut-iskat-rak-diabet-i-gepatit/",
-   "src": "PNZ.RU",
-   "photoQuery": "",
-   "photoTried": true,
-   "bodyTries": 1
-  },
-  {
-   "id": "nRzg_b2M9NQ",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-05",
-   "added": "2026-12-05T03:19:05.163Z",
-   "title": {
-    "ru": "Вегетарианская диета не даёт явного преимущества против диабета, гипертонии и болезней сердца",
-    "en": "Vegetarian diets offer no clear advantage against diabetes, hypertension or heart disease",
-    "kk": "Вегетариандық диета диабетке, гипертонияға немесе жүрек ауруларына қарсы айқын артықшылық бермейді",
-    "de": "Vegetarische Ernährung bietet keinen klaren Vorteil gegen Diabetes, Bluthochdruck oder Herzerkrankungen",
-    "es": "Las dietas vegetarianas no ofrecen una ventaja clara frente a la diabetes, la hipertensión o las enfermedades cardíacas"
-   },
-   "text": {
-    "ru": "Новое исследование не нашло однозначной пользы вегетарианского питания для профилактики диабета, гипертонии и сердечных заболеваний.",
-    "en": "A new study finds no clear benefit of vegetarian diets in preventing diabetes, hypertension or heart disease.",
-    "kk": "Жаңа зерттеу вегетариандық тамақтанудың диабетті, гипертонияны немесе жүрек ауруларын алдын алудағы айқын пайдасын таппады.",
-    "de": "Eine neue Studie findet keinen eindeutigen Nutzen vegetarischer Ernährung bei der Vorbeugung von Diabetes, Bluthochdruck oder Herzerkrankungen.",
-    "es": "Un nuevo estudio no encuentra un beneficio claro de las dietas vegetarianas para prevenir la diabetes, la hipertensión o las enfermedades cardíacas."
-   },
-   "url": "https://thesouthfirst.com/health/vegetarian-diets-offer-no-clear-advantage-against-diabetes-hypertension-or-heart-disease-study-finds/",
-   "src": "The South First",
-   "photoQuery": "fresh vegetables on cutting board",
-   "photo": {
-    "id": "u_fZqYrwvUGw4",
-    "url": "https://images.unsplash.com/photo-1759147877000-1ff5530da05b?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8ZnJlc2glMjB2ZWdldGFibGVzJTIwb24lMjBjdXR0aW5nJTIwYm9hcmR8ZW58MXwwfHx8MTc5NjQ0MDc0NXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Stanley Kustamin",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/chopping-fresh-cucumbers-on-a-wooden-cutting-board-fZqYrwvUGw4?utm_source=dia_news&utm_medium=referral",
-    "alt": "Chopping fresh cucumbers on a wooden cutting board"
-   },
-   "body": {
-    "ru": "Исследование, опубликованное в октябрьском выпуске журнала Clinical Nutrition Research за 2026 год, показывает: сама по себе вегетарианская диета не защищает от диабета, гипертонии и болезней сердца. Исследователи из больницы в Нью-Дели проанализировали данные 11 011 пациентов, обратившихся в отделение неотложной помощи с апреля 2024 года по октябрь 2025 года.\n\nБольшинство участников, 7 253 человека (65,87%), придерживались вегетарианского питания, а 3 190 (28,97%) ели мясо. Остальные следовали овововегетарианской, веганской или пескетарианской диете. В общей группе гипертония была зафиксирована у 62,6%, диабет у 49,9%, болезни сердца у 26%, а почти у 58% встречалось сочетание нескольких этих заболеваний.\n\nБез учёта других факторов у всеядных участников шансы на диабет и гипертонию выглядели ниже, чем у вегетарианцев: отношение шансов составило 0,64 и 0,61 соответственно. Однако после поправки на возраст, пол, курение, потребление сахара и алкоголя, физическую активность и упакованные продукты показатели стали 0,94 для диабета, 0,91 для гипертонии и 1,02 для болезней сердца. Ни один из этих результатов не был статистически значимым.\n\nАвторы также обратили внимание на высокое потребление углеводов и добавленного сахара во всех группах питания. По оценкам, углеводы составляют примерно 62–67% калорийности рациона в Индии, а добавленный сахар употребляли 83,92% участников.\n\nИсследование имеет ограничения: это перекрёстное исследование в одной клинике, все участники обратились за экстренной помощью, а 68,91% были старше 55 лет. Данные о питании и образе жизни были самоотчётными, выборка — удобная, а причинно-следственную связь установить нельзя. Не исключено и обратное влияние: часть людей могла изменить рацион после диагноза. Авторы призывают провести аналогичные исследования в нескольких центрах по всей Индии.",
-    "en": "A study published in the October 2026 issue of Clinical Nutrition Research suggests that a vegetarian diet alone does not protect people against diabetes, high blood pressure or heart disease. Researchers at a hospital in New Delhi looked at 11,011 patients who visited its emergency department between April 2024 and October 2025.\n\nMost participants, 7,253 people (65.87%), followed a vegetarian diet, while 3,190 (28.97%) were omnivores. The rest ate ovo-vegetarian, vegan or pescatarian diets. Across the whole group, hypertension was recorded in 62.6%, diabetes in 49.9% and heart disease in 26%, and nearly 58% had a combination of these conditions.\n\nBefore adjusting for other factors, omnivores appeared to have lower odds of diabetes and hypertension than vegetarians, with odds ratios of 0.64 and 0.61. After accounting for age, sex, smoking, sugar and alcohol intake, exercise and packaged food, the figures were 0.94 for diabetes, 0.91 for hypertension and 1.02 for heart disease. None of these differences was statistically significant.\n\nThe authors also noted high intake of carbohydrates and added sugar in all diet groups. Carbohydrates are estimated to make up about 62–67% of calorie intake in India, and 83.92% of participants reported consuming added sugars.\n\nThe study has limitations. It was a cross-sectional study at a single hospital, all participants came to the emergency department, and 68.91% were over 55. Diet and lifestyle data were self-reported, the sample was a convenience sample, and a cause-and-effect link cannot be established. Reverse causation is also possible, since some people may have changed their diets after a diagnosis. The authors call for similar studies across multiple centres in India.",
-    "kk": "Clinical Nutrition Research журналының 2026 жылғы қазан санында жарияланған зерттеу вегетариандық диеta өздігінен қант диабеті, жоғары қан қысымы немесе жүрек аурулары алдында адамдарды қорғамайтынын көрсетеді. Нью-Делидегі бір ауруханаға зерттеушілер 2024 жылдың сәуірінен 2025 жылдың қазанына дейін шұғыл көмек бөліміне түскен 11 011 науқасты талдады.\n\nҚатысушылардың көпшілігі, 7 253 адам (65,87%), вегетариандық тамақтанды, ал 3 190 адам (28,97%) барлық тағамды жеген. Қалғандары овоеегетариандық, веган немесе пескетариандық диетаны ұстанған. Жалпы топта жоғары қан қысымы 62,6%-да, қант диабеті 49,9%-да, жүрек аурулары 26%-да тіркелген, ал шамамен 58%-да осы аурулардың комбинациясы болған.\n\nБасқа факторларға түзету жасалмай тұрып, барлық тағам жейтіндерде қант диабеті мен жоғары қан қысымының пайда болу ықтималдығы вегетариандықтарға қарағанда төмен болып көрінген: шансы қатынасы сәйкесінше 0,64 және 0,61. Жас, жыныс, темекі шегу, қант пен алкоголь тұтыну, дене белсенділігі және қаптамалы азық-түлік ескерілгеннен кейін көрсеткіштер қант диабеті үшін 0,94, жоғары қан қысымы үшін 0,91, жүрек аурулары үшін 1,02 болды. Бұл нәтижелердің ешқайсысы статистикалық тұрғыдан маңызды емес.\n\nАвторлар барлық топта көмірсулар мен қосылған қант көп тұтынылғанын да атап өтті. Үндістанда көмірсулар калория қабылдауының шамамен 62–67% құрайды деп бағаланады, ал қатысушылардың 83,92%-ы қосылған қант тұтынатынын айтқан.\n\nЗерттеудің шектеулері бар: бұл бір ауруханадағы көлденең зерттеу, барлық қатысушылар шұғыл көмекке келген, ал 68,91%-ы 55 жастан үлкен болған. Диета мен өмір салты туралы деректер өздері хабарлаған, таңдама ыңғайлы іріктеу арқылы алынған, себеп-салдар байланысын орнату мүмкін емес. Кері себеп-салдар да мүмкін: кейбір адамдар диагноздан кейін тағамдарын өзгертуі ықтимал. Авторлар Үндістанның бірнеше орталығында осыған ұқсас зерттеулер жүргізуге шақырады.",
-    "de": "Eine im Oktober-2026-Heft der Zeitschrift Clinical Nutrition Research veröffentlichte Studie legt nahe, dass eine vegetarische Ernährung allein nicht vor Diabetes, Bluthochdruck oder Herzkrankheiten schützt. Forschende eines Krankenhauses in Neu-Delhi untersuchten 11.011 Patientinnen und Patienten, die zwischen April 2024 und Oktober 2025 die Notaufnahme aufsuchten.\n\nDie meisten Teilnehmenden, 7.253 Personen (65,87 %), ernährten sich vegetarisch, 3.190 (28,97 %) waren Allesesser. Der Rest folgte ovo-vegetarischen, veganen oder pescetarischen Ernährungsweisen. In der Gesamtgruppe wurde bei 62,6 % Bluthochdruck, bei 49,9 % Diabetes und bei 26 % eine Herzkrankheit festgestellt; fast 58 % hatten eine Kombination dieser Erkrankungen.\n\nOhne Berücksichtigung weiterer Faktoren schienen Allesesser geringere Chancen auf Diabetes und Bluthochdruck zu haben als Vegetarierinnen und Vegetarier, mit Odds Ratios von 0,64 bzw. 0,61. Nach Anpassung an Alter, Geschlecht, Rauchen, Zucker- und Alkoholkonsum, körperliche Aktivität und verpackte Lebensmittel lagen die Werte bei 0,94 für Diabetes, 0,91 für Bluthochdruck und 1,02 für Herzkrankheiten. Keiner dieser Unterschiede war statistisch signifikant.\n\nDie Autorinnen und Autoren wiesen außerdem auf einen hohen Verzehr von Kohlenhydraten und zugesetztem Zucker in allen Ernährungsgruppen hin. Kohlenhydrate machen in Indien schätzungsweise 62–67 % der Kalorienaufnahme aus, und 83,92 % der Teilnehmenden gaben an, zugesetzten Zucker zu konsumieren.\n\nDie Studie hat Grenzen. Es handelte sich um eine Querschnittsstudie an einem einzigen Krankenhaus, alle Teilnehmenden kamen in die Notaufnahme, und 68,91 % waren älter als 55 Jahre. Angaben zu Ernährung und Lebensstil wurden selbst berichtet, die Stichprobe war eine Gelegenheitsstichprobe, und ein ursächlicher Zusammenhang lässt sich nicht belegen. Auch eine umgekehrte Kausalität ist möglich, da manche Menschen ihre Ernährung nach der Diagnose umgestellt haben könnten. Die Autorinnen und Autoren fordern ähnliche Studien an mehreren Zentren in ganz Indien.",
-    "es": "Un estudio publicado en el número de octubre de 2026 de Clinical Nutrition Research sugiere que la dieta vegetariana por sí sola no protege contra la diabetes, la hipertensión ni las enfermedades cardíacas. Investigadores de un hospital de Nueva Delhi analizaron a 11.011 pacientes que acudieron a su servicio de urgencias entre abril de 2024 y octubre de 2025.\n\nLa mayoría de los participantes, 7.253 personas (65,87 %), seguía una dieta vegetariana, mientras que 3.190 (28,97 %) eran omnívoros. El resto seguía dietas ovovegetarianas, veganas o pescetarianas. En el conjunto del grupo, se registró hipertensión en el 62,6 %, diabetes en el 49,9 % y enfermedad cardíaca en el 26 %, y casi el 58 % presentaba una combinación de estas afecciones.\n\nAntes de ajustar por otros factores, los omnívoros parecían tener menores probabilidades de diabetes e hipertensión que los vegetarianos, con odds ratios de 0,64 y 0,61. Tras ajustar por edad, sexo, tabaquismo, consumo de azúcar y alcohol, actividad física y alimentos envasados, las cifras fueron 0,94 para diabetes, 0,91 para hipertensión y 1,02 para enfermedad cardíaca. Ninguna de estas diferencias fue estadísticamente significativa.\n\nLos autores también señalaron un alto consumo de carbohidratos y azúcares añadidos en todos los grupos de alimentación. Se estima que los carbohidratos representan alrededor del 62–67 % de la ingesta calórica en India, y el 83,92 % de los participantes declaró consumir azúcares añadidos.\n\nEl estudio tiene limitaciones. Fue un estudio transversal en un único hospital, todos los participantes acudieron a urgencias y el 68,91 % tenía más de 55 años. Los datos sobre dieta y estilo de vida fueron autoinformados, la muestra fue por conveniencia y no se puede establecer una relación causal. También es posible la causalidad inversa, ya que algunas personas pudieron cambiar su dieta tras recibir un diagnóstico. Los autores piden estudios similares en varios centros de toda India."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Диабет у участников исследования (доля от 11 011 пациентов)",
-      "en": "Diabetes among study participants (share of 11,011 patients)",
-      "kk": "Зерттеу қатысушылары арасында қант диабеті (11 011 науқастың үлесі)",
-      "de": "Diabetes bei den Studienteilnehmenden (Anteil von 11.011 Patienten)",
-      "es": "Diabetes entre los participantes del estudio (proporción de 11.011 pacientes)"
-     },
-     "v": {
-      "ru": "49,9%",
-      "en": "49.9%",
-      "kk": "49,9%",
-      "de": "49,9 %",
-      "es": "49,9 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Скорректированное отношение шансов для диабета (вегетарианцы и всеядные)",
-      "en": "Adjusted odds ratio for diabetes (vegetarians vs. omnivores)",
-      "kk": "Қант диабеті үшін түзетілген шансы қатынасы (вегетариандықтар мен барлық тағам жейтіндер)",
-      "de": "Adjustiertes Odds Ratio für Diabetes (Vegetarier vs. Allesesser)",
-      "es": "Odds ratio ajustado para diabetes (vegetarianos frente a omnívoros)"
-     },
-     "v": {
-      "ru": "0,94 (не статистически значимо)",
-      "en": "0.94 (not statistically significant)",
-      "kk": "0,94 (статистикалық маңызды емес)",
-      "de": "0,94 (nicht statistisch signifikant)",
-      "es": "0,94 (no estadísticamente significativo)"
-     }
-    }
-   ]
-  },
-  {
    "id": "cure-katie-beth-hand",
    "cat": "cure",
    "stage": "results",
@@ -2868,6 +3056,15 @@ const DIA_NEWS={
   }
  ],
  "seen": [
+  "https://www.indexbox.io/ru/blog/glucose-control-specimens-market-forecast-to-2035-demand-accelerates-on-rising-diabetes-prevalence-and-point-of-care-testing-expansion/",
+  "рынок контрольных образцов глюкозы прогноз до 2035 года",
+  "glucose control samples market forecast to 2035",
+  "https://informat.ro/actualitate/salvati-copiii-diabet-zaharat-bucuresti-spitalul-clinic-cf2-151490",
+  "salvați copiii призывает направить 20 налога на прибыль на строительство первой клиники детского диабета",
+  "salvați copiii urges companies to direct 20 of profit tax to finishing the first children s diabetes clinic",
+  "https://centralmedia24.kz/rak-diabet-i-bolezni-serdtsa-kakie-obsledovaniya-mozhno-proyti-besplatno-v-almaty/",
+  "какие обследования на рак диабет и болезни сердца можно пройти бесплатно в алматы",
+  "free screening for cancer diabetes and heart disease in almaty",
   "https://ustinka.kz/vko/129332.html",
   "в усть каменогорске расследуют смерть молодой девушки от диабета",
   "investigation under way in ust kamenogorsk after young woman s death from diabetes",
@@ -2889,6 +3086,9 @@ const DIA_NEWS={
   "https://media.market.us/tubeless-insulin-pump-market-news/",
   "рынок безтрубочных инсулиновых помп к 2035 году достигнет 15 2 млрд долларов",
   "tubeless insulin pump market to reach us 15 2 billion by 2035",
+  "https://sud.ua/ru/news/sudova-praktyka/379684-cholovika-z-tsukrovym-diabetom-i-vyrazkoiu-shlunku-mobilizuvaly-nastupnoho-dnia-pislia-vlk-sud-vyznav-nezakonnym-vysnovok-pro-prydatnist",
+  "суд признал незаконным заключение о годности мужчины с диабетом мобилизованного после ввк",
+  "court rules fitness conclusion for man with diabetes and stomach ulcer unlawful",
   "https://www.medscape.com/viewarticle/fda-approves-higher-dose-oral-semaglutide-t2d-and-2026a1001ar8",
   "fda одобрило таблетку ozempic в дозировке 25 мг для диабета 2 типа",
   "fda approves higher dose 25 mg ozempic tablet for type 2 diabetes",
@@ -2958,17 +3158,6 @@ const DIA_NEWS={
   "https://news.ru/society/doktor-myasnikov-nazval-populyarnyj-zavtrak-provociruyushij-razvitie-diabeta",
   "доктор мясников назвал популярный завтрак провоцирующий развитие диабета",
   "doctor myasnikov links instant porridge to type 2 diabetes risk",
-  "https://prokazan.ru/ne-u-nas/view/v-kanade-razrabotali-sistemu-dla-rannego-prognoza-osloznenij-diabeta",
-  "в канаде разработали систему для раннего прогноза осложнений диабета",
-  "canadian system aims to flag diabetes complications early",
-  "https://runews24.ru/science/07/12/2026/ii-protiv-amputaczij-kanadskaya-model-predskazhet-risk-oslozhnenij-diabeta",
-  "ии против ампутаций канадская модель предскажет риск осложнений диабета",
-  "canadian computer model aims to flag diabetes patients at risk of foot complications",
-  "https://pnz.ru/health/dispanserizacziya-s-2027-goda-izmenitsya-kak-budut-iskat-rak-diabet-i-gepatit/",
-  "диспансеризация с 2027 года изменится как будут искать рак диабет и гепатит",
-  "https://thesouthfirst.com/health/vegetarian-diets-offer-no-clear-advantage-against-diabetes-hypertension-or-heart-disease-study-finds/",
-  "вегетарианская диета не даёт явного преимущества против диабета гипертонии и болезней сердца",
-  "vegetarian diets offer no clear advantage against diabetes hypertension or heart disease",
   "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
   "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
   "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
@@ -2987,6 +3176,17 @@ const DIA_NEWS={
   "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
   "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
   "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
+  "https://prokazan.ru/ne-u-nas/view/v-kanade-razrabotali-sistemu-dla-rannego-prognoza-osloznenij-diabeta",
+  "в канаде разработали систему для раннего прогноза осложнений диабета",
+  "canadian system aims to flag diabetes complications early",
+  "https://runews24.ru/science/07/12/2026/ii-protiv-amputaczij-kanadskaya-model-predskazhet-risk-oslozhnenij-diabeta",
+  "ии против ампутаций канадская модель предскажет риск осложнений диабета",
+  "canadian computer model aims to flag diabetes patients at risk of foot complications",
+  "https://pnz.ru/health/dispanserizacziya-s-2027-goda-izmenitsya-kak-budut-iskat-rak-diabet-i-gepatit/",
+  "диспансеризация с 2027 года изменится как будут искать рак диабет и гепатит",
+  "https://thesouthfirst.com/health/vegetarian-diets-offer-no-clear-advantage-against-diabetes-hypertension-or-heart-disease-study-finds/",
+  "вегетарианская диета не даёт явного преимущества против диабета гипертонии и болезней сердца",
+  "vegetarian diets offer no clear advantage against diabetes hypertension or heart disease",
   "https://rostec.ru/media/news/sakhar-na-ekrane-smartfona-kak-rostekh-delaet-tekhnologii-kontrolya-diabeta-dostupnee/",
   "https://yakutia-daily.ru/456-budushhih-mam-v-yakutii-poluchili-sistemy-nepreryvnogo-monitoringa-glyukozy-v-2026-godu/",
   "https://lenta.news/news/2026/12/07/nazvan-provotsiruyuschiy-diabet-produkt/",
