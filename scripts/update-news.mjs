@@ -248,6 +248,7 @@ async function resolveAll(items) {
 
 /* ---------- full text: the AI reads the source article and retells it ---------- */
 const MAX_BODIES = Number(process.env.MAX_BODIES || 14); // articles read per run (cost control)
+const MAX_TRIES = 6; // a story whose article failed to load is retried on later runs, up to this many times
 async function writeBody(it) {
   const t = it.title.ru || it.title.en || Object.values(it.title)[0];
   const prompt = `You write for DIA news, a multilingual news site about diabetes for patients and families.
@@ -259,6 +260,7 @@ Link: ${it.url}
 3. Give the same text in 5 languages: ru, en, kk (Kazakh, Cyrillic), de, es.
 4. Optionally 1–3 key figures from the article as facts: [{"k":{"ru","en","kk","de","es"},"v":{"ru","en","kk","de","es"}}].
 5. If you found the original article at a different address than the link, put it in "url".
+6. A faithful headline (no clickbait) and a 1–2 sentence summary, each in the same 5 languages.
 
 If you cannot open the article or it is not about this story, reply only <none/>.
 Otherwise reply at the very end in exactly this format (plain text inside the tags, no JSON, no markdown):
@@ -268,6 +270,8 @@ Otherwise reply at the very end in exactly this format (plain text inside the ta
 <kk>мәтін</kk>
 <de>Text</de>
 <es>texto</es>
+<title_ru>заголовок</title_ru><title_en>headline</title_en><title_kk>тақырып</title_kk><title_de>Schlagzeile</title_de><title_es>titular</title_es>
+<sum_ru>кратко</sum_ru><sum_en>summary</sum_en><sum_kk>қысқаша</sum_kk><sum_de>Kurzfassung</sum_de><sum_es>resumen</sum_es>
 <facts>[{"k":{"ru":"...","en":"...","kk":"...","de":"...","es":"..."},"v":{"ru":"...","en":"...","kk":"...","de":"...","es":"..."}}]</facts>`;
   let messages = [{ role: "user", content: prompt }];
   for (let turn = 0; turn < 4; turn++) {
@@ -294,14 +298,16 @@ Otherwise reply at the very end in exactly this format (plain text inside the ta
     if (!body.ru && !body.en) { if (/<none\s*\/>/.test(text)) return { body: null }; throw new Error("no text in reply"); }
     let facts = [];
     try { facts = JSON.parse(tag("facts") || "[]"); } catch (e) {}
-    return { body, facts, url: tag("url") };
+    const title = {}, sum = {};
+    for (const l of LANGS) { const a = tag("title_" + l), b = tag("sum_" + l); if (a) title[l] = a; if (b) sum[l] = b; }
+    return { body, facts, url: tag("url"), title, sum };
   }
   throw new Error("too many turns");
 }
 async function addBodies(items) {
   if (!process.env.ANTHROPIC_API_KEY) return 0;
   const order = [...items].sort((a, b) => String(b.added || "").localeCompare(String(a.added || "")))
-    .filter((it) => !it.body && !it.bodyTried && (it.bodyTries || 0) < 2).slice(0, MAX_BODIES);
+    .filter((it) => !it.body && !it.bodyTried && (it.bodyTries || 0) < MAX_TRIES).slice(0, MAX_BODIES);
   let done = 0, next = 0;
   async function worker() {
     while (next < order.length) {
@@ -312,6 +318,11 @@ async function addBodies(items) {
           it.body = langObj(res.body, { lang: "en", value: res.body.en || res.body.ru });
           if (Array.isArray(res.facts) && res.facts.length) it.facts = res.facts.slice(0, 3).filter((f) => f && f.k && f.v);
           if (typeof res.url === "string" && /^https?:\/\//.test(res.url) && !res.url.includes("news.google.")) it.url = res.url;
+          // fill languages the selection step left empty (e.g. when it failed and the story kept only its original headline)
+          for (const l of LANGS) {
+            if (res.title && res.title[l] && !(it.title && it.title[l])) it.title = { ...it.title, [l]: res.title[l] };
+            if (res.sum && res.sum[l] && !(it.text && String(it.text[l] || "").trim())) it.text = { ...it.text, [l]: res.sum[l] };
+          }
           delete it.bodyTries; done++;
         } else it.bodyTried = true;
       } catch (e) { log(`full text "${(it.title.ru || it.title.en || "").slice(0, 40)}": ${e.message}`); it.bodyTries = (it.bodyTries || 0) + 1; }

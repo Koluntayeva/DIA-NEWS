@@ -35,7 +35,7 @@ function renderChrome(){
   const top=items[0];$("h-now").hidden=!top;
   if(top){const ph=SRC(ownPhoto(top)||stockFor(top)||STOCK.up_patch1);
     $("h-now-img").style.backgroundImage="url('"+ph+"')";$("h-now-t").textContent=pick(top.title);$("h-now-d").textContent=fmtDate(top.date);
-    $("h-now").onclick=()=>{if(!pick(top.body)&&safeUrl(top.url)){window.open(safeUrl(top.url),"_blank","noopener");return}cat="all";toggle(top,true)}}
+    $("h-now").onclick=()=>{cat="all";toggle(top,true)}}
   $("t-sub").textContent=u.sub;$("t-note").textContent=u.note;$("t-break").textContent=X[lang].breaking;
   try{$("t-today").textContent=new Date().toLocaleDateString(LOCALE[lang],{weekday:"long",day:"numeric",month:"long",year:"numeric"})}catch(e){}
   const L=$("langs");L.replaceChildren();
@@ -81,7 +81,6 @@ function story(it,variant){
   const h=el(variant==="lead"?"h2":"h3","hl");
   const srcHref=safeUrl(it.url);
   if(body){const hb=el("button",null,pick(it.title));hb.type="button";hb.onclick=()=>toggle(it);h.append(hb)}
-  else if(srcHref){const ha=el("a",null,pick(it.title));ha.href=srcHref;ha.target="_blank";ha.rel="noopener";h.append(ha)}
   else h.textContent=pick(it.title);
 
   const facts=Array.isArray(it.facts)?it.facts:[];
@@ -90,19 +89,21 @@ function story(it,variant){
 
   const foot=el("div","foot");
   if(body){const m=el("button","more",isOpen?u.less:u.more);m.type="button";m.setAttribute("aria-expanded",isOpen);m.onclick=()=>toggle(it);foot.append(m)}
-  else if(srcHref){const m=el("a","more",u.more+" ↗");m.href=srcHref;m.target="_blank";m.rel="noopener";foot.append(m)}
-  const href=safeUrl(it.url);if(href){const s=el("div","src",u.source+": ");const l=el("a",null,it.src||href);l.href=href;l.target="_blank";l.rel="noopener";s.append(l);foot.append(s)}
+  if(it.src||srcHref){const s=el("div","src",u.source+": ");
+    if(isOpen&&srcHref){const l=el("a",null,(it.src||new URL(srcHref).hostname)+" ↗");l.href=srcHref;l.target="_blank";l.rel="noopener";s.append(l)}
+    else s.append(document.createTextNode(it.src||new URL(srcHref).hostname));
+    foot.append(s)}
 
   if(variant==="lead"){
     /* tabloid order: kicker, giant headline, bullets, picture, standfirst */
     txt.append(k,h);if(ul)txt.append(ul);
     a.append(txt,pic);
     const rest=el("div");rest.style.display="flex";rest.style.flexDirection="column";rest.style.gap="12px";
-    rest.append(el("p","dek",pick(it.text)));
+    if(pick(it.text))rest.append(el("p","dek",pick(it.text)));
     if(isOpen&&body)rest.append(fullText(body));
     rest.append(foot);a.append(rest);
   }else{
-    txt.append(k,h,el("p","dek",pick(it.text)));
+    txt.append(k,h);if(pick(it.text))txt.append(el("p","dek",pick(it.text)));
     if(ul)txt.append(ul);
     if(isOpen&&body)txt.append(fullText(body));
     txt.append(foot);a.append(pic,txt);
@@ -185,7 +186,7 @@ function rail(list){
   latest.forEach((it,i)=>{const li=el("li");li.style.setProperty("--c",cvar(it.cat));const b=el("button");b.type="button";
     const meta=el("span","kxl-m");meta.append(el("span","kxl-c",u.cats[it.cat]||""),el("span","kxl-d",fmtDate(it.date)));
     b.append(el("span","kxl-i",String(i+1).padStart(2,"0")),el("span","kxl-t",pick(it.title)),meta,el("span","kxl-a","↘"));
-    b.onclick=()=>{if(cat!=="all"&&it.cat!==cat){cat="all"}toggle(it,!!pick(it.body))};li.append(b);ol.append(li)});
+    b.onclick=()=>{if(cat!=="all"&&it.cat!==cat){cat="all"}toggle(it,true)};li.append(b);ol.append(li)});
   box.append(ol);r.append(box);
   const cb=calBox();if(cb)r.append(cb);
   const sb=el("section","kxs kxc");const sh=el("div","kxs-h");sh.append(el("span",null,X[lang].sections),el("span","kxs-y",String(items.length)));sb.append(sh);const chips=el("div","kxc-list");
@@ -199,7 +200,7 @@ function ticker(){
   const t=$("ticker"),tr=$("ticker-track");tr.replaceChildren();
   const top=items.slice(0,6);if(!top.length){t.hidden=true;return}
   t.hidden=false;
-  for(let pass=0;pass<2;pass++)for(const it of top){const b=el("button",null,pick(it.title));b.type="button";if(pass)b.tabIndex=-1,b.setAttribute("aria-hidden","true");b.onclick=()=>{cat="all";toggle(it,!!pick(it.body))};tr.append(b)}
+  for(let pass=0;pass<2;pass++)for(const it of top){const b=el("button",null,pick(it.title));b.type="button";if(pass)b.tabIndex=-1,b.setAttribute("aria-hidden","true");b.onclick=()=>{cat="all";toggle(it,true)};tr.append(b)}
 }
 
 function render(){
@@ -238,7 +239,7 @@ async function loadOlder(){
     const have=new Set(items.map(i=>i._id));
     while(archiveNext<archiveMonths.length){
       const m=archiveMonths[archiveNext++];const r=await fetch("data/archive/"+m+".json?v="+todayISO());if(!r.ok)continue;
-      const add=(await r.json()).filter(x=>x&&x.title&&!have.has(x.id)).map(x=>Object.assign({},x,{_id:x.id}));
+      const add=(await r.json()).filter(x=>x&&readable(x)&&!have.has(x.id)).map(x=>Object.assign({},x,{_id:x.id}));
       if(add.length){items=items.concat(add).sort((a,b)=>rankKey(b).localeCompare(rankKey(a)));break}
     }
   }catch(e){archiveMonths=archiveMonths||[]}
@@ -247,8 +248,10 @@ async function loadOlder(){
 
 /* Content comes from data/news.js; swap that file (or generate it) to publish a new feed. */
 const byDate=(a,b)=>String(b.date||"").localeCompare(String(a.date||""));
+/* a story is shown only when it can be read here: a full retelling, or at least a summary */
+const readable=x=>{const has=o=>o&&typeof o==="object"?Object.values(o).some(v=>typeof v==="string"&&v.trim()):typeof o==="string"&&o.trim();return x.title&&(has(x.body)||has(x.text))};
 const rankKey=x=>{const d=String(x.date||"");return d>todayISO()?String(x.added||d):d};
-items=DIA_NEWS.items.map(x=>Object.assign({},x,{_id:x.id})).filter(x=>x.title).sort((a,b)=>rankKey(b).localeCompare(rankKey(a)));
+items=DIA_NEWS.items.map(x=>Object.assign({},x,{_id:x.id})).filter(readable).sort((a,b)=>rankKey(b).localeCompare(rankKey(a)));
 posts=[...DIA_NEWS.posts].sort(byDate);
 events=DIA_NEWS.events;
 stats=DIA_NEWS.stats;
