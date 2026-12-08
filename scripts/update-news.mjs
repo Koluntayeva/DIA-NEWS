@@ -178,6 +178,10 @@ Reply with JSON only: {"picks":[...]}.
 Candidates:
 ${cands.map((c, i) => `#${i} [${c.date}] (${c.src}) ${c.title}${c.text ? "\n   " + c.text : ""}`).join("\n")}`;
 
+/* Set when the AI is configured but refuses or fails (bad key, no credit, outage): then the run publishes
+   no unselected stories and ends as failed, so GitHub shows a red run and emails the repository owner. */
+let aiError = null;
+
 async function callAI(prompt) {
   if (process.env.ANTHROPIC_API_KEY) {
     const r = await fetch("https://api.anthropic.com/v1/messages", {
@@ -287,7 +291,11 @@ Otherwise reply at the very end in exactly this format (plain text inside the ta
       }),
       signal: AbortSignal.timeout(240000),
     });
-    if (!r.ok) throw new Error("Anthropic HTTP " + r.status + ": " + (await r.text()).slice(0, 300));
+    if (!r.ok) {
+      const msg = "Anthropic HTTP " + r.status + ": " + (await r.text()).slice(0, 300);
+      if (r.status === 401 || r.status === 403) aiError = aiError || msg; // a bad key fails every story: report it once
+      throw new Error(msg);
+    }
     const j = await r.json();
     if (j.stop_reason === "pause_turn") { messages = [...messages, { role: "assistant", content: j.content }]; continue; }
     const text = j.content.filter((c) => c.type === "text").map((c) => c.text).join("");
@@ -342,7 +350,7 @@ function langObj(o, fallback) {
 
 async function aiPick(cands) {
   let raw;
-  try { raw = await callAI(PROMPT(cands)); } catch (e) { log("AI failed:", e.message); return null; }
+  try { raw = await callAI(PROMPT(cands)); } catch (e) { log("AI failed:", e.message); aiError = aiError || e.message; return null; }
   if (raw == null) return null;
   try {
     const json = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
@@ -394,7 +402,8 @@ for (const c of fetched.sort((a, b) => b.date.localeCompare(a.date))) {
 log(`fetched ${fetched.length}, new candidates ${cands.length}`);
 
 let picks = cands.length ? await aiPick(cands.slice(0, MAX_CANDIDATES)) : [];
-if (picks == null) { log("no AI key or AI error: publishing originals without translation"); picks = plainPick(cands); }
+if (picks == null && aiError) { log("AI error: no new stories published this run (they are picked up on the next run once the AI works)"); picks = []; }
+if (picks == null) { log("no AI key: publishing originals without translation"); picks = plainPick(cands); }
 
 /* ---------- photos: Unsplash (UNSPLASH_ACCESS_KEY) or Pexels (PEXELS_API_KEY) ---------- */
 const UNSPLASH = process.env.UNSPLASH_ACCESS_KEY;
@@ -570,8 +579,9 @@ let archivedCount = 0;
 }
 
 const poolChanged = JSON.stringify(photoPool) !== JSON.stringify(cur.photoPool || null);
-if (!items.length) { log("nothing to publish; data/news.js left unchanged"); process.exit(0); }
-if (!fresh.length && !photosAdded && !poolChanged && !bodiesAdded && !archivedCount) { log("no new stories or photos today; data/news.js left unchanged"); process.exit(0); }
+function failIfAI() { if (aiError) { log("FAILED: the AI did not work: " + aiError + ". Check the ANTHROPIC_API_KEY secret and the account balance."); process.exitCode = 1; } }
+if (!items.length) { log("nothing to publish; data/news.js left unchanged"); failIfAI(); process.exit(); }
+if (!fresh.length && !photosAdded && !poolChanged && !bodiesAdded && !archivedCount) { log("no new stories or photos today; data/news.js left unchanged"); failIfAI(); process.exit(); }
 
 const seen = [...new Set([...items.flatMap((x) => [x.url, norm(x.title.ru || ""), norm(x.title.en || "")]), ...(cur.seen || [])])].filter(Boolean).slice(0, 1500);
 const out = { demo: false, updated: stamp, items, seen, stats: cur.stats || null, posts: cur.posts || [], events: cur.events || [], photoPool };
@@ -586,3 +596,4 @@ const DIA_NEWS=${JSON.stringify(out, null, 1)};
 `;
 fs.writeFileSync(NEWS_FILE, file);
 log(`wrote ${items.length} stories (${fresh.length} new, ${photosAdded} photos, ${bodiesAdded} full texts)`);
+failIfAI();
