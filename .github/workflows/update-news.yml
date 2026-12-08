@@ -38,12 +38,18 @@ jobs:
 
       - name: Commit and push if the feed changed
         run: |
-          if git diff --quiet -- data/news.js; then
+          # the feed and the archive of stories that left it (data/archive) are saved together
+          git add data/news.js data/archive
+          if git diff --cached --quiet; then
             echo "No changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data/news.js
           git commit -m "Обновление ленты новостей $(date -u +%Y-%m-%d)"
-          git push
+          # someone may have pushed to main while the run was working: put this commit on top and retry
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 10
+          done
+          exit 1

@@ -53,7 +53,7 @@ const CAT_QUERIES = {
   access: ["pharmacy shelves", "hospital corridor", "prescription medicine box"],
   market: ["medical technology device", "pharmaceutical production line", "medicine packaging"],
   events: ["conference hall seats", "auditorium stage", "medical conference badge"],
-  community: ["healthy breakfast vegetables", "running shoes park", "glucose meter test strips"],
+  community: ["glucose meter test strips", "blood glucose monitoring", "diabetes care supplies"],
 };
 // photos with people are skipped for local stories (a stranger of another look would contradict the place), and for the fallback pool
 const PEOPLE = /\b(person|people|man|men|woman|women|girl|boy|child|children|kid|hand|hands|finger|doctor|nurse|patient|guy|lady|someone|family|couple|crowd|face|portrait|arm|scientist|researcher|worker|student|staff|team|surgeon|athlete|runner|baby|teen|senior|adult|foot|feet|leg|legs|skin|body|shoulder|knee|toe)s?\b/i;
@@ -63,6 +63,7 @@ function isLocal(it) {
   try { return LOCAL_TLD.test(new URL(it.url).hostname); } catch (e) { return false; }
 }
 const POOL_SIZE = 6;       // fallback photos per section
+const PHOTO_V = 2;         // version of the photo rules; raise it to have every story's photo picked again
 const POOL_DAYS = 30;      // refresh the fallback pool this often
 
 const RELEVANT = /диабет|инсулин|глюкоз|сахарн\w* (диабет|кров)|гликем|diabet|insulin|glucose|glycem|HbA1c|CGM|GLP-1|semaglutide|tirzepatide|islet|T1D|T2D/i;
@@ -165,7 +166,7 @@ For each pick return:
 - "stage": one of ${JSON.stringify(STAGES)} or "" if none fits
 - "title": headline in 5 languages {"ru","en","kk","de","es"} (kk = Kazakh in Cyrillic), faithful to the original, no clickbait
 - "text": 1–2 sentence summary in the same 5 languages
-- "photo": 2–4 English words to search a stock photo library for a realistic, high-quality illustrative photo of the story's subject (if the story is about a specific patient or person, or about a specific city, region or country, describe objects or a setting with NO people, so the photo never contradicts who or where the story is about)
+- "photo": 2–4 English words to search a stock photo library for a realistic, high-quality illustrative photo of the story's MAIN subject: the thing the story is about (a story on glucose sensor subsidies → "continuous glucose monitor sensor", on an insulin pump market → "insulin pump device"); never a loosely related scene, and food only when the story is about food (if the story is about a specific patient or person, or about a specific city, region or country, describe objects or a setting with NO people, so the photo never contradicts who or where the story is about)
 - "local": true if the story is about a specific city, region or country (local news), else false (e.g. "insulin pen close-up", "scientist microscope", "child glucose sensor", "pharmacy shelves"). Concrete objects or scenes only: no brand names, no real people's names, no text, no abstract ideas
 
 Already published on the site (do NOT pick another story about the same event or announcement, even from a different outlet or with different wording):
@@ -457,6 +458,24 @@ function bestMatch(list, query, used) {
   });
   return best;
 }
+// The AI reads the descriptions of the found photos and picks the one that fits the story, or none.
+// Without a working AI the word-match above decides.
+async function pickPhoto(it, list, query, used) {
+  const cands = list.filter((ph) => !used.has(ph.id) && ph.alt).slice(0, 12);
+  if (!cands.length) return null;
+  if (!process.env.ANTHROPIC_API_KEY && !process.env.OPENAI_API_KEY || aiError) return bestMatch(list, query, used);
+  try {
+    const t = it.title.en || it.title.ru || Object.values(it.title)[0];
+    const raw = await callAI(`A news story about diabetes needs an illustrative stock photo.
+Story headline: "${t}"
+Photos found (by their descriptions):
+${cands.map((ph, i) => `${i}. ${ph.alt}`).join("\n")}
+
+Pick the photo that best shows the story's main subject. Reject photos that would mislead a reader: unrelated food, unrelated people or places, a different device or drug than the story is about. If none fits, answer -1. Reply with JSON only: {"pick": <number>}`);
+    const n = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1)).pick;
+    return Number.isInteger(n) && cands[n] ? cands[n] : null;
+  } catch (e) { log("AI photo choice failed:", e.message); return bestMatch(list, query, used); }
+}
 // Unsplash asks apps to report each photo they use (API guidelines)
 async function usePhoto(ph) {
   const { _track, ...clean } = ph;
@@ -486,16 +505,21 @@ if (PHOTO_ON) {
   const used = new Set(items.filter((x) => x.photo && x.photo.id).map((x) => x.photo.id));
   for (const c of CATS) for (const ph of (photoPool && photoPool[c]) || []) used.add(ph.id);
   // older stories have no AI search phrase yet: ask for all of them in one call
-  const need = items.filter((x) => !x.photo && !x.photoTried && !x.photoQuery);
+  const own = (x) => x.photo && !/^https?:/.test(x.photo.url || "");
+  const aiOn = !!(process.env.ANTHROPIC_API_KEY || process.env.OPENAI_API_KEY);
+  // PHOTO_V: stories whose photo was chosen with the current rules; older picks are redone (a few per run, within the photo budget)
+  const redo = (x) => aiOn && x.photo && !own(x) && x.photoV !== PHOTO_V;
+  const need = items.filter((x) => (!x.photo || redo(x)) && !x.photoTried && !x.photoQuery);
   if (need.length) {
     try {
-      const raw = await callAI(`For each news headline about diabetes, give 2–4 English words to search a stock photo library for a realistic, high-quality illustrative photo (concrete objects or settings only, with NO people: no brand names, no text). Reply with JSON only: {"q":["...", ...]} in the same order.\n\n${need.map((x, i) => `${i}. ${x.title.en || x.title.ru}`).join("\n")}`);
+      const raw = await callAI(`For each news headline about diabetes, give 2–4 English words to search a stock photo library for a realistic, high-quality illustrative photo of the headline's MAIN subject (a story on glucose sensor subsidies → "continuous glucose monitor sensor"; food only when the story is about food; concrete objects or settings only, with NO people: no brand names, no text). Reply with JSON only: {"q":["...", ...]} in the same order.\n\n${need.map((x, i) => `${i}. ${x.title.en || x.title.ru}`).join("\n")}`);
       if (raw) { const q = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1)).q || []; need.forEach((x, i) => { if (typeof q[i] === "string") x.photoQuery = q[i].trim().slice(0, 60); }); }
     } catch (e) { log("AI photo phrases failed:", e.message); }
   }
   const order = [...items].sort((a, b) => String(b.added || "").localeCompare(String(a.added || "")));
   for (const it of order) {
-    if (it.photo || it.photoTried) continue;
+    if ((it.photo && !redo(it)) || it.photoTried) continue;
+    if (aiError) break;                               // without the AI a re-pick would be no better: wait for the next run
     if (budget < 2 || rateLimited) break;            // the rest waits for the next run
     const queries = [it.photoQuery, CAT_QUERIES[it.cat]?.[0]].filter(Boolean);
     let got = null, searched = 0;
@@ -504,17 +528,21 @@ if (PHOTO_ON) {
       searched++;
       const local = isLocal(it);
       const qq = local && PEOPLE.test(q) ? CAT_QUERIES[it.cat]?.[0] || q : q;
-      const ph = bestMatch((await searchPhotos(qq)).filter((x) => !local || !PEOPLE.test(x.alt)), qq, used);
+      const ph = await pickPhoto(it, (await searchPhotos(qq)).filter((x) => !local || !PEOPLE.test(x.alt)), qq, used);
       if (ph) { got = await usePhoto(ph); break; }
     }
-    if (got) { used.add(got.id); it.photo = got; photosAdded++; }
-    else if (searched === queries.length && !rateLimited) it.photoTried = true;
+    if (got) { used.add(got.id); it.photo = got; it.photoV = PHOTO_V; photosAdded++; }
+    else if (searched === queries.length && !rateLimited) {
+      if (it.photo) it.photoV = PHOTO_V;             // nothing better found: keep the current photo
+      else it.photoTried = true;
+    }
   }
   log(`photos added: ${photosAdded}`);
 
   // 2) fallback pool per section, filled bit by bit with whatever budget is left
-  const stale = !photoPool || !(photoPool.date >= daysAgo(POOL_DAYS));
-  const pool = stale ? { date: today() } : { ...photoPool };
+  const sig = JSON.stringify(CAT_QUERIES).length + ":" + norm(Object.values(CAT_QUERIES).flat().join(" ")).slice(0, 80);
+  const stale = !photoPool || !(photoPool.date >= daysAgo(POOL_DAYS)) || photoPool.sig !== sig;
+  const pool = stale ? { date: today(), sig } : { ...photoPool };
   const prev = stale ? (photoPool || {}) : {};
   for (const c of CATS) {
     pool[c] = stale ? [] : [...(pool[c] || [])];
@@ -525,7 +553,7 @@ if (PHOTO_ON) {
       if (used.has(ph.id)) continue;
       used.add(ph.id); pool[c].push(await usePhoto(ph));
     }
-    if (stale && pool[c].length < 3 && (prev[c] || []).length) pool[c] = prev[c]; // keep the old pool until the new one is usable
+    if (stale && pool[c].length < 3 && (prev[c] || []).length && photoPool.sig === sig) pool[c] = prev[c]; // keep the old pool until the new one is usable (not when its phrases changed)
     log(`photo pool ${c}: ${pool[c].length}`);
   }
   photoPool = pool;
