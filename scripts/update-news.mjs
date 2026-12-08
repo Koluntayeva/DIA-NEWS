@@ -546,7 +546,7 @@ if (PHOTO_ON) {
   const prev = stale ? (photoPool || {}) : {};
   for (const c of CATS) {
     pool[c] = stale ? [] : [...(pool[c] || [])];
-    if (pool[c].length >= POOL_SIZE || budget < 3 || rateLimited) { if (stale && !pool[c].length) pool[c] = prev[c] || []; continue; }
+    if (pool[c].length >= POOL_SIZE || budget < 3 || rateLimited) { if (stale && !pool[c].length && photoPool && photoPool.sig === sig) pool[c] = prev[c] || []; continue; } // a pool built from old phrases is dropped: the site then uses its own photos
     const q = CAT_QUERIES[c][pool[c].length % CAT_QUERIES[c].length];
     for (const ph of (await searchPhotos(q, 30)).filter((x) => !PEOPLE.test(x.alt))) {
       if (pool[c].length >= POOL_SIZE || budget < 1) break;
