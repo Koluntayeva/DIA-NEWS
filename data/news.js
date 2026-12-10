@@ -7,8 +7,914 @@
    events[]: {name, start, end?, place?, url?}: the conference calendar. Empty hides it. */
 const DIA_NEWS={
  "demo": false,
- "updated": "2026-12-09T14:57:38.452Z",
+ "updated": "2026-12-10T16:56:12.873Z",
  "items": [
+  {
+   "id": "nWw4P29jPTU",
+   "cat": "cure",
+   "stage": "early",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "Австралийский пилотный проект переносит пересадку островковых клеток из печени в руку",
+    "en": "Australian pilot moves islet transplants from the liver to the arm",
+    "kk": "Австралиялық пилоттық жоба аралшық трансплантациясын бауырдан қолға көшіреді",
+    "de": "Australischer Pilotversuch verlegt Inseltransplantationen von der Leber in den Arm",
+    "es": "Un proyecto piloto australiano traslada los trasplantes de islotes del hígado al brazo"
+   },
+   "text": {
+    "ru": "Пилотный проект в Австралии переносит место пересадки островковых клеток из печени в руку. Подробностей в анонсе немного.",
+    "en": "An Australian pilot project moves the site of islet cell transplantation from the liver to the arm. The announcement gives few details.",
+    "kk": "Австралиядағы пилоттық жоба аралшық жасушаларын трансплантациялау орнын бауырдан қолға ауыстырады. Анонста мәліметтер аз.",
+    "de": "Ein Pilotprojekt in Australien verlegt den Ort der Inseltransplantation von der Leber in den Arm. Die Ankündigung enthält nur wenige Details.",
+    "es": "Un proyecto piloto en Australia traslada el lugar del trasplante de células de los islotes del hígado al brazo. El anuncio ofrece pocos detalles."
+   },
+   "url": "https://thelimbic.com/endocrinology/aussie-pilot-shifts-islet-transplants-from-liver-to-the-arm/",
+   "src": "the limbic",
+   "photoQuery": "surgical operating room",
+   "photo": {
+    "id": "u_D5PVKPbA_wg",
+    "url": "https://images.unsplash.com/photo-1758206523789-e2af7f7b7e75?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NXx8c3VyZ2ljYWwlMjBvcGVyYXRpbmclMjByb29tfGVufDF8MHx8fDE3OTY5MjE3NzN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Navy Medicine",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/surgeons-in-sterile-gowns-and-masks-performing-surgery-D5PVKPbA_wg?utm_source=dia_news&utm_medium=referral",
+    "alt": "Surgeons in sterile gowns and masks performing surgery"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Исследователи из Королевской больницы Аделаиды в Австралии сообщили о небольшом пилотном исследовании, согласно которому трансплантацию островковых клеток людям с диабетом 1 типа можно проводить не в печень, а в кожу верхней части руки. Работа под руководством профессора Тоби Коутса в рамках испытания INCEPTR опубликована в журнале Cell Transplantation.\n\nВ исследование вошли три пациента в возрасте 53–57 лет, у каждого около 40 лет диабета 1 типа. Ранее им пересаживали почку, и они принимали иммуносупрессивные препараты. Под кожу внутренней стороны верхней части руки поместили биоразлагаемый каркас размером 10 × 4 см, изначально созданный для лечения тяжелых ожогов. За несколько недель он сформировал кровоснабжаемую полость, в которую ввели донорские островковые клетки.\n\nЧерез 12 месяцев уровень HbA1c снизился на 0,6–1,3 процентного пункта, а суточная потребность в инсулине уменьшилась на 7–49%. У одного пациента, у которого трансплантат работал и через 3,5 года, инсулин продолжал вырабатываться; тест со смешанной едой показал рост С-пептида на 73%. Метод хорошо переносился: побочные реакции были минимальными, например местное раздражение кожи, а одна инфекция вылечена антибиотиками.\n\nАвторы отметили, что в исследовании нет контрольной группы и оно является доказательством концепции. По их мнению, кожа имеет готовое кровоснабжение, позволяет избежать немедленной воспалительной реакции, характерной для введения в воротную вену печени, проще в проведении и удобна для биопсии при подозрении на отторжение. Однако применение пока редкое: в Австралии за последние пять лет в среднем проводили всего пять трансплантаций островков от умерших доноров в год. Это ограничивают строгие критерии отбора, нехватка донорских поджелудочных желез, сложная обработка островков и необходимость постоянной иммуносупрессии.\n\nСледующие шаги включают применение 3D-печати, чтобы больше островков выживало в коже руки, и сотрудничество с исследователями в Сиднее и Мельбурне, которые выращивают из стволовых клеток генетически отредактированные клетки, вырабатывающие инсулин.",
+    "en": "Researchers at the Royal Adelaide Hospital in Australia have reported a small pilot study suggesting that islet cell transplants for people with type 1 diabetes could be placed in the upper arm instead of the liver. The work, led by Professor Toby Coates within the INCEPTR trial, has been published in the journal Cell Transplantation.\n\nThe study enrolled three patients aged 53 to 57, each with about 40 years of type 1 diabetes. They had previously received kidney transplants and were taking immunosuppressive drugs. A 10 × 4 cm biodegradable scaffold, originally designed for severe burns, was placed under the skin of the inner upper arm; within weeks it formed a blood-supplied pocket into which donor islet cells were injected.\n\nAfter 12 months, HbA1c fell by 0.6 to 1.3 percentage points and daily insulin needs dropped by between 7% and 49%. One patient whose graft was still working at 3.5 years kept producing insulin, and a mixed-meal test showed a 73% rise in C-peptide. The approach was well tolerated, with only minor reactions such as local skin irritation and one infection that cleared with antibiotics.\n\nThe authors noted the study had no control group and is a proof of concept. They argued that the skin has a ready blood supply, avoids the immediate inflammatory reaction seen with infusion into the liver's portal vein, is simpler to implant, and is easy to biopsy if rejection is suspected. Use remains rare, however: Australia has averaged just five deceased-donor islet transplants a year over the past five years, limited by strict eligibility, scarce donor pancreases, complex processing and ongoing immunosuppression.\n\nNext steps include applying 3D printing techniques so that more islets survive in the arm, and working with groups in Sydney and Melbourne that are growing genetically edited, insulin-producing cells from stem cells.",
+    "kk": "Австралияның Аделаида корольдік ауруханасының зерттеушілері 1-типті қант диабеті бар адамдарға аралдық жасушаларды бауырдың орнына иықтың жоғарғы бөлігіне салуға болатынын көрсеткен шағын пилоттық зерттеу туралы хабарлады. INCEPTR сынағы аясында профессор Тоби Коутстың жетекшілігімен жүргізілген жұмыс Cell Transplantation журналында жарияланды.\n\nЗерттеуге 53–57 жас аралығындағы үш пациент қатысты; әрқайсысында шамамен 40 жыл 1-типті диабет бар. Олар бұрын бүйрек трансплантациясын алған және иммуносупрессивті дәрі қабылдап жүрген. Иықтың ішкі жағындағы теріге ауыр күйіктерді емдеуге арнalған, ыдырайтын 10 × 4 см каркас енгізілді. Бірнеше аптада ол қан тамырымен қамтамасыз етілген қуыс құрды, оған донордың аралдық жасушалары егілді.\n\n12 айдан кейін HbA1c 0,6–1,3 пайыздық бірлікке төмендеді, ал күнделікті инсулин қажеттілігі 7%-дан 49%-ға дейін азайды. Трансплантаты 3,5 жыл бойы жұмыс істеген бір пациент инсулин өндіруді жалғастырды; аралас тамақтану сынамасында С-пептид 73%-ға өсті. Әдіс жақсы көтерілді: тек жергілікті терінің тітіркенуі сияқты аздаған жағымсыз әсерлер болды, бір инфекция антибиотиктермен емделді.\n\nАвторлар зерттеуде бақылау тобы жоқ екенін және бұл ұғымның дәлелі екенін атап өтті. Олардың пікірінше, теріде дайын қан айналымы бар, бауыр тамырына жіберу кезіндегі бірден туындайтын қабыну реакциясынан аулақ болады, енгізуі қарапайым, ал трансплантаттың қабылдамауына күмән туғанда биопсия жасауға ыңғайлы. Дегенмен қолдану әлі сирек: Австралияда соңғы бес жылда жылына орта есеппен тек бес рет өлген донордан аралдық трансплантация жасалған. Оны қатаң талаптар, донор ұйқы безінің жетіспеушілігі, күрделі өңдеу және үздіксіз иммуносупрессия шектейді.\n\nКелесі қадамдарға аралдардың иықтағы теріде көбірек аман қалуы үшін 3D басып шығару әдістерін қолдану, сондай-ақ Сидней мен Мельбурндегі бағаналы жасушалардан гендік өзгертілген, инсулин өндіретін жасушаларды өсіретін зерттеушілермен жұмыс кіреді.",
+    "de": "Forscher des Royal Adelaide Hospital in Australien haben über eine kleine Pilotstudie berichtet, nach der Inselzelltransplantationen bei Menschen mit Typ-1-Diabetes auch im Oberarm statt in der Leber erfolgen könnten. Die unter Leitung von Professor Toby Coates im Rahmen der INCEPTR-Studie durchgeführte Arbeit wurde in der Fachzeitschrift Cell Transplantation veröffentlicht.\n\nAn der Untersuchung nahmen drei Patienten im Alter von 53 bis 57 Jahren teil, die jeweils seit rund 40 Jahren an Typ-1-Diabetes litten. Sie hatten zuvor eine Nierentransplantation erhalten und nahmen Immunsuppressiva ein. Unter die Haut der Innenseite des Oberarms wurde ein 10 × 4 cm großes, biologisch abbaubares Gerüst eingesetzt, das ursprünglich für schwere Verbrennungen entwickelt worden war. Binnen weniger Wochen bildete sich daraus eine gut durchblutete Tasche, in die Spenderinselzellen injiziert wurden.\n\nNach zwölf Monaten sank der HbA1c-Wert um 0,6 bis 1,3 Prozentpunkte, der tägliche Insulinbedarf um 7 bis 49 Prozent. Bei einem Patienten, dessen Transplantat auch nach 3,5 Jahren funktionierte, produzierte der Körper weiterhin Insulin; ein Mischmahl-Test zeigte einen Anstieg des C-Peptids um 73 Prozent. Das Verfahren war gut verträglich: Es traten nur geringe Nebenwirkungen wie lokale Hautreizungen auf, eine Infektion heilte mit Antibiotika aus.\n\nDie Autoren betonen, dass der Studie eine Kontrollgruppe fehlt und sie einen Machbarkeitsnachweis darstellt. Die Haut verfüge bereits über eine Blutversorgung, vermeide die sofortige Entzündungsreaktion, die bei der Infusion in die Pfortader auftritt, und lasse sich einfacher und mit weniger Aufwand implantieren; zudem sei der Arm für Biopsien zur Überwachung einer Transplantatabstoßung gut zugänglich. Bislang bleibt der Einsatz jedoch selten: In Australien wurden in den vergangenen fünf Jahren im Schnitt nur fünf Inseltransplantationen pro Jahr mit Organen verstorbener Spender durchgeführt. Das liegt an strengen Auswahlkriterien, dem Mangel an geeigneten Spenderpankreas, aufwendiger Aufbereitung und der laufenden Immunsuppression.\n\nAls Nächstes sollen Verfahren des 3D-Drucks getestet werden, damit mehr Inseln im Oberarm überleben, und es ist eine Zusammenarbeit mit Forschern in Sydney und Melbourne geplant, die gentechnisch veränderte, aus Stammzellen gewonnene insulinbildende Zellen züchten.",
+    "es": "Investigadores del Royal Adelaide Hospital de Australia han presentado un pequeño estudio piloto que sugiere que los trasplantes de islotes pancreáticos para personas con diabetes tipo 1 podrían realizarse en el brazo en lugar de en el hígado. El trabajo, dirigido por el profesor Toby Coates en el marco del ensayo INCEPTR, se publicó en la revista Cell Transplantation.\n\nEn el estudio participaron tres pacientes de entre 53 y 57 años, cada uno con unos 40 años de diabetes tipo 1. Previamente habían recibido trasplantes de riñón y tomaban fármacos inmunosupresores. Se colocó bajo la piel de la parte interna del brazo superior un andamio biodegradable de 10 × 4 cm, diseñado originalmente para quemaduras graves. En cuestión de semanas, este formó una bolsa vascularizada en la que se inyectaron células de islotes de donantes.\n\nA los 12 meses, la HbA1c había bajado entre 0,6 y 1,3 puntos porcentuales y la necesidad diaria de insulina se había reducido entre un 7 % y un 49 %. En un paciente cuyo injerto seguía funcionando a los 3,5 años, el organismo continuaba produciendo insulina; una prueba de tolerancia con comida mixta mostró un aumento del 73 % del péptido C. La intervención se toleró bien, con reacciones menores como irritación local de la piel y una infección que se resolvió con antibióticos.\n\nLos autores señalan que el estudio no tuvo grupo control y que se trata de una prueba de concepto. Sostienen que la piel cuenta ya con un suministro sanguíneo, evita la reacción inflamatoria inmediata que aparece con la infusión en la vena porta, es más sencilla de implantar y permite biopsias fáciles si se sospecha rechazo. Sin embargo, su uso sigue siendo escaso: en Australia se han realizado en promedio solo cinco trasplantes de islotes de donantes fallecidos al año durante los últimos cinco años, limitados por criterios de elegibilidad estrictos, escasez de páncreas donantes, procesamiento complejo y la inmunosupresión continua.\n\nLos próximos pasos incluyen aplicar técnicas de impresión 3D para que sobrevivan más islotes en la piel del brazo y colaborar con grupos de Sídney y Melbourne que cultivan, a partir de células madre, células productoras de insulina editadas genéticamente."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Снижение HbA1c через 12 месяцев",
+      "en": "HbA1c reduction at 12 months",
+      "kk": "12 айдағы HbA1c төмендеуі",
+      "de": "HbA1c-Senkung nach 12 Monaten",
+      "es": "Descenso de HbA1c a los 12 meses"
+     },
+     "v": {
+      "ru": "на 0,6–1,3 процентного пункта (3 пациента)",
+      "en": "0.6–1.3 percentage points (3 patients)",
+      "kk": "0,6–1,3 пайыздық бірлік (3 пациент)",
+      "de": "0,6 bis 1,3 Prozentpunkte (3 Patienten)",
+      "es": "entre 0,6 y 1,3 puntos porcentuales (3 pacientes)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Трансплантации островков от умерших доноров в Австралии",
+      "en": "Deceased-donor islet transplants in Australia",
+      "kk": "Австралияда өлген донорлардан аралдық трансплантациялар",
+      "de": "Inseltransplantationen mit Organen Verstorbener in Australien",
+      "es": "Trasplantes de islotes de donantes fallecidos en Australia"
+     },
+     "v": {
+      "ru": "в среднем 5 в год за последние пять лет",
+      "en": "averaged 5 a year over the past five years",
+      "kk": "соңғы бес жылда жылына орта есеппен 5",
+      "de": "im Schnitt 5 pro Jahr in den letzten fünf Jahren",
+      "es": "en promedio 5 al año durante los últimos cinco años"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nUpKP29jPTU",
+   "cat": "research",
+   "stage": "early",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "Датчик желчных кислот и эпигенетический регулятор вместе защищают инсулинпродуцирующие клетки у мышей",
+    "en": "Bile acid sensor and epigenetic reader jointly protect insulin-producing cells in mice",
+    "kk": "Өт қышқылдарының сенсоры мен эпигенетикалық оқырман тышқандарда инсулин өндіретін жасушаларды бірге қорғайды",
+    "de": "Gallensäuresensor und epigenetischer Leser schützen gemeinsam insulinproduzierende Zellen bei Mäusen",
+    "es": "Un sensor de ácidos biliares y un lector epigenético protegen juntos las células productoras de insulina en ratones"
+   },
+   "text": {
+    "ru": "Исследование на мышах показало, что датчик желчных кислот и эпигенетический регулятор вместе защищают бета-клетки, вырабатывающие инсулин.",
+    "en": "A mouse study reports that a bile acid sensor and an epigenetic reader together protect the beta cells that produce insulin.",
+    "kk": "Тышқандарда жүргізілген зерттеу өт қышқылдарының сенсоры мен эпигенетикалық оқырманның бірге инсулин өндіретін бета-жасушаларды қорғайтынын көрсетті.",
+    "de": "Eine Studie an Mäusen zeigt, dass ein Gallensäuresensor und ein epigenetischer Leser gemeinsam die insulinbildenden Betazellen schützen.",
+    "es": "Un estudio en ratones indica que un sensor de ácidos biliares y un lector epigenético protegen juntos las células beta que producen insulina."
+   },
+   "url": "https://bioengineer.org/bile-acid-sensor-and-epigenetic-reader-jointly-protect-insulin-cells-in-mice/",
+   "src": "Bioengineer.org",
+   "photoQuery": "laboratory research microscope",
+   "photo": {
+    "id": "u_SyUrj2dO_H0",
+    "url": "https://images.unsplash.com/photo-1707944746033-0232ca340fc6?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTF8fGxhYm9yYXRvcnklMjByZXNlYXJjaCUyMG1pY3Jvc2NvcGV8ZW58MXwwfHx8MTc5NjkyMTc3NXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "National Institute of Allergy and Infectious Diseases",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-woman-in-a-lab-coat-looking-through-a-microscope-SyUrj2dO_H0?utm_source=dia_news&utm_medium=referral",
+    "alt": "a woman in a lab coat looking through a microscope"
+   },
+   "photoV": 2,
+   "bodyTries": 1
+  },
+  {
+   "id": "nSm0_b2M9NQ",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "Пептидная терапия при преддиабете: что показало новое исследование",
+    "en": "Peptide therapy for prediabetes: what a new trial reveals",
+    "kk": "Преддиабетке арналған пептидті емдеу: жаңа зерттеу не көрсетті",
+    "de": "Peptidtherapie bei Prädiabetes: Was eine neue Studie zeigt",
+    "es": "Terapia con péptidos para el prediabetes: lo que revela un nuevo ensayo"
+   },
+   "text": {
+    "ru": "Опубликованы результаты нового исследования пептидной терапии при преддиабете. Подробности в источнике ограничены.",
+    "en": "Results of a new trial of peptide therapy for prediabetes have been published. The source offers limited details.",
+    "kk": "Преддиабетті пептидті емдеу бойынша жаңа зерттеудің нәтижелері жарияланды. Дереккөзде мәліметтер шектеулі.",
+    "de": "Die Ergebnisse einer neuen Studie zur Peptidtherapie bei Prädiabetes wurden veröffentlicht. Die Quelle enthält nur begrenzte Details.",
+    "es": "Se han publicado los resultados de un nuevo ensayo de terapia con péptidos para el prediabetes. La fuente ofrece detalles limitados."
+   },
+   "url": "https://www.diabetesincontrol.com/peptide-therapy-for-prediabetes/",
+   "src": "Diabetes In Control",
+   "photoQuery": "laboratory vials pharmaceutical research",
+   "photo": {
+    "id": "u_bWo7bCnez68",
+    "url": "https://images.unsplash.com/photo-1715442354511-d98c5a3a7fe8?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8bGFib3JhdG9yeSUyMHZpYWxzJTIwcGhhcm1hY2V1dGljYWwlMjByZXNlYXJjaHxlbnwxfDB8fHwxNzk2OTIxNzc4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Marvin Radke",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/bottles-of-medicine-are-lined-up-on-a-table-bWo7bCnez68?utm_source=dia_news&utm_medium=referral",
+    "alt": "bottles of medicine are lined up on a table"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Исследователи опубликовали рандомизированное плацебо-контролируемое исследование в журнале Diabetes, Obesity and Metabolism. В нём изучали экспериментальный пероральный пептид Деглустерол у людей с преддиабетом. Работа проходила на четырёх клинических площадках в Индии и включила 70 взрослых.\n\nУчастников случайным образом разделили на группы: Деглустерол или плацебо. Участники активной группы принимали 30 мг внутрь два раза в день в течение 28 дней. Основным показателем было изменение глюкозы натощак в плазме.\n\nЧерез 28 дней по сравнению с плацебо в группе пептида глюкоза натощак снизилась на 9,24 мг/дл (P = 0,035), инсулин натощак — на 18,58 мкЕд/мл (P = 0,009), HOMA-IR — на 0,96 (P = 0,027). Индекс чувствительности к инсулину QUICKI вырос на 0,03 (P = 0,009). Статистически значимых различий по HbA1c, массе тела и жировой массе не выявлено. У трёх участников группы Деглустерола отмечались нежелательные явления легкой или умеренной степени; серьёзных нежелательных явлений в этой группе не зафиксировано.\n\nАвторы и обзор подчёркивают ограничения. Исследование было небольшим и длилось всего четыре недели, поэтому оно не может показать, предотвращает ли препарат диабет 2 типа. Тестировалась только одна доза. Вторичные показатели носили исследовательский характер и не корректировались на множественные сравнения. Исследование финансировала Caregen, разработчик Деглустерола, а всасывание препарата у людей не установлено. Согласно Стандартам медицинской помощи Американской диабетической ассоциации на 2026 год, образ жизни остаётся основой профилактики; более крупные и длительные исследования необходимы до решения о клинической роли препарата.",
+    "en": "Researchers have published a randomized, placebo-controlled trial in the journal Diabetes, Obesity and Metabolism. It tested an experimental oral peptide, Deglusterol, in people with prediabetes. The study was run at four clinical research sites in India and enrolled 70 adults.\n\nParticipants were randomly assigned to either Deglusterol or placebo. Those in the active group took 30 mg by mouth twice a day for 28 days. The main measure was the change in fasting plasma glucose.\n\nAfter 28 days, compared with placebo, the peptide group showed a fasting glucose reduction of 9.24 mg/dL (P = 0.035), a fasting insulin drop of 18.58 μIU/mL (P = 0.009), and a HOMA-IR decrease of 0.96 (P = 0.027). The QUICKI insulin sensitivity index rose by 0.03 (P = 0.009). No statistically significant differences appeared in HbA1c, body weight or body fat. Three participants on Deglusterol reported mild-to-moderate adverse events, and no serious adverse events occurred in that group.\n\nThe authors and the article point to clear limits. The trial was small and lasted only four weeks, so it cannot show whether the drug prevents type 2 diabetes. Only one dose was tested. The secondary outcomes were exploratory and were not adjusted for multiple comparisons. The study was funded by Caregen, the developer of Deglusterol, and the drug's absorption in humans has not been established. Under the American Diabetes Association's 2026 Standards of Care, lifestyle measures remain central to prevention, and larger, longer trials are needed before any clinical role can be considered.",
+    "kk": "Зерттеушілер Diabetes, Obesity and Metabolism журналында рандомизацияланған, плацебоға бақыланған зерттеуді жариялады. Онда преддиабеті бар адамдарда эксперименттік ауызша пептид Деглустерол сыналды. Жұмыс Үндістандағы төрт клиникалық алаңда өтті және 70 ересек адамды қамтыды.\n\nҚатысушылар кездейсоқ түрде Деглустерол немесе плацебо топтарына бөлінді. Белсенді топтағы адамдар 28 күн бойы күніне екі рет 30 мг ішті. Негізгі көрсеткіш — ашқарынға плазмалық глюкоза өзгерісі.\n\n28 күннен кейін плацебомен салыстырғанда пептид тобында ашқарынға глюкоза 9,24 мг/дл төмендеді (P = 0,035), ашқарынға инсулин 18,58 мкЕд/мл азайды (P = 0,009), HOMA-IR 0,96-ға төмендеді (P = 0,027). QUICKI инсулинге сезімталдық индексі 0,03-ке өсті (P = 0,009). HbA1c, дене салмағы және май массасы бойынша статистикалық маңызды айырмашылық анықталмады. Деглустерол тобындағы үш қатысушыда жеңіл-орташа дәрежедегі жағымсыз құбылыстар байқалды; осы топта ауыр жағымсыз құбылыстар тіркелмеді.\n\nАвторлар мен шолу шектеулерді атап көрсетеді. Зерттеу шағын болды және небәрі төрт апта жүрді, сондықтан препараттың 2-типті диабетті алдын алатынын көрсете алмайды. Тек бір доза сыналды. Қосымша көрсеткіштер зерттеушілік сипатта болды және көптеген салыстыруларға түзету жасалмады. Зерттеуді Деглустерол әзірлеушісі Caregen қаржыландырды, ал препараттың адам ағзасында сіңуі анықталмаған. Американдық диабет қауымдастығының 2026 жылғы Күтім стандарттарына сәйкес, профилактикада өмір салты негізгі орында қалады; клиникалық рөлі туралы шешім қабылданғанға дейін ірі және ұзақ зерттеулер қажет.",
+    "de": "Forscher haben eine randomisierte, placebokontrollierte Studie im Fachjournal Diabetes, Obesity and Metabolism veröffentlicht. Getestet wurde der experimentelle orale Peptidwirkstoff Deglusterol bei Menschen mit Prädiabetes. Die Untersuchung fand an vier klinischen Forschungszentren in Indien statt und umfasste 70 Erwachsene.\n\nDie Teilnehmenden wurden zufällig entweder Deglusterol oder einem Placebo zugeteilt. In der Wirkstoffgruppe erhielten sie oral 30 mg zweimal täglich über 28 Tage. Hauptzielgröße war die Veränderung der Nüchtern-Plasmaglukose.\n\nNach 28 Tagen zeigten sich im Vergleich zu Placebo folgende Unterschiede: Nüchternglukose minus 9,24 mg/dL (P = 0,035), Nüchterninsulin minus 18,58 μIU/mL (P = 0,009) und HOMA-IR minus 0,96 (P = 0,027). Der Insulinsensitivitätsindex QUICKI stieg um 0,03 (P = 0,009). Bei HbA1c, Körpergewicht und Körperfettmasse gab es keine statistisch signifikanten Unterschiede. Drei Teilnehmende unter Deglusterol berichteten über leichte bis mittelschwere unerwünschte Ereignisse; in dieser Gruppe traten keine schwerwiegenden unerwünschten Ereignisse auf.\n\nDie Autorinnen und Autoren sowie der Bericht benennen klare Grenzen. Die Studie war klein und dauerte nur vier Wochen, daher lässt sich nicht beurteilen, ob das Medikament Typ-2-Diabetes verhindert. Nur eine Dosis wurde geprüft. Die sekundären Endpunkte waren explorativ und nicht für multiple Vergleiche korrigiert. Die Studie wurde von Caregen finanziert, dem Entwickler von Deglusterol, und die Aufnahme des Wirkstoffs beim Menschen ist nicht belegt. Laut den Standards der American Diabetes Association von 2026 bleiben strukturierte Lebensstilmaßnahmen zentral; vor einer möglichen klinischen Rolle sind größere und längere Studien nötig.",
+    "es": "Investigadores publicaron un ensayo aleatorizado y controlado con placebo en la revista Diabetes, Obesity and Metabolism. Evaluó un péptido oral experimental, llamado Deglusterol, en personas con prediabetes. El estudio se realizó en cuatro centros de investigación clínica de India e incluyó a 70 adultos.\n\nLos participantes fueron asignados al azar a Deglusterol o a placebo. Quienes recibieron el fármaco tomaron 30 mg por vía oral dos veces al día durante 28 días. El resultado principal fue el cambio en la glucosa plasmática en ayunas.\n\nTras 28 días, frente al placebo, el grupo con péptido mostró una reducción de 9,24 mg/dL en la glucosa en ayunas (P = 0,035), de 18,58 μUI/mL en la insulina en ayunas (P = 0,009) y de 0,96 en HOMA-IR (P = 0,027). El índice de sensibilidad a la insulina QUICKI aumentó 0,03 (P = 0,009). No hubo diferencias estadísticamente significativas en HbA1c, peso corporal ni masa grasa. Tres participantes que tomaron Deglusterol presentaron efectos adversos de leve a moderada intensidad; en ese grupo no se registraron efectos adversos graves.\n\nLos autores y el artículo subrayan las limitaciones. El estudio fue pequeño y duró solo cuatro semanas, por lo que no puede demostrar si el fármaco previene la diabetes tipo 2. Solo se probó una dosis. Los desenlaces secundarios fueron exploratorios y no se ajustaron por comparaciones múltiples. El estudio fue financiado por Caregen, desarrolladora de Deglusterol, y la absorción del fármaco en humanos no está establecida. Según los Estándares de Atención 2026 de la Asociación Estadounidense de Diabetes, los cambios de estilo de vida siguen siendo centrales en la prevención; se necesitan ensayos más grandes y prolongados antes de considerar un papel clínico."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники и доза",
+      "en": "Participants and dose",
+      "kk": "Қатысушылар және доза",
+      "de": "Teilnehmende und Dosis",
+      "es": "Participantes y dosis"
+     },
+     "v": {
+      "ru": "70 взрослых с преддиабетом; 30 мг внутрь два раза в день в течение 28 дней",
+      "en": "70 adults with prediabetes; 30 mg orally twice daily for 28 days",
+      "kk": "70 ересек преддиабетті адам; 28 күн бойы күніне екі рет 30 мг ішке",
+      "de": "70 Erwachsene mit Prädiabetes; 30 mg oral zweimal täglich über 28 Tage",
+      "es": "70 adultos con prediabetes; 30 mg por vía oral dos veces al día durante 28 días"
+     }
+    },
+    {
+     "k": {
+      "ru": "Глюкоза натощак vs плацебо",
+      "en": "Fasting glucose vs placebo",
+      "kk": "Ашқарынға глюкоза, плацебоға қарағанда",
+      "de": "Nüchternglukose vs. Placebo",
+      "es": "Glucosa en ayunas vs. placebo"
+     },
+     "v": {
+      "ru": "снижение на 9,24 мг/дл (P = 0,035) через 28 дней",
+      "en": "reduction of 9.24 mg/dL (P = 0.035) after 28 days",
+      "kk": "28 күннен кейін 9,24 мг/дл төмендеу (P = 0,035)",
+      "de": "Reduktion um 9,24 mg/dL (P = 0,035) nach 28 Tagen",
+      "es": "reducción de 9,24 mg/dL (P = 0,035) tras 28 días"
+     }
+    }
+   ]
+  },
+  {
+   "id": "npCdD9vYz01",
+   "cat": "research",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "Больница Саутмид стала первым британским центром, где записали пациента в международное исследование диабета",
+    "en": "Southmead Hospital becomes first UK site to recruit a patient into international diabetes study",
+    "kk": "Саутмид ауруханасы халықаралық диабет зерттеуіне пациент тартқан Ұлыбританиядағы алғашқы орталық болды",
+    "de": "Southmead Hospital ist das erste britische Zentrum, das einen Patienten für eine internationale Diabetesstudie rekrutiert",
+    "es": "El hospital Southmead es el primer centro del Reino Unido en reclutar a un paciente para un estudio internacional sobre diabetes"
+   },
+   "text": {
+    "ru": "Больница Саутмид в Великобритании первой в стране включила пациента в международное исследование диабета.",
+    "en": "Southmead Hospital in the UK has become the first site in the country to enrol a patient in an international diabetes study.",
+    "kk": "Ұлыбританиядағы Саутмид ауруханасы елде халықаралық диабет зерттеуіне пациентті алғаш қабылдаған орталық болды.",
+    "de": "Das Southmead Hospital in Großbritannien ist die erste Einrichtung im Land, die einen Patienten in eine internationale Diabetesstudie aufgenommen hat.",
+    "es": "El hospital Southmead, en el Reino Unido, es el primer centro del país en incluir a un paciente en un estudio internacional sobre diabetes."
+   },
+   "url": "https://diabetestimes.co.uk/southmead-hospital-is-first-uk-site-to-recruit-a-patient-to-international-diabetes-study/",
+   "src": "The Diabetes Times",
+   "photoQuery": "hospital corridor",
+   "local": true,
+   "photo": {
+    "id": "u_Pk-KuizxQv8",
+    "url": "https://images.unsplash.com/photo-1777269749032-d8d458ae594d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NHx8aG9zcGl0YWwlMjBjb3JyaWRvcnxlbnwxfDB8fHwxNzk2OTIxNzgwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Tasha Kostyuk",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/empty-hospital-corridor-with-benches-and-doors-Pk-KuizxQv8?utm_source=dia_news&utm_medium=referral",
+    "alt": "Empty hospital corridor with benches and doors"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Больница Саутмид, которой управляет Bristol NHS Foundation Trust, стала первым центром в Великобритании, где включили участника в глобальное клиническое исследование AMBITION 7. Об этой вехе 10 декабря 2026 года сообщило издание The Diabetes Times.\n\nAMBITION 7 — международное исследование фазы 3, спонсором которого выступает Novo Nordisk. Его цель — оценить эффективность и безопасность потенциального нового метода лечения людей с диабетом 2 типа, у которых повышен риск заболеваний сердца и кровеносных сосудов.\n\nНовое средство будет сравниваться с инсулином гларгин, широко применяемым препаратом для лечения диабета. Исследователи будут отслеживать, насколько хорошо каждый вариант помогает контролировать уровень сахара в крови на протяжении 52 недель, а также следить за безопасностью и другими показателями здоровья. Диабет 2 типа затрагивает миллионы людей по всему миру и связан с риском серьёзных сердечно-сосудистых осложнений, включая инфаркт и инсульт.\n\nПредполагается, что в исследование по всему миру будет набрано около 1 778 участников. Хелен Льюис Уайт, руководитель направления исследований в трасте, назвала это достижение выдающимся и отметила, что оно отражает приверженность исследовательских и клинических команд. Трест считает, что эта веха укрепляет его репутацию ведущего исследовательского центра. В статье не названо исследуемое лекарство, не указана дата первого включения и не приводятся результаты: итоги исследования пока неизвестны.",
+    "en": "Southmead Hospital, run by Bristol NHS Foundation Trust, has become the first site in the United Kingdom to enrol a participant in AMBITION 7, a global clinical trial. The Diabetes Times reported the milestone on 10 December 2026.\n\nAMBITION 7 is a Phase 3 international study sponsored by Novo Nordisk. It is testing how effective and safe a potential new treatment is for people with type 2 diabetes who face a higher risk of heart and blood vessel disease.\n\nThe new treatment will be compared with insulin glargine, a widely used diabetes medicine. Researchers will track over 52 weeks how well each option keeps blood sugar under control, while also monitoring safety and other health outcomes. Type 2 diabetes affects millions of people worldwide and is linked to a higher risk of serious cardiovascular complications, including heart attack and stroke.\n\nThe study is expected to recruit around 1,778 participants internationally. Helen Lewis White, Head of Research Delivery, Workforce and Income at the trust, described the achievement as excellent and said it reflects the commitment of research and clinical teams. The trust sees the milestone as strengthening its reputation as a leading research centre. The article does not name the investigational drug, give the date of the first enrolment, or report any results, so the study's outcome remains unknown.",
+    "kk": "Bristol NHS Foundation Trust басқаратын Саутмид госпиталі Ұлыбританияда AMBITION 7 жаһандық клиникалық зерттеуіне қатысушыны тіркеген алғашқы орталық болды. Бұл оқиға туралы The Diabetes Times басылымы 2026 жылдың 10 желтоқсанында хабарлады.\n\nAMBITION 7 — Novo Nordisk спонсорлық ететін 3-фазалық халықаралық зерттеу. Оның мақсаты — жүрек пен қан тамырлары ауруы қаупі жоғары 2-типті диабеті бар адамдарға арналған ықтимал жаңа емнің тиімділігі мен қауіпсіздігін бағалау.\n\nЖаңа дәрі диабетті емдеуде кеңінен қолданылатын insulin glargine препаратымен салыстырылады. Зерттеушілер әр тәсілдің 52 апта бойы қан қантының деңгейін бақылауға қаншалықты көмектесетінін қадағалайды, сонымен қатар қауіпсіздікті және басқа денсаулық нәтижелерін бақылайды. 2-типті диабет бүкіл әлемде миллиондаған адамға әсер етеді және инфаркт пен инсульт сияқты ауыр жүрек-қан тамырлары асқынуларының қаупін арттырады.\n\nЗерттеуге дүние жүзі бойынша шамамен 1 778 қатысушы тартылуы күтілуде. Трасттың зерттеу жұмысы, кадрлар және кіріс бөлімінің басшысы Хелен Льюис Уайт бұл жетістікті өте жақсы деп бағалап, оның зерттеу және клиникалық топтардың адалдығын көрсетіп тұрғанын атап өтті. Трасттың пікірінше, бұл белес оның жетекші зерттеу орталығы ретіндегі беделін нығайтады. Мақалада зерттелетін дәрінің атауы, алғашқы тіркеу күні немесе нәтижелер берілмеген, сондықтан зерттеудің қорытындысы әлі белгісіз.",
+    "de": "Das Southmead Hospital, das von der Bristol NHS Foundation Trust betrieben wird, ist die erste Einrichtung in Großbritannien, die einen Teilnehmer für die weltweite klinische Studie AMBITION 7 aufgenommen hat. The Diabetes Times berichtete über diesen Meilenstein am 10. Dezember 2026.\n\nAMBITION 7 ist eine internationale Studie der Phase 3, die von Novo Nordisk finanziert wird. Sie prüft, wie wirksam und sicher eine mögliche neue Behandlung für Menschen mit Typ-2-Diabetes ist, die ein erhöhtes Risiko für Herz- und Gefäßerkrankungen haben.\n\nDas neue Mittel wird mit Insulin glargin verglichen, einem weit verbreiteten Diabetesmedikament. Die Forschenden verfolgen über 52 Wochen, wie gut jede Option den Blutzucker kontrolliert, und überwachen zugleich die Sicherheit sowie weitere gesundheitliche Ergebnisse. Typ-2-Diabetes betrifft weltweit Millionen Menschen und ist mit einem höheren Risiko für schwere Herz-Kreislauf-Komplikationen wie Herzinfarkt und Schlaganfall verbunden.\n\nDie Studie soll international rund 1.778 Teilnehmende rekrutieren. Helen Lewis White, Leiterin für Forschungsdurchführung, Personal und Einnahmen bei dem Trust, bezeichnete den Erfolg als hervorragend und sagte, er spiegele das Engagement der Forschungs- und Klinikteams wider. Der Trust sieht darin eine Stärkung seines Rufs als führendes Forschungszentrum. Der Artikel nennt weder den untersuchten Wirkstoff noch das Datum der ersten Aufnahme und berichtet keine Ergebnisse; der Ausgang der Studie ist daher noch offen.",
+    "es": "El Hospital Southmead, gestionado por el Bristol NHS Foundation Trust, se ha convertido en el primer centro del Reino Unido en incluir a un participante en el ensayo clínico internacional AMBITION 7. The Diabetes Times informó de este hito el 10 de diciembre de 2026.\n\nAMBITION 7 es un estudio internacional de fase 3 patrocinado por Novo Nordisk. Evalúa la eficacia y la seguridad de un posible nuevo tratamiento para personas con diabetes tipo 2 que tienen mayor riesgo de enfermedades del corazón y de los vasos sanguíneos.\n\nEl nuevo tratamiento se comparará con la insulina glargina, un medicamento para la diabetes de uso muy extendido. Durante 52 semanas, los investigadores medirán qué tan bien ayuda cada opción a controlar los niveles de azúcar en sangre, y vigilarán la seguridad y otros resultados de salud. La diabetes tipo 2 afecta a millones de personas en el mundo y se asocia con un mayor riesgo de complicaciones cardiovasculares graves, como infarto y accidente cerebrovascular.\n\nSe prevé reclutar alrededor de 1.778 participantes a nivel internacional. Helen Lewis White, responsable de ejecución de la investigación, personal e ingresos del trust, calificó el logro de excelente y señaló que refleja el compromiso de los equipos de investigación y clínicos. El trust considera que este hito refuerza su reputación como centro de investigación líder. El artículo no menciona el fármaco investigado, ni la fecha de la primera inclusión, ni presenta resultados; por ahora, el desenlace del estudio es desconocido."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Ожидаемое число участников исследования AMBITION 7 по всему миру",
+      "en": "Expected number of AMBITION 7 participants worldwide",
+      "kk": "AMBITION 7 зерттеуіне дүние жүзі бойынша күтілетін қатысушылар саны",
+      "de": "Erwartete Teilnehmerzahl der AMBITION-7-Studie weltweit",
+      "es": "Número previsto de participantes en AMBITION 7 en todo el mundo"
+     },
+     "v": {
+      "ru": "около 1 778",
+      "en": "around 1,778",
+      "kk": "шамамен 1 778",
+      "de": "rund 1.778",
+      "es": "alrededor de 1.778"
+     }
+    },
+    {
+     "k": {
+      "ru": "Продолжительность наблюдения за сравнением лечения в AMBITION 7",
+      "en": "Period over which AMBITION 7 compares treatments",
+      "kk": "AMBITION 7 емдеуді салыстыру кезеңі",
+      "de": "Zeitraum des Behandlungsvergleichs in AMBITION 7",
+      "es": "Periodo de comparación de tratamientos en AMBITION 7"
+     },
+     "v": {
+      "ru": "52 недели",
+      "en": "52 weeks",
+      "kk": "52 апта",
+      "de": "52 Wochen",
+      "es": "52 semanas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nFF3P29jPTU",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "Исследование CITE: у 32% индийских пациентов с диабетом 2 типа есть хроническая болезнь почек",
+    "en": "CITE study finds 32% of Indian patients with type 2 diabetes have chronic kidney disease",
+    "kk": "CITE зерттеуі: Үндістандағы 2 типті диабеті бар науқастардың 32%-ында созылмалы бүйрек ауруы бар",
+    "de": "CITE-Studie: 32 Prozent der indischen Patienten mit Typ-2-Diabetes haben eine chronische Nierenerkrankung",
+    "es": "Estudio CITE: el 32 % de los pacientes indios con diabetes tipo 2 tiene enfermedad renal crónica"
+   },
+   "text": {
+    "ru": "Исследование CITE показало, что у 32% индийских пациентов с диабетом 2 типа выявлена хроническая болезнь почек.",
+    "en": "The CITE study found that 32 percent of Indian patients with type 2 diabetes have chronic kidney disease.",
+    "kk": "CITE зерттеуі 2 типті диабеті бар үнді науқастарының 32%-ында созылмалы бүйрек ауруы бар екенін анықтады.",
+    "de": "Die CITE-Studie ergab, dass 32 Prozent der indischen Patienten mit Typ-2-Diabetes an einer chronischen Nierenerkrankung leiden.",
+    "es": "El estudio CITE encontró que el 32 % de los pacientes indios con diabetes tipo 2 tiene enfermedad renal crónica."
+   },
+   "url": "https://medicaldialogues.in/nephrology/news/cite-study-finds-32-percent-of-indian-patients-with-type-2-diabetes-have-chronic-kidney-disease-185031",
+   "src": "Medical Dialogues",
+   "photoQuery": "kidney anatomy medical model",
+   "local": true,
+   "photo": {
+    "id": "u_ZggLwp5-Ajg",
+    "url": "https://images.unsplash.com/photo-1715527498501-4eb81f7ce451?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NHx8a2lkbmV5JTIwYW5hdG9teSUyMG1lZGljYWwlMjBtb2RlbHxlbnwxfDB8fHwxNzk2OTIxNzgyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Europeana",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-drawing-of-the-kidney-and-kidney-ZggLwp5-Ajg?utm_source=dia_news&utm_medium=referral",
+    "alt": "a drawing of the kidney and kidney"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Медицинское издание Medical Dialogues 10 декабря 2026 года сообщило о крупном многоцентровом исследовании из Индии: примерно у каждого третьего взрослого с диабетом 2 типа выявлена хроническая болезнь почек (ХБП). Исследование под названием CITE (CKD in Indian T2DM Evaluation) возглавил Аджай Кумар с коллегами. Статья была опубликована в журнале BMC Nephrology в мае 2025 года.\n\nУчёные включили 3 325 пациентов из 28 центров по всей Индии в течение трёх месяцев. Это было поперечное наблюдательное исследование в реальной клинической практике: участников оценивали в один момент времени, а не наблюдали годами. Наличие ХБП определяли по двум признакам: устойчивое снижение скорости клубочковой фильтрации (eGFR ниже 60 мл/мин/1,73 м²) не менее трёх месяцев либо повышенный уровень альбумина в моче хотя бы в двух анализах.\n\nОбщая распространённость ХБП составила 32%. Медианный возраст участников — 59,9 года, а 60,72% болели диабетом более 10 лет. С ХБП были связаны возраст 60 лет и старше, длительность диабета, систолическое артериальное давление, HbA1c, курение табака, питание с включением мясной пищи и сопутствующие заболевания.\n\nАвторы отмечают, что прежние данные о диабетической болезни почек в Индии были ограниченными и противоречивыми, отчасти из-за неединообразного анализа на альбуминурию. Выявленные связи — это ассоциации, а не доказательство причинности. Для их подтверждения и оценки причинности авторы считают необходимыми продольные исследования.",
+    "en": "A report from the Medical Dialogues news site, dated 10 December 2026, describes a large multicentre study from India in which roughly one adult in three with type 2 diabetes was found to have chronic kidney disease (CKD). The study, called CITE (CKD in Indian T2DM Evaluation), was led by Ajay Kumar and colleagues and published in the journal BMC Nephrology in May 2025.\n\nThe researchers enrolled 3,325 patients at 28 centres across India over three months. It was a cross-sectional observational study based on routine clinical care, so participants were assessed at a single point in time rather than followed for years. CKD was defined by two markers: a persistent fall in estimated glomerular filtration rate (eGFR below 60 ml/min/1.73 m²) lasting at least three months, or raised albumin in the urine on at least two samples.\n\nThe overall CKD prevalence was 32%. The median age of participants was 59.9 years, and 60.72% had lived with type 2 diabetes for more than 10 years. Factors associated with CKD included being 60 or older, longer diabetes duration, systolic blood pressure, HbA1c, tobacco use, a non-vegetarian diet and comorbidities.\n\nThe authors note that earlier Indian data on diabetic kidney disease were limited and inconsistent, partly because albuminuria testing was not applied uniformly. The links identified are associations rather than proof of cause. The authors say longitudinal studies are needed to confirm these associations and assess causality.",
+    "kk": "Medical Dialogues басылымы 2026 жылғы 10 желтоқсанда Үндістандағы ірі көпорталықты зерттеу туралы хабарлады: 2-типті қант диабеті бар ересектердің шамамен үштен бірінде бүйрек созылмалы ауруы (БСА) анықталған. CITE (CKD in Indian T2DM Evaluation) деп аталатын зерттеуді Аджай Кумар және әріптестері жүргізді. Мақала 2025 жылдың мамырында BMC Nephrology журналында жарияланды.\n\nҒалымдар Үндістанның 28 орталығынан 3 325 пациентті үш ай ішінде қамтыды. Бұл нақты клиникалық практикадағы көлденең бақылау зерттеуі болды: қатысушылар бір уақыт нүктесінде бағаланды, оларды жылдар бойы бақыламады. БСА-ны екі белгі бойынша анықтады: сүзу жылдамдығының (eGFR) 60 мл/мин/1,73 м²-тен төмен тұрақты төмендеуі кемінде үш ай бойы немесе зәрдегі альбуминнің кемінде екі талдауда жоғарылауы.\n\nБСА-ның жалпы таралуы 32% болды. Қатысушылардың медиана жасы 59,9 жас, ал 60,72% 10 жылдан астам уақыт диабетпен өмір сүрді. БСА-мен байланысты факторларға 60 жас және одан үлкен жас, диабет ұзақтығы, систолалық қан қысымы, HbA1c, темекі шегу, ет тағамын қамтитын тамақтану және басқа қоса ауырулар жатты.\n\nАвторлар Үндістандағы диабеттік бүйрек ауруы туралы бұрынғы деректердің шектеулі және бір-біріне сәйкес келмейтінін атап өтеді; бұған ішінара альбуминурияны тексерудің бірыңғай қолданылмауы себеп болған. Табылған байланыстар — себеп-салдарлық дәлел емес, ассоциациялар. Авторлар оларды растау және себептілікті бағалау үшін ұзақ мерзімді зерттеулер қажет деп санайды.",
+    "de": "Das Portal Medical Dialogues berichtete am 10. Dezember 2026 über eine große multizentrische Studie aus Indien, wonach etwa jeder dritte Erwachsene mit Typ-2-Diabetes eine chronische Nierenerkrankung (CKD) hat. Die Untersuchung mit dem Namen CITE (CKD in Indian T2DM Evaluation) wurde von Ajay Kumar und Kollegen geleitet und im Mai 2025 in der Fachzeitschrift BMC Nephrology veröffentlicht.\n\nDie Forschenden nahmen 3.325 Patientinnen und Patienten aus 28 Zentren in ganz Indien über drei Monate auf. Es handelte sich um eine Querschnittsbeobachtungsstudie unter Alltagsbedingungen: Die Teilnehmenden wurden zu einem einzigen Zeitpunkt untersucht und nicht über Jahre verfolgt. Eine CKD wurde über zwei Kriterien definiert: ein anhaltender Rückgang der geschätzten glomerulären Filtrationsrate (eGFR unter 60 ml/min/1,73 m²) über mindestens drei Monate oder eine erhöhte Albuminausscheidung im Urin in mindestens zwei Proben.\n\nDie CKD-Prävalenz lag insgesamt bei 32 %. Das mediane Alter der Teilnehmenden betrug 59,9 Jahre, und 60,72 % lebten seit mehr als zehn Jahren mit Typ-2-Diabetes. Mit einer CKD waren ein Alter von 60 Jahren oder mehr, eine längere Diabetesdauer, der systolische Blutdruck, der HbA1c-Wert, Tabakkonsum, eine nicht-vegetarische Ernährung und Begleiterkrankungen verbunden.\n\nDie Autorinnen und Autoren weisen darauf hin, dass frühere indische Daten zur diabetischen Nierenerkrankung begrenzt und widersprüchlich waren, unter anderem weil die Albuminurie-Testung nicht einheitlich erfolgte. Die festgestellten Zusammenhänge sind Assoziationen und kein Beweis für Ursachen. Um diese Zusammenhänge zu bestätigen und Kausalität zu prüfen, halten die Autoren Längsschnittstudien für nötig.",
+    "es": "El medio Medical Dialogues informó el 10 de diciembre de 2026 sobre un amplio estudio multicéntrico realizado en India, según el cual aproximadamente uno de cada tres adultos con diabetes tipo 2 presenta enfermedad renal crónica (ERC). El estudio, llamado CITE (CKD in Indian T2DM Evaluation), fue dirigido por Ajay Kumar y colegas, y se publicó en la revista BMC Nephrology en mayo de 2025.\n\nLos investigadores incluyeron a 3.325 pacientes de 28 centros de toda India durante tres meses. Se trató de un estudio observacional transversal basado en la práctica clínica habitual, de modo que los participantes fueron evaluados en un único momento y no seguidos durante años. La ERC se definió mediante dos criterios: una caída persistente de la tasa de filtrado glomerular estimada (eGFR por debajo de 60 ml/min/1,73 m²) durante al menos tres meses, o albúmina elevada en la orina en al menos dos muestras.\n\nLa prevalencia global de ERC fue del 32 %. La mediana de edad de los participantes era de 59,9 años, y el 60,72 % llevaba más de 10 años con diabetes tipo 2. Entre los factores asociados a la ERC figuraban tener 60 años o más, una mayor duración de la diabetes, la presión arterial sistólica, la HbA1c, el consumo de tabaco, una dieta no vegetariana y las comorbilidades.\n\nLos autores señalan que los datos previos sobre enfermedad renal diabética en India eran limitados y contradictorios, en parte porque la prueba de albuminuria no se aplicaba de forma uniforme. Las relaciones identificadas son asociaciones, no prueba de causa. Según los autores, se necesitan estudios longitudinales para confirmar estas asociaciones y evaluar la causalidad."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Доля пациентов с ХБП среди людей с диабетом 2 типа",
+      "en": "Share of patients with CKD among people with type 2 diabetes",
+      "kk": "2-типті диабеті бар адамдардағы БСА үлесі",
+      "de": "Anteil der Patienten mit CKD unter Menschen mit Typ-2-Diabetes",
+      "es": "Proporción de pacientes con ERC entre las personas con diabetes tipo 2"
+     },
+     "v": {
+      "ru": "32%",
+      "en": "32%",
+      "kk": "32%",
+      "de": "32 %",
+      "es": "32 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Число участников исследования CITE",
+      "en": "Number of participants in the CITE study",
+      "kk": "CITE зерттеуіне қатысушылар саны",
+      "de": "Zahl der Teilnehmenden der CITE-Studie",
+      "es": "Número de participantes del estudio CITE"
+     },
+     "v": {
+      "ru": "3 325 пациентов из 28 центров за три месяца",
+      "en": "3,325 patients from 28 centres over three months",
+      "kk": "28 орталықтан үш ай ішінде 3 325 пациент",
+      "de": "3.325 Patienten aus 28 Zentren über drei Monate",
+      "es": "3.325 pacientes de 28 centros durante tres meses"
+     }
+    },
+    {
+     "k": {
+      "ru": "Медианный возраст участников",
+      "en": "Median age of participants",
+      "kk": "Қатысушылардың медиана жасы",
+      "de": "Medianes Alter der Teilnehmenden",
+      "es": "Mediana de edad de los participantes"
+     },
+     "v": {
+      "ru": "59,9 года",
+      "en": "59.9 years",
+      "kk": "59,9 жас",
+      "de": "59,9 Jahre",
+      "es": "59,9 años"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nHBXP29jPTU",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "Обзор: раннее применение GLP-1 не связано с повышенным риском врождённых пороков",
+    "en": "Review: early GLP-1 use not linked to higher risk of birth defects",
+    "kk": "Шолу: GLP-1 препараттарын ерте қолдану туа біткен ақаулар қаупін арттырмайды",
+    "de": "Übersichtsarbeit: Frühe Anwendung von GLP-1 erhöht das Risiko angeborener Fehlbildungen nicht",
+    "es": "Revisión: el uso temprano de GLP-1 no se asocia con un mayor riesgo de malformaciones congénitas"
+   },
+   "text": {
+    "ru": "Обзор исследований не выявил повышенного риска врождённых пороков при раннем приёме препаратов GLP-1.",
+    "en": "A review of studies found no increased risk of birth defects with early use of GLP-1 drugs.",
+    "kk": "Зерттеулерге шолу GLP-1 препараттарын ерте қабылдау туа біткен ақаулар қаупін арттырмайтынын көрсетті.",
+    "de": "Eine Übersicht mehrerer Studien fand kein erhöhtes Risiko für angeborene Fehlbildungen bei früher Einnahme von GLP-1-Medikamenten.",
+    "es": "Una revisión de estudios no encontró un mayor riesgo de malformaciones congénitas con el uso temprano de fármacos GLP-1."
+   },
+   "url": "https://ua.news/ru/dovkolo-svitu/ogliad-ne-viiaviv-zrostannia-riziku-vad-rozvitku-pislia-rannogo-priiomu-likiv-vid-diabetu-news-medical",
+   "src": "UA.NEWS",
+   "photoQuery": "medical pen injector",
+   "photo": {
+    "id": "u_TzKc7FGaL7Y",
+    "url": "https://images.unsplash.com/photo-1745939921744-ba8ef27940bf?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8bWVkaWNhbCUyMHBlbiUyMGluamVjdG9yfGVufDF8MHx8fDE3OTY5MjE3ODR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Haberdoedas",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-semaglutide-injection-pen-is-shown-TzKc7FGaL7Y?utm_source=dia_news&utm_medium=referral",
+    "alt": "A semaglutide injection pen is shown"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Международная группа исследователей во главе с учёными из Великобритании изучила, как женщины с диабетом принимали препараты-агонисты рецепторов GLP-1 до, во время и после беременности. Обзор объединил 23 исследования. Он не выявил значимого роста риска пороков развития у детей, если воздействие препаратов было преимущественно ранним, то есть до зачатия или в первом триместре.\n\nВ метаанализ вошли семь из 23 работ, охвативших более 42 тысяч человек, большинство которых принимали препараты до зачатия или на ранних сроках беременности. Четких различий по преждевременным родам, мертворождению или смерти новорожденного, кесареву сечению, гипертензивным расстройствам беременности и массе тела детей при рождении авторы не нашли. Однако достоверность доказательств по всем девяти объединённым показателям оказалась очень низкой: данных о продолжении терапии после первого триместра мало, а многие исследования не учли должным образом массу тела и контроль глюкозы. Объединённый показатель выкидышей или прерываний был на 31% выше в группе воздействия, но крупнейшее исследование не разделяло эти исходы.\n\nЭкспертная группа отметила, что до запланированной беременности GLP-1 может помочь женщинам с диабетом 2 типа контролировать вес и сахар в крови. Рекомендуется использовать контрацепцию во время лечения и в течение месяца после отмены тирзепатида или двух месяцев после отмены семаглутида. Если беременность наступила непреднамеренно, лечение эксперты советуют прекратить после её подтверждения; инсулин остаётся основным препаратом для снижения глюкозы во время беременности.\n\nДанные о грудном вскармливании ограничены: семаглутид не удалось обнаружить в молоке восьми женщин в количествах, которые можно измерить, однако этого недостаточно для вывода о безопасности для младенцев. В статье не говорится о дальнейших шагах; выводы опираются на небольшой объём данных с низкой достоверностью.",
+    "en": "An international research team led by scientists from the United Kingdom examined how women with diabetes took GLP-1 receptor agonist drugs before, during and after pregnancy. The review pooled 23 studies. It found no significant rise in birth defect risk among children whose exposure was mostly early, meaning before conception or in the first trimester.\n\nSeven of the 23 studies went into the meta-analysis, which covered more than 42,000 people, most of whom had taken the drugs before conception or in early pregnancy. The authors found no clear differences in preterm birth, stillbirth or neonatal death, caesarean delivery, hypertensive pregnancy disorders, or babies small or large for gestational age. However, the certainty of evidence for all nine pooled outcomes was very low. Data on continuing treatment after the first trimester were scarce, and many studies did not adequately account for body weight and glucose control. The pooled rate of miscarriage or termination was 31% higher in the exposed group, but the largest study did not separate these two outcomes.\n\nAn expert panel noted that, before a planned pregnancy, GLP-1 drugs may help women with type 2 diabetes manage weight and blood sugar. It advises contraception during treatment and for one month after stopping tirzepatide, or two months after stopping semaglutide. Women who become pregnant unintentionally while on these drugs should stop treatment once pregnancy is confirmed. Insulin remains the main recommended drug for lowering glucose during pregnancy.\n\nData on breastfeeding are limited. Semaglutide was not detected at quantifiable levels in the milk of eight women, but these findings do not establish that it is safe for infants. The article does not describe any next steps; the conclusions rest on a small body of low-certainty evidence.",
+    "kk": "Ұлыбритания ғалымдарының басшылығымен жүретін халықаралық зерттеушілер тобы диабеті бар әйелдердің GLP-1 рецепторлы агонисті препараттарды жүктілікке дейін, жүктілік кезінде және одан кейін қалай қабылдағанын талдады. Шолуға 23 зерттеу біріктірілді. Препараттар негізінен ерте, яғни ұрықтанғанға дейін немесе бірінші триместрде қабылданған жағдайда, балалардағы туа біткен ақаулар қаупінің айқын өскені анықталмады.\n\nМетаанализге 23 жұмыстың жетеуі енгізілді; олар 42 мыңнан астам адамды қамтыды, және олардың басым бөлігі препаратты ұрықтанғанға дейін немесе жүктіліктің алғашқы кезеңінде қабылдаған. Мерзімінен бұрын босану, өлі туылу немесе жаңа туған нәрестенің өлімі, кесарь тілігі, гипертензиялық жүктілік бұзылыстары және туылған кездегі салмақ бойынша айқын айырмашылық көрсетілмеген. Алайда барлық тоғыз біріктірілген көрсеткіш бойынша дәлелдердің сенімділігі өте төмен болды: бірінші триместрден кейін емдеуді жалғастыру туралы деректер аз, ал көптеген зерттеулерде дене салмағы мен глюкоза бақылауындағы айырмашылық жеткілікті ескерілмеген. Түсік түсу немесе жүктілікті үзу көрсеткіші әсер ету тобында 31%-ға жоғары болды, бірақ ең ірі зерттеу бұл екі оқиғаны бөлек санамаған.\n\nСарапшылар тобы жоспарланған жүктілікке дейін GLP-1 препараттарының 2-тип диабеті бар әйелдерге салмақ пен қан қантын бақылауға көмектесуі мүмкін екенін атап өтті. Емдеу кезінде және тирзепатидті тоқтатқаннан кейін бір ай, семаглутидті тоқтатқаннан кейін екі ай бойы контрацепция қолдану ұсынылады. Егер жүктілік қасақана болмаса, жүктілік расталғаннан кейін емдеуді тоқтату керек; жүктілік кезінде қан қантын төмендетудің негізгі ұсынылатын құралы инсулин болып қала береді.\n\nЕмізу туралы деректер шектеулі: сегіз әйелдің сүтінде семаглутид өлшеуге болатын концентрацияда анықталмаған, бірақ бұл нәтижелер нәрестелер үшін қауіпсіздікті дәлелдемейді. Мақалада әрі қарай қандай қадамдар жоспарланғаны айтылмайды; қорытындылар аз көлемді және төмен сенімді деректерге негізделген.",
+    "de": "Ein internationales Forschungsteam unter Leitung britischer Wissenschaftler hat untersucht, wie Frauen mit Diabetes GLP-1-Rezeptoragonisten vor, während und nach der Schwangerschaft einnahmen. Die Übersicht fasste 23 Studien zusammen. Sie fand keinen deutlichen Anstieg des Fehlbildungsrisikos bei Kindern, deren Exposition überwiegend früh erfolgte, also vor der Empfängnis oder im ersten Trimester.\n\nSieben der 23 Arbeiten flossen in die Metaanalyse ein, die mehr als 42.000 Menschen umfasste, von denen die meisten die Präparate vor der Empfängnis oder in frühen Schwangerschaftswochen genommen hatten. Klare Unterschiede bei Frühgeburten, Totgeburten oder dem Tod des Neugeborenen, bei Kaiserschnitten, hypertensiven Schwangerschaftsstörungen sowie bei Kindern mit zu niedrigem oder zu hohem Geburtsgewicht für das Gestationsalter zeigten sich nicht. Allerdings war die Sicherheit der Evidenz für alle neun zusammengefassten Ergebnisse sehr gering: Daten zur Fortführung der Behandlung nach dem ersten Trimester sind knapp, und viele Studien berücksichtigten Unterschiede bei Körpergewicht und Blutzuckerkontrolle nicht ausreichend. Die gepoolte Rate für Fehlgeburten oder Schwangerschaftsabbrüche lag in der exponierten Gruppe um 31 % höher; die größte Studie trennte diese beiden Ereignisse jedoch nicht.\n\nDie Expertengruppe merkte an, dass GLP-1-Präparate Frauen mit Typ-2-Diabetes vor einer geplanten Schwangerschaft helfen können, Gewicht und Blutzucker zu kontrollieren. Während der Behandlung sowie einen Monat nach dem Absetzen von Tirzepatid bzw. zwei Monate nach dem Absetzen von Semaglutid wird Verhütung empfohlen. Tritt eine Schwangerschaft ungeplant ein, raten die Fachleute, die Behandlung nach Bestätigung zu beenden; Insulin bleibt während der Schwangerschaft das wichtigste empfohlene Mittel zur Blutzuckersenkung.\n\nDie Datenlage zum Stillen ist begrenzt: Semaglutid war in der Muttermilch von acht Frauen nicht in quantifizierbaren Konzentrationen nachweisbar. Diese Untersuchungen belegen jedoch nicht die Sicherheit für Säuglinge. Der Bericht nennt keine weiteren geplanten Schritte; die Befunde stützen sich auf eine kleine Evidenzbasis mit geringer Sicherheit.",
+    "es": "Un equipo internacional de investigadores, encabezado por científicos del Reino Unido, analizó cómo mujeres con diabetes tomaron fármacos agonistas del receptor GLP-1 antes, durante y después del embarazo. La revisión reunió 23 estudios. No halló un aumento significativo del riesgo de malformaciones en los hijos expuestos sobre todo de forma temprana, es decir, antes de la concepción o en el primer trimestre.\n\nSiete de los 23 trabajos se incluyeron en el metaanálisis, que abarcó a más de 42.000 personas, la mayoría expuestas antes de la concepción o al inicio del embarazo. No surgieron diferencias claras en partos prematuros, mortinatos o muerte neonatal, cesáreas, trastornos hipertensivos del embarazo, ni en bebés pequeños o grandes para la edad gestacional. Sin embargo, la certeza de la evidencia para los nueve resultados combinados fue muy baja: hay pocos datos sobre la continuación del tratamiento tras el primer trimestre y muchos estudios no ajustaron adecuadamente las diferencias de peso corporal y control de la glucosa. La tasa combinada de aborto espontáneo o interrupción fue un 31 % mayor en el grupo expuesto, pero el estudio más grande no separó ambos desenlaces.\n\nEl grupo de expertos señaló que, antes de un embarazo planificado, los fármacos GLP-1 pueden ayudar a las mujeres con diabetes tipo 2 a controlar el peso y la glucemia. Recomiendan anticoncepción durante el tratamiento y durante un mes después de suspender tirzepatida, o dos meses tras suspender semaglutida. Si el embarazo ocurre sin planearlo, aconsejan interrumpir el tratamiento una vez confirmado; la insulina sigue siendo el principal fármaco recomendado para bajar la glucosa durante el embarazo.\n\nLos datos sobre lactancia son limitados: no se detectó semaglutida en concentraciones cuantificables en la leche de ocho mujeres, pero esos hallazgos no establecen que sea segura para los lactantes. El texto no describe próximos pasos; las conclusiones se apoyan en una base de evidencia pequeña y de baja certeza."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники метаанализа",
+      "en": "Participants in the meta-analysis",
+      "kk": "Метаанализге қатысқандар",
+      "de": "Teilnehmende der Metaanalyse",
+      "es": "Participantes del metaanálisis"
+     },
+     "v": {
+      "ru": "более 42 тысяч человек; в метаанализ вошли 7 из 23 исследований",
+      "en": "more than 42,000 people; 7 of 23 studies were included",
+      "kk": "42 мыңнан астам адам; 23 зерттеудің 7-сі енгізілді",
+      "de": "mehr als 42.000 Menschen; 7 von 23 Studien eingeschlossen",
+      "es": "más de 42.000 personas; 7 de 23 estudios incluidos"
+     }
+    },
+    {
+     "k": {
+      "ru": "Показатель выкидышей или прерываний в группе воздействия",
+      "en": "Miscarriage or termination rate in the exposed group",
+      "kk": "Әсер ету тобындағы түсік түсу немесе үзу көрсеткіші",
+      "de": "Fehlgeburts- bzw. Abbruchrate in der exponierten Gruppe",
+      "es": "Tasa de aborto espontáneo o interrupción en el grupo expuesto"
+     },
+     "v": {
+      "ru": "на 31% выше",
+      "en": "31% higher",
+      "kk": "31%-ға жоғары",
+      "de": "31 % höher",
+      "es": "31 % mayor"
+     }
+    },
+    {
+     "k": {
+      "ru": "Срок контрацепции после отмены препаратов",
+      "en": "Contraception period after stopping the drugs",
+      "kk": "Препаратты тоқтатқаннан кейінгі контрацепция мерзімі",
+      "de": "Verhütungsdauer nach Absetzen der Präparate",
+      "es": "Duración de la anticoncepción tras suspender los fármacos"
+     },
+     "v": {
+      "ru": "тирзепатид: 1 месяц; семаглутид: 2 месяца",
+      "en": "tirzepatide: 1 month; semaglutide: 2 months",
+      "kk": "тирзепатид: 1 ай; семаглутид: 2 ай",
+      "de": "Tirzepatid: 1 Monat; Semaglutid: 2 Monate",
+      "es": "tirzepatida: 1 mes; semaglutida: 2 meses"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nFZCP29jPTU",
+   "cat": "access",
+   "stage": "policy",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "Прокуратура заставила больницу выдать мальчику с диабетом положенные медизделия",
+    "en": "Prosecutors force hospital to provide boy with diabetes the medical devices he is entitled to",
+    "kk": "Прокуратура диабеті бар ұлға ауруханадан тиесілі медициналық бұйымдарды беруді талап етті",
+    "de": "Staatsanwaltschaft zwingt Klinik, einem Jungen mit Diabetes die zustehenden Medizinprodukte auszugeben",
+    "es": "La fiscalía obliga a un hospital a entregar a un niño con diabetes los dispositivos médicos que le corresponden"
+   },
+   "text": {
+    "ru": "После вмешательства прокуратуры больница должна выдать мальчику с диабетом положенные ему медицинские изделия.",
+    "en": "After a prosecutor's intervention, a hospital must provide a boy with diabetes the medical devices he is entitled to.",
+    "kk": "Прокуратураның араласуынан кейін аурухана диабеті бар ұлға тиесілі медициналық бұйымдарды беруі тиіс.",
+    "de": "Nach dem Eingreifen der Staatsanwaltschaft muss eine Klinik einem Jungen mit Diabetes die ihm zustehenden Medizinprodukte aushändigen.",
+    "es": "Tras la intervención de la fiscalía, un hospital debe entregar a un niño con diabetes los dispositivos médicos que le corresponden."
+   },
+   "url": "https://ufacitynews.ru/around/192375-prokuratura-zastavila-bolnicu-vydat-malchiku-s-diabetom-polozhennye-medizdelija.html",
+   "src": "UfacityNews.ru",
+   "photoQuery": "glucose meter test strips",
+   "photo": {
+    "id": "u_SBtNby0IiG0",
+    "url": "https://images.unsplash.com/photo-1683727186226-910f31a9da45?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8Z2x1Y29zZSUyMG1ldGVyJTIwdGVzdCUyMHN0cmlwc3xlbnwxfDB8fHwxNzk2OTIxNzg1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-person-blood-glucose-testing-using-gluco-meter-SBtNby0IiG0?utm_source=dia_news&utm_medium=referral",
+    "alt": "a person blood glucose testing using gluco-meter"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "В Салавате (Башкирия) проверка прокуратуры добилась того, что 2-летний мальчик-инвалид с диабетом получил бесплатные медицинские изделия, которые ему полагаются по закону. Сообщение 10 декабря 2026 года опубликовало уфимское издание UfacityNews.ru.\n\nПо данным надзорного органа, мальчику полагались система непрерывного мониторинга глюкозы и сменные датчики к ней. Больница не обеспечила семью этой помощью, поэтому мать ребенка покупала датчики на собственные средства.\n\nПосле требования прокуратуры матери вернули 12 тысяч рублей. Прокуратура также направила руководителю медицинского учреждения представление. В результате права ребенка восстановили, изделия выдали в нужном объеме, а расходы матери возместили во внесудебном порядке.\n\nМатериал короткий: в нем не названы ни мальчик, ни больница, и не приведен ответ медучреждения. Не уточняется и то, как долго длилась нехватка изделий. Автор материала — Гульфия Шайхуллина.",
+    "en": "In Salavat, a city in Bashkortostan, a prosecutor's inspection led to a 2-year-old boy with a disability and diabetes receiving the free medical devices that the law guarantees him. The report was published on December 10, 2026 by the Ufa news outlet UfacityNews.ru.\n\nAccording to the supervisory body, the boy was entitled to a continuous glucose monitoring system and replacement sensors for it. The family did not receive this help from the hospital, so the child's mother had been paying for the sensors herself.\n\nAfter the prosecutor's demand, the mother was given back 12,000 rubles. The prosecutor's office also submitted a formal representation to the head of the medical institution. As a result, the boy's rights were restored, the devices were issued in the required quantity, and the mother's costs were reimbursed out of court.\n\nThe report is brief: it does not name the boy or the hospital, and it includes no response from the medical institution. It also gives no details on how long the devices were withheld. The author is Gulfiya Shaikhullina.",
+    "kk": "Салауат қаласында (Башқұртстан) прокуратураның тексеруі 2 жасар мүмкіндігі шектеулі, диабеті бар ұлға заң бойынша тиесілі тегін медициналық бұйымдарды алуға ықпал етті. Хабарды 2026 жылғы 10 желтоқсанда Уфа баспасы UfacityNews.ru жариялады.\n\nБақылаушы органның мәліметінше, балаға үздіксіз глюкоза мониторингі жүйесі мен оған арналған ауыстырмалы датчиктер тиесілі болған. Ауруханадан отбасы бұл көмекті алмаған, сондықтан баланың анасы датчиктерді өз қаражатына сатып алып отырған.\n\nПрокуратураның талабынан кейін анаға 12 мың рубль қайтарылды. Прокуратура медициналық мекеме басшысына ұсыну да жіберді. Нәтижесінде баланың құқықтары қалпына келтірілді, бұйымдар қажетті көлемде берілді, ал анаға кеткен шығын соттан тыс тәртіппен өтеліп берілді.\n\nМатериал қысқа: онда ұлдың да, ауруханың да аты аталмаған, медициналық мекемтің жауабы берілмеген. Бұйымдардың қанша уақыт берілмей тұрғаны туралы да нақты мәлімет жоқ. Авторы — Гульфия Шайхуллина.",
+    "de": "In Salawat in Baschkortostan hat eine Prüfung der Staatsanwaltschaft dazu geführt, dass einem zweijährigen Jungen mit Behinderung und Diabetes die kostenlosen medizinischen Hilfsmittel ausgehändigt wurden, die ihm laut Gesetz zustehen. Der Bericht erschien am 10. Dezember 2026 beim Ufa-Portal UfacityNews.ru.\n\nNach Angaben der Aufsichtsbehörde hätte der Junge ein System zur kontinuierlichen Glukosemessung sowie Ersatzsensoren erhalten müssen. Die Klinik leistete der Familie diese Unterstützung nicht, weshalb die Mutter die Sensoren selbst bezahlte.\n\nNach der Forderung der Staatsanwaltschaft erhielt die Mutter 12.000 Rubel zurück. Zudem reichte die Staatsanwaltschaft beim Leiter der medizinischen Einrichtung eine förmliche Beanstandung ein. Daraufhin wurden die Rechte des Jungen wiederhergestellt, die Geräte in der vorgesehenen Menge ausgegeben und die Kosten der Mutter außergerichtlich erstattet.\n\nDer Beitrag ist knapp gehalten: Weder der Junge noch die Klinik werden namentlich genannt, und eine Stellungnahme der Einrichtung fehlt. Auch zur Dauer der Unterversorgung gibt es keine Angaben. Die Autorin ist Gulfiya Shaikhullina.",
+    "es": "En Salavat, en Baskortostán, una inspección de la fiscalía logró que un niño de 2 años con discapacidad y diabetes recibiera los productos médicos gratuitos que la ley le garantiza. La información fue publicada el 10 de diciembre de 2026 por el medio de Ufa UfacityNews.ru.\n\nSegún el organismo de supervisión, al niño le correspondía un sistema de monitoreo continuo de glucosa y sensores de repuesto. El hospital no entregó esa ayuda a la familia, por lo que la madre compraba los sensores con su propio dinero.\n\nTras la exigencia de la fiscalía, a la madre le devolvieron 12 000 rublos. La fiscalía también presentó una advertencia formal al director de la institución médica. Como resultado, se restablecieron los derechos del niño, se entregaron los dispositivos en la cantidad requerida y los gastos de la madre se reembolsaron en la vía extrajudicial.\n\nLa información es breve: no nombra ni al niño ni al hospital, y no incluye la respuesta de la institución médica. Tampoco precisa cuánto tiempo duró la falta de los dispositivos. La autora es Gulfiya Shaikhullina."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Сумма, возвращенная матери",
+      "en": "Amount refunded to the mother",
+      "kk": "Анаға қайтарылған сома",
+      "de": "Der Mutter erstattete Summe",
+      "es": "Cantidad devuelta a la madre"
+     },
+     "v": {
+      "ru": "12 тысяч рублей",
+      "en": "12,000 rubles",
+      "kk": "12 мың рубль",
+      "de": "12.000 Rubel",
+      "es": "12 000 rublos"
+     }
+    },
+    {
+     "k": {
+      "ru": "Возраст мальчика",
+      "en": "Age of the boy",
+      "kk": "Баланың жасы",
+      "de": "Alter des Jungen",
+      "es": "Edad del niño"
+     },
+     "v": {
+      "ru": "2 года",
+      "en": "2 years",
+      "kk": "2 жас",
+      "de": "2 Jahre",
+      "es": "2 años"
+     }
+    }
+   ]
+  },
+  {
+   "id": "n2pZP29jPTU",
+   "cat": "access",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "Матери мальчика с диабетом из Салавата вернули 12 тысяч рублей за медизделия",
+    "en": "Mother of boy with diabetes from Salavat gets 12,000 rubles back for medical devices",
+    "kk": "Салауат қаласындағы диабеті бар ұлдың анасына медициналық бұйымдар үшін 12 мың рубль қайтарылды",
+    "de": "Mutter eines Jungen mit Diabetes aus Salawat erhält 12.000 Rubel für Medizinprodukte zurück",
+    "es": "La madre de un niño con diabetes de Salavat recupera 12 000 rublos gastados en dispositivos médicos"
+   },
+   "text": {
+    "ru": "Мать мальчика с диабетом из Салавата получила обратно 12 тысяч рублей, потраченных на медицинские изделия.",
+    "en": "The mother of a boy with diabetes in Salavat has been refunded 12,000 rubles spent on medical devices.",
+    "kk": "Салауаттағы диабеті бар ұлдың анасы медициналық бұйымдарға жұмсаған 12 мың рублін қайтарып алды.",
+    "de": "Die Mutter eines Jungen mit Diabetes aus Salawat hat 12.000 Rubel zurückerhalten, die sie für Medizinprodukte ausgegeben hatte.",
+    "es": "La madre de un niño con diabetes de Salavat recibió de vuelta 12 000 rublos gastados en dispositivos médicos."
+   },
+   "url": "https://sterlegrad.ru/incidents/230748-materi-malchika-s-diabetom-iz-salavata-vernuli-12-tysyach-rubley-za-medizdeliya.html",
+   "src": "Стерлеград",
+   "photoQuery": "diabetes supplies medical kit",
+   "local": true,
+   "photo": {
+    "id": "u_GBVRyE4PRLk",
+    "url": "https://images.unsplash.com/photo-1463367620918-d4824d05ce0e?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTJ8fGRpYWJldGVzJTIwc3VwcGxpZXMlMjBtZWRpY2FsJTIwa2l0fGVufDF8MHx8fDE3OTY5MjE3ODh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Kate",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/white-one-touch-at-67-remote-GBVRyE4PRLk?utm_source=dia_news&utm_medium=referral",
+    "alt": "white One Touch at 6.7 remote"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Региональное издание «Стерлеград» сообщает, что в Салавате Республики Башкортостан двухлетнему мальчику с диабетом после вмешательства прокуратуры передали систему непрерывного мониторинга глюкозы и сменные датчики. Прокуратура республики также сообщила, что мать ребенка получила обратно 12 тысяч рублей, которые потратила на эти медицинские изделия.\n\nМальчику присвоена инвалидность. Для постоянного контроля уровня глюкозы ему нужна система со сменными датчиками. Городская прокуратура установила, что положенные ребенку изделия не выдавались, и мать покупала их на собственные средства.\n\nПрокуратура направила представление руководителю медицинского учреждения, которое наблюдает ребенка. После его рассмотрения мальчика обеспечили необходимыми изделиями, а расходы матери возместили во внесудебном порядке.\n\nУ материала есть ограничения. В нем не названо медицинское учреждение, не указано, как долго мать покупала изделия, и не сообщается общая сумма затрат сверх возвращенных 12 тысяч рублей. Информация основана на заявлении прокуратуры, ответ клиники в статье отсутствует. Дальнейшие шаги в сообщении не описаны.",
+    "en": "The regional outlet Sterlegrad reports that in Salavat, in the Republic of Bashkortostan, a two-year-old boy with diabetes received a continuous glucose monitoring system and replacement sensors after a prosecutor's intervention. The Prosecutor's Office of the republic also said the boy's mother has been repaid 12,000 rubles she had spent on the medical devices.\n\nThe boy has been granted disability status. Constant monitoring of his glucose level requires a system with replaceable sensors. The city prosecutor's office found that the devices the child was entitled to had not been issued, so his mother had been buying them with her own money.\n\nThe prosecutors sent a formal representation to the head of the medical institution treating the child. After it was reviewed, the boy was supplied with the necessary devices, and his mother's outlay was reimbursed out of court.\n\nThe report has limits. It does not name the medical institution, say how long the mother paid for the devices, or state the total she spent beyond the 12,000 rubles returned. The account relies on the prosecutor's statement, and the article includes no response from the clinic. No further steps are described.",
+    "kk": "«Стерлеград» облыстық басылымының хабарлауынша, Башқұртстан Республикасының Салауат қаласында диабеті бар екі жасар ұлға прокуратура араласқаннан кейін үздіксіз глюкоза мониторингі жүйесі және ауыстырмалы датчиктер берілген. Башқұртстан прокуратурасы баланың анасына медициналық бұйымдарға жұмсаған 12 мың рубль қайтарылғанын да мәлімдеді.\n\nБалаға мүгедектік белгіленген. Глюкоза деңгейін үнемі бақылау үшін ауыстырмалы датчиктері бар жүйе қажет. Қала прокуратурасы баласына тиесілі медициналық бұйымдар берілмегенін анықтады, сондықтан ана оларды өз қаражатына сатып алып жүрген.\n\nПрокуратура баланы емдеп жатқан медициналық мекеменің басшысына прокурорлық ұсыныс жіберді. Ол қаралғаннан кейін ұлға қажетті бұйымдар берілді, ал анасының шығындары сотқа дейінгі тәртіппен өтелді.\n\nХабарламаның шектеулері бар. Медициналық мекеменің атауы көрсетілмеген, анасының бұйымдарды қанша уақыт сатып алғаны және қайтарылған 12 мың рубльден тыс жалпы сомасы айтылмаған. Ақпарат прокуратураның мәлімдемесіне негізделген, мақалада клиниканың жауабы жоқ. Одан әрі қабылданатын қадамдар сипатталмаған.",
+    "de": "Das Regionalportal Sterlegrad berichtet, dass einem zweijährigen Jungen mit Diabetes in Salavat in der Republik Baschkortostan nach einem Eingreifen der Staatsanwaltschaft ein System zur kontinuierlichen Glukosemessung samt Ersatzsensoren übergeben wurde. Die Staatsanwaltschaft der Republik teilte außerdem mit, dass die Mutter des Kindes 12.000 Rubel zurückerhalten hat, die sie für die Medizinprodukte ausgegeben hatte.\n\nDem Jungen wurde eine Behinderung zuerkannt. Für die ständige Kontrolle seines Glukosespiegels ist ein System mit austauschbaren Sensoren nötig. Die Stadtstaatsanwaltschaft stellte fest, dass dem Kind zustehende Medizinprodukte nicht ausgegeben worden waren, weshalb die Mutter sie aus eigener Tasche bezahlte.\n\nDie Staatsanwaltschaft übermittelte dem Leiter der behandelnden medizinischen Einrichtung eine formelle Beanstandung. Nach deren Prüfung erhielt der Junge die benötigten Produkte, und die Ausgaben der Mutter wurden außergerichtlich erstattet.\n\nDer Bericht hat Grenzen. Er nennt die Einrichtung nicht, gibt nicht an, wie lange die Mutter die Produkte bezahlte, und nennt keine Gesamtsumme über die zurückerhaltenen 12.000 Rubel hinaus. Die Angaben stützen sich auf die Mitteilung der Staatsanwaltschaft; eine Stellungnahme der Klinik fehlt. Weitere Schritte werden nicht beschrieben.",
+    "es": "El medio regional Sterlegrad informa de que, en Salavat, en la república de Baskortostán, a un niño de dos años con diabetes se le proporcionó, tras la intervención de la fiscalía, un sistema de monitorización continua de glucosa con sensores de recambio. La Fiscalía de Baskortostán señaló también que la madre del menor recuperó 12.000 rublos que había gastado en los productos sanitarios.\n\nAl niño se le reconoció una discapacidad. Para controlar de forma constante su nivel de glucosa necesita un sistema con sensores intercambiables. La fiscalía municipal comprobó que no se le entregaban los productos que le correspondían, por lo que la madre los compraba con su propio dinero.\n\nLa fiscalía remitió un requerimiento formal al responsable del centro médico que lo atiende. Tras su revisión, el niño recibió los productos necesarios y los gastos de la madre le fueron reembolsados por vía extrajudicial.\n\nEl informe tiene limitaciones. No identifica al centro médico, no indica durante cuánto tiempo la madre pagó los productos ni informa del importe total desembolsado más allá de los 12.000 rublos devueltos. La información procede de la comunicación de la fiscalía y no incluye la respuesta de la clínica. No se describen más pasos."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Сумма, возвращенная матери",
+      "en": "Amount refunded to the mother",
+      "kk": "Anaға қайтарылған сома",
+      "de": "Dem Mutter erstattete Summe",
+      "es": "Importe devuelto a la madre"
+     },
+     "v": {
+      "ru": "12 000 рублей",
+      "en": "12,000 rubles",
+      "kk": "12 мың рубль",
+      "de": "12.000 Rubel",
+      "es": "12.000 rublos"
+     }
+    },
+    {
+     "k": {
+      "ru": "Возраст мальчика",
+      "en": "Boy's age",
+      "kk": "Баланың жасы",
+      "de": "Alter des Jungen",
+      "es": "Edad del niño"
+     },
+     "v": {
+      "ru": "2 года",
+      "en": "2 years",
+      "kk": "2 жас",
+      "de": "2 Jahre",
+      "es": "2 años"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nUTE_b2M9NQ",
+   "cat": "access",
+   "stage": "policy",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "Путин поручил разобраться с перебоями в выдаче льготных лекарств: инсулин, тест-полоски и препараты для онкобольных",
+    "en": "Putin orders review of interruptions in issuing subsidized medicines, including insulin and test strips",
+    "kk": "Путин жеңілдікті дәрі-дәрмектерді беруде үзілістерді шешуді тапсырды: инсулин, тест-жолақтар және онкологиялық препараттар",
+    "de": "Putin beauftragt Klärung von Lieferunterbrechungen bei verbilligten Medikamenten, darunter Insulin und Teststreifen",
+    "es": "Putin ordena resolver las interrupciones en la entrega de medicamentos con prestación, como insulina y tiras reactivas"
+   },
+   "text": {
+    "ru": "Президент Владимир Путин поручил разобраться с перебоями в выдаче льготных лекарств, включая инсулин и тест-полоски.",
+    "en": "President Vladimir Putin instructed officials to address interruptions in issuing subsidized medicines, including insulin and test strips.",
+    "kk": "Президент Владимир Путин инсулин мен тест-жолақтарды қоса алғанда, жеңілдікті дәрілерді беруде үзілістерді шешуді тапсырды.",
+    "de": "Präsident Wladimir Putin hat angeordnet, Unterbrechungen bei der Ausgabe verbilligter Medikamente zu klären, darunter Insulin und Teststreifen.",
+    "es": "El presidente Vladímir Putin ordenó resolver las interrupciones en la entrega de medicamentos con prestación, incluidos la insulina y las tiras reactivas."
+   },
+   "url": "https://voronezhnews.ru/fn_2015112.html",
+   "src": "voronezhnews.ru",
+   "photoQuery": "pharmacy shelves",
+   "local": true,
+   "photo": {
+    "id": "u_ZWXBPqf0rlI",
+    "url": "https://images.unsplash.com/photo-1611072965169-e1534f6f300c?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTd8fHBoYXJtYWN5JTIwc2hlbHZlc3xlbnwxfDB8fHwxNzk2OTIxNzg5fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "THLT LCX",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/white-plastic-bottles-on-brown-wooden-shelf-ZWXBPqf0rlI?utm_source=dia_news&utm_medium=referral",
+    "alt": "white plastic bottles on brown wooden shelf"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "10 декабря 2026 года Владимир Путин ответил на жалобы на перебои с выдачей льготных лекарств в эфире программы «Итоги года», о чём сообщает «Бизнес журнал». Ведущая отметила, что после предыдущей прямой линии ситуация ненадолго улучшилась, но через несколько месяцев сбои вернулись. Пациенты говорили о нехватке инсулина, тест-полосок и датчиков для измерения сахара в крови, а также о прекращении выдачи препарата «Энбрел»: одному пациенту его обеспечили лишь на два месяца.\n\nПутин заявил, что проблема не в нехватке денег. В этом году федеральное финансирование лекарственного обеспечения выросло больше чем на 23% и достигло около 282 млрд рублей, а регионы направляют на эти цели ещё примерно 270 млрд рублей. Правительство недавно дополнительно выделило из федерального бюджета 8,3 млрд рублей, в основном на закупку жизненно важных препаратов.\n\nПо словам президента, главный сбой возникает на этапе торгов: региональные власти не всегда вовремя заключают контракты с поставщиками. Вторая системная проблема — неравномерное распределение внутри регионов: нужные лекарства есть в больничных стационарах, но не поступают в льготные аптеки. Наладить эту логистику, по его мнению, должны региональные власти.\n\nПутин пообещал дополнительно проверить ситуацию в каждом регионе и все случаи, озвученные в эфире, а также каждое обращение пациентов с диабетом и онкологическими заболеваниями. В материале не указаны сроки проверки.",
+    "en": "On December 10, 2026, Vladimir Putin responded to complaints about interruptions in the supply of subsidised medicines during the programme \"Итоги года\", according to Business Magazine (Бизнес журнал). The presenter noted that after the previous direct line the situation had briefly eased, but several months later the disruptions returned. Patients reported shortages of insulin, test strips and sensors for measuring blood sugar, as well as the halt of Enbrel supplies: one patient had received it for only two months.\n\nPutin said the problem is not a lack of money. Federal funding for drug provision rose by more than 23% this year, reaching about 282 billion rubles, and regions allocate roughly another 270 billion rubles for the same purpose. The government recently added 8.3 billion rubles from the federal budget, mainly to buy vital medicines.\n\nAccording to the president, the main failure occurs at the tender stage, when regional authorities do not always sign contracts with suppliers on time. The second systemic problem is uneven distribution within regions: needed drugs are in hospital wards but do not reach benefit pharmacies. In his view, regional authorities are responsible for fixing this logistics.\n\nPutin pledged to re-examine the situation in every region and all cases raised on air, as well as every appeal from patients with diabetes and oncological diseases. The article gives no deadline for these checks.",
+    "kk": "2026 жылдың 10 желтоқсанында Владимир Путин «Итоги года» бағдарламасының эфирінде жеңілдікпен берілетін дәрілерді беруде үзілістерге қатысты шағымдарға жауап берді, бұл туралы «Бизнес журнал» хабарлайды. Жүргізуші алдыңғы тікелей желіден кейін жағдай қысқа мерзімге жақсарғанын, бірақ бірнеше айдан соң кідірістер қайта басталғанын атап өтті. Науқастар инсулин, тест-полоскалар және қан қантын өлшейтін датчиктердің жетіспейтінін айтты, сондай-ақ «Энбрел» препаратын беруді тоқтатқаны туралы шағым болды: бір науқасқа оны тек екі айға ғана берген.\n\nПутин мәселе ақшаның жетіспеушілігінде емес екенін айтты. Биыл дәрілік қамтамасыз етуге федералды қаржы 23%-дан астам өсіп, шамамен 282 млрд рубльге жетті, ал өңірлер осы мақсатқа тағы шамамен 270 млрд рубль бөледі. Үкімет жақында федералды бюджеттен қосымша 8,3 млрд рубль бөлгенін, негізінен өмірлік маңызды дәрілерді сатып алуға жұмсалатынын хабарлады.\n\nПрезиденттің айтуынша, негізгі кемшілік сауда рәсімі кезеңінде орын алады: өңірлік билік жеткізушілермен шарттарға уақытында қол қоймайды. Екінші жүйелік мәселе — өңір ішіндегі бөлудегі теңсіздік: қажетті дәрілер ауруханаларда бар, бірақ жеңілдікпен дәрі беретін дәріханаларға жетпейді. Оның пікірінше, бұл логистиканы реттеу өңірлік билік жауапкершілігінде.\n\nПутин әр өңірдегі жағдайды және эфирде айтылған барлық жағдайды қайта тексеруге, сондай-ақ диабет пен онкологиялық аурулары бар науқастардың әрбір өтінішін қарауға уәде берді. Мақалада бұл тексерулердің мерзімі көрсетілмеген.",
+    "de": "Am 10. Dezember 2026 hat sich Wladimir Putin in der Sendung „Итоги года“ zu Beschwerden über Unterbrechungen bei der Ausgabe verbilligter Medikamente geäußert, wie das Portal „Бизнес журнал“ meldet. Die Moderatorin merkte an, dass sich die Lage nach der vorherigen Direktleitung kurzzeitig gebessert habe, einige Monate später aber wieder Probleme aufgetreten seien. Patienten berichteten von fehlendem Insulin, Teststreifen und Sensoren zur Blutzuckermessung. Außerdem wurde über die Einstellung der Abgabe des Präparats Enbrel geklagt; ein Patient habe es nach einer früheren Eingabe nur für zwei Monate erhalten.\n\nPutin erklärte, das Problem liege nicht am fehlenden Geld. Die föderalen Mittel für die Arzneimittelversorgung seien in diesem Jahr um mehr als 23 Prozent gestiegen und hätten rund 282 Milliarden Rubel erreicht; die Regionen wenden für denselben Zweck etwa weitere 270 Milliarden Rubel auf. Zudem habe die Regierung kürzlich zusätzlich 8,3 Milliarden Rubel aus dem Bundeshaushalt bereitgestellt, vor allem für den Kauf lebenswichtiger Medikamente.\n\nLaut dem Präsidenten entsteht der Hauptfehler bei den Ausschreibungen, weil Regionalbehörden Verträge mit Lieferanten nicht immer rechtzeitig abschließen. Ein zweites strukturelles Problem sei die ungleiche Verteilung innerhalb der Regionen: Benötigte Präparate lägen in Krankenhäusern, erreichten aber nicht die Apotheken für Vergünstigungsberechtigte. Die Verbesserung dieser Logistik falle in die Verantwortung der regionalen Behörden.\n\nPutin kündigte an, die Lage in jeder Region sowie alle in der Sendung genannten Fälle erneut zu prüfen, ebenso jede Anfrage von Patienten mit Diabetes und onkologischen Erkrankungen. Im Beitrag ist kein Termin für diese Überprüfungen genannt.",
+    "es": "El 10 de diciembre de 2026, Vladímir Putin respondió a las quejas por interrupciones en la entrega de medicamentos subsidiados durante el programa «Итоги года», según informa el medio «Бизнес журнал». La presentadora señaló que, tras la línea directa anterior, la situación se había aliviado brevemente, pero meses después los problemas regresaron. Los pacientes denunciaron la falta de insulina, tiras reactivas y sensores para medir la glucosa en sangre, además de la suspensión del suministro de Enbrel: a un paciente solo le proporcionaron este fármaco durante dos meses.\n\nPutin afirmó que el problema no es la falta de dinero. La financiación federal para la provisión de medicamentos creció este año más de un 23 %, hasta unos 282.000 millones de rublos, y las regiones destinan alrededor de otros 270.000 millones a ese fin. Además, el Gobierno asignó recientemente 8.300 millones de rublos adicionales del presupuesto federal, sobre todo para comprar fármacos vitales.\n\nSegún el presidente, el principal fallo se produce en las licitaciones, porque las autoridades regionales no siempre firman a tiempo los contratos con los proveedores. El segundo problema sistémico es la distribución desigual dentro de las regiones: los medicamentos necesarios están en los hospitales, pero no llegan a las farmacias de beneficiarios. En su opinión, corresponde a las autoridades regionales resolver esta logística.\n\nPutin prometió revisar de nuevo la situación en cada región y todos los casos planteados en la emisión, así como cada solicitud de pacientes con diabetes y enfermedades oncológicas. El artículo no indica plazos para estas comprobaciones."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Федеральное финансирование лекарственного обеспечения в 2026 году",
+      "en": "Federal funding for drug provision in 2026",
+      "kk": "2026 жылы дәрілік қамтамасыз етуге федералды қаржы",
+      "de": "Föderale Mittel für die Arzneimittelversorgung 2026",
+      "es": "Financiación federal para la provisión de medicamentos en 2026"
+     },
+     "v": {
+      "ru": "около 282 млрд рублей (рост более чем на 23%)",
+      "en": "about 282 billion rubles (up more than 23%)",
+      "kk": "шамамен 282 млрд рубль (23%-дан астам өсім)",
+      "de": "rund 282 Milliarden Rubel (Anstieg um mehr als 23 %)",
+      "es": "unos 282.000 millones de rublos (más de un 23 % más)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Дополнительное выделение из федерального бюджета",
+      "en": "Additional allocation from the federal budget",
+      "kk": "Федералды бюджеттен қосымша бөлінген қаражат",
+      "de": "Zusätzliche Mittel aus dem Bundeshaushalt",
+      "es": "Asignación adicional del presupuesto federal"
+     },
+     "v": {
+      "ru": "8,3 млрд рублей",
+      "en": "8.3 billion rubles",
+      "kk": "8,3 млрд рубль",
+      "de": "8,3 Milliarden Rubel",
+      "es": "8.300 millones de rublos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nGxqP29jPTU",
+   "cat": "community",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "Врачи Ставрополья спасают диабетиков от ампутации стопы",
+    "en": "Stavropol doctors help diabetes patients avoid foot amputation",
+    "kk": "Ставрополь дәрігерлері диабеті бар науқастарды аяқ ампутациясынан сақтап жүр",
+    "de": "Ärzte in der Region Stawropol bewahren Diabetiker vor einer Fußamputation",
+    "es": "Médicos de Stavropol ayudan a los diabéticos a evitar la amputación del pie"
+   },
+   "text": {
+    "ru": "Врачи Ставропольского края работают над тем, чтобы пациенты с диабетом не теряли стопу.",
+    "en": "Doctors in the Stavropol region are working to keep patients with diabetes from losing a foot.",
+    "kk": "Ставрополь өлкесінің дәрігерлері диабеті бар науқастардың аяғынан айырылмауы үшін жұмыс істеп жатыр.",
+    "de": "Ärzte in der Region Stawropol arbeiten daran, dass Patienten mit Diabetes ihren Fuß nicht verlieren.",
+    "es": "Los médicos de la región de Stavropol trabajan para que los pacientes con diabetes no pierdan un pie."
+   },
+   "url": "https://atvmedia.ru/news/health/82153",
+   "src": "АТВ Ставрополь",
+   "photoQuery": "podiatry foot care examination tools",
+   "local": true,
+   "photo": {
+    "id": "u_ZJaK9jQXeDA",
+    "url": "https://images.unsplash.com/photo-1624454002429-40ed87a5ec04?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8Z2x1Y29zZSUyMG1ldGVyJTIwdGVzdCUyMHN0cmlwc3xlbnwxfDB8fHwxNzk2OTIxNzg1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Towfiqu barbhuiya",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/white-digital-device-beside-white-pen-ZJaK9jQXeDA?utm_source=dia_news&utm_medium=referral",
+    "alt": "white digital device beside white pen"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "10 декабря 2026 года АТВ Ставрополь сообщил, что в десяти медицинских учреждениях края работают специализированные кабинеты «Диабетическая стопа». По полису ОМС там можно бесплатно пройти углублённую диагностику: специалисты вовремя проверяют сосуды и лечат язвы.\n\nВ крае на диспансерном учёте по поводу сахарного диабета состоят около 93 тысяч человек, из них больше тысячи детей. В этом году территориальный фонд ОМС направил около 287 миллионов рублей на регулярное наблюдение таких пациентов, более 410 миллионов рублей на лечение в круглосуточных стационарах и 52 миллиона рублей на лечение в дневных. Врачи предупреждают, что без контроля диабет поражает сосуды, почки, зрение и нервную систему. Одно из самых опасных осложнений — синдром диабетической стопы: незаживающие язвы в запущенных случаях могут привести к ампутации.\n\nЧтобы заметить проблему вовремя, врач на ежегодном осмотре проверяет чувствительность стоп и пульсацию артерий. В кабинетах специалисты оценивают кровоток, обрабатывают раны, подбирают разгрузку для стопы и при необходимости направляют пациента к сосудистому хирургу.\n\nРегион также делает упор на обучение: в крае работают 33 «Школы диабета», на которые фонд ОМС запланировал более 20 миллионов рублей. Эндокринологи и медсёстры рассказывают о питании, физической нагрузке, контроле состояния и правильном применении инсулина.\n\nМедики советуют не откладывать визит к врачу при покраснении, отёке, потемнении кожи, неприятном запахе или ране, которая не заживает дольше нескольких дней. Адреса клиник, работающих по ОМС, можно найти на сайте регионального фонда в разделе «Реестры ОМС» или по бесплатному номеру 8-800-707-11-35. В материале не приводятся данные о том, сколько ампутаций удалось предотвратить.",
+    "en": "On 10 December 2026, the regional broadcaster ATV Stavropol reported that ten medical facilities in Stavropol Krai now host specialized \"diabetic foot\" offices. Under a compulsory health insurance (OMS) policy, patients can get an in-depth examination free of charge, with blood vessels checked in time and ulcers treated.\n\nAbout 93,000 people in the region are registered with a dispensary for diabetes, more than 1,000 of them children. This year the territorial OMS fund has directed roughly 287 million rubles to regular monitoring of these patients, over 410 million rubles to round-the-clock inpatient treatment, and 52 million rubles to day-care treatment. Doctors warn that uncontrolled diabetes damages blood vessels, kidneys, eyesight and the nervous system. One of the most dangerous complications is diabetic foot syndrome, in which non-healing ulcers can, in neglected cases, lead to amputation.\n\nTo catch the problem early, a doctor checks foot sensitivity and arterial pulsation during the annual examination. In the offices, specialists assess blood flow, dress wounds, choose offloading for the leg and, when needed, refer the patient to a vascular surgeon.\n\nThe region also focuses on education: 33 \"Diabetes Schools\" operate there, and the OMS fund has planned more than 20 million rubles for their financing. Endocrinologists and nurses explain nutrition, physical activity, self-monitoring and the correct use of insulin.\n\nDoctors urge people not to delay a visit at the first warning signs: redness, swelling, darkening of the skin, an unpleasant odor, or a wound that does not heal for several days. Clinics accepting OMS policies can be found on the regional fund's website in the \"OMS registries\" section, or via the free contact-center number 8-800-707-11-35. The article does not report how many amputations have been prevented.",
+    "kk": "2026 жылғы 10 желтоқсанда «АТВ Ставрополь» телеарнасы Ставрополь өлкесінің он медициналық мекемесінде «Диабеттік табан» арнайы кабинеттерінің жұмыс істейтінін хабарлады. ОМС полисі бойынша науқастар тегін терең тексеруден өте алады: мамандар қан тамырларын уақытында тексеріп, язваларды емдейді.\n\nӨлкеде қант диабеті бойынша диспансерлік есепте шамамен 93 мың адам тұр, олардың ішінде мыңнан астам бала бар. Осы жылы аумақтық ОМС қоры осындай науқастарды үнемі бақылауға шамамен 287 миллион рубль, тәулік бойы стационарда емдеуге 410 миллионнан астам рубль, ал күндізгі емге 52 миллион рубль бөлді. Дәрігерлер бақыланбаған диабеттің қан тамырларына, бүйрекке, көзге және жүйке жүйесіне зиян келтіретінін ескертеді. Ең қауіпті асқынулардың бірі — диабеттік табан синдромы; елеусіз қалған жағдайда бітпейтін язвалар ампутацияға әкелуі мүмкін.\n\nМәселені уақытында байқау үшін дәрігер жыл сайынғы тексеруде табан сезімталдығын және артерия соғуын тексереді. Кабинеттерде мамандар қан ағымын бағалайды, жараларды өңдейді, аяққа арналған жүктемені азайтуды таңдайды және қажет болса науқасты тамыр хирургіне жібереді.\n\nӨлкеде оқытуға да назар аударылады: 33 «Диабет мектебі» жұмыс істейді, оларды қаржыландыруға ОМС қоры 20 миллион рубльден астам жоспарлаған. Эндокринологтар мен медбикелер тамақтану, дене белсенділігі, күйді бақылау және инсулинді дұрыс қолдану туралы түсіндіреді.\n\nМедиктер алғашқы алаңдатарлық белгілерде дәрігерге баруды кейінге қалдырмауға шақырады: қызару, ісіну, теріні қараю, жағымсыз иіс немесе бірнеше күннен артық жазылмайтын жара. ОМС полисін қабылдайтын клиникалардың тізімін өңірлік қордың сайтындағы «ОМС тізілімдері» бөлімінен немесе тегін 8-800-707-11-35 нөміріне қоңырау шалып білуге болады. Материалда қанша ампутацияның алдын алынғаны туралы деректер жоқ.",
+    "de": "Am 10. Dezember 2026 berichtete der regionale Sender ATV Stawropol, dass in zehn medizinischen Einrichtungen der Region Stawropol spezialisierte Sprechstunden zum „diabetischen Fuß“ eingerichtet wurden. Mit einer OMS-Police, also der Pflichtkrankenversicherung, können Patientinnen und Patienten dort kostenlos eine vertiefte Untersuchung erhalten; Gefäße werden rechtzeitig geprüft und Geschwüre behandelt.\n\nIn der Region sind rund 93.000 Menschen mit Diabetes in dispensärer Betreuung erfasst, darunter mehr als 1.000 Kinder. In diesem Jahr hat der territoriale OMS-Fonds etwa 287 Millionen Rubel für die regelmäßige Überwachung dieser Patienten bereitgestellt, mehr als 410 Millionen Rubel für die stationäre Behandlung rund um die Uhr und 52 Millionen Rubel für die tagesklinische Versorgung. Ärzte warnen, dass unkontrollierter Diabetes Gefäße, Nieren, Sehkraft und Nervensystem schädigt. Eine der gefährlichsten Folgen ist das diabetische Fußsyndrom: Nicht heilende Geschwüre können in vernachlässigten Fällen zur Amputation führen.\n\nUm das Problem früh zu erkennen, prüft der Arzt bei der jährlichen Untersuchung die Empfindlichkeit der Füße und den Pulsschlag der Arterien. In den Sprechstunden bewerten Fachkräfte die Durchblutung, versorgen Wunden, wählen eine Entlastung für das Bein aus und überweisen bei Bedarf an einen Gefäßchirurgen.\n\nDie Region setzt außerdem auf Schulung: 33 „Diabetesschulen“ arbeiten dort, für deren Finanzierung der OMS-Fonds mehr als 20 Millionen Rubel eingeplant hat. Endokrinologen und Pflegekräfte erklären Ernährung, körperliche Belastung, Selbstkontrolle und den richtigen Umgang mit Insulin.\n\nMedizinische Fachkräfte raten, bei ersten Warnzeichen nicht zu zögern: Rötung, Schwellung, Verdunkelung der Haut, unangenehmer Geruch oder eine Wunde, die nach mehreren Tagen nicht verheilt. Kliniken, die Patienten mit OMS-Police behandeln, lassen sich auf der Website des regionalen Fonds im Bereich „OMS-Register“ finden oder über die gebührenfreie Hotline 8-800-707-11-35 erfragen. Der Bericht nennt keine Zahlen dazu, wie viele Amputationen verhindert wurden.",
+    "es": "El 10 de diciembre de 2026, el medio regional ATV Stavropol informó de que diez centros médicos de la región de Stávropol ya cuentan con consultas especializadas en pie diabético. Con la póliza del seguro obligatorio de salud (OMS), los pacientes pueden hacerse allí una revisión a fondo sin coste, con control oportuno de los vasos y tratamiento de las úlceras.\n\nEn la región hay unas 93.000 personas con diabetes en seguimiento médico, más de 1.000 de ellas niñas y niños. Este año el fondo territorial del OMS ha destinado unos 287 millones de rublos al seguimiento regular de estos pacientes, más de 410 millones al tratamiento hospitalario las 24 horas y 52 millones a la atención en hospital de día. Los médicos advierten de que la diabetes sin control daña los vasos, los riñones, la vista y el sistema nervioso. Una de las complicaciones más peligrosas es el síndrome del pie diabético: en los casos descuidados, las úlceras que no cicatrizan pueden terminar en amputación.\n\nPara detectar el problema a tiempo, el médico comprueba en el examen anual la sensibilidad de los pies y el pulso de las arterias. En las consultas, los especialistas evalúan el flujo sanguíneo, curan las heridas, eligen la descarga para la pierna y, si hace falta, derivan al paciente a un cirujano vascular.\n\nLa región también pone el foco en la educación: funcionan 33 \"Escuelas de diabetes\", cuya financiación el fondo del OMS ha previsto en más de 20 millones de rublos. Endocrinólogos y enfermeras explican la alimentación, la actividad física, el autocontrol y el uso correcto de la insulina.\n\nLos médicos piden no demorar la consulta ante los primeros signos de alarma: enrojecimiento, hinchazón, oscurecimiento de la piel, olor desagradable o una herida que no cicatriza en varios días. Las clínicas que atienden con la póliza del OMS se pueden consultar en la web del fondo regional, en la sección \"Registros del OMS\", o llamando al número gratuito 8-800-707-11-35. El artículo no ofrece datos sobre cuántas amputaciones se han evitado."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Пациенты с диабетом на диспансерном учёте",
+      "en": "Diabetes patients on regional dispensary records",
+      "kk": "Диспансерлік есепте тұрған диабеттік науқастар",
+      "de": "Menschen mit Diabetes in dispensärer Betreuung",
+      "es": "Personas con diabetes en seguimiento médico"
+     },
+     "v": {
+      "ru": "около 93 тысяч, из них больше тысячи детей",
+      "en": "About 93,000, including more than 1,000 children",
+      "kk": "шамамен 93 мың, оның ішінде мыңнан астам бала",
+      "de": "Rund 93.000, darunter mehr als 1.000 Kinder",
+      "es": "Unas 93.000, más de 1.000 de ellas niños"
+     }
+    },
+    {
+     "k": {
+      "ru": "Кабинеты «Диабетическая стопа»",
+      "en": "Diabetic foot offices",
+      "kk": "«Диабеттік табан» кабинеттері",
+      "de": "Sprechstunden zum diabetischen Fuß",
+      "es": "Consultas de pie diabético"
+     },
+     "v": {
+      "ru": "10 медицинских учреждений края",
+      "en": "10 medical facilities in the region",
+      "kk": "өлкедегі 10 медициналық мекеме",
+      "de": "10 Einrichtungen in der Region",
+      "es": "10 centros médicos de la región"
+     }
+    },
+    {
+     "k": {
+      "ru": "Школы диабета в крае",
+      "en": "Diabetes schools in the region",
+      "kk": "Өлкедегі диабет мектептері",
+      "de": "Diabetesschulen in der Region",
+      "es": "Escuelas de diabetes en la región"
+     },
+     "v": {
+      "ru": "33",
+      "en": "33",
+      "kk": "33",
+      "de": "33",
+      "es": "33"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ndWRD9vYz01",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "В Болхове начали проводить занятия для пациентов с диабетом",
+    "en": "Classes for patients with diabetes begin in Bolkhov",
+    "kk": "Болховта диабеті бар пациенттерге арналған сабақтар басталды",
+    "de": "In Bolchow beginnen Kurse für Patienten mit Diabetes",
+    "es": "En Boljov comienzan las clases para pacientes con diabetes"
+   },
+   "text": {
+    "ru": "В Болхове стартовали занятия для людей с диабетом.",
+    "en": "Training sessions for people with diabetes have started in the town of Bolkhov.",
+    "kk": "Болхов қаласында диабеті бар адамдарға арналған сабақтар басталды.",
+    "de": "In der Stadt Bolchow haben Schulungen für Menschen mit Diabetes begonnen.",
+    "es": "En la localidad de Boljov han comenzado las sesiones formativas para personas con diabetes."
+   },
+   "url": "https://vechor.ru/society/v-bolkhove-nachali-provodit-zanyatiya-dlya-patsientov-s-diabetom",
+   "src": "Вечерний Орел",
+   "photoQuery": "medical classroom empty chairs",
+   "local": true,
+   "photoTried": true,
+   "body": {
+    "ru": "В Болховской центральной районной больнице Орловской области запустили просветительский проект для пациентов «Школа сахарного диабета». Первое занятие в рамках проекта уже прошло.\n\nВстреча прошла в формате открытого диалога. Эндокринолог из орловской поликлиники №3 Лилия Королева рассказала о жизни с диабетом 2 типа, о способах держать болезнь под контролем и о профилактике осложнений. Она также ответила на вопросы участников.\n\nЦель проекта — помочь людям лучше понимать своё состояние и научиться им управлять.\n\nСледующее занятие запланировано на 13 декабря в 11:00, сообщили в областной администрации.\n\nИз доступного текста не видно, сколько человек пришло на первое занятие и какой будет программа после ближайшей встречи.",
+    "en": "The Bolkhov Central District Hospital in the Oryol region has launched an educational project for patients called \"Diabetes School.\" The first session has already taken place.\n\nThe meeting was held as an open dialogue. Liliya Koroleva, an endocrinologist from Oryol polyclinic No. 3, described life with type 2 diabetes, ways to keep the condition under control, and how to prevent complications. She also answered participants' questions.\n\nThe project aims to help people better understand their health condition and learn how to manage it.\n\nThe next session is scheduled for 13 December at 11:00, the regional administration reported.\n\nThe available text does not say how many people attended the first session or what the program will look like after the next meeting.",
+    "kk": "Орал облысындағы Болхов орталық аудандық ауруханасында пациенттерге арналған «Қант диабеті мектебі» деген ағартушылық жоба іске қосылды. Алғашқы сабақ already өтті.\n\nКездесу ашық диалог форматында өтті. Орел қаласындағы №3 емхананың эндокринологі Лилия Королева 2 типті диабетпен өмір сүру ерекшеліктерін, ауruды бақылаудағы жолдарды және асқынулардың алдын алуды түсіндірді. Ол қатысушылардың сұрақтарына да жауап берді.\n\nЖобаның мақсаты — адамдарға өз жағдайын жақсырақ түсіну және оны басқаруды үйрену жолында көмектесу.\n\nКелесі сабақ 13 желтоқсанда, сағат 11:00-де өтеді деп облыстық әкімдік хабарлады.\n\nҚолда бар мәтінде алғашқы сабаққа қанша адам қатысқаны және ең жақын кездесуден кейінгі бағдарлама қандай болатыны туралы мәлімет жоқ.",
+    "de": "In der Bolchower Zentralen Kreisklinik im Gebiet Orjol ist ein Bildungsprojekt für Patienten mit dem Titel „Schule für Zuckerkrankheit“ gestartet. Die erste Unterrichtsstunde hat bereits stattgefunden.\n\nDas Treffen fand als offener Dialog statt. Die Endokrinologin Liliya Koroleva von der Poliklinik Nr. 3 in Orjol sprach über das Leben mit Typ-2-Diabetes, über Wege, die Erkrankung unter Kontrolle zu halten, und über die Vorbeugung von Komplikationen. Außerdem beantwortete sie die Fragen der Teilnehmenden.\n\nZiel des Projekts ist es, Menschen zu helfen, ihren Gesundheitszustand besser zu verstehen und den Umgang damit zu lernen.\n\nDie nächste Sitzung ist für den 13. Dezember um 11:00 Uhr angesetzt, teilte die Gebietsverwaltung mit.\n\nDem verfügbaren Text lässt sich nicht entnehmen, wie viele Personen an der ersten Sitzung teilgenommen haben oder wie das Programm nach dem nächsten Termin aussieht.",
+    "es": "En el Hospital Central de Distrito de Boljov, en la región de Oriol, se puso en marcha un proyecto educativo para pacientes llamado «Escuela de diabetes». Ya se celebró la primera sesión.\n\nLa sesión se desarrolló como un diálogo abierto. La endocrinóloga Liliya Koroleva, de la policlínica n.º 3 de Oriol, habló de la vida con diabetes tipo 2, de las formas de mantener la enfermedad bajo control y de la prevención de complicaciones. También respondió a las preguntas de los participantes.\n\nEl objetivo del proyecto es ayudar a las personas a entender mejor su estado de salud y a aprender a manejarlo.\n\nLa siguiente sesión está prevista para el 13 de diciembre a las 11:00, informó la administración regional.\n\nEl texto disponible no indica cuántas personas asistieron a la primera sesión ni cómo será el programa después de la próxima reunión."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Дата и время следующего занятия",
+      "en": "Date and time of next session",
+      "kk": "Келесі сабақтың күні мен уақыты",
+      "de": "Termin der nächsten Sitzung",
+      "es": "Fecha y hora de la próxima sesión"
+     },
+     "v": {
+      "ru": "13 декабря, 11:00",
+      "en": "13 December, 11:00",
+      "kk": "13 желтоқсан, 11:00",
+      "de": "13. Dezember, 11:00 Uhr",
+      "es": "13 de diciembre, 11:00"
+     }
+    },
+    {
+     "k": {
+      "ru": "Тема первого занятия",
+      "en": "Topic of first session",
+      "kk": "Алғашқы сабақтың тақырыбы",
+      "de": "Thema der ersten Sitzung",
+      "es": "Tema de la primera sesión"
+     },
+     "v": {
+      "ru": "Диабет 2 типа",
+      "en": "Type 2 diabetes",
+      "kk": "2 типті диабет",
+      "de": "Typ-2-Diabetes",
+      "es": "Diabetes tipo 2"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nGhZP29jPTU",
+   "cat": "events",
+   "date": "2026-12-10",
+   "added": "2026-12-10T16:56:12.873Z",
+   "title": {
+    "ru": "Премию «Врач с большой буквы» в 2027 году вручат за качество помощи пациентам с сахарным диабетом",
+    "en": "\"Doctor with a Capital Letter\" award in 2027 to recognize quality of care for patients with diabetes",
+    "kk": "«Бас әріптен дәрігер» сыйлығы 2027 жылы диабеті бар пациенттерге көрсетілетін көмек сапасы үшін беріледі",
+    "de": "Preis \"Arzt mit großem Buchstaben\" 2027 für die Versorgungsqualität bei Patienten mit Diabetes",
+    "es": "El premio «Médico con mayúscula» de 2027 reconocerá la calidad de la atención a pacientes con diabetes"
+   },
+   "text": {
+    "ru": "Премию «Врач с большой буквы» в 2027 году вручат за качество помощи пациентам с сахарным диабетом.",
+    "en": "The \"Doctor with a Capital Letter\" award will be presented in 2027 for quality of care for patients with diabetes.",
+    "kk": "«Бас әріптен дәрігер» сыйлығы 2027 жылы қант диабеті бар пациенттерге көмек сапасы үшін беріледі.",
+    "de": "Der Preis \"Arzt mit großem Buchstaben\" wird 2027 für die Qualität der Versorgung von Patienten mit Zuckerkrankheit verliehen.",
+    "es": "El premio «Médico con mayúscula» se entregará en 2027 por la calidad de la atención a pacientes con diabetes."
+   },
+   "url": "https://tverigrad.ru/publication/premiju-vrach-s-bolshoj-bukvy-v-2027-godu-vruchat-za-kachestvo-pomoshhi-pacientam-s-saharnym-diabetom/",
+   "src": "Твериград",
+   "photoQuery": "award trophy medal",
+   "photo": {
+    "id": "u_sXqwzxuiIlI",
+    "url": "https://images.unsplash.com/photo-1663657876166-03b3aabb5483?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8YXdhcmQlMjB0cm9waHklMjBtZWRhbHxlbnwxfDB8fHwxNzk2OTIxNzk4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Laurenz Krabisch",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-trophy-on-a-stand-sXqwzxuiIlI?utm_source=dia_news&utm_medium=referral",
+    "alt": "a trophy on a stand"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "В Тверской области прошла церемония награждения победителей национальной экспертной премии «Врач с большой буквы». Лауреатами стали врач-терапевт и врач-онколог Центра имени В. П. Аваева Диана Тихомирова и участковый врач-терапевт поликлиники № 1 горбольницы № 1 Ксения Рассказова. На церемонии также назвали тему премии на 2027 год.\n\nТемой 2027 года станет качество медицинской помощи пациентам с сахарным диабетом. Об этом сообщил врио министра здравоохранения Тверской области Олег Костин, по его словам, тема отвечает задачам региона и национального проекта «Продолжительная и активная жизнь». Премию учредила компания «АльфаСтрахование-ОМС».\n\nСообщения о церемониях в других регионах говорят, что в 2027 году награды получат участковые врачи-терапевты и эндокринологи, но расходятся в том, работают ли они в поликлиниках или в стационарах. В 2026 году премию получили 57 специалистов амбулаторной службы из 11 регионов России. Лауреатов определяют по результатам независимого аудита качества помощи.\n\nТюменские материалы перечисляют планируемые критерии оценки: долю пациентов с диабетом на диспансерном наблюдении, которые прошли все необходимые осмотры и обследования, своевременную постановку на учёт впервые выявленных больных, регулярность анализов на гликированный гемоглобин, а также отсутствие экстренных госпитализаций и вызовов скорой помощи. Выбор темы связан с федеральным проектом «Борьба с сахарным диабетом», рассчитанным до 2030 года.",
+    "en": "A ceremony in Tver Region has honoured the winners of the national expert award \"Doctor with a Capital Letter\" (Врач с большой буквы). The regional laureates are Diana Tikhomirova, a therapist and oncologist at the Avaev Center in Tver, and Ksenia Rasskazova, a district therapist at polyclinic No. 1 of City Hospital No. 1. The event also announced the award's theme for 2027.\n\nThe 2027 theme will be the quality of medical care for patients with diabetes mellitus. Oleg Kostin, acting regional health minister, said the topic matches the region's goals and the national project \"Long and Active Life.\" The award was established by the insurance company AlfaStrakhovanie-OMS.\n\nReports of ceremonies in other regions say that in 2027 the prize will go to district therapists and endocrinologists, but they differ on whether these specialists work in polyclinics or inpatient hospitals. In 2026, 57 outpatient specialists from 11 Russian regions received the award. Winners are determined by an independent audit of care quality.\n\nMaterials from Tyumen list the planned criteria: the share of diabetes patients under dispensary follow-up who completed all required examinations, timely registration of newly diagnosed patients, regular glycated hemoglobin testing, and no emergency hospitalizations or ambulance calls. The theme is linked to the federal project \"Fight Against Diabetes,\" which runs until 2030.",
+    "kk": "Тверь облысында «Ұлы әріпті дәрігер» (Врач с большой буквы) ұлттық сараптамалық сыйлығының жеңімпаздарын марапаттау рәсімі өтті. Аймақ лауреаттары — Аваев атындағы Орталықтың терапевт-онкологі Диана Тихомирова және Тверь қалалық ауруханасы № 1 емханасының учаскелік терапевті Ксения Рассказова. Рәсімде сыйлықтың 2027 жылғы тақырыбы да жарияланды.\n\n2027 жылғы тақырып — сахарлы диабеті бар науқастарға медициналық көмек сапасы. Бұны Тверь облысының денсаулық сақтау министрінің міндетін атқарушы Олег Костин хабарлады; оның айтуынша, тақырып аймақ міндеттеріне және «Ұзақ және белсенді өмір» ұлттық жобасына сай келеді. Сыйлықты «АльфаСтрахование-ОМС» компаниясы құрған.\n\nБасқа аймақтардағы рәсімдер туралы хабарларда 2027 жылы сыйлықты учаскелік терапевттер мен эндокринологтар алатыны айтылған, бірақ олардың емханада немесе стационарда жұмыс істейтіні туралы деректер әртүрлі. 2026 жылы Ресейдің 11 өңірінен 57 амбулаториялық маман сыйлық алды. Жеңімпаздар медициналық көмек сапасына тәуелсіз аудит нәтижелері бойынша анықталады.\n\nТюмень материалдарында жоспарланған бағалау критерийлері көрсетілген: диспансерлік бақылауда тұрған диабетті науқастардың қажетті тексерулердің барлығынан өткен үлесі, алғаш рет диагноз қойылғандардың уақтылы есепке алынуы, гликирленген гемоглобинді тексерудің тұрақтылығы, сондай-ақ шұғыл госпитализациялар мен жедел жәрдем шақырулары болмауы. Тақырып 2030 жылға дейін жүзеге асатын «Сахарлы диабетпен күрес» федералдық жобасына байланысты.",
+    "de": "In Twer hat eine Feierstunde stattgefunden, bei der die Preisträger des nationalen Expertenpreises „Arzt mit großem Anfangsbuchstaben“ (Врач с большой буквы) geehrt wurden. Aus der Region ausgezeichnet wurden die Therapeutin und Onkologin Diana Tichomirowa vom Awajew-Zentrum in Twer sowie die Allgemeinmedizinerin Ksenija Rasskasowa von der Poliklinik Nr. 1 des Stadtkrankenhauses Nr. 1. Bei der Veranstaltung wurde außerdem das Thema des Preises für 2027 bekanntgegeben.\n\nDas Thema für 2027 lautet Qualität der medizinischen Versorgung von Menschen mit Diabetes mellitus. Oleg Kostin, kommissarischer Gesundheitsminister der Region, erklärte, dass dies den Aufgaben der Region und dem Nationalen Projekt „Langes und aktives Leben“ entspreche. Den Preis hat das Versicherungsunternehmen AlfaStrachowanie-OMS ins Leben gerufen.\n\nBerichte über Veranstaltungen in anderen Regionen nennen als Preisträger für 2027 Bezirkstherapeuten und Endokrinologen, unterscheiden jedoch, ob diese in Polikliniken oder in Kliniken arbeiten. Im Jahr 2026 erhielten 57 ambulante Fachkräfte aus 11 russischen Regionen den Preis. Die Gewinner werden auf Grundlage einer unabhängigen Prüfung der Versorgungsqualität ermittelt.\n\nAus Tjumen wird über die geplanten Bewertungskriterien berichtet: der Anteil der Diabetespatienten in der Dispensärbetreuung, die alle nötigen Untersuchungen erhalten haben, die zeitnahe Erfassung neu diagnostizierter Patienten, regelmäßige HbA1c-Kontrollen sowie das Ausbleiben von Notaufnahmen und Rettungsdiensteinsätzen. Das Thema ist mit dem Bundesprojekt „Kampf gegen Diabetes“ verknüpft, das bis 2030 läuft.",
+    "es": "En Tver se celebró una ceremonia para entregar los premios del concurso nacional de expertos «Врач с большой буквы» («Médico con mayúscula»). Los galardonados de la región son la terapeuta y oncóloga Diana Tijomírova, del Centro Avaev de Tver, y la terapeuta de zona Ksenia Rasskazova, de la policlínica n.º 1 del Hospital Urbano n.º 1. En el acto también se anunció el tema del premio de 2027.\n\nEl tema de 2027 será la calidad de la atención médica a pacientes con diabetes mellitus. Oleg Kostin, ministro de Salud regional en funciones, afirmó que este tema responde a los objetivos de la región y al proyecto nacional «Vida larga y activa». El premio lo creó la compañía de seguros AlfaStrakhovanie-OMS.\n\nInformes de ceremonias en otras regiones indican que en 2027 el premio irá a terapeutas de zona y endocrinólogos, aunque discrepan sobre si estos especialistas trabajan en policlínicas o en hospitales. En 2026, 57 especialistas ambulatorios de 11 regiones de Rusia recibieron el premio. Los ganadores se determinan mediante una auditoría independiente de la calidad de la atención.\n\nMateriales de Tyumen detallan los criterios previstos: la proporción de pacientes con diabetes en seguimiento dispensarial que completaron todos los exámenes necesarios, el registro oportuno de quienes reciben un diagnóstico por primera vez, la realización periódica de la prueba de hemoglobina glicosilada y la ausencia de hospitalizaciones urgentes y llamadas a la ambulancia. El tema está vinculado al proyecto federal «Lucha contra la diabetes», que se extiende hasta 2030."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Тема премии на 2027 год",
+      "en": "Theme of the award for 2027",
+      "kk": "Сыйлықтың 2027 жылғы тақырыбы",
+      "de": "Thema des Preises für 2027",
+      "es": "Tema del premio para 2027"
+     },
+     "v": {
+      "ru": "Качество медицинской помощи пациентам с сахарным диабетом",
+      "en": "Quality of medical care for patients with diabetes",
+      "kk": "Сахарлы диабеті бар науқастарға медициналық көмек сапасы",
+      "de": "Qualität der medizinischen Versorgung von Menschen mit Diabetes",
+      "es": "Calidad de la atención médica a pacientes con diabetes"
+     }
+    },
+    {
+     "k": {
+      "ru": "Число награждённых в 2026 году",
+      "en": "Awardees in 2026",
+      "kk": "2026 жылы марапатталғандар",
+      "de": "Preisträger im Jahr 2026",
+      "es": "Galardonados en 2026"
+     },
+     "v": {
+      "ru": "57 специалистов из 11 регионов России",
+      "en": "57 specialists from 11 Russian regions",
+      "kk": "Ресейдің 11 өңірінен 57 маман",
+      "de": "57 Fachkräfte aus 11 russischen Regionen",
+      "es": "57 especialistas de 11 regiones de Rusia"
+     }
+    },
+    {
+     "k": {
+      "ru": "Срок федерального проекта «Борьба с сахарным диабетом»",
+      "en": "Deadline of the federal project \"Fight Against Diabetes\"",
+      "kk": "«Сахарлы диабетпен күрес» федералдық жобасының мерзімі",
+      "de": "Laufzeit des Bundesprojekts „Kampf gegen Diabetes“",
+      "es": "Plazo del proyecto federal «Lucha contra la diabetes»"
+     },
+     "v": {
+      "ru": "до 2030 года",
+      "en": "until 2030",
+      "kk": "2030 жылға дейін",
+      "de": "bis 2030",
+      "es": "hasta 2030"
+     }
+    }
+   ]
+  },
   {
    "id": "nGwzP29jPTU",
    "cat": "market",
@@ -309,7 +1215,7 @@ const DIA_NEWS={
     "de": "Diskutiert wird die Möglichkeit, Insulin einmal pro Woche statt täglich zu spritzen.",
     "es": "Se analiza la posibilidad de administrar insulina una vez por semana en lugar de a diario."
    },
-   "url": "https://haipo.co.il/ru/item/668116",
+   "url": "https://www.ynetnews.com/health_science/article/hy3yc9bxqx",
    "src": "haipo.co.il",
    "photoQuery": "insulin pen injection",
    "photo": {
@@ -321,7 +1227,47 @@ const DIA_NEWS={
     "alt": "A blue insulin pen rests on a white surface"
    },
    "photoV": 2,
-   "bodyTries": 1
+   "body": {
+    "ru": "Израильская организация Clalit объявила, что стала первой в Израиле, кто включил в перечень покрываемых препаратов Awiqli — длительно действующий базальный инсулин, который вводят раз в неделю. Сообщение от 8 декабря 2026 года касается взрослых с диабетом 2 типа, которым нужен базальный инсулин. Подходящие пациенты смогут сократить число инъекций с 365 в год до 52.\n\nПо словам Clalit, препарат должен появиться в аптеках организации в ближайшее время. Застрахованные, которые подходят под критерии, смогут получить его без предварительного одобрения, но решение зависит от индивидуальной медицинской оценки. Оплата будет стандартной, как за другие лекарства из формуляра. Организация обслуживает около 400 000 человек с диабетом, примерно 15% из них нуждаются в ежедневном инсулине.\n\nПрепарат, также известный как инсулин икодек, вводится с помощью шприц-ручки. Его концентрация в семь раз выше, чем у большинства базальных инсулинов, поэтому объём инъекции близок к объёму ежедневной дозы. Clalit ссылается на клинические исследования, в которых хорошо контролировался уровень сахара как у тех, кто начинает инсулинотерапию впервые, так и у тех, кто переходит с ежедневного базального инсулина. По словам Хадар Дускин-Битан, руководителя направления диабета и эндокринологии в Clalit, переход на одну инъекцию в неделю — важный шаг, который может упростить режим лечения и улучшить приверженность терапии.\n\nЕсть ограничения: лечение предназначено для застрахованных от 18 лет с диабетом 2 типа, которым базальный инсулин нужен для достижения целевых показателей сахара. Препарат не одобрен для беременных и кормящих женщин. Еженедельная инъекция не заменяет короткий инсулин, который при необходимости вводят перед едой. Clalit подготовил клинические рекомендации совместно с израильскими профессиональными объединениями и разослал их клиникам и больницам.\n\nПациентам, которым интересно это лечение, советуют обратиться к семейному врачу или в диабетологическую клинику, чтобы выяснить, подходит ли оно им.",
+    "en": "Israeli health provider Clalit has announced that it is the first in Israel to add Awiqli, a long-acting basal insulin given once a week, to its list of covered medications. The announcement, dated 8 December 2026, is aimed at adults with type 2 diabetes who need basal insulin. Eligible patients could cut their injections from 365 a year to 52.\n\nAccording to Clalit, the drug is expected to reach its pharmacies soon. Eligible members will be able to get it without prior approval, though each case depends on an individual medical assessment. It will carry the standard copayment that applies to other drugs on the formulary. The organization looks after about 400,000 people with diabetes, and roughly 15% of them need daily insulin.\n\nThe product, also known as insulin icodec, is given with an injection pen. Its concentration is seven times higher than that of most basal insulins, so the injection volume is close to that of a daily dose. Clalit points to clinical trials that showed good blood sugar control both in people starting insulin for the first time and in those moving from daily basal insulin. Hadar Duskin-Bitan, head of diabetes and endocrinology at Clalit, said that moving to a single weekly injection is an important step that could simplify treatment and improve adherence.\n\nThere are limits. The treatment is intended for members aged 18 and older with type 2 diabetes who need basal insulin to reach their blood sugar targets. It is not approved during pregnancy or breastfeeding. The weekly injection does not replace short-acting insulin taken before meals when needed. Clalit prepared clinical guidelines with Israeli diabetes and endocrinology professional bodies and sent them to its clinics and hospitals.\n\nPatients interested in the treatment are advised to consult their family doctor or a diabetes clinic to determine whether it suits them.",
+    "kk": "Израильдің Clalit медициналық қызмет көрсету ұйымы Awiqli препаратын қамтылатын дәрілер тізіміне енгізген Израильдегі алғашқы ұйым екенін жариялады. Awiqli — аптасына бір рет енгізілетін ұзақ әсерлі базальды инсулин. 2026 жылғы 8 желтоқсанда жарияланған хабарлама базальды инсулинге мұқтаж, 2-типті қант диабеті бар ересектерге арналған. Лайықты пациенттер инъекциялар санын жылына 365-тен 52-ге дейін азайта алады.\n\nҰйымның айтуынша, дәрі жақын арада Clalit дәріханаларында пайда болуы күтілуде. Лайықты мүшелер оны алдын ала рұқсатсыз ала алады, бірақ әр жағдай жеке медициналық бағаға байланысты. Төлем формулярдағы басқа дәрілер сияқты стандартты үлес бойынша жасалады. Ұйым шамамен 400 000 қант диабеті адамына қызмет көрсетеді, олардың шамамен 15%-ына күнделікті инсулин қажет.\n\nПрепарат инсулин икодек деп те аталады және инъекциялық қаламшамен енгізіледі. Оның концентрациясы көптеген базальды инсулиндерге қарағанда жеті есе жоғары, сондықтан инъекция көлемі күнделікті дозаға жақын. Clalit инсулинді алғаш бастайтындарда да, күнделікті базальды инсулиннен ауысатындарда да қант деңгейі жақсы бақыланғанын көрсеткен клиникалық зерттеулерге сілтеме жасайды. Clalit-тің диабет және эндокринология бөлімінің басшысы Хадар Дускин-Битанның айтуынша, апта сайын бір инъекцияға көшу емдеу тәртібін жеңілдетіп, орындалуды жақсарта алатын маңызды қадам.\n\nШектеулері де бар: емдеу 18 жастан асқан, 2-типті қант диабеті бар және қант деңгейінің мақсатты көрсеткіштеріне жету үшін базальды инсулин қажет мүшелерге арналған. Жүкті және емізетін әйелдерге бекітілмеген. Апталық инъекция қажет болған жағдайда тамақтанар алдында алынатын қысқа әсерлі инсулинді алмастырмайды. Clalit клиникалық нұсқаулықтарды израильдік кәсіби бірлестіктермен бірге дайындап, оларды клиникалар мен ауруханаларға таратқан.\n\nЕмге қызығушылық танытқан пациенттерге бұл оларға сай келетінін анықтау үшін отбасылық дәрігерге немесе диабет клиникасына хабарласу ұсынылады.",
+    "de": "Die israelische Krankenkasse Clalit hat angekündigt, als erster Anbieter in Israel Awiqli, ein langwirksames Basalinsulin zum Spritzen einmal pro Woche, in ihre Liste der erstattungsfähigen Medikamente aufzunehmen. Die Mitteilung vom 8. Dezember 2026 richtet sich an Erwachsene mit Typ-2-Diabetes, die Basalinsulin benötigen. Berechtigte Patientinnen und Patienten könnten ihre Injektionen von 365 pro Jahr auf 52 reduzieren.\n\nLaut Clalit soll das Präparat bald in den Apotheken der Kasse erhältlich sein. Berechtigte Mitglieder bekommen es ohne vorherige Genehmigung, allerdings nur nach individueller medizinischer Prüfung. Es wird mit der üblichen Zuzahlung abgegeben, die auch für andere Arzneimittel des Formulariums gilt. Die Organisation betreut rund 400.000 Menschen mit Diabetes, von denen schätzungsweise 15 Prozent täglich Insulin benötigen.\n\nDas Präparat, auch als Insulin Icodec bekannt, wird mit einem Pen gespritzt. Seine Konzentration ist siebenmal höher als bei den meisten Basalinsulinen, sodass das Injektionsvolumen dem einer täglichen Dosis nahekommt. Clalit verweist auf klinische Studien, die eine gute Blutzuckerkontrolle sowohl bei Menschen zeigten, die erstmals Insulin beginnen, als auch bei jenen, die von täglichem Basalinsulin umsteigen. Hadar Duskin-Bitan, Leitung Diabetes und Endokrinologie bei Clalit, sagte, der Wechsel zu einer einzigen Wochenspritze sei ein bedeutender Fortschritt, der die Behandlung vereinfachen und die Therapietreue verbessern könne.\n\nEs gibt Einschränkungen: Die Behandlung ist für Mitglieder ab 18 Jahren mit Typ-2-Diabetes vorgesehen, die Basalinsulin benötigen, um ihre Blutzuckerziele zu erreichen. In der Schwangerschaft und Stillzeit ist sie nicht zugelassen. Die Wochenspritze ersetzt nicht das Kurzzeitinsulin, das bei Bedarf vor den Mahlzeiten gespritzt wird. Clalit hat gemeinsam mit israelischen Fachgesellschaften klinische Leitlinien erarbeitet und an Teams in Kliniken und Krankenhäusern verteilt.\n\nWer Interesse hat, sollte sich an seine Hausarztpraxis oder eine Diabetesklinik wenden, um zu klären, ob die Behandlung passt.",
+    "es": "La aseguradora israelí Clalit anunció que es la primera proveedora de salud de Israel en incluir Awiqli, una insulina basal de acción prolongada que se administra una vez por semana, en su lista de medicamentos cubiertos. El anuncio, fechado el 8 de diciembre de 2026, se dirige a personas adultas con diabetes tipo 2 que necesitan insulina basal. Los pacientes que reúnan los requisitos podrían reducir sus inyecciones anuales de 365 a 52.\n\nSegún Clalit, el medicamento estará pronto disponible en sus farmacias. Los afiliados elegibles podrán obtenerlo sin autorización previa, aunque cada caso depende de una evaluación médica individual. Tendrá el copago estándar que se aplica a otros fármacos del formulario. La organización atiende a unas 400.000 personas con diabetes, y alrededor del 15 % de ellas necesita insulina diaria.\n\nEl producto, también conocido como insulina icodec, se administra con una pluma de inyección. Su concentración es siete veces mayor que la de la mayoría de las insulinas basales, por lo que el volumen de cada inyección se acerca al de una dosis diaria. Clalit cita ensayos clínicos que mostraron un buen control de la glucemia tanto en personas que empiezan con insulina como en quienes pasan de una insulina basal diaria. Hadar Duskin-Bitan, responsable de diabetes y endocrinología de Clalit, afirmó que pasar a una sola inyección semanal es un avance importante que puede simplificar el tratamiento y mejorar la adherencia.\n\nHay limitaciones: el tratamiento está previsto para afiliados de 18 años o más con diabetes tipo 2 que necesitan insulina basal para alcanzar sus objetivos de glucemia. No está aprobado durante el embarazo ni la lactancia. La inyección semanal no sustituye la insulina de acción corta que se toma antes de las comidas cuando es necesaria. Clalit elaboró guías clínicas junto con sociedades profesionales israelíes y las distribuyó a sus clínicas y hospitales.\n\nQuienes estén interesados deben consultar a su médico de familia o a una clínica de diabetes para saber si el tratamiento les conviene."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Инъекции базального инсулина в год",
+      "en": "Basal insulin injections per year",
+      "kk": "Базальды инсулин инъекциялары жылына",
+      "de": "Basalinsulin-Injektionen pro Jahr",
+      "es": "Inyecciones de insulina basal al año"
+     },
+     "v": {
+      "ru": "с 365 до 52 (еженедельный Awiqli)",
+      "en": "from 365 to 52 (weekly Awiqli)",
+      "kk": "365-тен 52-ге дейін (апта сайынғы Awiqli)",
+      "de": "von 365 auf 52 (wöchentliches Awiqli)",
+      "es": "de 365 a 52 (Awiqli semanal)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Пациенты Clalit с диабетом",
+      "en": "Clalit members with diabetes",
+      "kk": "Clalit-тегі қант диабеті бар пациенттер",
+      "de": "Clalit-Versicherte mit Diabetes",
+      "es": "Afiliados de Clalit con diabetes"
+     },
+     "v": {
+      "ru": "около 400 000, из них примерно 15% нуждаются в ежедневном инсулине",
+      "en": "about 400,000, an estimated 15% need daily insulin",
+      "kk": "шамамен 400 000, олардың шамамен 15%-ына күнделікті инсулин қажет",
+      "de": "etwa 400.000, rund 15 % benötigen täglich Insulin",
+      "es": "unas 400.000, alrededor del 15 % necesita insulina diaria"
+     }
+    }
+   ]
   },
   {
    "id": "nNXYz9vYz01",
@@ -1684,976 +2630,6 @@ const DIA_NEWS={
    "photoV": 2
   },
   {
-   "id": "nGxOP29jPTU",
-   "cat": "community",
-   "stage": "policy",
-   "date": "2026-12-07",
-   "added": "2026-12-08T13:19:48.542Z",
-   "title": {
-    "ru": "Суд признал незаконным заключение о годности мужчины с диабетом, мобилизованного после ВВК",
-    "en": "Court rules fitness conclusion for man with diabetes and stomach ulcer unlawful",
-    "kk": "Сот қант диабеті мен асқазан жарасы бар ер адамға қатысты жарамдылық қорытындысын заңсыз деп таныды",
-    "de": "Gericht erklärt Tauglichkeitsgutachten für Mann mit Diabetes und Magengeschwür für rechtswidrig",
-    "es": "Un tribunal declara ilegal el dictamen de aptitud de un hombre con diabetes y úlcera gástrica"
-   },
-   "text": {
-    "ru": "Суд признал незаконным заключение о годности мужчины с диабетом и язвой желудка, который был мобилизован на следующий день после ВВК.",
-    "en": "A court found unlawful the fitness conclusion for a man with diabetes and a stomach ulcer, who was mobilized the day after a medical commission.",
-    "kk": "Сот қант диабеті мен асқазан жарасы бар ер адамды медициналық комиссиядан кейінгі күні жұмылдырғанын және оның жарамдылық қорытындысын заңсыз деп таныды.",
-    "de": "Ein Gericht hat das Tauglichkeitsgutachten für einen Mann mit Diabetes und Magengeschwür als rechtswidrig eingestuft; er wurde am Tag nach der ärztlichen Untersuchung mobilisiert.",
-    "es": "Un tribunal declaró ilegal el dictamen de aptitud de un hombre con diabetes y úlcera gástrica, que fue movilizado al día siguiente de la comisión médica."
-   },
-   "url": "https://sud.ua/ru/news/sudova-praktyka/379684-cholovika-z-tsukrovym-diabetom-i-vyrazkoiu-shlunku-mobilizuvaly-nastupnoho-dnia-pislia-vlk-sud-vyznav-nezakonnym-vysnovok-pro-prydatnist",
-   "src": "Судово-юридична газета",
-   "photoQuery": "medical examination document",
-   "photo": {
-    "id": "u_8WYkI3cEZm8",
-    "url": "https://images.unsplash.com/photo-1758691461990-03b49d969495?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8bWVkaWNhbCUyMGV4YW1pbmF0aW9uJTIwZG9jdW1lbnR8ZW58MXwwfHx8MTc5NjczNTk5Nnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Vitaly Gariev",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/doctor-writing-on-a-patients-chart-8WYkI3cEZm8?utm_source=dia_news&utm_medium=referral",
-    "alt": "Doctor writing on a patient's chart"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Черниговский окружной административный суд частично удовлетворил иск мужчины, которого призвали на службу на следующий день после ВВК. По описанию, его сначала остановила полиция и направили на ВВК, а на следующий день мобилизовали.\n\nСправка ВВК от 11 февраля 2026 года содержала два диагноза: сахарный диабет 2-го типа без осложнений и без нарушения функций, а также хроническую язву двенадцатиперстной кишки без кровотечения или перфорации и без нарушения функций.\n\nСуд признал медицинское обследование ненадлежащим и отменил справку ВВК. Он также признал противоправными действия внештатной ВВК городской больницы № 3 при проведении обследования и определении годности к военной службе.\n\nНа этом этапе суд не отменил приказ о призыве, сославшись на правовую позицию Верховного Суда. Дело № 620/3006/26.",
-    "en": "The Chernihiv District Administrative Court partly upheld the claim of a man who was called up for service the day after a military medical commission (VVK). According to the report, police first stopped him and sent him to a VVK, and the next day he was mobilized.\n\nA VVK certificate dated 11 February 2026 listed two diagnoses: type 2 diabetes mellitus without complications and without functional disturbances, and a chronic duodenal ulcer without bleeding or perforation and without functional impairment.\n\nThe court found the medical examination improper and annulled the VVK certificate. It also ruled unlawful the actions of the non-staff VVK at City Hospital No. 3 in conducting the examination and determining fitness for military service.\n\nAt this stage, the court did not cancel the mobilization order, citing a legal position of the Supreme Court. Case No. 620/3006/26.",
-    "kk": "Чернигов окружной әкімшілік соты әскерге шақырылған бір адамның талабын ішінара қанағаттандырды. Ол ВВК-дан кейін келесі күні жұмылдырылған. Баяндамаға сәйкес, оны алдымен полиция тоқтатып, ВВК-ға жіберген, ал келесі күні мобилизациялаған.\n\n2026 жылғы 11 ақпандағы ВВК анықтамасында екі диагноз көрсетілген: асқынусыз және функция бұзылыссыз 2-типті қант диабеті, сондай-ақ қан кетусіз немесе перфорациясыз, функция бұзылыссыз созылмалы он екіелі ішек жарасы.\n\nСот медициналық тексеруді дұрыс емес деп тауып, ВВК анықтамасын жойды. Сонымен қатар ол Қала ауруханасы № 3-тің сыртқы ВВК-сының тексеру жүргізу және әскери қызметке жарамдылығын анықтау әрекеттерін заңсыз деп таныды.\n\nБұл кезеңде сот Жоғарғы Соттың құқықтық ұстанымына сілтеме жасап, жұмылдыру бұйрығын жойған жоқ. Іс № 620/3006/26.",
-    "de": "Das Bezirksverwaltungsgericht Tschernihiw hat der Klage eines Mannes teilweise stattgegeben, der am Tag nach einer Militärärztlichen Kommission (VVK) zum Dienst einberufen wurde. Dem Bericht zufolge hielt ihn zunächst die Polizei an und schickte ihn zur VVK; am folgenden Tag wurde er mobilisiert.\n\nEine VVK-Bescheinigung vom 11. Februar 2026 nannte zwei Diagnosen: Diabetes mellitus Typ 2 ohne Komplikationen und ohne Funktionsstörungen sowie ein chronisches Zwölffingerdarmgeschwür ohne Blutung oder Perforation und ohne Funktionseinschränkung.\n\nDas Gericht befand die medizinische Untersuchung für unzulänglich und hob die VVK-Bescheinigung auf. Außerdem erklärte es das Handeln der externen VVK des Stadtkrankenhauses Nr. 3 bei Durchführung der Untersuchung und Feststellung der Tauglichkeit für rechtswidrig.\n\nDas Gericht hob die Einberufungsanordnung in dieser Phase nicht auf und berief sich dabei auf eine Rechtsauffassung des Obersten Gerichtshofs. Aktenzeichen: 620/3006/26.",
-    "es": "El Tribunal Administrativo de Distrito de Chernígov admitió en parte la demanda de un hombre que fue llamado a filas al día siguiente de una comisión médico-militar (VVK). Según el informe, primero lo detuvo la policía y lo envió a la VVK; al día siguiente fue movilizado.\n\nUn certificado de la VVK con fecha del 11 de febrero de 2026 recogía dos diagnósticos: diabetes mellitus tipo 2 sin complicaciones y sin alteraciones funcionales, y una úlcera crónica de duodeno sin sangrado ni perforación y sin deterioro funcional.\n\nEl tribunal consideró inadecuado el examen médico y anuló el certificado de la VVK. También declaró ilegales las actuaciones de la VVK no permanente del Hospital Municipal n.º 3 al realizar el examen y determinar la aptitud para el servicio militar.\n\nEn esta fase, el tribunal no anuló la orden de movilización, citando una posición jurídica del Tribunal Supremo. Caso n.º 620/3006/26."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Дата справки ВВК",
-      "en": "Date of the VVK certificate",
-      "kk": "ВВК анықтамасының күні",
-      "de": "Datum der VVK-Bescheinigung",
-      "es": "Fecha del certificado de la VVK"
-     },
-     "v": {
-      "ru": "11 февраля 2026 года",
-      "en": "11 February 2026",
-      "kk": "2026 жылғы 11 ақпан",
-      "de": "11. Februar 2026",
-      "es": "11 de febrero de 2026"
-     }
-    },
-    {
-     "k": {
-      "ru": "Номер дела",
-      "en": "Case number",
-      "kk": "Іс нөмірі",
-      "de": "Aktenzeichen",
-      "es": "Número de caso"
-     },
-     "v": {
-      "ru": "№ 620/3006/26",
-      "en": "No. 620/3006/26",
-      "kk": "№ 620/3006/26",
-      "de": "620/3006/26",
-      "es": "n.º 620/3006/26"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nTlMP29jPTU",
-   "cat": "approval",
-   "stage": "approved",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:23:15.980Z",
-   "title": {
-    "ru": "FDA одобрило таблетку Ozempic в дозировке 25 мг для диабета 2 типа",
-    "en": "FDA approves higher-dose 25 mg Ozempic tablet for type 2 diabetes",
-    "kk": "FDA 2 типті диабет үшін Ozempic таблеткасының 25 мг жоғары дозасын мақұлдады",
-    "de": "FDA lässt Ozempic-Tablette mit höherer Dosis von 25 mg für Typ-2-Diabetes zu",
-    "es": "La FDA aprueba la tableta de Ozempic de 25 mg para la diabetes tipo 2"
-   },
-   "text": {
-    "ru": "Регулятор США одобрил таблетку Ozempic с повышенной дозировкой 25 мг для пациентов с диабетом 2 типа.",
-    "en": "The US regulator has approved a 25 mg tablet version of Ozempic, at a higher dose, for type 2 diabetes.",
-    "kk": "АҚШ реттеушісі 2 типті диабеті бар пациенттерге арналған Ozempic таблеткасының 25 мг жоғары дозалы нұсқасын мақұлдады.",
-    "de": "Die US-Behörde hat eine Ozempic-Tablette mit höherer Dosis von 25 mg für Menschen mit Typ-2-Diabetes zugelassen.",
-    "es": "El regulador estadounidense ha aprobado una versión en tableta de Ozempic de 25 mg, con dosis más alta, para la diabetes tipo 2."
-   },
-   "url": "https://www.medscape.com/viewarticle/fda-approves-higher-dose-oral-semaglutide-t2d-and-2026a1001ar8",
-   "src": "Infectious Disease Advisor",
-   "photoQuery": "prescription pill bottle",
-   "body": {
-    "ru": "Управление по контролю за продуктами и лекарствами США (FDA) одобрило таблетку Ozempic (семаглутид) дозировкой 25 мг для взрослых с диабетом 2 типа. Препарат принимают вместе с диетой и физическими нагрузками, чтобы улучшить контроль сахара в крови. Компания Novo Nordisk, производитель препарата, объявила о решении 2 декабря 2026 года. Таблетка 25 мг — самая высокая дозировка таблеток Ozempic. По показаниям она также снижает риск крупных сердечно-сосудистых событий у взрослых с диабетом 2 типа и высоким сердечно-сосудистым риском.\n\nОдобрение последовало за декабрьским 2025 года решением по пероральному семаглутиду 25 мг, но под названием Wegovy и для контроля веса. Таблетки Ozempic для диабета 2 типа уже выпускаются в дозах 1,5 мг, 4 мг и 9 мг, а инъекционная форма — в дозах 0,5 мг, 1 мг и 2 мг.\n\nОснову одобрения составило 68-недельное рандомизированное двойное слепое исследование фазы 3b PIONEER PLUS с участием 1606 взрослых, у которых диабет был недостаточно контролируем другими пероральными препаратами. Участники, получавшие 25 мг один раз в день, добились лучшего контроля глюкозы и большего снижения веса, чем получавшие 14 мг. На 52-й неделе HbA1c снизился на 1,9 процентного пункта при дозе 25 мг против 1,5 при 14 мг (анализ эффективности, учитывающий только тех, кто продолжал лечение). Novo Nordisk заявляет, что ни одна другая таблетка для диабета 2 типа не сравнивалась с дозой 25 мг напрямую.\n\nОграничения: основное сравнение проводилось с дозой 14 мг, а не с другими сахароснижающими препаратами. На момент публикации America Pharma Today не нашло объявления FDA на ленте ведомства, поэтому одобрение пока подтверждается только информацией компании Novo Nordisk.\n\nТаблетка 25 мг должна появиться в продаже в США с января 2027 года — в более чем 70 000 аптек, через доставку на дом Novocare и выбранных телемедицинских провайдеров. По данным Managed Healthcare Executive, покрытие по Medicare Part D в этом же месяце ожидается.",
-    "en": "The U.S. Food and Drug Administration has approved a 25 mg tablet of Ozempic (semaglutide) for adults with type 2 diabetes, to be used alongside diet and exercise to improve blood sugar control. Novo Nordisk, the drug's maker, announced the decision on December 2, 2026. The 25 mg tablet is the highest strength of the Ozempic pill, and its label also covers reducing the risk of major cardiovascular events in adults with type 2 diabetes who are at high cardiovascular risk.\n\nThe clearance follows the December 2025 approval of 25 mg oral semaglutide for weight management under the Wegovy name. Ozempic tablets for type 2 diabetes already come in 1.5 mg, 4 mg and 9 mg strengths, while the injection is available in 0.5 mg, 1 mg and 2 mg doses.\n\nThe approval relies mainly on the 68-week, randomized, double-blind phase 3b PIONEER PLUS trial, which enrolled 1,606 adults whose diabetes was inadequately controlled on other oral therapies. Those who took 25 mg once daily achieved better glycemic control and greater weight loss than those given 14 mg. At week 52, HbA1c fell by 1.9 percentage points with 25 mg, compared with 1.5 points with 14 mg, in the efficacy analysis that counts only patients who stayed on treatment. Novo Nordisk states that no other type 2 diabetes pill has been compared head-to-head with the 25 mg dose.\n\nLimitations: the main comparison was with the 14 mg dose rather than with other diabetes drugs. At the time of reporting, America Pharma Today found no FDA announcement on the agency's feeds, so the approval was so far documented only through Novo Nordisk's account.\n\nThe 25 mg tablet is scheduled to reach the U.S. market in January 2027 through more than 70,000 retail pharmacies, Novocare home delivery and select telehealth providers. Managed Healthcare Executive reports that Medicare Part D coverage is also set for that month.",
-    "kk": "АҚШ Азық-түлік және дәрі-дәрмек басқармасы (FDA) 2 типті қант диабеті бар ересектерге арналған Ozempic (семаглутид) 25 мг таблеткасын мақұлдады. Ол диетамен және дене жаттығуымен бірге қан қантын бақылауды жақсарту үшін қолданылады. Препарат өндірушісі Novo Nordisk шешімді 2026 жылғы 2 желтоқсанда жариялады. 25 мг таблетка — Ozempic таблеткаларының ең жоғары дозасы; сонымен қатар жоғары сердечно-тамыр қаупі бар 2 типті қант диабеті бар ересектерде негізгі сердечно-тамыр оқиғаларының қаупін азайтуға арналған.\n\nБұл мақұлдау 2025 жылғы желтоқсанда Wegovy атауымен салмақты басқаруға арналған 25 мг ішке қабылдайтын семаглутидке берілген рұқсаттан кейін шықты. 2 типті қант диабетіне арналған Ozempic таблеткалары қазірдің өзінде 1,5 мг, 4 мг және 9 мг дозаларында шығарылады, ал инъекциялық түрі 0,5 мг, 1 мг және 2 мг дозаларында қолжетімді.\n\nМақұлдаудың негізі — 68 аптаға созылған, рандомизацияланған, қос соқыр 3b фазалы PIONEER PLUS зерттеуі; оған басқа ауызша препараттармен қант деңгейі толық бақыланбаған 1606 ересек қатысты. Күніне бір рет 25 мг қабылдағандар 14 мг алғандарға қарағанда қант деңгейін жақсы бақылап, салмағын көбірек түсірді. 52-аптада HbA1c 25 мг кезінде 1,9 пайыздық пунктке, ал 14 мг кезінде 1,5 пунктке төмендеді (емдеуде қалғандарды ғана есептейтін тиімділік талдауы бойынша). Novo Nordisk басқа 2 типті қант диабетіне арналған таблеткалардың ешқайсысы 25 мг дозасымен бетпе-бет салыстырылмаған деп мәлімдейді.\n\nШектеулер: негізгі салыстыру басқа қант диабетіне қарсы препараттармен емес, 14 мг дозасымен жасалды. Хабарлау кезінде America Pharma Today агенттік арнасынан FDA хабарламасын таппады, сондықтан мақұлдау әзірге тек Novo Nordisk мәлімдемесі арқылы расталған.\n\n25 мг таблетка 2027 жылдың қаңтарынан бастап АҚШ-та 70 000-нан астам бөлшек дәріханада, Novocare үйге жеткізу қызметі және таңдалған телемедицина провайдерлері арқылы қолжетімді болуы жоспарланған. Managed Healthcare Executive хабарлауынша, сол айда Medicare Part D бойынша өтемақы да басталады.",
-    "de": "Die US-Arzneimittelbehörde FDA hat eine 25-mg-Tablette Ozempic (Semaglutid) für erwachsene Patienten mit Typ-2-Diabetes zugelassen. Sie soll zusammen mit Ernährung und Bewegung den Blutzucker verbessern. Der Hersteller Novo Nordisk gab die Entscheidung am 2. Dezember 2026 bekannt. Die 25-mg-Tablette ist die höchste Wirkstärke der Ozempic-Tablette; laut Zulassung dient sie außerdem dazu, das Risiko schwerwiegender kardiovaskulärer Ereignisse bei erwachsenen Typ-2-Patienten mit hohem kardiovaskulärem Risiko zu senken.\n\nDie Zulassung folgt auf die im Dezember 2025 erteilte Genehmigung von oralem Semaglutid mit 25 mg zur Gewichtskontrolle unter dem Namen Wegovy. Ozempic-Tabletten für Typ-2-Diabetes sind bereits in 1,5 mg, 4 mg und 9 mg erhältlich, die Injektionslösung in 0,5 mg, 1 mg und 2 mg.\n\nGrundlage ist vor allem die 68-wöchige, randomisierte, doppelblinde Phase-3b-Studie PIONEER PLUS mit 1.606 Erwachsenen, deren Diabetes mit anderen oralen Medikamenten nicht ausreichend eingestellt war. Teilnehmer, die einmal täglich 25 mg erhielten, erzielten eine bessere Blutzuckerkontrolle und eine stärkere Gewichtsabnahme als jene mit 14 mg. In Woche 52 sank der HbA1c-Wert mit 25 mg um 1,9 Prozentpunkte, mit 14 mg um 1,5 Punkte (Effizienzanalyse, die nur Patienten berücksichtigt, die bei der Behandlung blieben). Novo Nordisk erklärt, dass keine andere Typ-2-Diabetes-Tablette direkt mit der 25-mg-Dosis verglichen wurde.\n\nEinschränkungen: Der Hauptvergleich fand mit der 14-mg-Dosis statt, nicht mit anderen Diabetesmedikamenten. Zum Zeitpunkt der Berichterstattung fand America Pharma Today keine Ankündigung der FDA auf deren Kanälen; die Zulassung ist daher bislang nur über die Darstellung von Novo Nordisk belegt.\n\nDie 25-mg-Tablette soll ab Januar 2027 in den USA über mehr als 70.000 Apotheken vor Ort, den Heimlieferdienst Novocare und ausgewählte Telemedizinanbieter verfügbar sein. Laut Managed Healthcare Executive ist im selben Monat auch die Kostenübernahme durch Medicare Part D vorgesehen.",
-    "es": "La Administración de Alimentos y Medicamentos de EE. UU. (FDA) aprobó una tableta de Ozempic (semaglutida) de 25 mg para adultos con diabetes tipo 2. Se usa junto con dieta y ejercicio para mejorar el control del azúcar en sangre. Novo Nordisk, fabricante del fármaco, anunció la decisión el 2 de diciembre de 2026. La tableta de 25 mg es la concentración más alta de la presentación oral de Ozempic; según la indicación aprobada, también ayuda a reducir el riesgo de eventos cardiovasculares mayores en adultos con diabetes tipo 2 y alto riesgo cardiovascular.\n\nLa aprobación llega después de la autorización de diciembre de 2025 de semaglutida oral de 25 mg para el control del peso, comercializada como Wegovy. Las tabletas de Ozempic para diabetes tipo 2 ya se fabrican en dosis de 1,5 mg, 4 mg y 9 mg, mientras que la forma inyectable se presenta en 0,5 mg, 1 mg y 2 mg.\n\nLa aprobación se basa sobre todo en el estudio de fase 3b PIONEER PLUS, de 68 semanas, aleatorizado y doble ciego, con 1.606 adultos cuya diabetes no estaba bien controlada con otros medicamentos orales. Quienes tomaron 25 mg una vez al día lograron un mejor control glucémico y una mayor pérdida de peso que quienes tomaron 14 mg. En la semana 52, la HbA1c bajó 1,9 puntos porcentuales con 25 mg frente a 1,5 con 14 mg, en el análisis de eficacia que solo considera a quienes siguieron el tratamiento. Novo Nordisk afirma que ninguna otra pastilla para la diabetes tipo 2 se ha comparado directamente con la dosis de 25 mg.\n\nLimitaciones: la comparación principal fue con la dosis de 14 mg y no con otros fármacos para la diabetes. Al momento de la información, America Pharma Today no encontró un anuncio de la FDA en las fuentes de la agencia, por lo que la aprobación, de momento, se documenta solo a través de la versión de Novo Nordisk.\n\nLa tableta de 25 mg debería llegar al mercado estadounidense en enero de 2027, a través de más de 70.000 farmacias minoristas, el servicio de entrega a domicilio Novocare y proveedores de telemedicina seleccionados. Managed Healthcare Executive informa de que la cobertura de Medicare Part D está prevista para ese mismo mes."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Снижение HbA1c на 52-й неделе (25 мг против 14 мг)",
-      "en": "HbA1c reduction at week 52 (25 mg vs 14 mg)",
-      "kk": "52-аптадағы HbA1c төмендеуі (25 мг және 14 мг)",
-      "de": "HbA1c-Senkung in Woche 52 (25 mg vs. 14 mg)",
-      "es": "Reducción de HbA1c en la semana 52 (25 mg frente a 14 mg)"
-     },
-     "v": {
-      "ru": "1,9 против 1,5 процентного пункта",
-      "en": "1.9 vs 1.5 percentage points",
-      "kk": "1,9 пайыздық пункт қарсы 1,5",
-      "de": "1,9 gegen 1,5 Prozentpunkte",
-      "es": "1,9 frente a 1,5 puntos porcentuales"
-     }
-    },
-    {
-     "k": {
-      "ru": "Участники исследования PIONEER PLUS",
-      "en": "PIONEER PLUS trial participants",
-      "kk": "PIONEER PLUS зерттеуіне қатысушылар",
-      "de": "Teilnehmer der PIONEER-PLUS-Studie",
-      "es": "Participantes del ensayo PIONEER PLUS"
-     },
-     "v": {
-      "ru": "1606 взрослых, 68 недель наблюдения",
-      "en": "1,606 adults, 68 weeks",
-      "kk": "1606 ересек, 68 апта",
-      "de": "1.606 Erwachsene, 68 Wochen",
-      "es": "1.606 adultos, 68 semanas"
-     }
-    }
-   ],
-   "photo": {
-    "id": "u_b9CaYHNfmho",
-    "url": "https://images.unsplash.com/photo-1588802060188-ee08afc87823?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8cHJlc2NyaXB0aW9uJTIwcGlsbCUyMGJvdHRsZXxlbnwxfDB8fHwxNzk2NzM2MDA1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Olga DeLawrence",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/orange-and-white-prescription-bottle-b9CaYHNfmho?utm_source=dia_news&utm_medium=referral",
-    "alt": "orange and white prescription bottle"
-   },
-   "photoV": 2
-  },
-  {
-   "id": "nGRRP29jPTU",
-   "cat": "devices",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:23:15.980Z",
-   "title": {
-    "ru": "Beta Bionics начинает пивотальное исследование полностью замкнутой системы iLet Bionic Pancreas",
-    "en": "Beta Bionics starts pivotal study of fully closed-loop iLet Bionic Pancreas in adults with type 1 and type 2 diabetes",
-    "kk": "Beta Bionics iLet Bionic Pancreas толық жабық циклді жүйесінің пивоталды зерттеуін бастайды",
-    "de": "Beta Bionics startet pivotale Studie des vollständig geschlossenen iLet Bionic Pancreas bei Erwachsenen mit Typ-1- und Typ-2-Diabetes",
-    "es": "Beta Bionics inicia el estudio pivotal del páncreas biónico iLet de circuito cerrado completo en adultos con diabetes tipo 1 y tipo 2"
-   },
-   "text": {
-    "ru": "Компания начала пивотальное исследование полностью замкнутой системы iLet у взрослых с диабетом 1 и 2 типа.",
-    "en": "The company has begun a pivotal study of the fully closed-loop iLet system in adults with type 1 and type 2 diabetes.",
-    "kk": "Компания 1 және 2 типті диабеті бар ересектерде iLet толық жабық циклді жүйесінің пивоталды зерттеуін бастады.",
-    "de": "Das Unternehmen hat eine pivotale Studie des vollständig geschlossenen iLet-Systems bei Erwachsenen mit Typ-1- und Typ-2-Diabetes begonnen.",
-    "es": "La empresa ha iniciado un estudio pivotal del sistema iLet de circuito cerrado completo en adultos con diabetes tipo 1 y tipo 2."
-   },
-   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416834/0/en/beta-bionics-initiates-fully-closed-loop-ilet-bionic-pancreas-ilet-fcl-pivotal-study-in-adults-with-type-1-and-type-2-diabetes.html",
-   "src": "The Manila Times",
-   "photoQuery": "insulin pump device",
-   "body": {
-    "ru": "Компания Beta Bionics, которая разрабатывает технологии для контроля диабета и котируется на Nasdaq, 7 декабря 2026 года сообщила о включении первого участника в пивотальное исследование своей полностью замкнутой системы iLet Bionic Pancreas (iLet FCL) для взрослых с диабетом 1 и 2 типа. Пивотальным называют основное исследование, которое должно подтвердить данные для регуляторного рассмотрения.\n\nИспытание многоцентровое и одногрупповое: все участники пользуются системой, отдельной группы сравнения нет. Планируется набрать до 400 взрослых, из них до 150 с диабетом 1 типа и до 250 с диабетом 2 типа, на максимум 40 площадках в США. Цель — показать безопасность и эффективность системы по сравнению со стандартной терапией участников на старте исследования. Критерии набора, по словам компании, должны отражать разнообразную реальную популяцию взрослых с диабетом.\n\nПо данным компании, алгоритм нового поколения полностью исключает необходимость объявлять приемы пищи и самостоятельно определяет и вводит каждую дозу инсулина. От пользователя требуется только ввести массу тела при инициализации помпы. Система пока разрешена только для исследовательского использования согласно федеральному законодательству США.\n\nПосле завершения исследования Beta Bionics намерена подать в FDA заявку 510(k) на алгоритм. При регуляторном одобрении компания планирует запустить его на устройствах iLet и Mint. Сообщение о старте не содержит результатов исследования.",
-    "en": "Beta Bionics, a company that develops diabetes management technology and is listed on Nasdaq, announced on December 7, 2026 that it had enrolled the first participant in a pivotal study of its fully closed-loop iLet Bionic Pancreas (iLet FCL) for adults with type 1 and type 2 diabetes. A pivotal study is the main trial intended to support regulatory review.\n\nThe trial is multi-center and single-arm, meaning all participants use the system and there is no separate comparison group. It aims to enroll up to 400 adults, including up to 150 with type 1 diabetes and up to 250 with type 2 diabetes, at a maximum of 40 sites in the United States. The goal is to show the system's safety and efficacy compared with participants' standard therapy at the start of the study. According to the company, the enrollment criteria are meant to reflect a diverse, real-world population of adults with diabetes.\n\nAccording to the company, the next-generation algorithm removes the need for meal announcements and independently determines and delivers every insulin dose. The only input required is the user's body weight, entered when the pump is initialized. Under U.S. federal law, the system is currently limited to investigational use.\n\nAfter the study ends, Beta Bionics plans to submit a 510(k) filing to the U.S. Food and Drug Administration for the algorithm. If it receives regulatory clearance, the company intends to launch the algorithm on both its iLet and Mint devices. The announcement does not include study results.",
-    "kk": "Beta Bionics компаниясы, диабетті басқару технологияларын әзірлейтін және Nasdaq-та тіркелген компания, 2026 жылғы 7 желтоқсанда өзінің толық жабық контурлы iLet Bionic Pancreas (iLet FCL) жүйесінің 1 және 2 типті диабеті бар ересектерге арналған пивоталды зерттеуіне алғашқы қатысушы қабылданғанын хабарлады. Пивоталды зерттеу деп реттеуші қарауды қолдауға арналған негізгі сынақты атайды.\n\nСынақ көпорталықты және бір топтық: барлық қатысушылар жүйені пайдаланады, бөлек салыстыру тобы жоқ. Барлығы 400-ге дейін ересек, оның ішінде 150-ге дейін 1 типті диабеті және 250-ге дейін 2 типті диабеті бар адам, АҚШ-та 40-қа дейін орталықта қатыстыру жоспарланған. Мақсаты — зерттеу басындағы стандартты емдеумен салыстырғанда жүйенің қауіпсіздігі мен тиімділігін көрсету. Компанияның айтуынша, қатысушыларды іріктеу критерийлері диабеті бар ересектердің нақты әртүрлі популяциясын көрсетуге тиіс.\n\nКомпанияның мәліметінше, жаңа буын алгоритмі тамақтану туралы хабарлау қажеттілігін толық жояды және әр инсулин дозасын өзі анықтап, береді. Пайдаланушыдан тек помпаны іске қосқанда дене салмағын енгізу талап етіледі. Жүйе АҚШ федералдық заңына сәйкес әзірге тек зерттеу мақсатында қолдануға рұқсат етілген.\n\nЗерттеу аяқталғаннан кейін Beta Bionics алгоритм үшін АҚШ FDA-ға 510(k) өтінімін беруді жоспарлайды. Реттеуші мақұлдау алынса, компания алгоритмді iLet және Mint құрылғыларында іске қосуды көздейді. Хабарламада зерттеудің нәтижелері берілмеген.",
-    "de": "Das Unternehmen Beta Bionics, das Technologien für das Diabetesmanagement entwickelt und an der Nasdaq notiert ist, teilte am 7. Dezember 2026 mit, dass der erste Teilnehmer in eine pivotale Studie zu seinem vollständig geschlossenen System iLet Bionic Pancreas (iLet FCL) für Erwachsene mit Typ-1- und Typ-2-Diabetes aufgenommen wurde. Als pivotal gilt die Hauptstudie, die die Grundlage für die behördliche Prüfung liefern soll.\n\nDie Studie ist multizentrisch und einarmig: Alle Teilnehmer nutzen das System, eine separate Vergleichsgruppe gibt es nicht. Geplant sind bis zu 400 Erwachsene, davon bis zu 150 mit Typ-1- und bis zu 250 mit Typ-2-Diabetes, an höchstens 40 Standorten in den USA. Ziel ist es, Sicherheit und Wirksamkeit des Systems im Vergleich zur Standardtherapie der Teilnehmer zu Studienbeginn zu zeigen. Laut Unternehmen sollen die Einschlusskriterien eine vielfältige, reale Erwachsenenpopulation abbilden.\n\nDem Unternehmen zufolge macht der Algorithmus der nächsten Generation Mahlzeitenankündigungen überflüssig und bestimmt sowie verabreicht jede Insulindosis selbstständig. Einzige Eingabe ist das Körpergewicht des Nutzers bei der Einrichtung der Pumpe. Das System ist nach US-Bundesrecht derzeit nur für die Prüfung zugelassen.\n\nNach Abschluss der Studie will Beta Bionics bei der US-Behörde FDA einen 510(k)-Antrag für den Algorithmus einreichen. Bei Zulassung plant das Unternehmen die Einführung auf den Geräten iLet und Mint. Die Mitteilung enthält noch keine Studienergebnisse.",
-    "es": "La empresa Beta Bionics, que desarrolla tecnologías para el manejo de la diabetes y cotiza en Nasdaq, anunció el 7 de diciembre de 2026 que había incluido al primer participante en un estudio pivotal de su sistema de bucle totalmente cerrado iLet Bionic Pancreas (iLet FCL) para adultos con diabetes tipo 1 y tipo 2. Un estudio pivotal es el ensayo principal destinado a respaldar la revisión regulatoria.\n\nEl ensayo es multicéntrico y de brazo único: todos los participantes usan el sistema y no hay un grupo de comparación separado. Se prevé reclutar hasta 400 adultos, de ellos hasta 150 con diabetes tipo 1 y hasta 250 con tipo 2, en un máximo de 40 centros de Estados Unidos. El objetivo es demostrar la seguridad y eficacia del sistema frente a la terapia estándar de los participantes al inicio del estudio. Según la compañía, los criterios de inclusión buscan reflejar una población real y diversa de adultos con diabetes.\n\nSegún la empresa, el algoritmo de nueva generación elimina por completo los anuncios de comidas y determina y administra de forma autónoma cada dosis de insulina. Lo único que se requiere del usuario es introducir su peso corporal al inicializar la bomba. El sistema está limitado por ahora a uso de investigación según la legislación federal de EE. UU.\n\nTras concluir el estudio, Beta Bionics planea presentar ante la FDA estadounidense una solicitud 510(k) para el algoritmo. Si se obtiene la autorización regulatoria, la compañía pretende lanzarlo en sus dispositivos iLet y Mint. El anuncio no incluye resultados del estudio."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Максимальное число участников",
-      "en": "Maximum number of participants",
-      "kk": "Қатысушылардың ең көп саны",
-      "de": "Maximale Teilnehmerzahl",
-      "es": "Número máximo de participantes"
-     },
-     "v": {
-      "ru": "до 400 взрослых (до 150 с диабетом 1 типа и до 250 с диабетом 2 типа)",
-      "en": "up to 400 adults (up to 150 with type 1 and up to 250 with type 2 diabetes)",
-      "kk": "400-ге дейін ересек (1 типті диабеті бар 150-ге дейін және 2 типті диабеті бар 250-ге дейін)",
-      "de": "bis zu 400 Erwachsene (bis zu 150 mit Typ 1 und bis zu 250 mit Typ 2)",
-      "es": "hasta 400 adultos (hasta 150 con tipo 1 y hasta 250 con tipo 2)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Количество площадок",
-      "en": "Number of sites",
-      "kk": "Орталықтар саны",
-      "de": "Anzahl der Standorte",
-      "es": "Número de centros"
-     },
-     "v": {
-      "ru": "максимум 40 площадок в США",
-      "en": "maximum of 40 sites in the United States",
-      "kk": "АҚШ-та 40-қа дейін орталық",
-      "de": "höchstens 40 Standorte in den USA",
-      "es": "máximo de 40 centros en Estados Unidos"
-     }
-    },
-    {
-     "k": {
-      "ru": "Данные, которые вводит пользователь",
-      "en": "Input required from the user",
-      "kk": "Пайдаланушы енгізетін деректер",
-      "de": "Vom Nutzer erforderliche Eingabe",
-      "es": "Dato que introduce el usuario"
-     },
-     "v": {
-      "ru": "только масса тела при инициализации помпы",
-      "en": "only body weight, entered when the pump is initialized",
-      "kk": "тек помпаны іске қосқанда енгізілетін дене салмағы",
-      "de": "nur das Körpergewicht bei der Einrichtung der Pumpe",
-      "es": "solo el peso corporal al inicializar la bomba"
-     }
-    }
-   ],
-   "photo": {
-    "id": "u_bPRZiasA8SM",
-    "url": "https://images.unsplash.com/photo-1684157127180-f7ffd7b67db9?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8aW5zdWxpbiUyMHB1bXAlMjBkZXZpY2V8ZW58MXwwfHx8MTc5NjczNjAwOHww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sweet Life",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-person-testing-blood-sugar-bPRZiasA8SM?utm_source=dia_news&utm_medium=referral",
-    "alt": "a person testing blood sugar"
-   },
-   "photoV": 2
-  },
-  {
-   "id": "nNXI_b2M9NQ",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:23:15.980Z",
-   "title": {
-    "ru": "Распространённые загрязнители пищи связаны с диабетом и болезнями сердца, показало крупное исследование",
-    "en": "Common food contaminants linked to diabetes and heart disease, major study finds",
-    "kk": "Азық-түліктегі жиі кездесетін ластаушылар диабетпен және жүрек ауруларымен байланысты, ірі зерттеу көрсетті",
-    "de": "Häufige Lebensmittelschadstoffe mit Diabetes und Herzerkrankungen in großer Studie in Verbindung gebracht",
-    "es": "Contaminantes comunes de los alimentos vinculados a la diabetes y las enfermedades cardíacas, según un gran estudio"
-   },
-   "text": {
-    "ru": "Крупное исследование связало распространённые загрязнители пищи с риском диабета и болезней сердца.",
-    "en": "A major study links common food contaminants to the risk of diabetes and heart disease.",
-    "kk": "Ірі зерттеу жиі кездесетін азық-түлік ластаушыларын диабет пен жүрек ауруы қаупімен байланыстырды.",
-    "de": "Eine große Studie verbindet häufige Lebensmittelschadstoffe mit dem Risiko für Diabetes und Herzerkrankungen.",
-    "es": "Un gran estudio relaciona los contaminantes comunes de los alimentos con el riesgo de diabetes y enfermedades cardíacas."
-   },
-   "url": "https://www.sciencealert.com/common-contaminants-in-our-food-are-linked-to-diabetes-and-heart-disease-major-study-finds",
-   "src": "ScienceAlert",
-   "photoQuery": "grocery food products",
-   "body": {
-    "ru": "Крупное проспективное исследование, опубликованное в PLOS Medicine, связывает повседневное воздействие пищевых загрязнителей с гипертонией, диабетом 2 типа и болезнями сердечно-сосудистой системы. О нём в декабре 2026 года сообщил ScienceAlert.\n\nИсследователи из команды CRESS-EREN при Inserm в Париже изучили данные почти 110 000 взрослых из французской когорты NutriNet-Santé, наблюдение за которой велось с 2009 по 2024 год. Средний возраст участников составлял 43 года, женщины были 79 процентов. Раз в полгода они заполняли дневники питания за 24 часа в три непоследовательных дня. Потребление сопоставлялось с базой данных ANSES по загрязнителям, что позволило оценить воздействие 51 загрязнителя, в том числе акриламида, бромированных антипиренов, ПАУ и ПФАС.\n\nБолее высокое воздействие ПАУ, ПФАС и бромированных антипиренов было связано с более частой гипертонией. Акриламид также связан с гипертонией, но не с болезнями сердца. Один подкласс антипиренов (ГБЦД) был связан с более частым диабетом 2 типа, а антипирены и восемь основных ПАУ — с более частыми болезнями сердца. По оценкам коэффициентов риска, относительная частота этих болезней может расти примерно на 10–20 процентов.\n\nИсследование наблюдательное, поэтому причинно-следственную связь оно не доказывает; измерение воздействия могло быть неточным, а данные о болезнях основаны на самоотчётах. Биологические механизмы изучены не полностью: некоторые вещества, по-видимому, влияют на обмен липидов и сигналы инсулина и усиливают воспаление. Исследователи советуют ограничивать красное и переработанное мясо и субпродукты, выбирать щадящую готовку, свежие продукты с минимальной упаковкой и не разогревать еду в пластиковой посуде. Команда сейчас ведёт проект FOODCONTACT и призывает к более строгому регулированию на уровне производства.",
-    "en": "A large prospective study published in PLOS Medicine links everyday exposure to food contaminants with hypertension, type 2 diabetes and cardiovascular disease. ScienceAlert reported on it in December 2026.\n\nResearchers from the CRESS-EREN team at Inserm in Paris analysed data from nearly 110,000 adults in the French NutriNet-Santé cohort, followed from 2009 to 2024. Participants had an average age of 43, and 79 percent were women. Every six months they filled in 24-hour diet logs on three non-consecutive days. Their intake was matched against the ANSES contamination database, allowing the team to estimate exposure to 51 contaminants, including acrylamide, brominated flame retardants, PAHs and PFAS.\n\nHigher exposure to PAHs, PFAS and brominated flame retardants was tied to more hypertension. Acrylamide was also linked to hypertension, but not to cardiovascular disease. One flame-retardant subclass (HBCDs) was associated with more type 2 diabetes, while flame retardants and eight main PAHs were associated with more cardiovascular disease. The hazard ratios suggest that the relative incidence of these diseases could rise by roughly 10 to 20 percent.\n\nThe study is observational, so it cannot prove cause and effect; exposure measurements may have been inconsistent, and health outcomes were self-reported. The biological mechanisms are not fully understood, though some compounds appear to affect fat metabolism, insulin signalling and inflammation. The researchers suggest eating less red and processed meat and offal, choosing gentler cooking methods, favouring fresh, minimally packaged food, and avoiding heating food in plastic containers. The team is now running the FOODCONTACT project and calls for stronger regulation upstream, at the production stage.",
-    "kk": "Тамақтағы жиі кездесетін ластағыштар диабетпен және жүрек ауруларымен байланысты екені ірі зерттеуде анықталды. PLOS Medicine журналында жарияланған ірі проспективті зерттеу күнделікті тамақпен түсетін ластағыштар мен гипертония, 2-типті қант диабеті және жүрек-қан тамыр аурулары арасындағы байланысты көрсетеді. ScienceAlert бұл туралы 2026 жылдың желтоқсанында хабарлады.\n\nПариждегі Inserm мекемесінің CRESS-EREN тобының зерттеушілері француздық NutriNet-Santé когортасындағы 110 мыңнан астам ересектің деректерін талдады; бақылау 2009 жылдан 2024 жылға дейін жүргізілді. Қатысушылардың орташа жасы 43, олардың 79 пайызы әйелдер. Олар әр алты ай сайын бір-бірінен кейін келмейтін үш күнде 24 сағаттық тағам күнделігін толтырды. Бұл деректер француз ANSES агенттігінің ластағыштар базасымен салыстырылып, 51 ластағышқа, соның ішінде акриламидке, бромдалған отқа төзімділік заттарына, ПАУ-ға және ПФАС-қа ұшырау бағаланды.\n\nПАУ, ПФАС және бромдалған отқа төзімділік заттарына жоғары ұшырау гипертониямен жиі кездесті. Акриламид те гипертониямен байланысты болды, бірақ жүрек-қан тамыр ауруларымен байланысы байқалмады. Отқа төзімділік заттарының бір топшасы (ГБЦД) 2-типті қант диабетінің жиілеуімен, ал отқа төзімділік заттары мен сегіз негізгі ПАУ жүрек-қан тамыр ауруларының жиілеуімен байланысты болды. Қауіп коэффициенттері осы аурулардың салыстырмалы жиілігі шамамен 10–20 пайызға артуы мүмкін екенін көрсетеді.\n\nЗерттеу бақылауға негізделген, сондықтан себеп-салдарлы байланысты дәлелдей алмайды; ластағыштың ұшырауын өлшеу дәл болмауы мүмкін, ал аурулар туралы мәліметтер өзі хабарлаған. Биологиялық механизмдер әлі толық анықталмаған: кейбір заттар май алмасуына әсер етіп, инсулин сигналдарын бұзуы және қабынуды күшейтуі мүмкін. Зерттеушілер қызыл және өңделген етті, субөнімдерді аз жеуді, жұмсақ пісіру әдістерін таңдауды, жаңа, аз қаптамалы азық-түлікті және тағамды пластик ыдыста қыздырмауды ұсынады. Топ қазір FOODCONTACT жобасын жүргізеді және өндіріс деңгейінен бастап қатаң реттеу қажеттігін атап өтеді.",
-    "de": "Eine große prospektive Studie im Fachjournal PLOS Medicine verbindet die alltägliche Aufnahme von Lebensmittelkontaminanten mit Bluthochdruck, Typ-2-Diabetes und Herz-Kreislauf-Erkrankungen. ScienceAlert berichtete im Dezember 2026 darüber.\n\nForschende des Teams CRESS-EREN bei Inserm in Paris werteten Daten von fast 110.000 Erwachsenen aus der französischen NutriNet-Santé-Kohorte aus, die von 2009 bis 2024 begleitet wurde. Die Teilnehmenden waren im Schnitt 43 Jahre alt, 79 Prozent von ihnen Frauen. Alle sechs Monate füllten sie an drei nicht aufeinanderfolgenden Tagen Ernährungsprotokolle über 24 Stunden aus. Die Angaben wurden mit der Kontaminantendatenbank der französischen Lebensmittelbehörde ANSES abgeglichen, sodass sich die Belastung durch 51 Stoffe schätzen ließ, darunter Acrylamid, bromierte Flammschutzmittel, PAK und PFAS.\n\nEine höhere Belastung durch PAK, PFAS und bromierte Flammschutzmittel ging mit häufigerem Bluthochdruck einher. Acrylamid hing ebenfalls mit Bluthochdruck zusammen, nicht aber mit Herz-Kreislauf-Erkrankungen. Eine Unterklasse der Flammschutzmittel (HBCDs) war mit mehr Typ-2-Diabetes verbunden, Flammschutzmittel und acht wichtige PAK mit mehr Herz-Kreislauf-Erkrankungen. Die Hazard Ratios deuten darauf hin, dass die relative Häufigkeit dieser Erkrankungen um etwa 10 bis 20 Prozent steigen könnte.\n\nDie Studie ist beobachtend und kann daher keine Ursache-Wirkung belegen; die Messung der Belastung könnte uneinheitlich gewesen sein, und die Gesundheitsangaben beruhen auf Selbstauskunft. Die biologischen Mechanismen sind noch nicht vollständig geklärt: Manche Stoffe scheinen den Fettstoffwechsel zu beeinflussen, die Insulinsignalisierung zu stören und Entzündungen zu fördern. Die Forschenden empfehlen, rotes und verarbeitetes Fleisch sowie Innereien seltener zu essen, schonendere Garmethoden zu wählen, frische, wenig verpackte Lebensmittel zu bevorzugen und Speisen nicht in Plastikbehältern zu erhitzen. Das Team arbeitet derzeit am Projekt FOODCONTACT und fordert strengere Regeln bereits bei Herstellung und Verpackung.",
-    "es": "Un amplio estudio prospectivo publicado en PLOS Medicine relaciona la exposición cotidiana a contaminantes alimentarios con la hipertensión, la diabetes tipo 2 y las enfermedades cardiovasculares. ScienceAlert lo informó en diciembre de 2026.\n\nInvestigadores del equipo CRESS-EREN de Inserm, en París, analizaron datos de casi 110.000 adultos de la cohorte francesa NutriNet-Santé, seguida entre 2009 y 2024. Los participantes tenían una edad media de 43 años y el 79 % eran mujeres. Cada seis meses completaban registros dietéticos de 24 horas en tres días no consecutivos. Esos datos se cruzaron con la base de contaminantes de la agencia francesa ANSES para estimar la exposición a 51 contaminantes, entre ellos acrilamida, retardantes de llama bromados, HAP y PFAS.\n\nUna mayor exposición a HAP, PFAS y retardantes bromados se asoció con más hipertensión. La acrilamida también se relacionó con la hipertensión, pero no con las enfermedades cardiovasculares. Una subclase de retardantes (HBCD) se vinculó con más diabetes tipo 2, y los retardantes junto con ocho HAP principales, con más enfermedades cardiovasculares. Los cocientes de riesgo sugieren que la incidencia relativa de estas enfermedades podría aumentar entre un 10 y un 20 por ciento.\n\nEl diseño es observacional, así que no puede demostrar causa y efecto; la medición de la exposición podría haber sido inconsistente y los resultados de salud se basan en autoinformes. Los mecanismos biológicos aún no están del todo aclarados: algunas sustancias parecen alterar el metabolismo de las grasas, interferir en la señalización de la insulina y favorecer la inflamación. Los investigadores sugieren moderar la carne roja y procesada y las vísceras, optar por métodos de cocción más suaves, preferir alimentos frescos con poco envasado y no calentar comida en recipientes de plástico. El equipo impulsa el proyecto FOODCONTACT y pide regulaciones más estrictas desde la fase de producción."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участники исследования",
-      "en": "Study participants",
-      "kk": "Зерттеуге қатысушылар",
-      "de": "Studienteilnehmende",
-      "es": "Participantes del estudio"
-     },
-     "v": {
-      "ru": "почти 110 000 взрослых из французской когорты NutriNet-Santé (2009–2024)",
-      "en": "nearly 110,000 adults in the French NutriNet-Santé cohort (2009–2024)",
-      "kk": "француздық NutriNet-Santé когортасындағы 110 мыңнан астам ересек (2009–2024)",
-      "de": "fast 110.000 Erwachsene in der französischen NutriNet-Santé-Kohorte (2009–2024)",
-      "es": "casi 110.000 adultos de la cohorte francesa NutriNet-Santé (2009–2024)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Оцениваемые загрязнители",
-      "en": "Contaminants assessed",
-      "kk": "Бағаланған ластағыштар",
-      "de": "Bewertete Kontaminanten",
-      "es": "Contaminantes evaluados"
-     },
-     "v": {
-      "ru": "51 загрязнитель, включая акриламид, бромированные антипирены, ПАУ и ПФАС",
-      "en": "51 contaminants, including acrylamide, brominated flame retardants, PAHs and PFAS",
-      "kk": "51 ластағыш, соның ішінде акриламид, бромдалған отқа төзімділік заттары, ПАУ және ПФАС",
-      "de": "51 Stoffe, darunter Acrylamid, bromierte Flammschutzmittel, PAK und PFAS",
-      "es": "51 contaminantes, entre ellos acrilamida, retardantes de llama bromados, HAP y PFAS"
-     }
-    },
-    {
-     "k": {
-      "ru": "Оценка относительного роста частоты болезней",
-      "en": "Estimated rise in relative incidence",
-      "kk": "Аурулар жиілігінің салыстырмалы өсуінің бағасы",
-      "de": "Geschätzter Anstieg der relativen Häufigkeit",
-      "es": "Aumento estimado de la incidencia relativa"
-     },
-     "v": {
-      "ru": "примерно на 10–20 процентов (по коэффициентам риска)",
-      "en": "roughly 10 to 20 percent (based on hazard ratios)",
-      "kk": "шамамен 10–20 пайызға (қауіп коэффициенттері бойынша)",
-      "de": "etwa 10 bis 20 Prozent (laut Hazard Ratios)",
-      "es": "entre un 10 y un 20 por ciento (según los cocientes de riesgo)"
-     }
-    }
-   ],
-   "photo": {
-    "id": "u_ezeC8-clZSs",
-    "url": "https://images.unsplash.com/photo-1534723452862-4c874018d66d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OXx8Z3JvY2VyeSUyMGZvb2QlMjBwcm9kdWN0c3xlbnwxfDB8fHwxNzk2NzM2MDExfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Fikri Rasyid",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/grocery-store-aisle-with-food-products-ezeC8-clZSs?utm_source=dia_news&utm_medium=referral",
-    "alt": "A grocery store aisle with metal shelves stocked with various packaged food products"
-   },
-   "photoV": 2
-  },
-  {
-   "id": "n5aTj9vYz01",
-   "cat": "community",
-   "stage": "policy",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:23:15.980Z",
-   "title": {
-    "ru": "Групповая поддержка улучшает контроль диабета 2 типа, говорится в докладе по политике ЮАР",
-    "en": "Group empowerment improves type 2 diabetes control, South African policy brief reports",
-    "kk": "Топтық қолдау 2 типті диабетті бақылауды жақсартады, Оңтүстік Африка саясат брифінде айтылған",
-    "de": "Gruppenempowerment verbessert die Kontrolle von Typ-2-Diabetes, berichtet ein südafrikanisches Politikpapier",
-    "es": "El empoderamiento grupal mejora el control de la diabetes tipo 2, según un informe de política sudafricano"
-   },
-   "text": {
-    "ru": "Документ с рекомендациями по политике в ЮАР сообщает, что групповые программы помогают лучше контролировать диабет 2 типа.",
-    "en": "A South African policy brief reports that group-based empowerment programmes help improve control of type 2 diabetes.",
-    "kk": "Оңтүстік Африка саясат брифінде топтық қолдау бағдарламалары 2 типті диабетті жақсы бақылауға көмектеседі делінген.",
-    "de": "Ein südafrikanisches Politikpapier berichtet, dass gruppenbasierte Empowerment-Programme die Kontrolle von Typ-2-Diabetes verbessern.",
-    "es": "Un informe de política sudafricano señala que los programas de empoderamiento grupal ayudan a mejorar el control de la diabetes tipo 2."
-   },
-   "url": "https://bioengineer.org/group-empowerment-improves-type-2-diabetes-control-south-african-policy-brief-reports/",
-   "src": "Bioengineer.org",
-   "photoQuery": "primary health clinic building",
-   "local": true,
-   "body": {
-    "ru": "Роберт Маш и Дарсель Шаув из Стellenbosch University (Кейптаун) опубликовали политический доклад в журнале Frontiers in Clinical Diabetes and Healthcare. Они утверждают, что структурированная групповая поддержка может улучшить контроль уровня сахара и артериального давления у взрослых с диабетом 2 типа в государственных клиниках первичной помощи ЮАР. Выводы опираются на местные исследования и глобальные метаанализы.\n\nРечь идёт о программе GREAT (Group Empowerment and Training for diabetes) из четырёх занятий продолжительностью от 60 до 120 минут каждое; она разработана в ЮАР. Местные оценки показали снижение систолического давления и уровня глюкозы в крови, а затраты признаны экономически эффективными в местных условиях. Прагматическое клиническое испытание зафиксировало снижение систолического давления на 4,65 мм рт. ст. через 12 месяцев. Внедрение недорогое: около R6 683 на одно учреждение на запуск и R30 в месяц на работу.\n\nНагрузка растёт. Среди людей в возрасте 20–79 лет стандартизованная по возрасту распространённость диабета составила 7,2% в 2024 году (2,3 млн человек) и, как ожидается, достигнет 8,6% (3,9 млн) к 2050 году. Многие случаи, вероятно, не выявлены: известные пациенты могут составлять лишь 30% людей с диабетом 2 типа. Около 80% населения полагаются на государственный сектор; в Западно-Капской провинции лишь 25% леченых пациентов достигают HbA1c ниже 7%.\n\nОговорки: снижение осложнений, госпитализаций и смертности авторы называют прогнозами, а не результатами, доказанными в первичной помощи ЮАР. Расширение программы идёт трудно: пандемия COVID-19 нарушила первые этапы внедрения, а рутинный мониторинг ограничен, поскольку клиники не ведут электронные медицинские карты. Систематические обзоры указывают на эффект до 48 месяцев, но южноафриканские исследования такого срока пока не охватывали.\n\nДальше авторы рекомендуют учреждениям первичной помощи с достаточным числом пациентов с диабетом внедрять групповую поддержку и увеличивать число групп, чтобы помочь достичь цели ЮАР — 50% пациентов с хорошим контролем.",
-    "en": "Researchers Robert Mash and Darcelle Schouw of Stellenbosch University in Cape Town have published a policy brief in Frontiers in Clinical Diabetes and Healthcare. They argue that structured group support can improve blood sugar and blood pressure control for adults with type 2 diabetes in South Africa's public primary care clinics, drawing on local studies and global meta-analyses.\n\nThe brief focuses on GREAT (Group Empowerment and Training for diabetes), a programme of four sessions lasting 60 to 120 minutes each, developed in South Africa. Local evaluations recorded lower systolic blood pressure and blood glucose, and the programme was judged cost-effective under local conditions. A pragmatic clinical trial measured a 4.65 mmHg drop in systolic blood pressure at 12 months. Costs are low: an estimated R6,683 per facility for setup and R30 a month to operate.\n\nThe burden is growing. Among people aged 20 to 79, age-standardised diabetes prevalence was 7.2% in 2024, or 2.3 million people, and is expected to reach 8.6%, or 3.9 million, by 2050. Many cases may go undiagnosed, as known patients may represent only 30% of people with type 2 diabetes. Around 80% of the population relies on the public sector, and in the Western Cape only 25% of treated patients reach an HbA1c below 7%.\n\nThe authors caveat that expected reductions in complications, hospitalisations and deaths are projections rather than outcomes proven in South African primary care. Scaling up has been difficult, as COVID-19 disrupted earlier rollout, and routine monitoring is limited because clinics lack electronic medical records. Systematic reviews suggest benefits can last up to 48 months, but South African studies have not followed patients that long.\n\nThe authors recommend that primary care facilities with sufficient diabetes caseloads commit to group empowerment and expand the number of groups, to help South Africa reach its goal of 50% of patients in good control.",
-    "kk": "Зерттеушілер Роберт Маш пен Дарсель Шаув (Кейптаун, Стелленбош университеті) Frontiers in Clinical Diabetes and Healthcare журналында саяси қысқаша баяндама жариялады. Олар топтық қолдау ЮАР-дың мемлекеттік бастапқы медициналық көмек клиникаларында 2 типті диабеті бар ересектердің қант деңгейі мен қан қысымын бақылауды жақсарта алады деп тұжырымдайды. Қорытындылар жергілікті зерттеулер мен жаһандық метаталдауларға сүйенеді.\n\nБаяндама GREAT бағдарламасына (диабет бойынша топтық қолдау мен оқыту) арналған; ол төрт сабақтан тұрады, әр сабақ 60-тан 120 минутқа дейін созылады және ЮАР-да әзірленген. Жергілікті бағалаулар систолалық қысымның және қандағы глюкозаның төмендегенін көрсетті, ал шығындар жергілікті жағдайда тиімді деп танылды. Прагматикалық клиникалық сынақта 12 айдан кейін систолалық қысым 4,65 мм сын. бағ. төмендеді. Шығындар төмен: бір мекемеге іске қосуға шамамен R6 683, жұмыс істеуіне айына R30.\n\nЖүктеме артып келеді. 20–79 жас аралығындағы адамдар арасында жасқа стандартталған диабет таралуы 2024 жылы 7,2% (2,3 млн адам) болды және 2050 жылға қарай 8,6% (3,9 млн адам) жетуі күтілуде. Көптеген жағдай анықталмауы мүмкін: танылған пациенттер 2 типті диабеті бар адамдардың тек 30%-ын құрауы мүмкін. Халықтың шамамен 80%-ы мемлекеттік секторға сүйенеді; Батыс Кап провинциясында емделетін пациенттердің тек 25%-ы HbA1c 7%-дан төмен деңгейге жетеді.\n\nАвторлар асқыну, госпитализация және өлім деңгейінің төмендеуін болжам деп санайды, Оңтүстік Африканың бастапқы медициналық көмегінде дәлелденген нәтиже емес. Кеңейту қиын: COVID-19 пандемиясы алғашқы енгізуді бұзды, ал клиникаларда электрондық медициналық карталар жоқ болғандықтан, тұрақты мониторинг шектеулі. Жүйелі шолулар әсердің 48 айға дейін сақталуы мүмкін екенін көрсетеді, бірақ оңтүстікафрикалық зерттеулер пациенттерді осыншама ұзақ бақыламаған.\n\nАвторлар диабеті бар пациенттері жеткілікті бастапқы медициналық көмек мекемелеріне топтық қолдауды тұрақты енгізуге және топтар санын арттыруға кеңес береді, бұл ЮАР-дың пациенттердің 50%-ында жақсы бақылау деген мақсатына жетуге көмектеседі.",
-    "de": "Die Forscher Robert Mash und Darcelle Schouw von der Universität Stellenbosch (Kapstadt) haben in der Zeitschrift Frontiers in Clinical Diabetes and Healthcare ein Policy Brief veröffentlicht. Darin argumentieren sie, dass strukturierte Gruppenunterstützung die Kontrolle von Blutzucker und Blutdruck bei Erwachsenen mit Typ-2-Diabetes in staatlichen Primärversorgungseinrichtungen Südafrikas verbessern kann. Grundlage sind lokale Studien und globale Metaanalysen.\n\nIm Mittelpunkt steht das GREAT-Programm (Group Empowerment and Training for diabetes) mit vier Sitzungen von jeweils 60 bis 120 Minuten, das in Südafrika entwickelt wurde. Lokale Auswertungen zeigten sinkenden systolischen Blutdruck und Blutzucker; die Kosten galten unter lokalen Bedingungen als kosteneffektiv. In einer pragmatischen klinischen Studie sank der systolische Blutdruck nach 12 Monaten um 4,65 mmHg. Die Umsetzung ist günstig: geschätzt R6.683 pro Einrichtung für den Aufbau und R30 monatlich für den Betrieb.\n\nDie Krankheitslast wächst. Bei 20- bis 79-Jährigen lag die altersstandardisierte Diabetes-Prävalenz 2024 bei 7,2 % (2,3 Millionen Menschen) und dürfte bis 2050 auf 8,6 % (3,9 Millionen) steigen. Viele Fälle bleiben vermutlich unentdeckt: Bekannte Patienten könnten nur 30 % der Menschen mit Typ-2-Diabetes ausmachen. Rund 80 % der Bevölkerung sind auf den öffentlichen Sektor angewiesen; in der Western Cape erreichen nur 25 % der behandelten Patienten einen HbA1c unter 7 %.\n\nDie Autoren stufen die erwarteten Rückgänge bei Komplikationen, Krankenhausaufenthalten und Sterblichkeit als Projektionen ein, nicht als in der südafrikanischen Primärversorgung nachgewiesene Ergebnisse. Die Ausweitung war schwierig, COVID-19 unterbrach die erste Einführung, und das routinemäßige Monitoring ist begrenzt, weil Kliniken keine elektronischen Patientenakten nutzen. Systematische Übersichten deuten auf Effekte bis zu 48 Monate hin, südafrikanische Studien haben so lange Zeiträume aber bisher nicht verfolgt.\n\nAls Nächstes empfehlen die Autoren Einrichtungen der Primärversorgung mit ausreichend Diabetes-Patienten, Gruppenunterstützung dauerhaft anzubieten und die Zahl der Gruppen zu erhöhen, um zum Ziel Südafrikas von 50 % guter Kontrolle beizutragen.",
-    "es": "Los investigadores Robert Mash y Darcelle Schouw, de la Universidad de Stellenbosch (Ciudad del Cabo), publicaron un informe de políticas en la revista Frontiers in Clinical Diabetes and Healthcare. Sostienen que el apoyo grupal estructurado puede mejorar el control de la glucemia y la presión arterial en adultos con diabetes tipo 2 en la atención primaria pública de Sudáfrica. Se basan en estudios locales y metaanálisis globales.\n\nEl informe se centra en el programa GREAT (Group Empowerment and Training for diabetes), de cuatro sesiones de entre 60 y 120 minutos cada una, desarrollado en Sudáfrica. Las evaluaciones locales registraron reducciones de la presión sistólica y de la glucosa en sangre, y el programa se consideró rentable en las condiciones locales. En un ensayo clínico pragmático, la presión sistólica bajó 4,65 mmHg a los 12 meses. Los costos son bajos: unos R6.683 por centro para la puesta en marcha y R30 al mes para funcionar.\n\nLa carga de la enfermedad crece. Entre las personas de 20 a 79 años, la prevalencia de diabetes ajustada por edad fue del 7,2 % en 2024 (2,3 millones de personas) y se prevé que llegue al 8,6 % (3,9 millones) en 2050. Muchos casos podrían no estar diagnosticados: los pacientes conocidos podrían representar solo el 30 % de las personas con diabetes tipo 2. Alrededor del 80 % de la población depende del sector público; en el Cabo Occidental, solo el 25 % de los pacientes tratados alcanza una HbA1c inferior al 7 %.\n\nLos autores advierten que las reducciones esperadas de complicaciones, hospitalizaciones y mortalidad son proyecciones, no resultados demostrados en la atención primaria sudafricana. La ampliación ha sido difícil: la COVID-19 interrumpió la primera implementación, y el seguimiento rutinario es limitado porque las clínicas no tienen historias clínicas electrónicas. Las revisiones sistemáticas sugieren beneficios de hasta 48 meses, pero los estudios sudafricanos no han seguido a los pacientes tanto tiempo.\n\nLos autores recomiendan que los centros de atención primaria con suficientes pacientes con diabetes adopten el empoderamiento grupal y amplíen el número de grupos, para contribuir a la meta sudafricana de un 50 % de pacientes con buen control."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Снижение систолического давления через 12 месяцев в пилотном испытании GREAT",
-      "en": "Drop in systolic blood pressure at 12 months in the GREAT pragmatic trial",
-      "kk": "GREAT прагматикалық сынағында 12 айдан кейінгі систолалық қысымның төмендеуі",
-      "de": "Rückgang des systolischen Blutdrucks nach 12 Monaten in der pragmatischen GREAT-Studie",
-      "es": "Descenso de la presión sistólica a los 12 meses en el ensayo pragmático GREAT"
-     },
-     "v": {
-      "ru": "4,65 мм рт. ст.",
-      "en": "4.65 mmHg",
-      "kk": "4,65 мм сын. бағ.",
-      "de": "4,65 mmHg",
-      "es": "4,65 mmHg"
-     }
-    },
-    {
-     "k": {
-      "ru": "Распространённость диабета среди людей 20–79 лет, 2024",
-      "en": "Diabetes prevalence among people aged 20 to 79, 2024",
-      "kk": "20–79 жастағы адамдар арасындағы диабет таралуы, 2024",
-      "de": "Diabetes-Prävalenz bei 20- bis 79-Jährigen, 2024",
-      "es": "Prevalencia de diabetes entre personas de 20 a 79 años, 2024"
-     },
-     "v": {
-      "ru": "7,2% (2,3 млн человек)",
-      "en": "7.2% (2.3 million people)",
-      "kk": "7,2% (2,3 млн адам)",
-      "de": "7,2 % (2,3 Millionen Menschen)",
-      "es": "7,2 % (2,3 millones de personas)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Расчётная стоимость внедрения GREAT",
-      "en": "Estimated cost of introducing GREAT",
-      "kk": "GREAT енгізудің шамамен құны",
-      "de": "Geschätzte Kosten der GREAT-Einführung",
-      "es": "Costo estimado de implantar GREAT"
-     },
-     "v": {
-      "ru": "R6 683 на учреждение (запуск) и R30 в месяц (работа)",
-      "en": "R6,683 per facility for setup and R30 a month to operate",
-      "kk": "мекемеге іске қосу R6 683, айына жұмыс істеу R30",
-      "de": "R6.683 pro Einrichtung für den Aufbau und R30 monatlich für den Betrieb",
-      "es": "R6.683 por centro para la puesta en marcha y R30 al mes para funcionar"
-     }
-    }
-   ],
-   "photo": {
-    "id": "u_GBVRyE4PRLk",
-    "url": "https://images.unsplash.com/photo-1463367620918-d4824d05ce0e?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTd8fGdsdWNvc2UlMjBtZXRlciUyMHRlc3QlMjBzdHJpcHN8ZW58MXwwfHx8MTc5NjczNjAxNnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Kate",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/white-one-touch-at-67-remote-GBVRyE4PRLk?utm_source=dia_news&utm_medium=referral",
-    "alt": "white One Touch at 6.7 remote"
-   },
-   "photoV": 2
-  },
-  {
-   "id": "ndtYz9vYz01",
-   "cat": "devices",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:23:15.980Z",
-   "title": {
-    "ru": "Может ли дистанционный мониторинг улучшить помощь при диабете?",
-    "en": "Can remote monitoring improve diabetes care?",
-    "kk": "Қашықтан бақылау диабетке көмекті жақсарта ала ма?",
-    "de": "Kann Fernüberwachung die Diabetesversorgung verbessern?",
-    "es": "¿Puede la monitorización remota mejorar la atención de la diabetes?"
-   },
-   "text": {
-    "ru": "Материал рассматривает, может ли дистанционный мониторинг помочь улучшить уход за людьми с диабетом.",
-    "en": "The article examines whether remote monitoring can improve care for people with diabetes.",
-    "kk": "Мақалада қашықтан бақылаудың диабеті бар адамдарға көмекті жақсарта алатыны қарастырылады.",
-    "de": "Der Artikel untersucht, ob Fernüberwachung die Versorgung von Menschen mit Diabetes verbessern kann.",
-    "es": "El artículo analiza si la monitorización remota puede mejorar la atención de las personas con diabetes."
-   },
-   "url": "https://www.news-medical.net/news/20261207/Can-remote-monitoring-improve-diabetes-care.aspx",
-   "src": "News-Medical",
-   "photoQuery": "smartphone health app screen",
-   "body": {
-    "ru": "Новое ретроспективное исследование, опубликованное в JMIR Diabetes и описанное News-Medical 7 декабря 2026 года, проверило, помогает ли программа дистанционного наблюдения взрослым с плохо контролируемым диабетом 2 типа. Уровень сахара в крови у участников улучшился, однако явного преимущества перед обычной амбулаторной помощью не выявлено.\n\nИсследователи Университета Миссисипи наблюдали 109 взрослых, у которых HbA1c превышал 7% и которым был назначен инсулин. Участники в среднем 7,3 месяца находились в программе, которую вели в медицинском центре университета. Каждый получил глюкометр с Bluetooth, ежедневно передавал показания и получал сопровождение медсестёр и фармацевтов; клинические обзоры проводились раз в две недели, чтобы решать, нужно ли корректировать лечение.\n\nСредний уровень HbA1c у всех 109 участников снизился с 10,79% до 8,85%. При сравнении 95 участников программы с 95 подобранными пациентами, получавшими обычную помощь, обе группы заметно улучшились, но разница между ними не была статистически значимой. Визиты в отделения неотложной помощи и госпитализации были реже в группе дистанционного наблюдения, однако и здесь различие не было значимым; с учётом времени наблюдения частота экстренной помощи оказалась схожей.\n\nГлавной проблемой стало удержание пациентов: почти половина участников покинула программу до первого запланированного обзора, среди причин назывались досрочный выход, низкая вовлечённость и трудности с настройкой устройств. Программу полностью прошёл лишь каждый пятый из сопоставленной группы. Эти участники снизили HbA1c более чем вдвое сильнее, чем те, кто не завершил программу, но для завершения требовалось поддерживать средний уровень глюкозы до еды ниже 140 мг/дл не менее трёх месяцев, и это могло частично объяснить разницу.\n\nАвторы указывают на ограничения: наблюдательный дизайн не позволяет доказать, что именно программа вызвала улучшения; сопоставленная выборка невелика; неучтённые особенности пациентов и различия в текущем лечении, доступе к специалистам, частоте измерений и приёме лекарств могли повлиять на результаты; применение инсулина в группе обычной помощи подтвердить не удалось. Дальнейшие исследования должны сосредоточиться на удержании пациентов, на том, превосходит ли дистанционное наблюдение обычную помощь, а также на его экономической эффективности и долгосрочной устойчивости.",
-    "en": "A new retrospective study published in JMIR Diabetes and reported by News-Medical on 7 December 2026 examined whether a remote monitoring program helps adults with poorly controlled type 2 diabetes. Participants' blood sugar improved, but no clear advantage over standard outpatient care emerged.\n\nResearchers at the University of Mississippi followed 109 adults whose HbA1c exceeded 7% and who had been prescribed insulin. On average, participants stayed in the program for 7.3 months, which was run at the university's medical center. Each person received a Bluetooth-enabled glucometer, sent in daily readings and was supported by nurses and pharmacists; clinical reviews took place every two weeks to decide whether treatment needed adjusting.\n\nAverage HbA1c across all 109 participants fell from 10.79% to 8.85%. When 95 program participants were compared with 95 matched patients receiving usual care, both groups improved considerably, but the difference between them was not statistically significant. Emergency department visits and hospital admissions were less frequent in the remote monitoring group, yet this difference was also not significant; after accounting for observation time, acute care use was similar.\n\nKeeping patients engaged proved to be a major problem: nearly half of participants left the program before their first scheduled review, citing early withdrawal, low engagement and difficulties setting up devices. Only one in five patients in the matched monitoring group completed the full program. These completers reduced HbA1c more than twice as much as non-completers, but finishing required keeping average premeal glucose below 140 mg/dL for at least three months, which may partly explain the gap.\n\nThe authors note several limitations: the observational design cannot prove the program itself caused the improvements; the matched group is small; unmeasured patient characteristics and differences in routine care, including specialist access, monitoring frequency and medication, may have affected the results; and insulin use in the usual-care group could not be confirmed. Future research should focus on improving patient retention, establishing whether remote monitoring offers advantages over usual care, and assessing its cost-effectiveness and long-term sustainability.",
-    "kk": "Бірқатар жаңа ретроспективтік зерттеу JMIR Diabetes журналында жарияланып, News-Medical 2026 жылғы 7 желтоқсанда хабарлаған, қашықтан бақылау бағдарламасы бақылауы нашар 2 типті қант диабеті бар ересектерге көмектесе ма, соны зерттеді. Қатысушылардың қан қанты жақсарды, бірақ әдеттегі амбулаториялық көмекпен салыстырғанда айқын артықшылық байқалмады.\n\nМиссисипи университетінің зерттеушілері HbA1c деңгейі 7%-дан жоғары және инсулин тағайындалған 109 ересекті бақылады. Қатысушылар орта есеппен 7,3 ай университеттің медициналық орталығындағы бағдарламада болды. Әрқайсысы Bluetooth қосылған глюкометр алды, күн сайын көрсеткіштерін жіберді және медбикелер мен фармацевттердің қолдауында болды; емді өзгерту қажеттігін шешу үшін әр екі апта сайын клиникалық шолулар өткізілді.\n\n109 қатысушының орташа HbA1c деңгейі 10,79%-дан 8,85%-ға дейін төмендеді. 95 бағдарлама қатысушысын әдеттегі көмек алған 95 сәйкестендірілген науқаспен салыстырғанда екі топ та едәуір жақсарды, бірақ олардың арасындағы айырмашылық статистикалық маңызды болмады. Шұғыл жедел көмек бөлімдеріне баруы мен емханаға жатқызылулар қашықтан бақылау тобында аз болды, бірақ бұл айырмашылық та маңызды емес еді; бақылау уақытын ескергенде жедел көмекті пайдалану деңгейі ұқсас болды.\n\nБасты мәселе – қатысушыларды бағдарламада ұстап қалу: қатысушылардың жартысына жуығы бірінші жоспарланған шолуға дейін бағдарламадан шықты; себептері мерзімінен бұрын бас тарту, белсенділіктің төмендігі және құрылғыларды орнатудағы қиындықтар болды. Сәйкестендірілген топтан бес науқастың тек біреуі бүкіл бағдарламаны аяқтады. Бұл қатысушылардың HbA1c төмендеуі аяқтамағандарға қарағанда екі еседен астам күшті болды, бірақ аяқтау үшін тамақтанар алдындағы орташа глюкоза деңгейін кем дегенде үш ай бойы 140 мг/дл төмен ұстау талап етілді, бұл айырмашылықты ішінара түсіндіруі мүмкін.\n\nАвторлар шектеулерді атап өтеді: бақылаушылық дизайн бағдарламаның өзі жақсаруға себеп болғанын нақты дәлелдеуге мүмкіндік бермейді; сәйкестендірілген топ шағын; өлшенбеген пациент сипаттамалары мен әдеттегі емнің, мамандарға қолжетімділіктің, өлшеу жиілігі мен дәрі қабылдаудың айырмашылықтары нәтижеге әсер етуі мүмкін; әдеттегі көмек тобындағы инсулин қолданысын растау мүмкін болмады. Болашақ зерттеулер науқастарды ұстап қалуды жақсартуға, қашықтан бақылаудың әдеттегі көмектен артықшылығын анықтауға, сондай-ақ оның экономикалық тиімділігі мен ұзақ мерзімді тұрақтылығын бағалауға бағытталуы керек.",
-    "de": "Eine neue retrospektive Studie, veröffentlicht in JMIR Diabetes und am 7. Dezember 2026 von News-Medical vorgestellt, untersuchte, ob ein Programm zur Fernüberwachung Erwachsenen mit schlecht eingestelltem Typ-2-Diabetes hilft. Der Blutzucker der Teilnehmenden verbesserte sich, doch ein klarer Vorteil gegenüber der üblichen ambulanten Versorgung zeigte sich nicht.\n\nForschende der University of Mississippi begleiteten 109 Erwachsene mit HbA1c-Werten über 7 %, denen Insulin verordnet worden war. Die Teilnehmenden blieben im Schnitt 7,3 Monate in dem Programm, das am medizinischen Zentrum der Universität betrieben wurde. Jede Person erhielt ein Bluetooth-fähiges Glukosemessgerät, übermittelte täglich Werte und wurde von Pflegekräften und Apothekern betreut; alle zwei Wochen fanden klinische Kontrollen statt, um über Therapieanpassungen zu entscheiden.\n\nDer durchschnittliche HbA1c-Wert aller 109 Teilnehmenden sank von 10,79 % auf 8,85 %. Im Vergleich von 95 Programmteilnehmenden mit 95 zugeordneten Patienten in der Regelversorgung verbesserten sich beide Gruppen deutlich; der Unterschied zwischen ihnen war jedoch nicht statistisch signifikant. Notaufnahmebesuche und Krankenhausaufnahmen kamen in der überwachten Gruppe seltener vor, aber auch dieser Unterschied war nicht signifikant; nach Berücksichtigung der Beobachtungszeit war die Inanspruchnahme akuter Versorgung ähnlich.\n\nDie Bindung der Patienten erwies sich als großes Problem: Fast die Hälfte der Teilnehmenden verließ das Programm, bevor der erste geplante Termin stattfand. Als Gründe wurden frühzeitiger Ausstieg, mangelndes Engagement und Schwierigkeiten bei der Einrichtung der Geräte genannt. Nur einer von fünf Patienten der zugeordneten Gruppe absolvierte das gesamte Programm. Diese Teilnehmenden senkten ihren HbA1c-Wert mehr als doppelt so stark wie Abbrecher, doch der Abschluss setzte voraus, dass der durchschnittliche Blutzucker vor den Mahlzeiten mindestens drei Monate unter 140 mg/dl blieb, was den Unterschied teilweise erklären könnte.\n\nDie Autoren nennen Grenzen: Das Beobachtungsdesign erlaubt keinen sicheren Schluss, dass das Programm selbst die Verbesserungen bewirkte; die zugeordnete Stichprobe ist klein; nicht erfasste Patientenmerkmale sowie Unterschiede in der Routineversorgung – etwa Facharztzugang, Messhäufigkeit und Medikation – könnten die Ergebnisse beeinflusst haben; der Insulineinsatz in der Vergleichsgruppe ließ sich nicht bestätigen. Künftige Studien sollten die Bindung der Patienten verbessern, klären, ob Fernüberwachung der üblichen Versorgung überlegen ist, sowie Kosteneffizienz und langfristige Nachhaltigkeit prüfen.",
-    "es": "Un nuevo estudio retrospectivo, publicado en JMIR Diabetes y dado a conocer por News-Medical el 7 de diciembre de 2026, evaluó si un programa de monitorización remota ayuda a adultos con diabetes tipo 2 mal controlada. La glucemia de los participantes mejoró, pero no surgió una ventaja clara frente a la atención ambulatoria habitual.\n\nInvestigadores de la Universidad de Misisipi siguieron a 109 adultos con HbA1c superior al 7 % a los que se había recetado insulina. Los participantes permanecieron en promedio 7,3 meses en un programa gestionado por el centro médico de la universidad. Cada persona recibió un glucómetro con Bluetooth, enviaba lecturas a diario y contaba con el apoyo de enfermeras y farmacéuticos; cada dos semanas se realizaban revisiones clínicas para decidir si el tratamiento debía ajustarse.\n\nEl HbA1c medio de los 109 participantes bajó de 10,79 % a 8,85 %. Al comparar a 95 participantes del programa con 95 pacientes emparejados que recibían atención habitual, ambos grupos mejoraron de forma notable, pero la diferencia entre ellos no fue estadísticamente significativa. Las visitas a urgencias y los ingresos hospitalarios fueron menos frecuentes en el grupo con monitorización, aunque tampoco esta diferencia fue significativa; tras tener en cuenta el tiempo de observación, el uso de atención aguda fue similar.\n\nLa retención de pacientes resultó ser un problema importante: casi la mitad de los participantes abandonó antes de la primera revisión programada, por motivos como la salida anticipada, la baja implicación y las dificultades para configurar los dispositivos. Solo uno de cada cinco pacientes del grupo emparejado completó el programa completo. Quienes lo completaron redujeron su HbA1c más del doble que quienes no lo hicieron, pero para terminarlo había que mantener una glucemia media antes de las comidas por debajo de 140 mg/dL durante al menos tres meses, lo que podría explicar en parte la diferencia.\n\nLos autores señalan limitaciones: el diseño observacional no permite afirmar que el programa causara las mejoras; el grupo emparejado es pequeño; las características no medidas de los pacientes y las diferencias en la atención rutinaria, como el acceso a especialistas, la frecuencia de medición y la medicación, pudieron influir en los resultados; y no se pudo confirmar el uso de insulina en el grupo de atención habitual. Las investigaciones futuras deberían centrarse en mejorar la retención de pacientes, comprobar si la monitorización remota supera a la atención habitual y evaluar su coste-efectividad y sostenibilidad a largo plazo."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участники программы",
-      "en": "Program participants",
-      "kk": "Бағдарлама қатысушылары",
-      "de": "Teilnehmende des Programms",
-      "es": "Participantes del programa"
-     },
-     "v": {
-      "ru": "109 взрослых с диабетом 2 типа, HbA1c выше 7%, на инсулине",
-      "en": "109 adults with type 2 diabetes, HbA1c above 7%, on insulin",
-      "kk": "HbA1c 7%-дан жоғары, инсулин қабылдайтын 2 типті қант диабеті бар 109 ересек",
-      "de": "109 Erwachsene mit Typ-2-Diabetes, HbA1c über 7 %, unter Insulintherapie",
-      "es": "109 adultos con diabetes tipo 2, HbA1c superior al 7 %, con insulina"
-     }
-    },
-    {
-     "k": {
-      "ru": "Средний HbA1c у всех участников",
-      "en": "Average HbA1c across all participants",
-      "kk": "Барлық қатысушылардың орташа HbA1c деңгейі",
-      "de": "Durchschnittlicher HbA1c aller Teilnehmenden",
-      "es": "HbA1c medio de todos los participantes"
-     },
-     "v": {
-      "ru": "снизился с 10,79% до 8,85%",
-      "en": "fell from 10.79% to 8.85%",
-      "kk": "10,79%-дан 8,85%-ға дейін төмендеді",
-      "de": "sank von 10,79 % auf 8,85 %",
-      "es": "bajó de 10,79 % a 8,85 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Средняя продолжительность участия",
-      "en": "Average time in the program",
-      "kk": "Бағдарламада болудың орташа ұзақтығы",
-      "de": "Durchschnittliche Dauer im Programm",
-      "es": "Duración media en el programa"
-     },
-     "v": {
-      "ru": "7,3 месяца",
-      "en": "7.3 months",
-      "kk": "7,3 ай",
-      "de": "7,3 Monate",
-      "es": "7,3 meses"
-     }
-    }
-   ],
-   "photo": {
-    "id": "u_hOGKh5qHNAE",
-    "url": "https://images.unsplash.com/photo-1603539947678-cd3954ed515d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8c21hcnRwaG9uZSUyMGhlYWx0aCUyMGFwcCUyMHNjcmVlbnxlbnwxfDB8fHwxNzk2NzM2MDE5fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "CARTIST",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/black-smartphone-showing-white-medication-pill-hOGKh5qHNAE?utm_source=dia_news&utm_medium=referral",
-    "alt": "black smartphone showing white medication pill"
-   },
-   "photoV": 2
-  },
-  {
-   "id": "nWmk_b2M9NQ",
-   "cat": "research",
-   "stage": "launch",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:06:25.697Z",
-   "title": {
-    "ru": "Университет Бирмингема запускает инициативу по ускорению клинических испытаний при диабете 1 типа",
-    "en": "University of Birmingham Enterprise launches initiative to streamline type 1 diabetes clinical trials",
-    "kk": "Бирмингем университеті 1 типті диабет бойынша клиникалық сынақтарды жеделдетуге бағытталған бастама іске қосты",
-    "de": "Universität Birmingham startet Initiative zur Straffung klinischer Studien für Typ-1-Diabetes",
-    "es": "La Universidad de Birmingham lanza una iniciativa para agilizar los ensayos clínicos de diabetes tipo 1"
-   },
-   "text": {
-    "ru": "Университет Бирмингема запустил инициативу, цель которой — упростить проведение клинических испытаний для людей с диабетом 1 типа.",
-    "en": "The University of Birmingham has launched an initiative aimed at simplifying clinical trials for people with type 1 diabetes.",
-    "kk": "Бирмингем университеті 1 типті диабеті бар адамдарға арналған клиникалық сынақтарды жеңілдетуді мақсат ететін бастама іске қосты.",
-    "de": "Die Universität Birmingham hat eine Initiative gestartet, die klinische Studien für Menschen mit Typ-1-Diabetes vereinfachen soll.",
-    "es": "La Universidad de Birmingham ha lanzado una iniciativa para simplificar los ensayos clínicos para personas con diabetes tipo 1."
-   },
-   "url": "https://www.news-medical.net/news/20261207/University-of-Birmingham-Enterprise-launches-initiative-to-streamline-clinical-trials-for-Type-1-Diabetes.aspx",
-   "src": "News-Medical",
-   "photoQuery": "clinical research laboratory",
-   "local": true,
-   "photo": {
-    "id": "u_rj5sk6eSdhE",
-    "url": "https://images.unsplash.com/photo-1787338718257-acd30301069b?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTR8fGNsaW5pY2FsJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTY3MzYwMzJ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Navy Medicine",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/medical-vials-with-pink-caps-rj5sk6eSdhE?utm_source=dia_news&utm_medium=referral",
-    "alt": "A group of small glass medical vials with pink caps on a surface"
-   },
-   "body": {
-    "ru": "Служба по коммерциализации Университета Бирмингема (University of Birmingham Enterprise) запустила T1D-Connect, коммерческий сервис, который позволяет фармацевтическим и биотехнологическим компаниям системно выходить на Британский консорциум исследований диабета 1 типа. Национальная координация работы этого консорциума теперь базируется в Бирмингеме. Об этом сообщило издание News-Medical 7 декабря 2026 года.\n\nСервис создал профессор Колин Дайан из кафедры иммунологии и иммунотерапии университета. Его задача — устранить практические проблемы, которые мешают проводить клинические испытания иммунотерапий. Такие методы могли бы сократить, отсрочить или вовсе исключить необходимость в инсулиновом лечении при диабете 1 типа. Новые иммунотерапии нацелены на то, чтобы замедлить болезнь на самых ранних стадиях, пока иммунная система не нанесла серьёзного ущерба. Когда инсулинпродуцирующие бета-клетки уже разрушены, пациенты зависят от внешнего инсулина. Примерно 3 000 человек в год получают этот диагноз, поэтому центры испытаний должны согласовывать работу, чтобы не конкурировать за одних и тех же участников.\n\nT1D-Connect обеспечивает быстрый подбор площадок, организацию испытаний и помощь в наборе участников. Сервис распределяет испытания так, чтобы центры не были ни перегружены, ни простаивали, подбирает недавно диагностированных пациентов к подходящему исследованию и ускоряет заключение договоров с промышленными партнёрами. Он опирается на работу консорциума — национальной сети из 30 центров клинических испытаний, созданной в 2015 году при финансировании организаций Diabetes UK и Breakthrough T1D. Сеть также объединяет лаборатории, которые отслеживают иммунологические показатели, чтобы понять, как действуют препараты и кому они могут помочь.\n\nКоманда T1D-Connect уже работает с четырьмя компаниями, проверяя, могут ли иммунотерапии отсрочить начало болезни или замедлить её развитие. Круг возможных участников британских испытаний в будущем может расшириться: исследование ELSA-1, которое также провели под руководством Бирмингемского университета, показало, что тест на диагностику по капле крови из пальца, который можно сделать дома, осуществим и эффективен. Это закладывает основу для общенациональной программы скрининга. Профессор Дайан отметил, что новый сервис дополняет уже существующие в городе проекты и что Бирмингем стремится стать крупнейшим центром в Великобритании, а возможно, и в Европе, для программ, которые объединяют диагностику и лечение.",
-    "en": "The University of Birmingham Enterprise has launched T1D-Connect, a commercial service that gives drug and biotech companies a structured way to work with the UK Type 1 Diabetes Research Consortium. The consortium's national coordinating activities are now based in Birmingham. The announcement was published by News-Medical on 7 December 2026.\n\nThe service was set up by Professor Colin Dayan of the university's Department of Immunology and Immunotherapy. It aims to remove practical barriers that slow clinical trials of immunotherapies, treatments that could reduce, delay or remove the need for insulin in type 1 diabetes. These experimental therapies try to halt the disease at its earliest stages, before the immune system has caused major damage. Once insulin-producing beta cells have been destroyed, patients rely on external insulin. Around 3,000 people a year receive a diagnosis, so trial centres must coordinate to avoid competing for the same participants.\n\nT1D-Connect provides rapid site identification, trial set-up and recruitment support. It schedules studies so centres are neither overloaded nor idle, matches newly diagnosed people to suitable trials, and offers fast contracting for industry partners. It builds on the consortium, a national network of 30 clinical trial sites established in 2015 with funding from Diabetes UK and Breakthrough T1D. The network also includes laboratories that monitor immune responses, helping researchers see how treatments work and who may benefit from them.\n\nThe T1D-Connect team is already working with four companies to test whether immunotherapies can delay the onset of type 1 diabetes or slow its progression. The pool of potential participants in UK trials may grow in coming years. The ELSA-1 study, also led from Birmingham, found that an at-home finger-prick test for type 1 diabetes screening is feasible and effective, laying groundwork for a UK-wide screening programme. Professor Dayan said the service complements existing work in the city and that Birmingham aims to become the largest hub in the UK, and possibly in Europe, for programmes that combine testing with intervention.",
-    "kk": "Бирмингем университетінің Enterprise бөлімі T1D-Connect қызметін іске қосты. Бұл дәрі-дәрмек және биотехнология компанияларына Ұлыбританиядағы 1-типті қант диабеті бойынша зерттеу консорциумымен жүйелі түрде жұмыс істеуге мүмкіндік беретін коммерциялық қызмет. Консорциумның ұлттық үйлестіру жұмыстары енді Бирмингемде шоғырланған. Бұл хабарламаны News-Medical 2026 жылдың 7 желтоқсанында жариялады.\n\nҚызметті университеттің Иммунология және иммунотерапия кафедрасының профессоры Колин Дайан құрды. Оның мақсаты — иммунотерапия сынақтарын баяулататын практикалық кедергілерді жою. Мұндай емдер 1-типті қант диабетінде инсулинге қажеттілікті азайтуы, кейінге қалдыруы немесе толық жоюы мүмкін. Эксперименттік емдер аурудың ең алғашқы сатысында, иммун жүйесі айтарлықтай зиян келтірмей тұрып, оны тоқтатуға бағытталған. Инсулин өндіретін бета-жасушалар жойылғаннан кейін пациенттер сыртқы инсулинге тәуелді болады. Жыл сайын шамамен 3 000 адамға диагноз қойылады, сондықтан сынақ орталықтары бірдей қатысушылар үшін бәсекелеспеуі үшін үйлестірілген жұмыс істеуі тиіс.\n\nT1D-Connect тез арада сынақ алаңдарын таңдауға, сынақты ұйымдастыруға және қатысушыларды тартуға көмектеседі. Ол зерттеулерді орталықтар артық жүктелмей және бос тұрмай тұратындай жоспарлайды, жаңа диагноз қойылған адамдарды лайықты сынаққа бағыттайды және өнеркәсіп серіктестері үшін шартнамаларды жылдам рәсімдейді. Қызмет 2015 жылы Diabetes UK және Breakthrough T1D ұйымдарының қаржысымен құрылған, 30 клиникалық сынақ орталығынан тұратын ұлттық желіге сүйенеді. Желіге иммундық реакцияларды бақылайтын зертханалар да кіреді, бұл зерттеушілерге емнің қалай әсер ететінін және кімдерге көмектесетінін түсінуге көмектеседі.\n\nT1D-Connect командасы төрт компаниямен бірге иммунотерапиялардың 1-типті қант диабетінің басталуын кейінге қалдыра алатынын немесе ауру барысын баяулата алатынын тексеруде. Британиядағы сынақтарға қатысуға болатын адамдар саны алдағы жылдарда артуы мүмкін. Бирмингемде жүргізілген ELSA-1 зерттеуі үйде саусақтан қан алып жасалатын скрининг тестінің орындалатынын және тиімді екенін көрсетті, бұл Ұлыбритания бойынша скрининг бағдарламасына негіз салады. Профессор Дайанның айтуынша, қызмет қаладағы бар жобаларды толықтырады, ал Бирмингем диагностика мен емді біріктіретін бағдарламалар үшін Ұлыбританиядағы, мүмкін Еуropадағы ең ірі орталыққа айналуды көздейді.",
-    "de": "Die Enterprise-Einheit der University of Birmingham hat T1D-Connect gestartet, einen kommerziellen Dienst, der Pharma- und Biotechfirmen einen strukturierten Zugang zum britischen Type 1 Diabetes Research Consortium verschafft. Die nationalen Koordinierungsaufgaben des Konsortiums sind inzwischen in Birmingham angesiedelt. Die Ankündigung erschien am 7. Dezember 2026 bei News-Medical.\n\nDen Dienst hat Professor Colin Dayan von der Abteilung für Immunologie und Immuntherapie der Universität aufgebaut. Er soll praktische Hürden beseitigen, die klinische Studien zu Immuntherapien verlangsamen. Solche Behandlungen könnten den Insulinbedarf bei Typ-1-Diabetes verringern, hinauszögern oder ganz überflüssig machen. Die Therapien in der Entwicklung sollen die Erkrankung in den frühesten Stadien aufhalten, bevor das Immunsystem größeren Schaden angerichtet hat. Sind die insulinproduzierenden Beta-Zellen zerstört, sind Patientinnen und Patienten auf von außen zugeführtes Insulin angewiesen. Jährlich erhalten rund 3.000 Menschen die Diagnose, weshalb Studienzentren ihre Arbeit abstimmen müssen, damit sie nicht um dieselben Teilnehmenden konkurrieren.\n\nT1D-Connect unterstützt bei der raschen Auswahl von Studienstandorten, beim Aufbau der Studien und bei der Rekrutierung. Der Dienst plant Studien so, dass Zentren weder überlastet sind noch untätig bleiben, ordnet neu diagnostizierte Personen passenden Studien zu und bietet Industriepartnern eine schnelle Vertragsabwicklung. Grundlage ist das Konsortium, ein nationales Netzwerk aus 30 klinischen Studienzentren, das 2015 mit Mitteln von Diabetes UK und Breakthrough T1D gegründet wurde. Zum Netzwerk gehören außerdem Labore, die Immunreaktionen überwachen und so zeigen sollen, wie Behandlungen wirken und wem sie helfen könnten.\n\nDas T1D-Connect-Team arbeitet bereits mit vier Unternehmen daran zu prüfen, ob Immuntherapien den Beginn von Typ-1-Diabetes verzögern oder dessen Fortschreiten verlangsamen können. Der Kreis möglicher Teilnehmender für britische Studien dürfte in den kommenden Jahren größer werden. Die ebenfalls in Birmingham geleitete ELSA-1-Studie ergab, dass ein Fingerstich-Test, den man zu Hause durchführt, für das Screening auf Typ-1-Diabetes machbar und wirksam ist, und damit die Grundlage für ein landesweites Screening-Programm legt. Professor Dayan erklärte, der Dienst ergänze bestehende Projekte in der Stadt. Birmingham wolle zum größten Standort in Großbritannien und möglicherweise in Europa für Programme werden, die Testung und Intervention verbinden.",
-    "es": "La unidad de transferencia de la Universidad de Birmingham ha puesto en marcha T1D-Connect, un servicio comercial que ofrece a las empresas farmacéuticas y biotecnológicas una vía organizada para trabajar con el Consorcio de Investigación de la Diabetes Tipo 1 del Reino Unido. Las actividades nacionales de coordinación de este consorcio se desarrollan ahora en Birmingham. El anuncio fue publicado por News-Medical el 7 de diciembre de 2026.\n\nEl servicio lo creó el profesor Colin Dayan, del Departamento de Inmunología e Inmunoterapia de la universidad. Su objetivo es eliminar obstáculos prácticos que ralentizan los ensayos clínicos de inmunoterapias, tratamientos que podrían reducir, retrasar o eliminar la necesidad de insulina en la diabetes tipo 1. Estas terapias buscan frenar la enfermedad en sus etapas más tempranas, antes de que el sistema inmunitario haya causado un daño importante. Una vez destruidas las células beta productoras de insulina, los pacientes dependen de insulina externa. Cada año se diagnostican alrededor de 3.000 personas, por lo que los centros de ensayo necesitan coordinarse para no competir por los mismos participantes.\n\nT1D-Connect ofrece identificación rápida de centros, puesta en marcha de los ensayos y apoyo en el reclutamiento. Programa los estudios para que los centros ni se sobrecarguen ni se queden inactivos, asigna a las personas recién diagnosticadas el ensayo adecuado y ofrece una contratación rápida a los socios industriales. Se apoya en el consorcio, una red nacional de 30 centros de ensayos clínicos creada en 2015 con financiación de Diabetes UK y Breakthrough T1D. La red también incluye laboratorios que monitorizan las respuestas inmunitarias, lo que ayuda a los investigadores a entender cómo actúan los tratamientos y quién podría beneficiarse de ellos.\n\nEl equipo de T1D-Connect ya trabaja con cuatro empresas para comprobar si las inmunoterapias pueden retrasar la aparición de la diabetes tipo 1 o frenar su progresión. El grupo de posibles participantes en los ensayos británicos podría crecer en los próximos años. El estudio ELSA-1, también dirigido desde Birmingham, constató que una prueba de cribado con pinchazo en el dedo que se realiza en casa es viable y eficaz, lo que sienta las bases de un programa de cribado en todo el Reino Unido. El profesor Dayan señaló que el servicio complementa el trabajo que ya se hace en la ciudad y que Birmingham aspira a convertirse en el mayor centro del Reino Unido, y posiblemente de Europa, para programas que combinan el diagnóstico con la intervención."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Центров клинических испытаний в национальной сети консорциума",
-      "en": "Clinical trial sites in the consortium's national network",
-      "kk": "Консорциум ұлттық желісіндегі клиникалық сынақ орталықтары",
-      "de": "Studienzentren im nationalen Netzwerk des Konsortiums",
-      "es": "Centros de ensayos clínicos en la red nacional del consorcio"
-     },
-     "v": {
-      "ru": "30 (сеть создана в 2015 году)",
-      "en": "30 (network set up in 2015)",
-      "kk": "30 (желі 2015 жылы құрылған)",
-      "de": "30 (Netzwerk 2015 gegründet)",
-      "es": "30 (red creada en 2015)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Ежегодно диагностируется диабет 1 типа",
-      "en": "Type 1 diabetes diagnoses per year",
-      "kk": "Жыл сайын 1-типті қант диабетіне диагноз қойылады",
-      "de": "Typ-1-Diabetes-Diagnosen pro Jahr",
-      "es": "Diagnósticos de diabetes tipo 1 al año"
-     },
-     "v": {
-      "ru": "около 3 000 человек",
-      "en": "around 3,000 people",
-      "kk": "шамамен 3 000 адам",
-      "de": "rund 3.000 Menschen",
-      "es": "alrededor de 3.000 personas"
-     }
-    },
-    {
-     "k": {
-      "ru": "Компаний, с которыми команда уже работает",
-      "en": "Companies the team is already working with",
-      "kk": "Команда қазір жұмыс істеп жатқан компаниялар",
-      "de": "Unternehmen, mit denen das Team bereits arbeitet",
-      "es": "Empresas con las que el equipo ya trabaja"
-     },
-     "v": {
-      "ru": "4",
-      "en": "4",
-      "kk": "4",
-      "de": "4",
-      "es": "4"
-     }
-    }
-   ],
-   "photoV": 2
-  },
-  {
-   "id": "n16UT9vYz01",
-   "cat": "access",
-   "stage": "policy",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:06:25.697Z",
-   "title": {
-    "ru": "Болгарский НЗОК выделит 3 млн евро на бесплатные инсулиновые системы для детей с диабетом",
-    "en": "Bulgaria's NZOK allocates €3 million for free insulin systems for children with diabetes",
-    "kk": "Болгарияның НЗОК балаларға арналған тегін инсулин жүйелеріне 3 млн еуро бөледі",
-    "de": "Bulgarische NZOK stellt 3 Mio. Euro für kostenlose Insulinsysteme für Kinder mit Diabetes bereit",
-    "es": "El NZOK búlgaro destina 3 millones de euros a sistemas de insulina gratuitos para niños con diabetes"
-   },
-   "text": {
-    "ru": "Национальная касса здравоохранения Болгарии (НЗОК) направит 3 млн евро на бесплатное обеспечение детей с диабетом инсулиновыми системами.",
-    "en": "Bulgaria's National Health Insurance Fund (NZOK) will allocate €3 million for free insulin systems for children with diabetes.",
-    "kk": "Болгарияның Ұлттық денсаулық сақтау сақтандыру қоры (НЗОК) диабеті бар балаларға тегін инсулин жүйелеріне 3 млн еуро бөледі.",
-    "de": "Der bulgarische Krankenversicherungsfonds NZOK stellt 3 Mio. Euro für kostenlose Insulinsysteme für Kinder mit Diabetes bereit.",
-    "es": "El Fondo Nacional de Seguro de Salud de Bulgaria (NZOK) destinará 3 millones de euros a sistemas de insulina gratuitos para niños con diabetes."
-   },
-   "url": "https://burgasmedia.com/news/nzok-zadelya-3-mln-evro-za-bezplatni-insulinovi-sistemi-za-deca-s-diabet?lang=ru",
-   "src": "BurgasMedia",
-   "photoQuery": "insulin pump supplies on table",
-   "local": true,
-   "photo": {
-    "id": "u_ZJaK9jQXeDA",
-    "url": "https://images.unsplash.com/photo-1624454002429-40ed87a5ec04?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8aW5zdWxpbiUyMHB1bXAlMjBzdXBwbGllcyUyMG9uJTIwdGFibGV8ZW58MXwwfHx8MTc5NjczNjAzM3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Towfiqu barbhuiya",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/white-digital-device-beside-white-pen-ZJaK9jQXeDA?utm_source=dia_news&utm_medium=referral",
-    "alt": "white digital device beside white pen"
-   },
-   "body": {
-    "ru": "7 декабря 2026 года BurgasMedia сообщила, что Национальная касса медицинского страхования Болгарии (НЗОК) впервые заложила в бюджет на 2027 год отдельные 3 млн евро на бесплатные инсулиновые системы для детей до 18 лет с диабетом 1 типа. Об этом проинформировали в Министерстве здравоохранения. Эти средства позволят получить системы нового поколения 339 детям.\n\nБюджетная комиссия Народного собрания одобрила это предложение во втором чтении. По данным публикации, касса и сейчас оплачивает такие системы, однако отдельная строка в бюджете должна сделать их доступнее. Министерство хочет, чтобы современное лечение получали больше детей независимо от доходов семьи.\n\nПредставители ведомства пояснили, что новые устройства постоянно измеряют уровень сахара в крови и сами регулируют количество поступающего в организм инсулина. По их словам, это облегчает контроль над болезнью и снижает риск опасных скачков сахара.\n\nКроме того, бюджет НЗОК на 2027 год направляет 10,2 млн евро на амбулаторную помощь по профилактике и ранней диагностике: 3,5 млн евро пойдут на работу семейных врачей, 6,7 млн евро — на диагностические обследования. Эта сумма не новая: она перераспределена из уже запланированного бюджета кассы.\n\nВ материале не указана сумма на одного ребёнка и не описаны дальнейшие этапы после одобрения комиссией во втором чтении.",
-    "en": "On 7 December 2026, BurgasMedia reported that Bulgaria's National Health Insurance Fund (NZOK) has, for the first time, earmarked a separate €3 million in its 2027 budget for free insulin systems for children under 18 with type 1 diabetes. The Ministry of Health announced the allocation. The money will enable 339 children to receive new-generation systems.\n\nThe parliamentary budget and finance committee approved the proposal at second reading. According to the report, the fund already pays for such systems, but a dedicated budget line is meant to make them more affordable. The ministry wants more children to access modern treatment regardless of family income.\n\nMinistry representatives explained that the newer devices continuously measure blood sugar and adjust how much insulin the body receives. In their view, this makes the condition easier to keep under control and reduces the risk of dangerous glucose spikes.\n\nSeparately, the fund's 2027 budget allocates €10.2 million to outpatient care focused on prevention and early diagnosis: €3.5 million for family doctors and €6.7 million for diagnostic tests. The article notes this is not new money but was reallocated from the fund's already planned budget.\n\nThe article does not state a per-child amount, and it does not describe any steps after the committee's second-reading approval.",
-    "kk": "2026 жылдың 7 желтоқсанында BurgasMedia Болгарияның Ұлттық медициналық сақтандыру қорының (НЗОК) 2027 жылға арналған бюджетінде алғаш рет 18 жасқа дейінгі 1-типті қант диабеті бар балаларға арналған тегін инсулин жүйелеріне бөлек 3 млн еуро бөлгенін хабарлады. Бұл туралы Денсаулық сақтау министрлігі мәлімдеді. Бұл қаражат есебінен 339 бала жаңа буын жүйелеріне ие болады.\n\nПарламенттің бюджет және қаржы комиссиясы ұсынысты екінші оқылымда мақұлдаған. Хабарламаға сәйкес, қор мұндай жүйелерге қазірдің өзінде ақы төлейді, бірақ бюджеттегі бөлек жол оларды қолжетімдірек етеді. Министрлік отбасының кірісіне қарамастан, көбірек баланың заманауи емді алуын қалайды.\n\nВедомство өкілдерінің айтуынша, жаңа құрылғылар қандағы қант деңгейін үздіксіз өлшейді және ағзаға түсетін инсулин мөлшерін өзі реттейді. Олардың пікірінше, бұл ауруды бақылауды жеңілдетеді және қаупті қант секірістерінің ықтималдығын азайтады.\n\nСондай-ақ қордың 2027 жылға арналған бюджеті алдын алу мен ерте диагностикаға бағытталған амбулаториялық көмекке 10,2 млн еуро бөледі: 3,5 млн еуро отбасылық дәрігерлердің жұмысына, 6,7 млн еуро диагностикалық тексерулерге жұмсалады. Хабарламада бұл жаңа ақша емес, қордың бұрын жоспарланған бюджетінен қайта бөлінгені айтылған.\n\nМақалада бір балаға шаққандағы сома көрсетілмеген және комиссия екінші оқылымда мақұлдағаннан кейінгі қадамдар сипатталмаған.",
-    "de": "Am 7. Dezember 2026 berichtete BurgasMedia, dass die bulgarische Nationale Krankenversicherungskasse (NZOK) erstmals im Haushalt für 2027 gesondert 3 Millionen Euro für kostenlose Insulinsysteme für Kinder unter 18 Jahren mit Typ-1-Diabetes eingeplant hat. Das Gesundheitsministerium hat die Summe bekanntgegeben. Mit dem Geld sollen 339 Kinder Systeme der neuen Generation erhalten.\n\nDie Haushalts- und Finanzkommission des Parlaments hat den Vorschlag in der zweiten Lesung gebilligt. Laut dem Bericht zahlt die Kasse solche Systeme bereits jetzt, doch eine eigene Haushaltslinie soll sie leichter zugänglich machen. Das Ministerium möchte, dass unabhängig vom Einkommen der Familie mehr Kinder moderne Behandlung erhalten.\n\nVertreter des Ministeriums erklärten, die neueren Geräte messen den Blutzucker fortlaufend und passen die dem Körper zugeführte Insulinmenge selbst an. Dadurch lasse sich die Krankheit nach ihrer Einschätzung leichter kontrollieren und das Risiko gefährlicher Blutzuckerspitzen sinke.\n\nAußerdem sieht der NZOK-Haushalt für 2027 10,2 Millionen Euro für ambulante Versorgung mit Schwerpunkt auf Prävention und Früherkennung vor: 3,5 Millionen Euro für die Arbeit der Hausärzte und 6,7 Millionen Euro für diagnostische Untersuchungen. Der Artikel weist darauf hin, dass es sich dabei nicht um neues Geld handelt, sondern um eine Umschichtung aus dem bereits geplanten Kassenbudget.\n\nDer Artikel nennt keinen Betrag pro Kind und beschreibt keine Schritte nach der Billigung in der zweiten Lesung durch die Kommission.",
-    "es": "El 7 de diciembre de 2026, BurgasMedia informó de que el Fondo Nacional de Seguro de Salud de Bulgaria (NZOK) ha reservado por primera vez, en su presupuesto para 2027, una partida separada de 3 millones de euros para sistemas de insulina gratuitos destinados a menores de 18 años con diabetes tipo 1. El Ministerio de Salud anunció la cifra. Con ese dinero, 339 niños recibirán sistemas de nueva generación.\n\nLa comisión de presupuesto y finanzas del Parlamento aprobó la propuesta en segunda lectura. Según la información, el fondo ya paga este tipo de sistemas, pero una línea presupuestaria propia pretende facilitar su acceso. El ministerio quiere que más niños reciban tratamiento moderno con independencia de los ingresos de su familia.\n\nRepresentantes del ministerio explicaron que los dispositivos más recientes miden el azúcar en sangre de forma continua y ajustan por sí mismos la cantidad de insulina que recibe el organismo. Según su postura, esto facilita mantener la enfermedad bajo control y reduce el riesgo de subidas peligrosas de glucosa.\n\nAdemás, el presupuesto del NZOK para 2027 destina 10,2 millones de euros a la atención ambulatoria centrada en la prevención y el diagnóstico precoz: 3,5 millones de euros para el trabajo de los médicos de familia y 6,7 millones de euros para pruebas diagnósticas. El artículo señala que no se trata de dinero nuevo, sino de una reasignación de la partida ya prevista por el fondo.\n\nEl artículo no indica una cantidad por niño ni describe los pasos posteriores a la aprobación en segunda lectura por parte de la comisión."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Дети до 18 лет с диабетом 1 типа, которые получат инсулиновые системы нового поколения в 2027 году",
-      "en": "Children under 18 with type 1 diabetes who will receive new-generation insulin systems in 2027",
-      "kk": "2027 жылы жаңа буын инсулин жүйелерін алатын 18 жасқа дейінгі 1-типті диабеті бар балалар",
-      "de": "Kinder unter 18 Jahren mit Typ-1-Diabetes, die 2027 Insulinsysteme der neuen Generation erhalten",
-      "es": "Menores de 18 años con diabetes tipo 1 que recibirán sistemas de insulina de nueva generación en 2027"
-     },
-     "v": {
-      "ru": "339 детей",
-      "en": "339 children",
-      "kk": "339 бала",
-      "de": "339 Kinder",
-      "es": "339 niños"
-     }
-    },
-    {
-     "k": {
-      "ru": "Отдельная сумма в бюджете НЗОК на 2027 год на бесплатные инсулиновые системы для детей",
-      "en": "Separate amount in the 2027 NZOK budget for free insulin systems for children",
-      "kk": "2027 жылғы НЗОК бюджетіндегі балаларға арналған тегін инсулин жүйелеріне бөлек сома",
-      "de": "Gesonderter Betrag im NZOK-Haushalt 2027 für kostenlose Insulinsysteme für Kinder",
-      "es": "Importe separado en el presupuesto del NZOK para 2027 para sistemas de insulina gratuitos para niños"
-     },
-     "v": {
-      "ru": "3 млн евро",
-      "en": "€3 million",
-      "kk": "3 млн еуро",
-      "de": "3 Mio. Euro",
-      "es": "3 millones de euros"
-     }
-    }
-   ],
-   "photoV": 2
-  },
-  {
-   "id": "nbGs_b2M9NQ",
-   "cat": "research",
-   "stage": "early",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:06:25.697Z",
-   "title": {
-    "ru": "Ученые создали алгоритм для выявления пациентов с диабетом, которым грозит ампутация",
-    "en": "Scientists develop algorithm to identify diabetes patients at risk of limb amputation",
-    "kk": "Ғалымдар диабеті бар, аяқ-қолын кесу қаупі бар науқастарды анықтайтын алгоритм жасады",
-    "de": "Forscher entwickeln Algorithmus zur Erkennung von Diabetikern mit Amputationsrisiko",
-    "es": "Científicos crean un algoritmo para identificar a pacientes con diabetes en riesgo de amputación"
-   },
-   "text": {
-    "ru": "Исследователи разработали алгоритм, который помогает выявлять людей с диабетом, которым угрожает ампутация конечностей.",
-    "en": "Researchers have developed an algorithm to help identify people with diabetes who are threatened with limb amputation.",
-    "kk": "Зерттеушілер диабеті бар, аяқ-қолын кесу қаупі бар адамдарды анықтауға көмектесетін алгоритм жасады.",
-    "de": "Forscher haben einen Algorithmus entwickelt, der Menschen mit Diabetes identifizieren hilft, denen eine Amputation droht.",
-    "es": "Los investigadores han desarrollado un algoritmo que ayuda a identificar a personas con diabetes amenazadas por la amputación de extremidades."
-   },
-   "url": "https://rznonline.ru/news/health/item/uchenye-sozdali-algoritm-dlya-vyyavleniya-diabetikov-kotorym-ugrozhaet-amputatsiya-konechnostey/",
-   "src": "RZNonline.ru",
-   "photoQuery": "diabetic foot care examination",
-   "photo": {
-    "id": "u_gKUC4TMhOiY",
-    "url": "https://images.unsplash.com/photo-1518152006812-edab29b069ac?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8bGFib3JhdG9yeSUyMG1pY3Jvc2NvcGV8ZW58MXwwfHx8MTc5NjczNjAzNnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Ousa Chea",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/white-microscope-on-top-of-black-table-gKUC4TMhOiY?utm_source=dia_news&utm_medium=referral",
-    "alt": "white microscope on top of black table"
-   },
-   "body": {
-    "ru": "Канадские исследователи создали компьютерную модель, которая прогнозирует риск серьезных осложнений со стороны ног у людей с диабетом. Система помогает находить пациентов, у которых выше вероятность язв, инфекций и гангрены — состояний, способных привести к ампутации. Итоги работы опубликованы в журнале Journal of Clinical Epidemiology.\n\nДанные для разработки взяли из 29 больниц канадской провинции Онтарио за период с 2016 по 2023 год. Учёные изучили более 107 тысяч случаев госпитализации людей с диабетом. В течение года после выписки осложнения стоп фиксировались у 2,7% пациентов.\n\nСоздано два алгоритма: один основан на статистических методах, другой — на машинном обучении. Их эффективность оказалась сопоставимой, но статистическая модель точнее определяла индивидуальную вероятность осложнения. Расчёт учитывает 16 параметров, среди которых возраст, сопутствующие заболевания и условия проживания.\n\nВ пилотном испытании оценили состояние 160 пациентов с диабетом. По телефону удалось связаться со 107 из них, а 44 согласились обратиться в профильную клинику за профилактической помощью. Авторы надеются, что модель поможет вовремя направлять пациентов группы риска на профилактические процедуры и уменьшить число ампутаций нижних конечностей. В материале не сообщается, снизилось ли число ампутаций по итогам пилота.",
-    "en": "Canadian researchers have built a computer model that forecasts the risk of serious foot and leg complications in people with diabetes. The system is designed to flag patients who are more likely to develop ulcers, infections or gangrene, conditions that can end in amputation. The findings were published in the Journal of Clinical Epidemiology.\n\nThe team drew on medical records from 29 hospitals in the Canadian province of Ontario, covering 2016 to 2023. They looked at more than 107,000 hospital admissions of people with diabetes. In the year after discharge, 2.7% of patients experienced foot complications.\n\nTwo prediction tools were developed: one based on statistical methods and one using machine learning. Both performed at a similar level, but the statistical version estimated each individual's probability more precisely. The calculation takes 16 factors into account, including age, other existing illnesses and living conditions.\n\nIn a pilot test, the researchers assessed 160 patients with diabetes. They reached 107 of them by phone, and 44 agreed to go to a specialized clinic for preventive care. The authors hope the model will help send high-risk patients to preventive procedures in time and reduce the number of lower-limb amputations. The article does not report whether amputations have actually fallen after the pilot.",
-    "kk": "Канадалық зерттеушілер диабеті бар адамдардағы аяқ-қолдың ауыр асқынулары қаупін болжайтын компьютерлік модель жасады. Жүйе жара, инфекция және гангрена пайда болу ықтималдығы жоғары науқастарды анықтауға арналған — бұл жағдайлар ампутацияға әкелуі мүмкін. Нәтижелер Journal of Clinical Epidemiology журналында жарияланды.\n\nӘзірлеме үшін Канаданың Онтарио провинциясындағы 29 ауруханадан 2016–2023 жылдар аралығындағы медициналық деректер алынды. Ғалымдар диабеті бар адамдардың 107 мыңнан астам ауруханаға жатқызу жағдайын зерттеді. Ауруханадан шыққаннан кейінгі бір жыл ішінде науқастардың 2,7%-ында аяқ асқынулары тіркелді.\n\nЕкі алгоритм жасалды: біреуі статистикалық әдістерге, екіншісі машиналық оқытуға негізделген. Олардың тиімділігі шамалас болды, бірақ статистикалық модель әр адамның жеке ықтималдығын дәлірек анықтады. Есепте 16 параметр ескеріледі, соның ішінде жас, қосарлас аурулар және тұрмыс жағдайы.\n\nПилоттық сынақта диабеті бар 160 науқас бағаланды. Олардың 107-сімен телефон арқылы байланысуға мүмкін болды, ал 44-і профилактикалық көмек алу үшін мамандандырылған клиникаға баруға келісті. Авторлар модельдің қауіп тобындағы науқастарды уақтылы профилактикалық емшараларға жіберуге және аяқ-қолдың ампутация санын азайтуға көмектеседі деп үміттенеді. Материалда пилот нәтижесі бойынша ампутация саны азайғаны туралы айтылмайды.",
-    "de": "Kanadische Forscher haben ein Computermodell entwickelt, das das Risiko schwerer Komplikationen an Beinen und Füßen bei Menschen mit Diabetes vorhersagt. Das System soll Betroffene erkennen, bei denen Geschwüre, Infektionen oder Gangrän wahrscheinlicher sind – Zustände, die zu einer Amputation führen können. Die Ergebnisse wurden im Journal of Clinical Epidemiology veröffentlicht.\n\nFür die Entwicklung wurden Krankenhausdaten aus 29 Kliniken der kanadischen Provinz Ontario aus den Jahren 2016 bis 2023 herangezogen. Die Wissenschaftler untersuchten mehr als 107.000 Klinikaufenthalte von Menschen mit Diabetes. Innerhalb eines Jahres nach der Entlassung traten bei 2,7 % der Patienten Fußkomplikationen auf.\n\nEs wurden zwei Vorhersageverfahren entwickelt: eines beruht auf statistischen Methoden, das andere auf maschinellem Lernen. Beide erzielten vergleichbare Ergebnisse, das statistische Modell bestimmte jedoch die individuelle Wahrscheinlichkeit genauer. Die Berechnung berücksichtigt 16 Parameter, darunter Alter, Begleiterkrankungen und Wohnverhältnisse.\n\nIn einem Pilotversuch untersuchte das Team den Zustand von 160 Patienten mit Diabetes. Telefonisch erreicht wurden 107 von ihnen, und 44 erklärten sich bereit, eine spezialisierte Klinik für vorbeugende Behandlung aufzusuchen. Die Autoren hoffen, dass das Modell Hochrisikopatienten rechtzeitig zu Präventionsmaßnahmen führt und die Zahl der Amputationen an den Beinen senkt. Der Artikel berichtet nicht, ob sich die Amputationszahlen nach dem Pilotversuch tatsächlich verringert haben.",
-    "es": "Investigadores canadienses han creado un modelo informático capaz de pronosticar el riesgo de complicaciones graves en las extremidades inferiores de personas con diabetes. El sistema permite identificar a quienes tienen mayor probabilidad de desarrollar úlceras, infecciones o gangrena, afecciones que pueden acabar en amputación. Los resultados se publicaron en la revista Journal of Clinical Epidemiology.\n\nPara crear el sistema se usaron datos médicos recogidos en 29 hospitales de la provincia canadiense de Ontario entre 2016 y 2023. Los investigadores analizaron más de 107 000 hospitalizaciones de personas con diabetes. En el año posterior al alta, el 2,7 % de los pacientes presentó complicaciones en los pies.\n\nSe elaboraron dos algoritmos: uno basado en métodos estadísticos y otro en aprendizaje automático. Ambos mostraron una eficacia comparable, aunque el modelo estadístico estimó con más precisión la probabilidad individual de complicaciones. El cálculo tiene en cuenta 16 parámetros, entre ellos la edad, las enfermedades concomitantes y las condiciones de vida.\n\nEn una prueba piloto se evaluó el estado de 160 pacientes con diabetes. Se logró contactar por teléfono con 107 de ellos, y 44 aceptaron acudir a una clínica especializada para recibir atención preventiva. Los autores esperan que el modelo permita derivar a tiempo a los pacientes de alto riesgo a procedimientos preventivos y reducir el número de amputaciones de extremidades inferiores. El artículo no informa de si las amputaciones han disminuido tras el piloto."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Доля пациентов с осложнениями стоп в течение года после выписки",
-      "en": "Share of patients with foot complications within a year after discharge",
-      "kk": "Ауруханадан шыққаннан кейін бір жыл ішінде аяқ асқынуы болған науқастар үлесі",
-      "de": "Anteil der Patienten mit Fußkomplikationen innerhalb eines Jahres nach der Entlassung",
-      "es": "Proporción de pacientes con complicaciones en los pies en el año posterior al alta"
-     },
-     "v": {
-      "ru": "2,7%",
-      "en": "2.7%",
-      "kk": "2,7%",
-      "de": "2,7 %",
-      "es": "2,7 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Количество параметров, учитываемых при расчёте риска",
-      "en": "Number of parameters used in the risk calculation",
-      "kk": "Қауіпті есептеуде ескерілетін параметрлер саны",
-      "de": "Anzahl der Parameter in der Risikoberechnung",
-      "es": "Número de parámetros considerados en el cálculo del riesgo"
-     },
-     "v": {
-      "ru": "16",
-      "en": "16",
-      "kk": "16",
-      "de": "16",
-      "es": "16"
-     }
-    },
-    {
-     "k": {
-      "ru": "Пациенты пилотного испытания, согласившиеся обратиться в клинику",
-      "en": "Pilot participants who agreed to visit a clinic",
-      "kk": "Пилоттық сынаққа қатысқан, клиникаға баруға келіскен науқастар",
-      "de": "Pilotteilnehmer, die einem Klinikbesuch zustimmten",
-      "es": "Participantes del piloto que aceptaron acudir a una clínica"
-     },
-     "v": {
-      "ru": "44 из 160",
-      "en": "44 of 160",
-      "kk": "160-тан 44",
-      "de": "44 von 160",
-      "es": "44 de 160"
-     }
-    }
-   ],
-   "photoV": 2
-  },
-  {
-   "id": "nTUE_b2M9NQ",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:06:25.697Z",
-   "title": {
-    "ru": "Исследование диабета показало скрытую цену слишком стабильного уровня сахара в крови",
-    "en": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
-    "kk": "Диабет зерттеуі қан қантын тым тұрақты ұстаудың жасырын бағасын анықтады",
-    "de": "Diabetesstudie zeigt die verborgenen Kosten eines zu stabilen Blutzuckers",
-    "es": "Un estudio sobre diabetes revela el coste oculto de mantener la glucosa en sangre demasiado estable"
-   },
-   "text": {
-    "ru": "Новое исследование указывает на возможные скрытые последствия чрезмерно стабильного уровня глюкозы при диабете.",
-    "en": "A new study points to possible hidden downsides of keeping blood glucose too stable in diabetes.",
-    "kk": "Жаңа зерттеу диабетте қант деңгейін тым тұрақты ұстаудың мүмкін жасырын салдарын көрсетеді.",
-    "de": "Eine neue Studie weist auf mögliche verborgene Nachteile eines zu stabilen Blutzuckerspiegels bei Diabetes hin.",
-    "es": "Un nuevo estudio señala posibles desventajas ocultas de mantener la glucosa demasiado estable en la diabetes."
-   },
-   "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
-   "src": "Science Daily",
-   "photoQuery": "blood glucose monitor laboratory",
-   "photo": {
-    "id": "u_GEo_nRxJBEA",
-    "url": "https://images.unsplash.com/photo-1766325693829-79d0b13a545e?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8Ymxvb2QlMjBnbHVjb3NlJTIwbW9uaXRvciUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5NjcyNDM4OHww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Annie Spratt",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/bottle-of-dextrotabs-for-glucose-and-glucose-GEo_nRxJBEA?utm_source=dia_news&utm_medium=referral",
-    "alt": "Bottle of dextrotabs for glucose and glucose"
-   },
-   "body": {
-    "ru": "7 декабря 2026 года ScienceDaily опубликовал материал об исследовании, представленном на ежегодной встрече Европейской ассоциации по изучению диабета (EASD) в Милане (Италия). Работу возглавил профессор Доминик Эрман из исследовательского института FIDAM в Бад-Мергентхайме (Германия). Главный посыл: людям с диабетом может быть легче жить, если они допускают естественные колебания уровня глюкозы, сохраняя его в здоровом диапазоне.\n\nАнализ опирался на исследование PRO-MENTAL, финансируемое Германским центром исследований диабета (DZD). Участники с диабетом 1 или 2 типа 14 дней подряд ежедневно оценивали свое качество жизни, а непрерывные мониторы глюкозы фиксировали их показатели. В выборке было 400 человек: 72% с диабетом 1 типа и 28% со 2 типа, 55% женщин, средний возраст 47 лет (диапазон 32–63 года), средний уровень HbA1c 7,6%.\n\nРезультаты оказались неоднозначными. Дни, когда время в пределах нормы (70–140 мг/дл) было больше, сменялись днями с лучшим самочувствием. Однако дни с большей вариабельностью глюкозы также значимо совпадали с улучшением самочувствия на следующий день. Время ниже 70 мг/дл или выше 180 мг/дл в предыдущий день статистически значимой связи с качеством жизни не показало. Лучший сон и более высокий уровень энергии также сопровождались более хорошим самочувствием, а показатели глюкозы в конкретный день значимо не были связаны с качеством жизни в тот же день.\n\nАвторы подчеркивают ограничения. Исследование выявило ассоциации, а не причинно-следственные связи, и не утверждает, что высокий или низкий сахар безвреден или что пациентам следует отказаться от целевых показателей глюкозы. По мнению авторов, стремление сгладить каждый подъем и спад может требовать больших умственных усилий и приводить к ограничениям в еде, общении и занятиях, что снижает самочувствие. Выводы, по их словам, указывают на важность баланса между хорошим контролем глюкозы и личной гибкостью в повседневной жизни. В статье не описаны планируемые дальнейшие исследования.",
-    "en": "On December 7, 2026, ScienceDaily reported on research presented at the annual meeting of the European Association for the Study of Diabetes (EASD) in Milan, Italy. The work was led by Professor Dominic Ehrmann of the FIDAM research institute in Bad Mergentheim, Germany. Its central message is that people with diabetes may feel better when they accept some natural swings in glucose, as long as their levels stay within a healthy range.\n\nThe analysis drew on the PRO-MENTAL study, funded by the German Centre for Diabetes Research (DZD). Participants with type 1 or type 2 diabetes rated their quality of life every day for 14 consecutive days, while continuous glucose monitors recorded their readings. The group numbered 400 people: 72% had type 1 diabetes and 28% type 2, 55% were women, the average age was 47 (range 32–63), and the mean HbA1c was 7.6%.\n\nThe results were mixed in an interesting way. Days with more time in the normal range (70–140 mg/dl) were followed by better quality of life the next day. However, days with greater glucose variability were also significantly linked to improved well-being the following day. Time spent below 70 mg/dl or above 180 mg/dl the previous day showed no statistically significant relationship. Better sleep and higher energy levels also went with better well-being, while same-day glucose readings were not significantly tied to same-day quality of life.\n\nThe authors stress the limits of their work. The study found associations rather than cause and effect, and it does not suggest that high or low blood sugar is harmless or that patients should drop their glucose targets. They propose that trying to flatten every rise and fall may demand mental effort and bring restrictions on food, social events and activities, which could lower well-being. The findings, they say, point to the value of balancing good glucose control with personal flexibility in daily life. The article does not describe any planned follow-up studies.",
-    "kk": "2026 жылдың 7 желтоқсанында ScienceDaily Италияның Милан қаласында өткен Еуропалық диабетті зерттеу қауымдастығының (EASD) жылдық жиналысында ұсынылған зерттеу туралы материал жариялады. Жұмысқа Германияның Бад-Мергентхайм қаласындағы FIDAM зерттеу институтының профессоры Доминик Эрман жетекшілік етті. Негізгі қорытынды: қант деңгейі денсаулық үшін қалыпты шекте тұрғанда, табиғи ауытқуларға жол берген диабеті бар адамдардың өмір сапасы жақсаруы мүмкін.\n\nТалдау Германияның диабетті зерттеу орталығы (DZD) қаржыландырған PRO-MENTAL зерттеуіне негізделген. 1 немесе 2 типті диабеті бар қатысушылар 14 күн қатарынан күн сайын өмір сапасын бағалап отырды, ал үздіксіз глюкоза мониторлары олардың көрсеткіштерін жазып отырды. Топта 400 адам болды: 72%-ы 1 типті, 28%-ы 2 типті диабетпен ауырды, 55%-ы әйелдер, орташа жасы 47 (32–63 аралығында), орташа HbA1c деңгейі 7,6% болды.\n\nНәтижелер қызықты түрде аралас болды. Қант деңгейі қалыпты шекте (70–140 мг/дл) көбірек уақыт болған күндерден кейін келесі күні өмір сапасы жақсарды. Алайда глюкозаның ауытқуы көбірек болған күндер де келесі күні әл-ауқаттың жақсаруымен маңызды түрде байланысты болды. Алдыңғы күні 70 мг/дл-дан төмен немесе 180 мг/дл-дан жоғары уақыт статистикалық маңызды байланыс көрсеткен жоқ. Жақсы ұйқы мен жоғары энергия деңгейі де жақсы әл-ауқатпен бірге жүрді, ал сол күнгі глюкоза көрсеткіштері сол күнгі өмір сапасымен маңызды түрде байланыспады.\n\nАвторлар жұмыстың шектеулерін атап көрсетеді. Зерттеу себеп-салдар емес, байланыстарды анықтады және жоғары немесе төмен қант деңгейінің зиянсыз екенін немесе науқастардың глюкоза мақсаттарын тастауы керек екенін айтпайды. Олардың пікірінше, глюкоза деңгейінің әрбір көтерілуі мен төмендеуін тегістеуге тырысу психикалық күш талап етеді және тамаққа, қарым-қатынасқа және іс-әрекеттерге шектеулер әкелуі мүмкін, бұл әл-ауқатты төмендетеді. Олардың айтуынша, нәтижелер жақсы глюкоза бақылауы мен күнделікті өмірдегі жеке икемділік арасындағы теңгерімнің маңыздылығын көрсетеді. Мақалада жоспарланған кейінгі зерттеулер сипатталмаған.",
-    "de": "Am 7. Dezember 2026 berichtete ScienceDaily über Forschungsergebnisse, die auf der Jahrestagung der Europäischen Vereinigung für die Erforschung des Diabetes (EASD) in Mailand, Italien, vorgestellt wurden. Die Arbeit leitete Professor Dominic Ehrmann vom Forschungsinstitut FIDAM in Bad Mergentheim. Die zentrale Botschaft lautet: Menschen mit Diabetes könnten sich besser fühlen, wenn sie natürliche Schwankungen des Blutzuckers hinnehmen, solange die Werte in einem gesunden Bereich bleiben.\n\nDie Analyse stützte sich auf die PRO-MENTAL-Studie, die vom Deutschen Zentrum für Diabetesforschung (DZD) gefördert wurde. Teilnehmende mit Typ-1- oder Typ-2-Diabetes bewerteten 14 aufeinanderfolgende Tage lang täglich ihre Lebensqualität, während kontinuierliche Glukosemessgeräte ihre Werte erfassten. Die Gruppe umfasste 400 Personen: 72 % hatten Typ-1-Diabetes und 28 % Typ-2-Diabetes, 55 % waren Frauen, das Durchschnittsalter lag bei 47 Jahren (Spanne 32–63), und der mittlere HbA1c-Wert betrug 7,6 %.\n\nDie Ergebnisse fielen auf interessante Weise gemischt aus. Tage mit mehr Zeit im Normalbereich (70–140 mg/dl) gingen mit einer besseren Lebensqualität am Folgetag einher. Tage mit größeren Glukoseschwankungen waren jedoch ebenfalls signifikant mit einem verbesserten Wohlbefinden am nächsten Tag verbunden. Zeit unterhalb von 70 mg/dl oder oberhalb von 180 mg/dl am Vortag zeigte keinen statistisch bedeutsamen Zusammenhang. Besserer Schlaf und mehr Energie gingen ebenfalls mit einem besseren Wohlbefinden einher, während die Glukosewerte eines Tages nicht signifikant mit der Lebensqualität am selben Tag zusammenhingen.\n\nDie Autorinnen und Autoren betonen die Grenzen ihrer Arbeit. Die Studie fand Zusammenhänge, aber keine Ursache-Wirkung-Beziehungen, und sie legt nicht nahe, dass hohe oder niedrige Blutzuckerwerte harmlos sind oder dass Patientinnen und Patienten ihre Glukoseziele aufgeben sollten. Nach ihrer Einschätzung kann das Bestreben, jeden Anstieg und Abfall zu glätten, mentale Anstrengung erfordern und Einschränkungen bei Essen, sozialen Anlässen und Aktivitäten mit sich bringen, die das Wohlbefinden mindern könnten. Die Ergebnisse, so die Autorinnen und Autoren, sprechen für den Wert eines Gleichgewichts zwischen guter Blutzuckerkontrolle und persönlicher Flexibilität im Alltag. Der Artikel beschreibt keine geplanten Folgestudien.",
-    "es": "El 7 de diciembre de 2026, ScienceDaily informó sobre una investigación presentada en la reunión anual de la Asociación Europea para el Estudio de la Diabetes (EASD) en Milán, Italia. El trabajo fue dirigido por el profesor Dominic Ehrmann, del instituto de investigación FIDAM en Bad Mergentheim, Alemania. Su mensaje central es que las personas con diabetes podrían sentirse mejor si aceptan algunas oscilaciones naturales de la glucosa, siempre que sus niveles se mantengan dentro de un rango saludable.\n\nEl análisis se basó en el estudio PRO-MENTAL, financiado por el Centro Alemán de Investigación en Diabetes (DZD). Los participantes con diabetes tipo 1 o tipo 2 valoraron su calidad de vida cada día durante 14 días consecutivos, mientras los monitores continuos de glucosa registraban sus lecturas. El grupo estuvo formado por 400 personas: el 72 % tenía diabetes tipo 1 y el 28 % tipo 2, el 55 % eran mujeres, la edad media era de 47 años (rango 32–63) y la HbA1c media fue del 7,6 %.\n\nLos resultados fueron mixtos de una forma interesante. Los días con más tiempo en el rango normal (70–140 mg/dl) se asociaron con una mejor calidad de vida al día siguiente. Sin embargo, los días con mayor variabilidad de la glucosa también se vincularon de forma significativa con un mayor bienestar al día siguiente. El tiempo por debajo de 70 mg/dl o por encima de 180 mg/dl el día anterior no mostró una relación estadísticamente significativa. Dormir mejor y tener más energía también se relacionaron con un mayor bienestar, mientras que las lecturas de glucosa de un día no se vincularon significativamente con la calidad de vida ese mismo día.\n\nLos autores subrayan los límites del estudio. La investigación encontró asociaciones, no relaciones de causa y efecto, y no sugiere que la glucemia alta o baja sea inofensiva ni que los pacientes deban abandonar sus objetivos de glucosa. Según su propuesta, el esfuerzo por suavizar cada subida y bajada puede exigir un gran esfuerzo mental y traer restricciones en la comida, las situaciones sociales y las actividades, lo que podría reducir el bienestar. Los hallazgos, según los autores, apuntan al valor de equilibrar un buen control de la glucosa con la flexibilidad personal en la vida diaria. El artículo no describe estudios de seguimiento planificados."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участники исследования",
-      "en": "Study participants",
-      "kk": "Зерттеуге қатысушылар",
-      "de": "Studienteilnehmende",
-      "es": "Participantes del estudio"
-     },
-     "v": {
-      "ru": "400 человек с диабетом; 14 дней подряд ежедневной оценки качества жизни",
-      "en": "400 people with diabetes; daily quality-of-life ratings for 14 consecutive days",
-      "kk": "400 диабетті адам; 14 күн қатарынан күнделікті өмір сапасын бағалау",
-      "de": "400 Menschen mit Diabetes; tägliche Lebensqualitätsbewertung über 14 aufeinanderfolgende Tage",
-      "es": "400 personas con diabetes; valoración diaria de la calidad de vida durante 14 días consecutivos"
-     }
-    },
-    {
-     "k": {
-      "ru": "Нормальный диапазон глюкозы",
-      "en": "Normal glucose range",
-      "kk": "Глюкозаның қалыпты диапазоны",
-      "de": "Normaler Glukosebereich",
-      "es": "Rango normal de glucosa"
-     },
-     "v": {
-      "ru": "70–140 мг/дл",
-      "en": "70–140 mg/dl",
-      "kk": "70–140 мг/дл",
-      "de": "70–140 mg/dl",
-      "es": "70–140 mg/dl"
-     }
-    }
-   ],
-   "photoV": 2
-  },
-  {
-   "id": "nUVE_b2M9NQ",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:06:25.697Z",
-   "title": {
-    "ru": "Препарат от диабета неожиданно защищает от инфарктов и инсультов",
-    "en": "Diabetes drug reveals a surprising way to protect against heart attacks and strokes",
-    "kk": "Диабетке арналған дәрі инфаркт пен инсульттен қорғаудың күтпеген жолын көрсетті",
-    "de": "Diabetesmedikament zeigt überraschende Schutzwirkung gegen Herzinfarkt und Schlaganfall",
-    "es": "Un fármaco para la diabetes revela una forma sorprendente de proteger contra infartos y accidentes cerebrovasculares"
-   },
-   "text": {
-    "ru": "Исследование показывает, что препарат для лечения диабета может защищать сердце неожиданным путём.",
-    "en": "A study shows that a diabetes drug may protect the heart in an unexpected way.",
-    "kk": "Зерттеу диабетке арналған дәрінің жүректі күтпеген жолмен қорғай алатынын көрсетеді.",
-    "de": "Eine Studie zeigt, dass ein Diabetesmedikament das Herz auf unerwartete Weise schützen kann.",
-    "es": "Un estudio muestra que un fármaco para la diabetes puede proteger el corazón de una manera inesperada."
-   },
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201010143.htm",
-   "src": "Science Daily",
-   "photoQuery": "heart health stethoscope",
-   "photo": {
-    "id": "u_2nV0wnVubAA",
-    "url": "https://images.unsplash.com/photo-1690785884403-2bff26562857?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTB8fGhlYXJ0JTIwaGVhbHRoJTIwc3RldGhvc2NvcGV8ZW58MXwwfHx8MTc5NjczNjA0NXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Marek Studzinski",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-stethoscope-with-a-heart-on-top-of-it-2nV0wnVubAA?utm_source=dia_news&utm_medium=referral",
-    "alt": "a stethoscope with a heart on top of it"
-   },
-   "body": {
-    "ru": "Исследователи из Michigan Medicine (Мичиганский университет) сообщают, что препарат соталифлозин, одобренный FDA и продающийся под названием Inpefa, возможно защищает от инфарктов и инсультов, сдерживая чрезмерную активацию тромбоцитов — клеточных фрагментов крови, которые могут образовывать тромбы. Работа опубликована в Journal of Clinical Investigation; пресс-релиз университета датирован 6 декабря 2026 года.\n\nСоталифлозин относится к семейству ингибиторов SGLT. Большинство препаратов этого класса действуют преимущественно на белки SGLT2 в почках, а соталифлозин дополнительно блокирует белки SGLT1, встречающиеся в других органах. Клинические исследования уже связывали его со снижением ишемических событий, включая инфаркты и инсульты. Чтобы выяснить причину, команда сравнила его с эмпаглифлозином (Jardiance). В образцах крови здоровых добровольцев и людей с диабетом 2 типа соталифлозин подавлял активацию тромбоцитов, тогда как эмпаглифлозин почти не давал измеримого эффекта.\n\nУ мышей с повреждениями кровеносных сосудов соталифлозин снизил образование тромбов примерно на 60%, а эмпаглифлозин — лишь на 5–10%. Генетическое удаление SGLT1 из тромбоцитов уменьшило свертывание примерно на 40%, однако ни это, ни селективный по SGLT1 препарат мизаглифлозин не воспроизвели полного эффекта соталифлозина. Исследователи предполагают, что роль может играть SGLT1 в эндотелиальных клетках, выстилающих сосуды, но для проверки нужны дополнительные исследования.\n\nКоманда планирует изучить препарат у пациентов с хронической болезнью почек и фибрилляцией предсердий. Соталифлозин уже одобрен для взрослых с сердечной недостаточностью, диабетом 2 типа, хронической болезнью почек и другими факторами сердечно-сосудистого риска. Ограничения: данные о тромбах получены на мышах и в лабораторных тестах; два соавтора консультируют Lexicon Pharmaceuticals, которая также финансировала работу.",
-    "en": "Researchers at Michigan Medicine, part of the University of Michigan, report that sotagliflozin, an FDA-approved medication sold as Inpefa, may protect against heart attacks and strokes by calming overactive platelets, the small blood cell fragments that can form clots. The study was published in the Journal of Clinical Investigation; the university's release is dated December 6, 2026.\n\nSotagliflozin belongs to the SGLT inhibitor family. Most drugs in this class mainly act on SGLT2 proteins in the kidneys, whereas sotagliflozin also blocks SGLT1 proteins found in other organs. Clinical trials had already linked it to fewer ischemic events, including heart attacks and strokes. To find out why, the team compared it with empagliflozin (Jardiance). In blood samples from healthy volunteers and people with type 2 diabetes, sotagliflozin suppressed platelet activation, while empagliflozin had little or no measurable effect.\n\nIn mice with blood vessel injuries, sotagliflozin cut clot formation by roughly 60%, while empagliflozin reduced it by only 5–10%. Genetically removing SGLT1 from platelets lowered clotting by about 40%, yet neither this nor the SGLT1-selective drug mizagliflozin matched sotagliflozin's full effect. The team suspects SGLT1 in endothelial cells lining blood vessels may also play a role, but says more research is needed.\n\nThe researchers plan to examine the drug in patients with chronic kidney disease and atrial fibrillation. Sotagliflozin is already approved for adults with heart failure, type 2 diabetes, chronic kidney disease and other cardiovascular risk factors. Limitations include that the clot findings come from mice and laboratory tests, and that two co-authors have consulting ties to Lexicon Pharmaceuticals, which also provided funding for the work.",
-    "kk": "Мичиган университетінің Michigan Medicine зерттеушілері FDA мақұлдаған, Inpefa атауымен сатылатын соталифлозин препаратының инфаркт пен инсультten қорғауы мүмкін екенін хабарлайды. Препарат қанның ұю элементтері — тромбоциттердің шамадан тыс белсенденуін басады. Зерттеу Journal of Clinical Investigation журналында жарияланды; университет баспасөз хабарламасының күні — 2026 жылғы 6 желтоқсан.\n\nСоталифлозин SGLT тежегіштері тобына жатады. Осы топтың көптеген препараттары негізінен бүйректегі SGLT2 ақуыздарына әсер етеді, ал соталифлозин басқа ағзаларда кездесетін SGLT1 ақуыздарын да бөгейді. Клиникалық зерттеулер оның ишемиялық оқиғаларды, соның ішінде инфаркт пен инсультті азайтатынын бұрын көрсеткен. Себебін анықтау үшін топ оны эмпаглифлозинмен (Jardiance) салыстырды. Сау еріктілер мен 2 типті қант диабетімен ауыратын адамдардың қан үлгілерінде соталифлозин тромбоциттердің белсенденуін басты, ал эмпаглифлозинның өлшенетін әсері аз немесе мүлде болмады.\n\nҚан тамырлары зақымданған тышқандарда соталифлозин тромбтардың түзілуін шамамен 60%-ға азайтты, ал эмпаглифлозин бұл көрсеткішті тек 5–10%-ға төмендетті. Тромбоциттерден SGLT1-ді генетикалық жолмен алып тастау ұю процесін шамамен 40%-ға азайтты, бірақ не осы әдіс, не SGLT1-ді таңдамалы түрде бөгейтін мизаглифлозин соталифлозиннің толық әсерін қайталай алмады. Зерттеушілер қан тамырының ішкі қабатын құрайтын эндотелий жасушаларындағы SGLT1 те рөл атқаруы мүмкін деп болжайды, бірақ бұл үшін қосымша зерттеу қажет.\n\nТоп препаратты созылмалы бүйрек ауруы және жүрекшелер фибрилляциясы бар пациенттерде зерттеуді жоспарлап отыр. Соталифлозин жүрек жеткіліксіздігі, 2 типті қант диабеті, созылмалы бүйрек ауруы және басқа жүрек-қантамыр қауіп факторлары бар ересектерге мақұлданған. Шектеулер: тромбтар туралы деректер тышқандар мен зертханалық сынақтардан алынған; екі автордың Lexicon Pharmaceuticals компаниясымен консультациялық байланысы бар, ал бұл компания жұмысты қаржыландыруға да қатысқан.",
-    "de": "Forschende von Michigan Medicine, dem Gesundheitssystem der University of Michigan, berichten, dass Sotagliflozin, ein von der FDA zugelassenes Medikament, das unter dem Namen Inpefa verkauft wird, möglicherweise vor Herzinfarkten und Schlaganfällen schützt, indem es die übermäßige Aktivierung von Blutplättchen dämpft – winzige Zellbruchstücke im Blut, die Gerinnsel bilden können. Die Studie erschien im Journal of Clinical Investigation; die Mitteilung der Universität ist auf den 6. Dezember 2026 datiert.\n\nSotagliflozin gehört zur Gruppe der SGLT-Hemmer. Die meisten Mittel dieser Klasse wirken vor allem auf SGLT2-Proteine in den Nieren, während Sotagliflozin zusätzlich SGLT1-Proteine blockiert, die in anderen Organen vorkommen. Klinische Studien hatten bereits einen Zusammenhang mit weniger ischämischen Ereignissen, darunter Herzinfarkte und Schlaganfälle, gezeigt. Um die Ursache zu klären, verglich das Team den Wirkstoff mit Empagliflozin (Jardiance). In Blutproben gesunder Freiwilliger und von Menschen mit Typ-2-Diabetes unterdrückte Sotagliflozin die Aktivierung der Blutplättchen, während Empagliflozin kaum oder keinen messbaren Effekt zeigte.\n\nBei Mäusen mit Gefäßverletzungen senkte Sotagliflozin die Gerinnselbildung um etwa 60 Prozent, Empagliflozin dagegen nur um 5–10 Prozent. Das genetische Entfernen von SGLT1 aus den Blutplättchen verringerte die Gerinnung um rund 40 Prozent, doch weder dies noch der SGLT1-selektive Wirkstoff Mizagliflozin erreichte die volle Wirkung von Sotagliflozin. Die Forschenden vermuten, dass auch SGLT1 in den Endothelzellen der Gefäßwand eine Rolle spielt; dafür seien weitere Untersuchungen nötig.\n\nAls Nächstes möchte das Team das Medikament bei Menschen mit chronischer Nierenerkrankung und Vorhofflimmern untersuchen. Sotagliflozin ist bereits für Erwachsene mit Herzinsuffizienz, Typ-2-Diabetes, chronischer Nierenerkrankung und weiteren kardiovaskulären Risikofaktoren zugelassen. Einschränkend gilt: Die Daten zu den Gerinnseln stammen aus Mausversuchen und Laborarbeiten. Zwei Co-Autoren haben Beratungsverhältnisse mit Lexicon Pharmaceuticals, das die Arbeit zudem mitfinanziert hat.",
-    "es": "Investigadores de Michigan Medicine, de la Universidad de Míchigan, informan de que el sotagliflozino, un medicamento aprobado por la FDA y comercializado como Inpefa, podría proteger frente a infartos y accidentes cerebrovasculares al frenar la activación excesiva de las plaquetas, fragmentos celulares de la sangre que pueden formar coágulos. El estudio se publicó en el Journal of Clinical Investigation; el comunicado de la universidad lleva fecha del 6 de diciembre de 2026.\n\nEl sotagliflozino pertenece a la familia de inhibidores SGLT. La mayoría de fármacos de esta clase actúa sobre todo en las proteínas SGLT2 de los riñones, mientras que el sotagliflozino bloquea también las proteínas SGLT1 presentes en otros órganos. Los ensayos clínicos ya lo habían relacionado con menos episodios isquémicos, incluidos infartos e ictus. Para averiguar el motivo, el equipo lo comparó con la empagliflozina (Jardiance). En muestras de sangre de voluntarios sanos y de personas con diabetes tipo 2, el sotagliflozino suprimió la activación plaquetaria, mientras que la empagliflozina apenas tuvo un efecto medible o no tuvo ninguno.\n\nEn ratones con lesiones en los vasos sanguíneos, el sotagliflozino redujo la formación de coágulos en aproximadamente un 60 %, frente a solo un 5–10 % con la empagliflozina. Eliminar genéticamente SGLT1 de las plaquetas disminuyó la coagulación en torno a un 40 %, pero ni eso ni el mizagliflozino, que bloquea selectivamente SGLT1, reprodujo el efecto completo del sotagliflozino. Los investigadores sospechan que las proteínas SGLT1 de las células endoteliales que recubren los vasos también podrían influir, aunque se necesita más investigación.\n\nEl equipo prevé estudiar el fármaco en pacientes con enfermedad renal crónica y fibrilación auricular. El sotagliflozino ya está aprobado para adultos con insuficiencia cardíaca, diabetes tipo 2, enfermedad renal crónica y otros factores de riesgo cardiovascular. Como limitaciones, los datos sobre coágulos proceden de ratones y pruebas de laboratorio, y dos coautores tienen vínculos de consultoría con Lexicon Pharmaceuticals, empresa que también financió parte del trabajo."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Снижение образования тромбов у мышей с повреждением сосудов под действием соталифлозина",
-      "en": "Reduction in clot formation in injured-vessel mice with sotagliflozin",
-      "kk": "Соталифлозин әсерінен зақымданған қан тамырлы тышқандарда тромб түзілуінің төмендеуі",
-      "de": "Verringerung der Gerinnselbildung bei verletzten Gefäßen von Mäusen unter Sotagliflozin",
-      "es": "Reducción de la formación de coágulos en ratones con lesiones vasculares tratados con sotagliflozino"
-     },
-     "v": {
-      "ru": "около 60%",
-      "en": "about 60%",
-      "kk": "шамамен 60%",
-      "de": "etwa 60 Prozent",
-      "es": "aproximadamente un 60 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Снижение образования тромбов под действием эмпаглифлозина в тех же опытах",
-      "en": "Reduction in clot formation with empagliflozin in the same experiments",
-      "kk": "Осы тәжірибелерде эмпаглифлозин әсерінен тромб түзілуінің төмендеуі",
-      "de": "Verringerung der Gerinnselbildung mit Empagliflozin in denselben Versuchen",
-      "es": "Reducción de la formación de coágulos con empagliflozina en los mismos experimentos"
-     },
-     "v": {
-      "ru": "5–10%",
-      "en": "5–10%",
-      "kk": "5–10%",
-      "de": "5–10 Prozent",
-      "es": "5–10 %"
-     }
-    }
-   ],
-   "photoV": 2
-  },
-  {
-   "id": "nNVUT9vYz01",
-   "cat": "devices",
-   "stage": "results",
-   "date": "2026-12-07",
-   "added": "2026-12-08T10:06:25.697Z",
-   "title": {
-    "ru": "Ранние данные подтверждают пользу CGM при гестационном диабете",
-    "en": "Early data support CGM in gestational diabetes",
-    "kk": "Алғашқы деректер гестациялық диабетте CGM пайдасын растайды",
-    "de": "Frühe Daten stützen den Einsatz von CGM bei Schwangerschaftsdiabetes",
-    "es": "Datos preliminares respaldan el uso de CGM en la diabetes gestacional"
-   },
-   "text": {
-    "ru": "Первые результаты указывают на возможную пользу систем непрерывного мониторинга глюкозы при гестационном диабете.",
-    "en": "Early results point to possible benefits of continuous glucose monitoring in gestational diabetes.",
-    "kk": "Алғашқы нәтижелер гестациялық диабетте үздіксіз қант мониторингінің пайдасы болуы мүмкін екенін көрсетеді.",
-    "de": "Erste Ergebnisse deuten auf mögliche Vorteile der kontinuierlichen Glukosemessung bei Schwangerschaftsdiabetes hin.",
-    "es": "Los primeros resultados apuntan a posibles beneficios de la monitorización continua de glucosa en la diabetes gestacional."
-   },
-   "url": "https://www.medscape.com/viewarticle/early-data-support-cgm-gestational-diabetes-2026a1001b3x",
-   "src": "Medscape",
-   "photoQuery": "glucose sensor patch close-up",
-   "photo": {
-    "id": "u_tIEsUnmLaKY",
-    "url": "https://images.unsplash.com/photo-1776761916500-f639da084b7b?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8Z2x1Y29zZSUyMHNlbnNvciUyMHBhdGNoJTIwY2xvc2UtdXB8ZW58MXwwfHx8MTc5NjczNjA0N3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Salahuddin Ahmed",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-yellow-medical-sensor-attached-to-a-persons-arm-tIEsUnmLaKY?utm_source=dia_news&utm_medium=referral",
-    "alt": "A yellow medical sensor attached to a person's arm"
-   },
-   "bodyTried": true,
-   "body": {
-    "ru": "На конференции Diabetes Canada и Канадского общества эндокринологии и метаболизма (CSEM) 2026 года в Ванкувере акушер-гинеколог, специализирующийся на диабете, заявила, что непрерывный мониторинг глюкозы (CGM) может принести пользу женщинам с гестационным диабетом во время беременности и после родов.\n\nДоказательной базы пока недостаточно, чтобы разрабатывать клинические рекомендации по применению CGM в этой группе. Новые исследования указывают, что датчики могут дать врачам более ясную картину динамики глюкозы в течение беременности и помочь пациенткам следить за ней. По словам спикера, данные указывают на возможное улучшение уровня глюкозы при использовании CGM, однако их недостаточно, чтобы определить, какие показатели нужны для улучшения исходов.\n\nВ исследовании с участием 50 женщин с гестационным диабетом 88% предпочли CGM самоконтролю. В опубликованном абстракте отмечено, что у части участниц возникали трудности: тревога за уровень глюкозы, нарушение сна, «усталость от сигналов тревоги» и проблемы с данными.\n\nПока что, по словам спикера, для пациенток с гестационным диабетом по-прежнему основным остается контроль с помощью прокалывания пальца, и его следует предлагать всем.",
-    "en": "At the Diabetes Canada and Canadian Society of Endocrinology and Metabolism (CSEM) Professional Conference 2026 in Vancouver, an obstetrician-gynecologist who specializes in diabetes said continuous glucose monitoring (CGM) may offer benefits for women with gestational diabetes during and after pregnancy.\n\nEvidence is not yet strong enough to support guidelines for CGM use in this group. Emerging research suggests that sensors could give clinicians a clearer picture of glucose patterns during pregnancy and help patients track them. The speaker said glucose levels may improve with CGM, but the data are not yet sufficient to define which metrics lead to better outcomes.\n\nIn a study of 50 women with gestational diabetes, 88% preferred CGM to self-monitoring. The abstract reporting the results noted difficulties for some participants, including worry about glucose levels, sleep disruption, alarm fatigue and data problems.\n\nFor now, the speaker said fingerstick testing remains the standard approach and should still be offered to patients with gestational diabetes.",
-    "kk": "Diabetes Canada және Канада эндокринология және метаболизм қоғамының (CSEM) 2026 жылғы кәсіби конференциясында Ванкуверде диабетке маманданған акушер-гинеколог гестациялық диабеті бар әйелдерге үздіксіз глюкозаны бақылау (CGM) жүктілік кезінде және одан кейін пайда әкелуі мүмкін екенін айтты.\n\nБұл топта CGM қолдануға арналған клиникалық ұсынымдар жасауға дәлелдер әлі жеткіліксіз. Жаңа зерттеулер датчиктер дәрігерлерге жүктілік кезіндегі глюкоза динамикасын анығырақ көрсетіп, пациенттерге оны бақылауға көмектесуі мүмкін екенін көрсетеді. Спикердің айтуынша, деректер CGM қолданғанда глюкоза деңгейі жақсаруы мүмкін екенін көрсетеді, бірақ нәтижелерді жақсартатын көрсеткіштерді анықтауға деректер әлі жеткіліксіз.\n\n50 гестациялық диабеті бар әйелдің қатысуымен жүргізілген зерттеуде 88% өзін-өзі бақылауға қарағанда CGM-ді таңдаған. Нәтижелерді көрсететін абстрактіде кейбір қатысушыларда қиындықтар болғаны атап өтілген: глюкоза деңгейіне алаңдау, ұйқының бұзылуы, дабыл сигналдарынан шаршау және деректер мәселелері.\n\nҚазірғі уақытта спикердің айтуынша, гестациялық диабеті бар пациенттер үшін негізгі тәсіл әлі де бармақты тескізіп қанды тексеру болып қала береді және ол пациенттерге ұсынылуы тиіс.",
-    "de": "Auf der Professional Conference 2026 von Diabetes Canada und der Canadian Society of Endocrinology and Metabolism (CSEM) in Vancouver sagte eine auf Diabetes spezialisierte Gynäkologin und Geburtshelferin, dass die kontinuierliche Glukosemessung (CGM) Frauen mit Gestationsdiabetes während und nach der Schwangerschaft nützen könnte.\n\nDie Datenlage reicht noch nicht aus, um Leitlinien für den CGM-Einsatz bei dieser Gruppe zu erstellen. Neue Forschung deutet darauf hin, dass Sensoren Ärztinnen und Ärzten ein klareres Bild der Glukosemuster in der Schwangerschaft verschaffen und Patientinnen beim Verfolgen helfen könnten. Die Sprecherin sagte, Daten sprächen dafür, dass sich die Glukosewerte mit CGM verbessern können. Für die Frage, welche Messgrößen zu besseren Ergebnissen führen, reichen die Daten jedoch noch nicht aus.\n\nIn einer Studie mit 50 Frauen mit Gestationsdiabetes bevorzugten 88 % die CGM gegenüber der Selbstkontrolle. Im Abstract zu den Ergebnissen wurden Schwierigkeiten für einen Teil der Teilnehmerinnen genannt, darunter Sorgen um die Glukosewerte, Schlafstörungen, Alarmmüdigkeit und Probleme mit den Daten.\n\nDerzeit, so die Sprecherin, bleibe die Fingerstichmessung der übliche Weg und solle Patientinnen mit Gestationsdiabetes weiterhin angeboten werden.",
-    "es": "En el Diabetes Canada y la Canadian Society of Endocrinology and Metabolism (CSEM) Professional Conference 2026, celebrado en Vancouver, una obstetra-ginecóloga especializada en diabetes afirmó que la monitorización continua de glucosa (CGM) podría aportar beneficios a las mujeres con diabetes gestacional durante y después del embarazo.\n\nLa evidencia aún no es suficiente para elaborar guías de uso de la CGM en este grupo. Las investigaciones emergentes sugieren que los sensores podrían dar a los clínicos una visión más clara de los patrones de glucosa durante el embarazo y ayudar a las pacientes a seguirlos. La ponente indicó que los niveles de glucosa podrían mejorar con la CGM, pero los datos todavía no bastan para definir qué métricas conducen a mejores resultados.\n\nEn un estudio con 50 mujeres con diabetes gestacional, el 88 % prefirió la CGM frente a la automonitorización. El resumen que recoge los resultados señaló dificultades para algunas participantes, como la preocupación por los niveles de glucosa, la alteración del sueño, la fatiga por las alarmas y los problemas con los datos.\n\nPor ahora, según la ponente, la medición con punción en el dedo sigue siendo el método habitual y debe seguir ofreciéndose a las pacientes con diabetes gestacional."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участницы исследования",
-      "en": "Study participants",
-      "kk": "Зерттеу қатысушылары",
-      "de": "Studienteilnehmerinnen",
-      "es": "Participantes del estudio"
-     },
-     "v": {
-      "ru": "50 женщин с гестационным диабетом; 88% предпочли CGM самоконтролю",
-      "en": "50 women with gestational diabetes; 88% preferred CGM over self-monitoring",
-      "kk": "Гестациялық диабеті бар 50 әйел; 88% CGM-ді өзін-өзі бақылауға қарағанда таңдаған",
-      "de": "50 Frauen mit Gestationsdiabetes; 88 % bevorzugten CGM gegenüber Selbstkontrolle",
-      "es": "50 mujeres con diabetes gestacional; el 88 % prefirió la CGM a la automonitorización"
-     }
-    }
-   ],
-   "photoV": 2
-  },
-  {
    "id": "cure-katie-beth-hand",
    "cat": "cure",
    "stage": "results",
@@ -3138,6 +3114,42 @@ const DIA_NEWS={
   }
  ],
  "seen": [
+  "https://thelimbic.com/endocrinology/aussie-pilot-shifts-islet-transplants-from-liver-to-the-arm/",
+  "австралийский пилотный проект переносит пересадку островковых клеток из печени в руку",
+  "australian pilot moves islet transplants from the liver to the arm",
+  "https://bioengineer.org/bile-acid-sensor-and-epigenetic-reader-jointly-protect-insulin-cells-in-mice/",
+  "датчик желчных кислот и эпигенетический регулятор вместе защищают инсулинпродуцирующие клетки у мышей",
+  "bile acid sensor and epigenetic reader jointly protect insulin producing cells in mice",
+  "https://www.diabetesincontrol.com/peptide-therapy-for-prediabetes/",
+  "пептидная терапия при преддиабете что показало новое исследование",
+  "peptide therapy for prediabetes what a new trial reveals",
+  "https://diabetestimes.co.uk/southmead-hospital-is-first-uk-site-to-recruit-a-patient-to-international-diabetes-study/",
+  "больница саутмид стала первым британским центром где записали пациента в международное исследование диабета",
+  "southmead hospital becomes first uk site to recruit a patient into international diabetes study",
+  "https://medicaldialogues.in/nephrology/news/cite-study-finds-32-percent-of-indian-patients-with-type-2-diabetes-have-chronic-kidney-disease-185031",
+  "исследование cite у 32 индийских пациентов с диабетом 2 типа есть хроническая болезнь почек",
+  "cite study finds 32 of indian patients with type 2 diabetes have chronic kidney disease",
+  "https://ua.news/ru/dovkolo-svitu/ogliad-ne-viiaviv-zrostannia-riziku-vad-rozvitku-pislia-rannogo-priiomu-likiv-vid-diabetu-news-medical",
+  "обзор раннее применение glp 1 не связано с повышенным риском врождённых пороков",
+  "review early glp 1 use not linked to higher risk of birth defects",
+  "https://ufacitynews.ru/around/192375-prokuratura-zastavila-bolnicu-vydat-malchiku-s-diabetom-polozhennye-medizdelija.html",
+  "прокуратура заставила больницу выдать мальчику с диабетом положенные медизделия",
+  "prosecutors force hospital to provide boy with diabetes the medical devices he is entitled to",
+  "https://sterlegrad.ru/incidents/230748-materi-malchika-s-diabetom-iz-salavata-vernuli-12-tysyach-rubley-za-medizdeliya.html",
+  "матери мальчика с диабетом из салавата вернули 12 тысяч рублей за медизделия",
+  "mother of boy with diabetes from salavat gets 12 000 rubles back for medical devices",
+  "https://voronezhnews.ru/fn_2015112.html",
+  "путин поручил разобраться с перебоями в выдаче льготных лекарств инсулин тест полоски и препараты для онкобольных",
+  "putin orders review of interruptions in issuing subsidized medicines including insulin and test strips",
+  "https://atvmedia.ru/news/health/82153",
+  "врачи ставрополья спасают диабетиков от ампутации стопы",
+  "stavropol doctors help diabetes patients avoid foot amputation",
+  "https://vechor.ru/society/v-bolkhove-nachali-provodit-zanyatiya-dlya-patsientov-s-diabetom",
+  "в болхове начали проводить занятия для пациентов с диабетом",
+  "classes for patients with diabetes begin in bolkhov",
+  "https://tverigrad.ru/publication/premiju-vrach-s-bolshoj-bukvy-v-2027-godu-vruchat-za-kachestvo-pomoshhi-pacientam-s-saharnym-diabetom/",
+  "премию врач с большой буквы в 2027 году вручат за качество помощи пациентам с сахарным диабетом",
+  "doctor with a capital letter award in 2027 to recognize quality of care for patients with diabetes",
   "https://www.vedomosti.ru/press_releases/2026/12/09/v-oez-tehnopolis-moskva-budut-vipuskat-sovremennii-preparat-ot-diabeta",
   "в оэз технополис москва начнут выпускать современный препарат от диабета",
   "technopolis moscow special economic zone to produce a modern diabetes drug",
@@ -3150,7 +3162,7 @@ const DIA_NEWS={
   "https://medicaldialogues.in/diabetes-endocrinology/news/multiancestry-polygenic-risk-scores-may-improve-early-prediction-of-type-2-diabetes-suggests-study-184885",
   "полигенные риск оценки нескольких популяций могут улучшить раннее выявление диабета 2 типа",
   "multiancestry polygenic risk scores may improve early prediction of type 2 diabetes",
-  "https://haipo.co.il/ru/item/668116",
+  "https://www.ynetnews.com/health_science/article/hy3yc9bxqx",
   "еженедельные инъекции инсулина вместо ежедневных новый подход к лечению диабета",
   "weekly insulin injections instead of daily a new approach to diabetes treatment",
   "https://on.od.ua/2026/12/09/nardep-iz-odessy-goncharenko-prizval-minzdrav-vvesti-kompensaciyu-stoimosti-medizdelij-dlya-lyudej-s-diabetom-342377/",
@@ -3204,6 +3216,25 @@ const DIA_NEWS={
   "https://media.market.us/tubeless-insulin-pump-market-news/",
   "рынок безтрубочных инсулиновых помп к 2035 году достигнет 15 2 млрд долларов",
   "tubeless insulin pump market to reach us 15 2 billion by 2035",
+  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
+  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
+  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
+  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
+  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
+  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
+  "https://investors.vrtx.com/node/35101/pdf",
+  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
+  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
+  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
+  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
+  "islet transplants with tegoprubart all 12 participants are living without insulin",
+  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
+  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
+  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
+  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
+  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
+  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
+  "https://haipo.co.il/ru/item/668116",
   "https://sud.ua/ru/news/sudova-praktyka/379684-cholovika-z-tsukrovym-diabetom-i-vyrazkoiu-shlunku-mobilizuvaly-nastupnoho-dnia-pislia-vlk-sud-vyznav-nezakonnym-vysnovok-pro-prydatnist",
   "суд признал незаконным заключение о годности мужчины с диабетом мобилизованного после ввк",
   "court rules fitness conclusion for man with diabetes and stomach ulcer unlawful",
@@ -3240,24 +3271,6 @@ const DIA_NEWS={
   "https://www.medscape.com/viewarticle/early-data-support-cgm-gestational-diabetes-2026a1001b3x",
   "ранние данные подтверждают пользу cgm при гестационном диабете",
   "early data support cgm in gestational diabetes",
-  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
-  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
-  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
-  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
-  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
-  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
-  "https://investors.vrtx.com/node/35101/pdf",
-  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
-  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
-  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
-  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
-  "islet transplants with tegoprubart all 12 participants are living without insulin",
-  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
-  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
-  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
-  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
-  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
-  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://www.news-medical.net/news/20261207/A-simple-statistical-model-rivals-complex-AI-in-spotting-possible-type-2-diabetes.aspx",
   "простая статистическая модель не уступает сложному ии в выявлении диабета 2 типа",
   "simple statistical model rivals complex ai in spotting possible type 2 diabetes",
