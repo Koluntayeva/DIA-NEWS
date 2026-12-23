@@ -7,8 +7,878 @@
    events[]: {name, start, end?, place?, url?}: the conference calendar. Empty hides it. */
 const DIA_NEWS={
  "demo": false,
- "updated": "2026-12-22T09:00:10.803Z",
+ "updated": "2026-12-23T08:52:05.512Z",
  "items": [
+  {
+   "id": "nlUVT9vYz01",
+   "cat": "community",
+   "stage": "community",
+   "date": "2026-12-23",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "Свыше 12 тысяч жителей Вологодчины прошли обучение в школах сахарного диабета",
+    "en": "Over 12,000 Residents of the Vologda Region Trained in Diabetes Schools",
+    "kk": "Вологда облысында қант диабеті мектептерінде 12 мыңнан астам адам оқудан өтті",
+    "de": "Über 12.000 Einwohner der Region Wologda haben Diabetes-Schulungen absolviert",
+    "es": "Más de 12 000 residentes de la región de Vologda se han formado en escuelas de diabetes"
+   },
+   "text": {
+    "ru": "В Вологодской области более 12 тысяч человек прошли обучение в школах сахарного диабета.",
+    "en": "More than 12,000 people in the Vologda Region have completed training in diabetes schools.",
+    "kk": "Вологда облысында 12 мыңнан astam адам қант диабеті мектептерінде оқудан өтті.",
+    "de": "In der Region Wologda haben mehr als 12.000 Menschen eine Schulung an Diabetesschulen absolviert.",
+    "es": "Más de 12 000 personas en la región de Vologda han completado la formación en escuelas de diabetes."
+   },
+   "url": "https://www.severinfo.ru/society/93265-svyshe-12-tysjach-grazhdan-proshli-obuchenie-v-shkolah-saharnogo-diabeta-na-vologodchine.html",
+   "src": "СеверИнфо",
+   "photoQuery": "blood glucose meter",
+   "local": true,
+   "photo": {
+    "id": "u_ZJaK9jQXeDA",
+    "url": "https://images.unsplash.com/photo-1624454002429-40ed87a5ec04?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8Z2x1Y29zZSUyMG1ldGVyJTIwdGVzdCUyMHN0cmlwc3xlbnwxfDB8fHwxNzk4MDE1OTI4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Towfiqu barbhuiya",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/white-digital-device-beside-white-pen-ZJaK9jQXeDA?utm_source=dia_news&utm_medium=referral",
+    "alt": "white digital device beside white pen"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "В Вологодской области на системной основе действует комплекс мер по борьбе с сахарным диабетом. В городах и округах региона работают 22 специализированные школы, где основное внимание уделяют просвещению жителей о диабете и преддиабете. Заголовок публикации сообщает, что обучение в этих школах прошли свыше 12 тысяч человек.\n\nВ материале поясняется разница между двумя состояниями. При гипергликемии содержание глюкозы в крови выходит за верхнюю границу нормы, и со временем страдают сосуды и внутренние органы. При гипогликемии, наоборот, уровень глюкозы опускается ниже нормальных значений. В тексте подчёркивается, что оба состояния требуют внимания и обсуждения с врачом, а симптомы нельзя игнорировать.\n\nСпециалисты советуют не пропускать диспансеризацию, где берутся анализы, позволяющие вовремя заметить отклонения. При повторяющейся слабости или резких упадках сил стоит обратиться к терапевту. Питание и лекарства без назначения врача менять не следует. Подробности о правильном питании можно получить в ближайшей школе сахарного диабета по месту жительства.\n\nРабота ведётся в рамках национального проекта «Продолжительная и активная жизнь». Публикация не содержит данных о числе больных в регионе, динамике заболеваемости или результатах обучения, а также не описывает дальнейших шагов программы. Материал опубликован ИА «СеверИнфо» 23 декабря 2026 года.",
+    "en": "The Vologda Region is carrying out a set of measures against diabetes on an ongoing basis. Its cities and districts host 22 specialized diabetes schools focused on educating residents about diabetes and prediabetes. The headline reports that more than 12,000 residents have completed training in these schools.\n\nThe article explains the difference between two conditions. In hyperglycemia, blood glucose rises above the normal range, and over time blood vessels and organs suffer. In hypoglycemia, glucose falls below normal levels. The piece stresses that both conditions call for attention and a discussion with a doctor, and that symptoms should not be ignored.\n\nSpecialists advise not skipping routine health checkups, which include tests that can flag deviations early. Repeated weakness or sudden drops in energy warrant a visit to a therapist. Diet and medication should not be changed without a doctor's prescription. More information on proper nutrition is available at the nearest diabetes school based on place of residence.\n\nThe work is part of the national project \"Long and Active Life\". The report does not give figures on the number of patients in the region, trends in incidence, or training outcomes, and it does not describe any next steps. The material was published by the SeverInfo news agency on 23 December 2026.",
+    "kk": "Вологда облысында қант диабетіне қарсы шаралар кешені жүйелі түрде жүзеге асырылуда. Өңір қалалары мен округтерінде халыққа диабет пен преддиабет туралы түсіндіруге баса назар аударатын 22 мамандандырылған мектеп жұмыс істейді. Мақала тақырыбында 12 мыңнан астам тұрғынның осы мектептерде оқудан өткені айтылған.\n\nМатериалда екі жағдайдың айырмашылығы түсіндіріледі. Гипергликемия кезінде қандағы глюкоза қалыпты шектен жоғарылайды, уақыт өте келе тамырлар мен ағзалар зардап шегеді. Гипогликемияда, керісінше, глюкоза деңгейі қалыпты мәннен төмендейді. Материалда екі жағдай да назар аударуды және дәрігермен талқылауды қажет ететіні, симптомдарды елеусіз қалдыруға болмайтыны атап өтіледі.\n\nМамандар медициналық тексеруден өтуді тастамауға кеңес береді, себебі оған ауытқуларды уақытында байқауға көмектесетін талдаулар кіреді. Қайталанатын әлсіздік немесе күштің кенет төмендеуі болса, терапевтке қаралу керек. Дәрігердің тағайындауынсыз тамақтануды немесе дәрі-дәрмектерді өзгертуге болмайды. Дұрыс тамақтану туралы толығырақ мәлімет тұрғылықты жердегі ең жақын қант диабеті мектебінен алынуы мүмкін.\n\nЖұмыс «Ұзақ және белсенді өмір» ұлттық жобасы аясында жүргізіледі. Жарияланымда өңірдегі науқастар саны, сырқаттанушылық динамикасы немесе оқу нәтижелері туралы деректер жоқ, сондай-ақ бағдарламаның келесі қадамдары сипатталмаған. Материалды «СеверИнфо» ақпарат агенттігі 2026 жылғы 23 желтоқсанда жариялады.",
+    "de": "In der Region Wologda werden laufend Maßnahmen gegen Diabetes umgesetzt. In den Städten und Landkreisen gibt es 22 spezialisierte Schulen, die vor allem über Diabetes und Prädiabetes aufklären. Die Überschrift nennt mehr als 12.000 Einwohner, die an diesen Schulen eine Schulung absolviert haben.\n\nDer Beitrag erklärt den Unterschied zwischen zwei Zuständen. Bei einer Hyperglykämie steigt der Blutzucker über den Normbereich, und mit der Zeit werden Gefäße und Organe geschädigt. Bei einer Hypoglykämie sinkt der Glukosewert dagegen unter das normale Niveau. Laut Text verlangen beide Zustände Aufmerksamkeit und ein Gespräch mit dem Arzt; Symptome sollten nicht ignoriert werden.\n\nFachleute raten, die ärztlichen Vorsorgeuntersuchungen mit Blutuntersuchungen nicht auszulassen, denn so lassen sich Abweichungen frühzeitig erkennen. Bei wiederholter Schwäche oder plötzlichen Einbrüchen der Energie sollte man eine Hausarztpraxis aufsuchen. Ernährung und Medikamente sollten nicht ohne ärztliche Verordnung verändert werden. Weitere Informationen zur richtigen Ernährung gibt es an der nächstgelegenen Diabetesschule am Wohnort.\n\nDie Arbeit läuft im Rahmen des nationalen Projekts „Langes und aktives Leben“. Der Bericht enthält keine Angaben zur Zahl der Erkrankten in der Region, zur Entwicklung der Erkrankungszahlen oder zu den Ergebnissen der Schulungen und beschreibt keine nächsten Schritte. Das Material wurde am 23. Dezember 2026 von der Nachrichtenagentur SeverInfo veröffentlicht.",
+    "es": "La región de Vologda aplica de forma continua un conjunto de medidas contra la diabetes. En sus ciudades y distritos funcionan 22 escuelas especializadas, centradas en informar a la población sobre la diabetes y la prediabetes. El titular indica que más de 12 000 residentes han completado la formación en estas escuelas.\n\nEl texto aclara la diferencia entre dos situaciones. En la hiperglucemia, la glucosa en sangre supera el rango normal y, con el tiempo, daña vasos sanguíneos y órganos. En la hipoglucemia, en cambio, el nivel de glucosa cae por debajo de lo normal. Según el material, ambas situaciones requieren atención y consulta con el médico, y no conviene ignorar los síntomas.\n\nLos especialistas aconsejan no saltarse los chequeos médicos periódicos, que incluyen análisis capaces de detectar desviaciones a tiempo. Ante debilidad repetida o caídas bruscas de energía, conviene acudir a un terapeuta. No se deben cambiar la alimentación ni los medicamentos sin receta médica. Más información sobre una alimentación adecuada puede obtenerse en la escuela de diabetes más cercana al domicilio.\n\nLa iniciativa forma parte del proyecto nacional «Vida larga y activa». La nota no ofrece cifras sobre el número de pacientes de la región, la evolución de los casos ni los resultados de la formación, y tampoco describe próximos pasos. El material fue publicado por la agencia SeverInfo el 23 de diciembre de 2026."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Специализированные школы сахарного диабета в регионе",
+      "en": "Specialized diabetes schools in the region",
+      "kk": "Өңірдегі мамандандырылған қант диабеті мектептері",
+      "de": "Spezialisierte Diabetesschulen in der Region",
+      "es": "Escuelas especializadas de diabetes en la región"
+     },
+     "v": {
+      "ru": "22",
+      "en": "22",
+      "kk": "22",
+      "de": "22",
+      "es": "22"
+     }
+    },
+    {
+     "k": {
+      "ru": "Прошли обучение в школах (по данным заголовка)",
+      "en": "Completed training in the schools (per headline)",
+      "kk": "Мектептерде оқудан өткендер (тақырып бойынша)",
+      "de": "Schulungsteilnehmer an den Schulen (laut Überschrift)",
+      "es": "Personas que completaron la formación (según el titular)"
+     },
+     "v": {
+      "ru": "свыше 12 тысяч человек",
+      "en": "more than 12,000 people",
+      "kk": "12 мыңнан астам адам",
+      "de": "mehr als 12.000 Personen",
+      "es": "más de 12 000 personas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "na3c_b2M9NQ",
+   "cat": "research",
+   "stage": "report",
+   "date": "2026-12-23",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "Тревожная тенденция: в Амурской области у детей выявляют диабет, характерный для взрослых",
+    "en": "Alarming Trend: Children in Amur Region Diagnosed with Adult-Type Diabetes",
+    "kk": "Алаңдатарлық үрдіс: Амур облысында балаларда ересектерге тән қант диабеті анықталуда",
+    "de": "Alarmierender Trend: Kinder in der Region Amur mit Diabetes diagnostiziert, der bei Erwachsenen typisch ist",
+    "es": "Tendencia preocupante: en la región de Amur se detecta diabetes propia de adultos en niños"
+   },
+   "text": {
+    "ru": "В Амурской области у детей всё чаще выявляют диабет 2 типа, который раньше считался характерным для взрослых.",
+    "en": "In the Amur Region, type 2 diabetes, traditionally seen in adults, is increasingly being detected in children.",
+    "kk": "Амур облысында бұрын ересектерге тән саналған 2 типті қант диабеті балаларда жиі анықталуда.",
+    "de": "In der Region Amur wird Typ-2-Diabetes, der traditionell bei Erwachsenen auftritt, zunehmend bei Kindern festgestellt.",
+    "es": "En la región de Amur se detecta cada vez más diabetes tipo 2, tradicionalmente propia de adultos, en niños."
+   },
+   "url": "https://www.amur.life/news/2026/12/23/trevozhnaya-tendenciya-v-amurskoy-oblasti-u-detey-stali-vyyavlyat-diabet-vzroslyh",
+   "src": "Amur.life",
+   "photoQuery": "glucose test strips",
+   "local": true,
+   "photoTried": true,
+   "body": {
+    "ru": "В Амурской области медики фиксируют рост числа детей с сахарным диабетом. Сейчас врачи наблюдают 336 юных пациентов. Большинство из них болеет диабетом 1 типа, однако у троих детей выявили диабет 2 типа, который раньше редко связывали с детским возрастом. В материале не приводятся данные о динамике этих показателей в предыдущие годы.\n\nПо описанию в статье, при диабете 2 типа организм продолжает вырабатывать инсулин, но клетки хуже на него реагируют, и сахар в крови постепенно растёт. У подростков этот процесс может ускоряться из-за гормональной перестройки, а лишний вес добавляет нагрузку. На ранней стадии болезнь часто никак не проявляет себя и находится случайно, например на профилактическом осмотре. Когда симптомы есть, они могут включать сильную жажду, частое мочеиспускание, слабость, потемнение кожи в складках, повышение давления, а у девочек — сбои менструального цикла.\n\nМинздрав Амурской области подчёркивает, что профилактика начинается в семье. Врачи советуют ограничить сладкие напитки, соки и продукты с большим количеством сахара, сократить фастфуд и сильно обработанную еду, а в рационе делать ставку на овощи и белок. Важны также движение — прогулки, подвижные игры, танцы, плавание, — меньше времени у экранов и режим дня с местом для активности и полноценного сна.\n\nЕсли диабет 2 типа уже выявлен, лечение и наблюдение у педиатра или эндокринолога стоит начинать как можно раньше: у детей болезнь может развиваться быстрее, чем у взрослых, а промедление увеличивает риск осложнений.\n\nВ регионе для детей с диабетом работает «Школа сахарного диабета». Занятия проводятся в стационаре на базе Амурской областной детской клинической больницы и амбулаторно в детской поликлинике № 4 Благовещенска. Специалисты бесплатно учат детей соблюдать пропорции в еде, измерять сахар в крови и делать инъекции. О дальнейших мерах или планах в статье не сообщается.",
+    "en": "Medical staff in the Amur Region of Russia report a rise in the number of children with diabetes. Doctors currently monitor 336 young patients. Most have type 1 diabetes, but three children have been diagnosed with type 2, a condition that was rarely linked to childhood until recently. The article does not provide data on how these figures have changed in previous years.\n\nAccording to the report, in type 2 diabetes the body continues to produce insulin, but its cells respond to it poorly, so blood sugar gradually climbs. In adolescents this process can speed up during hormonal changes, and excess weight adds further strain. In the early stage the condition often causes no symptoms and is found by chance, for example at a routine checkup. When symptoms do occur, they can include intense thirst, frequent urination, weakness, darkened skin in body folds, higher blood pressure and, in girls, menstrual irregularities.\n\nThe regional health ministry stresses that prevention begins at home. Doctors advise cutting back on sweet drinks, juices and high-sugar foods, reducing fast food and heavily processed products, and building meals around vegetables and protein. Physical activity matters too, such as walks, active games, dancing or swimming, along with less time in front of screens and a daily routine that leaves room for movement and sound sleep.\n\nFor a child already diagnosed with type 2, the article stresses starting treatment and monitoring with a pediatrician or endocrinologist as early as possible. In children the disease can progress faster than in adults, so delay raises the risk of complications.\n\nThe region runs a \"Diabetes School\" for children with the condition. Classes are held as inpatient care at the Amur Regional Children's Clinical Hospital and as outpatient care at children's polyclinic No. 4 in Blagoveshchensk. Specialists free of charge teach children to balance food portions, check blood sugar and give injections. The article does not describe further steps or planned measures.",
+    "kk": "Амур облысында медицина қызметкерлері қант диабеті бар балалар санының артып келе жатқанын атап өтеді. Қазір дәрігерлер 336 жас пациентті бақылауда ұстап отыр. Көбісінде 1-типті диабет бар, ал үш балада 2-типті диабет анықталған — бұрын бұл ауру балалық шаққа сирек байланыстырылатын. Мақалада осы көрсеткіштердің алдыңғы жылдардағы өзгеруі туралы деректер берілмеген.\n\nМақалаға сәйкес, 2-типті диабетте ағза инсулинді өндіруін жалғастырады, бірақ жасушалар оған нашар жауап береді, сондықтан қандағы қант біртіндеп көтеріледі. Жасөспірімдерде бұл үдеріс гормональдық өзгерістер кезінде жылдамдауы мүмкін, ал артық салмақ қосымша жүк түсіреді. Ерте кезеңде ауру көбіне ешқандай белгі бермейді және мысалы, профилактикалық тексеру кезінде кездейсоқ анықталады. Белгілер пайда болған жағдайда шөлдеу, жиі зәр шығару, әлсіздік, бүктелген терінің қараюы, қан қысымының жоғарылауы болуы мүмкін, ал қыздарда етеккір циклінің бұзылуы байқалады.\n\nАмур облысының денсаулық сақтау министрлігі профилактика отбасынан басталатынын атап көрсетеді. Дәрігерлер тәтті сусындарды, шырындарды және қантты көп қамтитын тағамдарды шектеуге, фастфудты және өңделген азық-түлікті азайтуға, рационда көкөніс пен ақуызға басымдық беруге кеңес береді. Қимылдау да маңызды: серуендеу, белсенді ойындар, би, жүзу, сонымен қатар экранда өткізілетін уақытты азайту және қимыл мен толық ұйқыға орын беретін күн тәртібі.\n\nБалада 2-типті диабет анықталған болса, емді және бақылауды мүмкіндігінше ерте педиатрда немесе эндокринологта бастау қажет. Балаларда ауру ересектерге қарағанда жылдамырақ өрбуі мүмкін, сондықтан кешіктіру асқыну қаупін арттырады.\n\nАймақта диабеті бар балаларға арналған «Қант диабеті мектебі» жұмыс істейді. Сабақтар Амур облыстық балалар клиникалық ауруханасының базасында стационарда және Благовещенскідегі № 4 балалар емханасында амбулаториялық түрде өтеді. Мамандар балаларға тағамның мөлшерін сақтауды, қандағы қантты өлшеуді және инъекция жасауды тегін үйретеді. Мақалада әрі қарайғы қадамдар немесе жоспарланған шаралар туралы айтылмаған.",
+    "de": "Medizinische Fachkräfte im russischen Gebiet Amur melden einen Anstieg der Zahl von Kindern mit Zuckerkrankheit. Derzeit betreuen Ärzte 336 junge Patienten. Die meisten haben Diabetes Typ 1, bei drei Kindern wurde jedoch Typ 2 diagnostiziert, eine Erkrankung, die bis vor Kurzem kaum mit dem Kindesalter in Verbindung gebracht wurde. Der Bericht enthält keine Angaben dazu, wie sich diese Zahlen in den Vorjahren entwickelt haben.\n\nLaut Artikel produziert der Körper bei Typ 2 weiterhin Insulin, die Zellen reagieren darauf jedoch schlechter, sodass der Blutzucker allmählich steigt. Im Jugendalter kann sich dieser Prozess durch hormonelle Umstellungen beschleunigen, Übergewicht erhöht die Belastung zusätzlich. Im Frühstadium verursacht die Krankheit oft keine Beschwerden und wird zufällig entdeckt, etwa bei einer Vorsorgeuntersuchung. Treten Symptome auf, können sie starken Durst, häufiges Wasserlassen, Schwäche, dunklere Haut in Hautfalten und erhöhten Blutdruck umfassen; bei Mädchen können zudem Zyklusstörungen auftreten.\n\nDas regionale Gesundheitsministerium betont, dass Prävention in der Familie beginnt. Ärzte raten, süße Getränke, Säfte und stark zuckerhaltige Lebensmittel einzuschränken, Fastfood und stark verarbeitete Produkte zu reduzieren und den Speiseplan auf Gemüse und Eiweiß auszurichten. Ebenso wichtig sind Bewegung wie Spaziergänge, Bewegungsspiele, Tanzen oder Schwimmen, weniger Zeit vor Bildschirmen und ein Tagesablauf mit Raum für Aktivität und ausreichend Schlaf.\n\nBei einem bereits festgestellten Typ 2 sollten Behandlung und Betreuung durch Kinderarzt oder Endokrinologen so früh wie möglich beginnen. Bei Kindern kann die Krankheit schneller voranschreiten als bei Erwachsenen, Verzögerungen erhöhen daher das Risiko für Komplikationen.\n\nIn der Region gibt es eine „Schule für Zuckerkrankheit“ für betroffene Kinder. Der Unterricht findet stationär im Regionalen Kinderklinikum Amur sowie ambulant in der Kinderpoliklinik Nr. 4 in Blagoweschtschensk statt. Fachleute bringen Kindern kostenlos bei, Essensportionen abzustimmen, den Blutzucker zu messen und Injektionen zu geben. Über weitere Schritte oder geplante Maßnahmen berichtet der Artikel nicht.",
+    "es": "Los equipos médicos de la región rusa de Amur registran un aumento del número de niños con diabetes. Actualmente los médicos atienden a 336 pacientes jóvenes. La mayoría tiene diabetes tipo 1, pero a tres niños se les diagnosticó tipo 2, una enfermedad que hasta hace poco casi no se relacionaba con la infancia. El texto no ofrece datos sobre cómo han cambiado estas cifras en años anteriores.\n\nSegún el artículo, en la diabetes tipo 2 el organismo sigue produciendo insulina, pero sus células responden peor a ella, así que la glucosa en sangre sube poco a poco. En la adolescencia este proceso puede acelerarse por los cambios hormonales, y el exceso de peso añade más carga. En las fases iniciales la enfermedad suele no dar síntomas y se detecta por casualidad, por ejemplo en un chequeo preventivo. Cuando aparecen, pueden incluir sed intensa, micción frecuente, debilidad, oscurecimiento de la piel en los pliegues y presión arterial alta; en las niñas, también alteraciones del ciclo menstrual.\n\nEl ministerio de salud regional subraya que la prevención empieza en la familia. Los médicos recomiendan limitar las bebidas azucaradas, los zumos y los alimentos con mucho azúcar, reducir la comida rápida y los productos muy procesados, y centrar la dieta en verduras y proteínas. La actividad física también es clave, como caminar, jugar, bailar o nadar, junto con menos tiempo frente a pantallas y una rutina diaria que deje espacio para el movimiento y un sueño suficiente.\n\nEn un niño con diagnóstico de tipo 2, el tratamiento y el seguimiento con pediatra o endocrinólogo deben empezar lo antes posible. En los menores la enfermedad puede avanzar más rápido que en los adultos, así que retrasarlo aumenta el riesgo de complicaciones.\n\nLa región cuenta con una «Escuela de diabetes» para niños con la enfermedad. Las clases se imparten en régimen de hospitalización en el Hospital Clínico Infantil Regional de Amur y de forma ambulatoria en la policlínica infantil n.º 4 de Blagovéschensk. Los especialistas enseñan gratuitamente a equilibrar las porciones de comida, medir la glucosa y ponerse inyecciones. El artículo no describe próximos pasos ni medidas previstas."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Дети с сахарным диабетом под наблюдением врачей",
+      "en": "Children with diabetes under medical monitoring",
+      "kk": "Дәрігерлер бақылауындағы қант диабеті бар балалар",
+      "de": "Kinder mit Diabetes unter ärztlicher Betreuung",
+      "es": "Niños con diabetes bajo control médico"
+     },
+     "v": {
+      "ru": "336",
+      "en": "336",
+      "kk": "336",
+      "de": "336",
+      "es": "336"
+     }
+    },
+    {
+     "k": {
+      "ru": "Дети с диабетом 2 типа",
+      "en": "Children diagnosed with type 2 diabetes",
+      "kk": "2-типті диабетпен диагноз қойылған балалар",
+      "de": "Kinder mit Diabetes Typ 2",
+      "es": "Niños con diabetes tipo 2"
+     },
+     "v": {
+      "ru": "3",
+      "en": "3",
+      "kk": "3",
+      "de": "3",
+      "es": "3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nJkUT9vYz01",
+   "cat": "research",
+   "stage": "early",
+   "date": "2026-12-23",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "Белки сыворотки крови отличаются при гангрене диабетической стопы: пилотное исследование",
+    "en": "Serum Proteins Differ in Exploratory Study of Diabetic Foot Gangrene",
+    "kk": "Қант диабетіндегі аяқ гангренасы кезіндегі қан сарысуындағы ақуыздар айырмашылығы: зондтау зерттеуі",
+    "de": "Serumproteine unterscheiden sich bei diabetischer Fußgangrän: explorative Studie",
+    "es": "Las proteínas séricas difieren en un estudio exploratorio de gangrena del pie diabético"
+   },
+   "text": {
+    "ru": "Пилотное исследование выявило различия белков сыворотки крови при гангрене диабетической стопы.",
+    "en": "An exploratory study found differences in serum proteins in diabetic foot gangrene.",
+    "kk": "Зондтау зерттеуі қант диабетіндегі аяқ гангренасында қан сарысуы ақуыздарының айырмашылықтарын анықтады.",
+    "de": "Eine explorative Studie fand Unterschiede bei Serumproteinen bei diabetischer Fußgangrän.",
+    "es": "Un estudio exploratorio encontró diferencias en las proteínas séricas en la gangrena del pie diabético."
+   },
+   "url": "https://bioengineer.org/serum-proteins-differ-in-exploratory-study-of-diabetic-foot-gangrene/",
+   "src": "Bioengineer.org",
+   "photoQuery": "laboratory blood sample tubes",
+   "photo": {
+    "id": "u_0jE8ynV4mis",
+    "url": "https://images.unsplash.com/photo-1606206591513-adbfbdd7a177?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8bGFib3JhdG9yeSUyMGJsb29kJTIwc2FtcGxlJTIwdHViZXN8ZW58MXwwfHx8MTc5ODAxNTkzM3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Testalize.me",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/blood-collection-tubes-in-laboratory-rack-0jE8ynV4mis?utm_source=dia_news&utm_medium=referral",
+    "alt": "Rows of medical blood collection tubes with colorful caps in a laboratory rack"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Исследователи из Шанхая опубликовали экспериментальную работу, в которой сравнивали белки сыворотки крови у людей с определённой формой гангрены диабетической стопы и у здоровых добровольцев. Работа под руководством Ни и её соавторов вышла в 2026 году в журнале Frontiers in Endocrinology и выполнена в Шанхайской интегрированной больнице традиционной китайской медицины. Изучаемое состояние в традиционной китайской медицине называют гангреной с поражением сухожилий и отёком (GT); участники имели умеренную форму GT и диабет 2 типа.\n\nНа первом этапе, в группе открытия из 16 пациентов и шести контрольных участников, выявили 71 белок с иным уровнем содержания: 47 были выше, а 24 ниже у пациентов с GT. На втором этапе, в независимой валидационной группе из 54 пациентов с GT и 17 здоровых людей, с помощью ИФА измерили четыре отобранных белка: IGFBP2, APOF, PCOLCE и S100A8. Первые три снова оказались выше у пациентов. Комбинированная оценка по четырём белкам дала видимую площадь под кривой 0,983, однако авторы отмечают, что расчёт выполнен на той же группе, на которой строилась модель, и результат может быть завышен.\n\nУ исследования есть явные ограничения. Группа сравнения состояла только из здоровых людей, поэтому оно не показывает, специфичны ли отличия именно для GT или они встречаются и при диабете без поражений стопы. У всех пациентов были воспалённые очаги, поэтому S100A8, самый сильный отдельный маркер в валидации, может отражать системное воспаление. Работа проведена в одном центре, два этапа набирали с разрывом в четыре года, а группы различались по возрасту и индексу массы тела. У пациентов в обоих этапах также был ниже уровень HDL, но функцию HDL не изучали.\n\nАвторы рассматривают четыре белка как кандидатов для дальнейших исследований, а не как доказанные биомаркеры; исследование не доказывает, что такая оценка способна ставить диагноз в клинической практике. Предлагаемые следующие шаги: отслеживать уровни белков по мере изменения поражений, сравнивать GT с людьми с диабетом без заболеваний стопы и с другими состояниями диабетической стопы, а также проверить модель из четырёх белков на отдельной группе.",
+    "en": "Researchers in Shanghai have published an exploratory study comparing blood serum proteins in people with a specific form of diabetic foot gangrene and in healthy volunteers. The work, led by Ni and colleagues and published in 2026 in Frontiers in Endocrinology, was carried out at the Shanghai Traditional Chinese Medicine Integrated Hospital. The condition is called gangrene with tendon lesion and edema (GT) in traditional Chinese medicine; participants had moderate GT and type 2 diabetes.\n\nIn the first phase, a discovery group of 16 patients and six controls, the team identified 71 proteins present at different levels: 47 were higher and 24 were lower in GT patients. In the second phase, an independent validation group of 54 GT patients and 17 healthy people, four prioritised proteins (IGFBP2, APOF, PCOLCE and S100A8) were measured using ELISA tests. IGFBP2, APOF and PCOLCE were again higher in patients. A combined score of the four proteins reached an apparent area under the curve of 0.983, but the authors note it was calculated in the same group used to build the model, so the figure may be overly optimistic.\n\nThe study has clear limits. The comparison group consisted only of healthy people, so it cannot show whether the differences are specific to GT or also occur in diabetes without foot complications. All patients had inflamed lesions, so S100A8, the strongest single marker in validation, may mainly reflect systemic inflammation. The work came from a single centre, the two phases were recruited four years apart, and the groups differed in age and body mass index. Patients in both phases also had lower HDL levels, but the study did not examine how HDL functioned.\n\nThe authors present the four proteins as candidates for further research, not as established biomarkers, and the study does not show that the score can diagnose the condition in clinical practice. Suggested next steps include tracking protein levels as lesions change, comparing GT with people who have diabetes but no foot disease and with other diabetic foot conditions, and testing the four-protein model in a separate cohort.",
+    "kk": "Шанхайдағы зерттеушілер диабеттік табан гангренасының белгілі бір түрі бар адамдардың және сау ерікті қатысушылардың қан сарысуындағы ақуыздарын салыстырған экспериментал зерттеу жариялады. Ни және әріптестерінің басшылығымен жүргізілген бұл жұмыс 2026 жылы Frontiers in Endocrinology журналында шықты және Шанхай дәстүрлі қытай медицинасы интеграцияланған ауруханасында орындалды. Бұл жағдай дәстүрлі қытай медицинасында сіңір зақымы және ісінумен жүретін гангрена (GT) деп аталады; қатысушыларда GT орташа дәрежеде болды және олар 2 типті диабетпен ауырды.\n\nБірінші кезеңде, 16 пациент пен алты бақылау қатысушысынан тұратын ашу тобында деңгейі әртүрлі 71 ақуыз анықталды: GT пациенттерінде 47 ақуыз жоғары, 24-і төмен болды. Екінші кезеңде, 54 GT пациенті мен 17 сау адамнан тұратын тәуелсіз валидация тобында таңдалған төрт ақуыз (IGFBP2, APOF, PCOLCE және S100A8) ИФА әдісімен өлшенді. Алғашқы үшеуі пациенттерде қайтадан жоғары болды. Төрт ақуыз бойынша біріктірілген баға 0,983 көрінетін қисық астындағы аумақ көрсеткішін берді, бірақ авторлар бұл есеп модель құрылған сол топта жасалғанын және нәтиже асыра бағаланған болуы мүмкін екенін атап өтеді.\n\nЗерттеудің айқын шектеулері бар. Салыстыру тобы тек сау адамдардан тұрғандықтан, айырмашылықтардың тек GT-ға тән екенін немесе табан асқынуы жоқ диабетте де кездесетінін зерттеу көрсете алмайды. Барлық пациенттерде қабынған ошақтар болды, сондықтан валидацияда ең күшті жеке маркер болған S100A8 негізінен жүйелі қабынуды көрсетуі мүмкін. Жұмыс бір орталықта жүргізілді, екі кезең төрт жылдың айырмашылығымен жиналды, ал топтар жасы мен дене салмағы индексі бойынша ерекшеленді. Екі кезеңде де пациенттерде HDL деңгейі төмен болды, бірақ HDL-дің қызметі зерттелмеді.\n\nАвторлар төрт ақуызды дәлелденген биомаркерлер емес, болашақ зерттеулердің үміткерлері ретінде қарастырады; зерттеу бұл балл клиникалық тәжірибеде ауруды диагностикалай алатынын дәлелдемейді. Ұсынылатын келесі қадамдар: зақымдану өзгерген сайын ақуыз деңгейлерін бақылау, GT-ны табан аурулары жоқ диабеті бар адамдармен және диабеттік табанның басқа жағдайларымен салыстыру, сондай-ақ төрт ақуыздық модельді бөлек топта тексеру.",
+    "de": "Forschende aus Shanghai haben eine explorative Studie veröffentlicht, in der sie Eiweiße im Blutserum von Menschen mit einer bestimmten Form der diabetischen Fußgangrän mit gesunden Freiwilligen verglichen. Die Arbeit unter Leitung von Ni und Kollegen erschien 2026 in der Zeitschrift Frontiers in Endocrinology und entstand am Shanghai Traditional Chinese Medicine Integrated Hospital. Die Erkrankung wird in der traditionellen chinesischen Medizin als Gangrän mit Sehnenläsion und Ödem (GT) bezeichnet; die Teilnehmenden hatten eine moderate GT und Typ-2-Diabetes.\n\nIn der ersten Phase, einer Entdeckungsgruppe aus 16 Patienten und sechs Kontrollpersonen, fand das Team 71 Proteine mit unterschiedlicher Konzentration: 47 waren bei GT-Patienten höher, 24 niedriger. In der zweiten Phase, einer unabhängigen Validierungskohorte mit 54 GT-Patienten und 17 Gesunden, wurden vier ausgewählte Proteine (IGFBP2, APOF, PCOLCE und S100A8) mittels ELISA gemessen. IGFBP2, APOF und PCOLCE lagen bei den Patienten erneut höher. Ein kombinierter Wert aus den vier Proteinen erreichte eine scheinbare AUC von 0,983; die Autorinnen und Autoren weisen jedoch darauf hin, dass dieser in derselben Gruppe berechnet wurde, aus der das Modell stammt, und daher zu optimistisch sein kann.\n\nDie Studie hat deutliche Grenzen. Die Vergleichsgruppe bestand nur aus Gesunden, daher lässt sich nicht klären, ob die Unterschiede spezifisch für GT sind oder auch bei Diabetes ohne Fußkomplikationen auftreten. Alle Patienten hatten entzündete Läsionen, weshalb S100A8, der stärkste Einzelmarker in der Validierung, vor allem eine systemische Entzündung widerspiegeln könnte. Die Arbeit stammt aus einem einzigen Zentrum, die beiden Phasen wurden mit vier Jahren Abstand rekrutiert, und die Gruppen unterschieden sich in Alter und Body-Mass-Index. Bei den Patienten war in beiden Phasen auch das HDL niedriger, die Funktion von HDL wurde jedoch nicht untersucht.\n\nDie Autorinnen und Autoren sehen die vier Proteine als Kandidaten für weitere Forschung, nicht als etablierte Biomarker; die Studie belegt nicht, dass der Wert in der klinischen Praxis eine Diagnose stellen kann. Als nächste Schritte schlagen sie vor, Proteinspiegel im Verlauf der Läsionen zu verfolgen, GT mit Diabetikern ohne Fußerkrankung und mit anderen diabetischen Fußzuständen zu vergleichen und das Vier-Protein-Modell in einer separaten Kohorte zu prüfen.",
+    "es": "Investigadores de Shanghái han publicado un estudio exploratorio que compara proteínas del suero sanguíneo de personas con una forma específica de gangrena del pie diabético y de voluntarios sanos. El trabajo, dirigido por Ni y colegas y publicado en 2026 en la revista Frontiers in Endocrinology, se realizó en el Shanghai Traditional Chinese Medicine Integrated Hospital. La afección se denomina en la medicina tradicional china gangrena con lesión tendinosa y edema (GT); los participantes tenían GT moderada y diabetes tipo 2.\n\nEn la primera fase, un grupo de descubrimiento con 16 pacientes y seis controles, el equipo identificó 71 proteínas con niveles diferentes: 47 estaban más elevadas y 24 más bajas en los pacientes con GT. En la segunda fase, un grupo de validación independiente con 54 pacientes con GT y 17 personas sanas, se midieron cuatro proteínas priorizadas (IGFBP2, APOF, PCOLCE y S100A8) mediante ELISA. IGFBP2, APOF y PCOLCE volvieron a estar más elevadas en los pacientes. Una puntuación combinada de las cuatro proteínas alcanzó un área bajo la curva aparente de 0,983, aunque los autores señalan que se calculó en el mismo grupo con el que se construyó el modelo, por lo que la cifra podría estar sobrestimada.\n\nEl estudio tiene límites claros. El grupo de comparación estaba formado solo por personas sanas, así que no puede determinar si las diferencias son propias de la GT o si también aparecen en la diabetes sin complicaciones en el pie. Todos los pacientes tenían lesiones inflamadas, por lo que S100A8, el marcador individual más sólido en la validación, podría reflejar sobre todo inflamación sistémica. El trabajo procede de un único centro, las dos fases se reclutaron con cuatro años de diferencia y los grupos difirieron en edad e índice de masa corporal. En ambas fases, los pacientes también tenían el HDL más bajo, pero no se estudió la función del HDL.\n\nLos autores presentan las cuatro proteínas como candidatas para futuras investigaciones, no como biomarcadores establecidos, y el estudio no demuestra que la puntuación pueda diagnosticar la afección en la práctica clínica. Los próximos pasos propuestos incluyen seguir los niveles de proteínas a medida que cambian las lesiones, comparar la GT con personas con diabetes sin enfermedad del pie y con otras afecciones del pie diabético, y probar el modelo de cuatro proteínas en una cohorte separada."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Проteins с различающимся уровнем (открытие)",
+      "en": "Proteins with different levels (discovery phase)",
+      "kk": "Деңгейі ерекшеленетін ақуыздар (ашу кезеңі)",
+      "de": "Proteine mit unterschiedlicher Konzentration (Entdeckungsphase)",
+      "es": "Proteínas con niveles diferentes (fase de descubrimiento)"
+     },
+     "v": {
+      "ru": "71 белок: 47 выше и 24 ниже у пациентов с GT",
+      "en": "71 proteins: 47 higher and 24 lower in GT patients",
+      "kk": "71 ақуыз: GT пациенттерінде 47 жоғары, 24 төмен",
+      "de": "71 Proteine: 47 höher und 24 niedriger bei GT-Patienten",
+      "es": "71 proteínas: 47 más altas y 24 más bajas en pacientes con GT"
+     }
+    },
+    {
+     "k": {
+      "ru": "Валидационная группа",
+      "en": "Validation cohort",
+      "kk": "Валидация тобы",
+      "de": "Validierungskohorte",
+      "es": "Cohorte de validación"
+     },
+     "v": {
+      "ru": "54 пациента с GT и 17 здоровых людей",
+      "en": "54 GT patients and 17 healthy controls",
+      "kk": "54 GT пациенті және 17 сау адам",
+      "de": "54 GT-Patienten und 17 Gesunde",
+      "es": "54 pacientes con GT y 17 personas sanas"
+     }
+    },
+    {
+     "k": {
+      "ru": "Видимая AUC комбинированной оценки из четырёх белков",
+      "en": "Apparent AUC of the four-protein score",
+      "kk": "Төрт ақуызды баға бойынша көрінетін AUC",
+      "de": "Scheinbare AUC des Vier-Protein-Werts",
+      "es": "AUC aparente de la puntuación de cuatro proteínas"
+     },
+     "v": {
+      "ru": "0,983 (в той же группе, где строилась модель; может быть завышен)",
+      "en": "0.983 (in the same cohort used to build the model; may be optimistic)",
+      "kk": "0,983 (модель құрылған сол топта; асыра бағаланған болуы мүмкін)",
+      "de": "0,983 (in derselben Kohorte wie das Modell; möglicherweise zu optimistisch)",
+      "es": "0,983 (en la misma cohorte que el modelo; podría estar sobrestimada)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nc3Q_b2M9NQ",
+   "cat": "access",
+   "stage": "report",
+   "date": "2026-12-23",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "«СОГАЗ-Мед» помог более чем 2,7 тысячи диабетикам за год",
+    "en": "SOGAZ-Med Helped Over 2,700 People with Diabetes in a Year",
+    "kk": "«СОГАЗ-Мед» бір жылда 2,7 мыңнан астам қант диабеті бар адамға көмектесті",
+    "de": "SOGAZ-Med hat im Laufe eines Jahres über 2.700 Menschen mit Diabetes geholfen",
+    "es": "SOGAZ-Med ayudó a más de 2700 personas con diabetes en un año"
+   },
+   "text": {
+    "ru": "Страховая компания «СОГАЗ-Мед» сообщила, что за год помогла более 2,7 тысячи пациентов с диабетом.",
+    "en": "The insurer SOGAZ-Med reports it helped more than 2,700 patients with diabetes over the past year.",
+    "kk": "«СОГАЗ-Мед» сақтандыру компаниясы өткен жылы 2,7 мыңнан астам қант диабеті бар пациентке көмектескенін хабарлады.",
+    "de": "Der Versicherer SOGAZ-Med teilt mit, im vergangenen Jahr mehr als 2.700 Patienten mit Diabetes geholfen zu haben.",
+    "es": "La aseguradora SOGAZ-Med informa de que en el último año ayudó a más de 2700 pacientes con diabetes."
+   },
+   "url": "https://www.vremyan.ru/analitycs/618505",
+   "src": "Время Н",
+   "photoQuery": "medical insurance card",
+   "local": true,
+   "photo": {
+    "id": "u_p1UnpFDKcuY",
+    "url": "https://images.unsplash.com/photo-1722235625805-ea64de92983d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8bWVkaWNhbCUyMGluc3VyYW5jZSUyMGNhcmR8ZW58MXwwfHx8MTc5ODAxNTkzNXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Marek Studzinski",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-medical-id-card-with-medical-symbols-on-it-p1UnpFDKcuY?utm_source=dia_news&utm_medium=referral",
+    "alt": "A medical id card with medical symbols on it"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "23 декабря 2026 года нижегородское издание «Время Н» опубликовало материал о работе страховой компании «СОГАЗ-Мед» с пациентами, у которых диагностирован диабет. По данным Федерального регистра сахарного диабета, в России около 6 млн человек с подтверждённым диагнозом, и примерно столько же, как считается, не знают о развитии диабета 2 типа. С 2000 года число пациентов выросло более чем вдвое.\n\nСтраховые медицинские организации участвуют в федеральном проекте «Борьба с сахарным диабетом», который входит в нацпроект «Продолжительная и активная жизнь». Их задачи — информировать застрахованных, помогать получать бесплатную помощь по ОМС и защищать их права. За 10 месяцев 2026 года в проактивном сопровождении «СОГАЗ-Мед» участвовали более 20 тыс. человек, а оказано свыше 2,7 тыс. содействий (+24%). Важно: эта цифра относится к содействиям, а не к числу уникальных пациентов.\n\nЗа 9 месяцев 2026 года число застрахованных с диабетом I типа составило 118,7 тыс. против 120,7 тыс. годом ранее (−1,7%). С диабетом II типа — 1,7 млн против 1,6 млн (+6,3%). За 10 месяцев обоснованных жалоб поступило более 14,5 тыс. (+15,7%).\n\nВ 2026 году компания провела около 200 мероприятий в 27 регионах присутствия, в них участвовали более 8,7 тыс. застрахованных. 2,3 тыс. человек с установленным диагнозом получили SOS-браслеты с QR-кодом. По словам врачей, цитируемых в материале, успех лечения на 80–90% зависит от самого пациента.\n\nМатериал помечен как рекламный и оплачен самой страховой компанией, поэтому приведённые цифры — данные компании, а не независимая оценка. В тексте не говорится о дальнейших планах.",
+    "en": "On 23 December 2026, the Nizhny Novgorod outlet Vremya N published a report on the work of the insurer SOGAZ-Med with people who have diabetes. According to the Federal Diabetes Register, about 6 million people in Russia have a confirmed diagnosis, and roughly as many are thought not to know they are developing type 2 diabetes. The number of patients has more than doubled since 2000.\n\nInsurance medical organisations take part in the federal project \"Fighting Diabetes,\" which is part of the national project \"Longevity and Active Life.\" Their tasks include informing insured people, helping them get free care under compulsory health insurance (OMS), and protecting their rights. In the first 10 months of 2026, more than 20 thousand people took part in SOGAZ-Med's proactive support project, and over 2.7 thousand assistance cases were provided (up 24%). The figure counts assistance cases, not unique patients.\n\nOver the first 9 months of 2026, the number of insured people with type 1 diabetes was 118.7 thousand, compared with 120.7 thousand a year earlier (down 1.7%). For type 2, the count rose from 1.6 million to 1.7 million (up 6.3%). Over 10 months, justified complaints exceeded 14.5 thousand (up 15.7%).\n\nIn 2026 the company held about 200 events in 27 regions, attended by more than 8.7 thousand insured people. 2.3 thousand people with a confirmed diagnosis received SOS bracelets with a QR code. According to doctors quoted in the piece, the success of treatment depends on the patient in 80–90% of cases.\n\nThe article is labelled as advertising and paid for by the insurer itself, so the figures are the company's own data rather than an independent assessment. It does not describe any next steps.",
+    "kk": "2026 жылдың 23 желтоқсанында Нижний Новгородтағы «Время Н» басылымы «СОГАЗ-Мед» сақтандыру компаниясының қант диабеті бар адамдармен жұмысы туралы материал жариялады. Федералдық диабет тізілімінің деректері бойынша Ресейде расталған диагнозы бар адам шамамен 6 млн, ал сондай мөлшерде адам 2 типті диабеттің дамып жатқанын білмейді деп есептеледі. 2000 жылдан бері пациенттер саны екі еседен астам өсті.\n\nМіндетті медициналық сақтандыру (ОМС) аясындағы медициналық көмекті ұйымдар «Қант диабетімен күрес» федералдық жобасына қатысады, ол «Ұзақ және белсенді өмір» ұлттық жобасының құрамына кіреді. Олардың міндеттеріне сақтандырылғандарды ақпараттандыру, тегін көмек алуға жәрдемдесу және құқықтарын қорғау кіреді. 2026 жылдың 10 айында «СОГАЗ-Мед» проактивті сүйемелдеу жобасына 20 мыңнан астам адам қатысты, ал 2,7 мыңнан астам жәрдем көрсетілді (+24%). Бұл сан жеке пациенттердің санын емес, жәрдем жағдайларын көрсетеді.\n\n2026 жылдың 9 айында I типті диабеті бар сақтандырылғандар саны 118,7 мың болды, бір жыл бұрын бұл көрсеткіш 120,7 мың еді (−1,7%). II тип бойынша сан 1,6 млн-нан 1,7 млн-ға дейін өсті (+6,3%). 10 айда негізді шағымдар саны 14,5 мыңнан асты (+15,7%).\n\n2026 жылы компания қызмет көрсету аймақтарының 27-сінде шамамен 200 іс-шара өткізді, оларға 8,7 мыңнан астам сақтандырылған адам қатысты. Диагнозы расталған 2,3 мың адам QR-коды бар SOS-білезіктер алды. Материалда келтірілген дәрігерлердің айтуынша, емдеу нәтижесі 80–90%-да пациенттің өзіне байланысты.\n\nМатериал жарнама ретінде белгіленген және оны сақтандыру компаниясының өзі төлеген, сондықтан келтірілген деректер компанияның өз мәліметі, тәуелсіз бағалау емес. Материалда келесі қадамдар туралы айтылмайды.",
+    "de": "Am 23. Dezember 2026 veröffentlichte das Nischni Nowgoroder Portal „Wremja N“ einen Bericht über die Arbeit des Versicherers SOGAZ-Med mit Menschen, die an Diabetes leiden. Laut dem Föderalen Diabetesregister haben in Russland rund 6 Millionen Menschen eine bestätigte Diagnose, und etwa ebenso viele wissen vermutlich nicht, dass sich bei ihnen ein Typ-2-Diabetes entwickelt. Seit 2000 hat sich die Zahl der Patienten mehr als verdoppelt.\n\nVersicherungsmedizinische Organisationen beteiligen sich am föderalen Projekt „Kampf gegen Diabetes“, das Teil des nationalen Projekts „Langes und aktives Leben“ ist. Zu ihren Aufgaben gehören die Information Versicherter, die Unterstützung beim Zugang zu kostenloser Versorgung im Rahmen der Pflichtversicherung (OMS) und der Schutz ihrer Rechte. In den ersten zehn Monaten 2026 nahmen mehr als 20.000 Menschen am proaktiven Begleitprojekt von SOGAZ-Med teil, und es wurden über 2.700 Hilfeleistungen erbracht (+24 %). Die Zahl bezieht sich auf Hilfeleistungen, nicht auf einzelne Patienten.\n\nIn den ersten neun Monaten 2026 gab es 118.700 Versicherte mit Typ-1-Diabetes, ein Jahr zuvor waren es 120.700 (−1,7 %). Bei Typ 2 stieg die Zahl von 1,6 Millionen auf 1,7 Millionen (+6,3 %). In zehn Monaten gingen mehr als 14.500 begründete Beschwerden ein (+15,7 %).\n\n2026 führte das Unternehmen in 27 Regionen rund 200 Veranstaltungen durch, an denen mehr als 8.700 Versicherte teilnahmen. 2.300 Menschen mit bestätigter Diagnose erhielten SOS-Armbänder mit QR-Code. Laut den im Beitrag zitierten Ärzten hängt der Behandlungserfolg zu 80–90 % vom Patienten selbst ab.\n\nDer Beitrag ist als Werbung gekennzeichnet und vom Versicherer selbst bezahlt; die Zahlen stammen daher von der Firma und nicht aus einer unabhängigen Bewertung. Über weitere Schritte berichtet der Text nicht.",
+    "es": "El 23 de diciembre de 2026, el medio de Nizhni Novgorod «Vremya N» publicó un reportaje sobre el trabajo de la aseguradora SOGAZ-Med con personas que tienen diabetes. Según el Registro Federal de Diabetes, en Rusia unas 6 millones de personas tienen un diagnóstico confirmado, y se estima que otras tantas no saben que están desarrollando diabetes tipo 2. El número de pacientes se ha más que duplicado desde 2000.\n\nLas organizaciones de seguro médico participan en el proyecto federal «Lucha contra la diabetes», que forma parte del proyecto nacional «Vida larga y activa». Sus tareas incluyen informar a los asegurados, ayudarles a acceder a la atención gratuita del seguro obligatorio de salud (OMS) y defender sus derechos. En los primeros 10 meses de 2026, más de 20 000 personas participaron en el proyecto de acompañamiento proactivo de SOGAZ-Med y se prestaron más de 2700 gestiones de asistencia (+24 %). La cifra cuenta gestiones, no pacientes únicos.\n\nEn los primeros 9 meses de 2026, el número de asegurados con diabetes tipo 1 fue de 118 700, frente a 120 700 un año antes (−1,7 %). En el tipo 2, la cifra pasó de 1,6 millones a 1,7 millones (+6,3 %). En 10 meses se registraron más de 14 500 quejas justificadas (+15,7 %).\n\nEn 2026 la compañía celebró unos 200 eventos en 27 regiones, a los que asistieron más de 8700 asegurados. 2300 personas con diagnóstico confirmado recibieron pulseras SOS con código QR. Según los médicos citados en el texto, el éxito del tratamiento depende del propio paciente en un 80–90 %.\n\nEl texto está marcado como publicidad y pagado por la propia aseguradora, por lo que las cifras son datos de la empresa y no una evaluación independiente. No se describen próximos pasos."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Людей с подтвержденным диагнозом диабета в стране",
+      "en": "People with a confirmed diabetes diagnosis in Russia",
+      "kk": "Ресейдегі расталған диабет диагнозы бар адамдар",
+      "de": "Menschen mit bestätigter Diabetes-Diagnose in Russland",
+      "es": "Personas con diagnóstico confirmado de diabetes en Rusia"
+     },
+     "v": {
+      "ru": "около 6 млн человек",
+      "en": "about 6 million people",
+      "kk": "шамамен 6 млн адам",
+      "de": "rund 6 Millionen Menschen",
+      "es": "unos 6 millones de personas"
+     }
+    },
+    {
+     "k": {
+      "ru": "Застрахованные с диабетом I типа, 9 мес. 2026 года",
+      "en": "Insured people with type 1 diabetes, first 9 months of 2026",
+      "kk": "I типті диабеті бар сақтандырылғандар, 2026 жылдың 9 айы",
+      "de": "Versicherte mit Typ-1-Diabetes, erste 9 Monate 2026",
+      "es": "Asegurados con diabetes tipo 1, primeros 9 meses de 2026"
+     },
+     "v": {
+      "ru": "118,7 тыс. (−1,7% к прошлому году)",
+      "en": "118.7 thousand (down 1.7% year on year)",
+      "kk": "118,7 мың (өткен жылмен салыстырғанда −1,7%)",
+      "de": "118.700 (−1,7 % gegenüber dem Vorjahr)",
+      "es": "118 700 (−1,7 % interanual)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Оказано содействий по проекту «Эндокринология», 10 мес. 2026 года",
+      "en": "Assistance cases provided under the Endocrinology project, first 10 months of 2026",
+      "kk": "«Эндокринология» жобасы бойынша көрсетілген жәрдем жағдайлары, 2026 жылдың 10 айы",
+      "de": "Hilfeleistungen im Projekt „Endokrinologie“, erste 10 Monate 2026",
+      "es": "Gestiones de asistencia en el proyecto «Endocrinología», primeros 10 meses de 2026"
+     },
+     "v": {
+      "ru": "свыше 2,7 тыс. (+24%)",
+      "en": "over 2.7 thousand (up 24%)",
+      "kk": "2,7 мыңнан астам (+24%)",
+      "de": "über 2.700 (+24 %)",
+      "es": "más de 2700 (+24 %)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nZkVD9vYz01",
+   "cat": "research",
+   "stage": "report",
+   "date": "2026-12-22",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "Можно ли защитить инсулин, который организм ещё вырабатывает, после диагноза диабета 1 типа?",
+    "en": "Can We Protect the Insulin You Still Make After a T1D Diagnosis?",
+    "kk": "1 типті қант диабеті диагнозынан кейін organizm әлі өндіретін инсулинді қорғауға бола ма?",
+    "de": "Können wir das Insulin schützen, das nach einer Typ-1-Diagnose noch produziert wird?",
+    "es": "¿Podemos proteger la insulina que aún produces tras un diagnóstico de diabetes tipo 1?"
+   },
+   "text": {
+    "ru": "Материал Breakthrough T1D рассматривает, можно ли сохранить собственную выработку инсулина у людей, недавно получивших диагноз диабета 1 типа.",
+    "en": "Breakthrough T1D looks at whether the insulin a person still makes after a type 1 diabetes diagnosis can be preserved.",
+    "kk": "Breakthrough T1D 1 типті қант диабеті диагнозы жаңа қойылған адамдардың өзі өндіретін инсулинін сақтауға бола ма деген мәселеге шолу жасайды.",
+    "de": "Breakthrough T1D untersucht, ob das körpereigene Insulin, das nach einer Typ-1-Diagnose noch gebildet wird, erhalten werden kann.",
+    "es": "Breakthrough T1D analiza si puede preservarse la insulina que la persona aún produce tras un diagnóstico de diabetes tipo 1."
+   },
+   "url": "https://www.breakthrought1d.org/news-and-updates/protect-insulin-you-make-after-diagnosis/",
+   "src": "Breakthrough T1D",
+   "photoQuery": "insulin pen close-up",
+   "photo": {
+    "id": "u_0rXHOonM9Ug",
+    "url": "https://images.unsplash.com/photo-1683027611367-055941a0380d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTR8fGluc3VsaW4lMjBwZW4lMjBjbG9zZS11cHxlbnwxfDB8fHwxNzk4MDE1OTM4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-person-holding-an-insulin-injection-0rXHOonM9Ug?utm_source=dia_news&utm_medium=referral",
+    "alt": "a person holding an insulin injection"
+   },
+   "photoV": 2,
+   "bodyTries": 1
+  },
+  {
+   "id": "nZGUj9vYz01",
+   "cat": "access",
+   "stage": "policy",
+   "date": "2026-12-22",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "Взрослым пациентам с диабетом 1 типа в Латвии будут компенсировать 75% стоимости датчиков глюкозы",
+    "en": "Adults with Type 1 Diabetes in Latvia to Get 75% of Glucose Sensor Costs Reimbursed",
+    "kk": "Латвияда 1 типті қант диабеті бар ересектерге глюкоза датчиктерінің құнының 75%-ы өтелетін болады",
+    "de": "Erwachsene mit Typ-1-Diabetes in Lettland erhalten 75 % der Kosten für Glukosesensoren erstattet",
+    "es": "Adultos con diabetes tipo 1 en Letonia recibirán el reembolso del 75 % del coste de los sensores de glucosa"
+   },
+   "text": {
+    "ru": "Взрослые пациенты с диабетом 1 типа в Латвии получат компенсацию 75% стоимости датчиков глюкозы.",
+    "en": "Adult patients with type 1 diabetes in Latvia will be compensated for 75% of the cost of glucose sensors.",
+    "kk": "Латвияда 1 типті қант диабеті бар ересек пациенттерге глюкоза датчиктерінің құнының 75%-ы өтеледі.",
+    "de": "Erwachsene Patienten mit Typ-1-Diabetes in Lettland werden zu 75 % für die Kosten von Glukosesensoren entschädigt.",
+    "es": "Los pacientes adultos con diabetes tipo 1 en Letonia recibirán una compensación del 75 % del coste de los sensores de glucosa."
+   },
+   "url": "https://rus.lsm.lv/statja/novosti/obschestvo/22.12.2026-vzroslym-pacientam-s-diabetom-1-go-tipa-budut-kompensirovat-75-stoimosti-datcikovov-gliukozy.a677289/",
+   "src": "LSM",
+   "photoQuery": "glucose sensor device",
+   "local": true,
+   "photoTried": true,
+   "bodyTries": 1
+  },
+  {
+   "id": "nnRCP29jPTU",
+   "cat": "access",
+   "stage": "policy",
+   "date": "2026-12-22",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "ЛДПР: детям с диабетом должны разрешить сдавать экзамены с сенсорами мониторинга глюкозы",
+    "en": "LDPR: Children with Diabetes Should Be Allowed to Take Exams with Glucose Monitoring Sensors",
+    "kk": "ЛДПР: қант диабеті бар балаларға емтихандарды глюкоза бақылау датчиктерімен тапсыруға рұқсат беру керек",
+    "de": "LDPR: Kinder mit Diabetes sollten Prüfungen mit Glukose-Messsensoren ablegen dürfen",
+    "es": "LDPR: a los niños con diabetes se les debería permitir hacer exámenes con sensores de monitorización de glucosa"
+   },
+   "text": {
+    "ru": "Депутат Дарья Голубева предлагает разрешить детям с диабетом сдавать экзамены с сенсорами мониторинга глюкозы.",
+    "en": "Deputy Daria Golubeva proposes allowing children with diabetes to take exams while using glucose monitoring sensors.",
+    "kk": "Депутат Дарья Голубева қант диабеті бар балаларға емтихандарды глюкоза бақылау датчиктерімен тапсыруға рұқсат беруді ұсынады.",
+    "de": "Die Abgeordnete Daria Golubewa schlägt vor, Kindern mit Diabetes das Ablegen von Prüfungen mit Glukosesensoren zu erlauben.",
+    "es": "La diputada Daria Golubeva propone permitir que los niños con diabetes hagan exámenes con sensores de monitorización de glucosa."
+   },
+   "url": "http://ldpr.ru/event/darya-golubeva-detyam-s-diabetom-dolzhny-razreshit-sdavat-ekzameny-s-sensorami-monitoringa-glyukozy/",
+   "src": "Официальный сайт",
+   "photoQuery": "glucose monitor sensor",
+   "local": true,
+   "photoTried": true,
+   "body": {
+    "ru": "22 декабря 2026 года депутат Госдумы от ЛДПР Дарья Голубева направила запрос в Рособрнадзор. Она просит объяснить, на каком основании дети с сахарным диабетом первого типа, которые носят сенсоры непрерывного мониторинга глюкозы, допускаются на пробные и диагностические экзамены.\n\nПоводом стало обращение фонда «Привет, диабет». В нём сообщается, что такие школьники не допускаются к пробным ЕГЭ и ОГЭ. По словам Голубевой, сенсоры передают показания глюкозы на телефон, и учителя не понимают, можно ли пускать этих учеников в аудитории.\n\nГолубева отметила, что письмо Рособрнадзора 2024 года регулирует доступ детей с диабетом к ЕГЭ и ОГЭ, однако прямых рекомендаций для пробных диагностических экзаменов в нём нет. Главная сложность в том, что по общим правилам телефоны и другие электронные устройства во время экзамена нужно оставлять в отведённом месте, а для диабетика постоянный доступ к контролю здоровья необходим. ЛДПР, по её словам, настаивает на едином подходе и равных правах всех участников экзаменов.\n\nДепутат просит ведомство разъяснить, как действовать в таких случаях, чтобы не создавать ребёнку лишних барьеров и не нарушать правила. В материале не сообщается, отвечал ли Рособрнадзор. Текст представляет собой заявление партии, а не решение ведомства.",
+    "en": "On December 22, 2026, Daria Golubeva, a State Duma deputy from the LDPR party, sent a request to Rosobrnadzor, the federal education supervision agency. She asks it to explain on what basis children with type 1 diabetes who wear continuous glucose monitoring sensors may take trial and diagnostic exams.\n\nThe request follows a complaint from the \"Привет, диабет\" (\"Hello, Diabetes\") foundation, which says such schoolchildren are not admitted to trial EGE and OGE exams. According to Golubeva, the sensors send glucose readings to a phone, and teachers are unsure whether these pupils may be allowed into exam rooms.\n\nGolubeva noted that a 2024 letter from Rosobrnadzor governs access for children with diabetes to the EGE and OGE, but it contains no direct guidance for trial diagnostic exams. The main difficulty, she said, is that general rules require phones and other electronic devices to be left in a designated place during an exam, whereas a child with diabetes needs constant access to health monitoring. The LDPR, she said, calls for a single approach and equal rights for all exam participants.\n\nThe deputy asks the agency to clarify what should be done in such cases, so that the child does not face unnecessary barriers and no rules are broken. The article does not report whether Rosobrnadzor has responded. The text is a party statement, not an official decision by the agency.",
+    "kk": "2026 жылғы 22 желтоқсанда Мемлекеттік Думаның ЛДПР депутаты Дарья Голубева Рособрнадзорға сұрау салды. Ол 1-типті қант диабеті бар және глюкозаны үздіксіз бақылау сенсорларын тағып жүрген балалардың сынақ және диагностикалық емтихандарға қандай негізде жіберілетінін түсіндіруді сұрады.\n\nСебеп — «Привет, диабет» қорының шағымы. Онда мұндай оқушылардың ЕГЭ мен ОГЭ сынақтарына жіберілмейтіні айтылған. Голубеваның айтуынша, сенсорлар глюкоза көрсеткіштерін телефонға береді, ал мұғалімдер бұл оқушыларды емтихан аудиторияларына кіргізуге болатынын білмейді.\n\nГолубева 2024 жылғы Рособрнадзор хаты диабеті бар балалардың ЕГЭ мен ОГЭ-ге қолжетімділігін реттейтінін, бірақ сынақ диагностикалық емтихандар бойынша тікелей ұсынымдар жоқ екенін атап өтті. Негізгі қиындық — жалпы ережеler бойынша емтихан кезінде телефон мен басқа электрондық құрылғыларды арнайы бөлінген орынға тапсыру керек, ал диабетке шалдыққан бала үшін денсаулығын бақылауға үздіксіз қолжетімділік қажет. Оның айтуынша, ЛДПР бірыңғай тәсілді және емтихан қатысушыларының теңқұқықтылығын талап етеді.\n\nДепутат ведомстводан мұндай жағдайда не істеу керектігін түсіндіруді сұрайды, сонда бала артық кедергілерге тап болмайды және ереже бұзылмайды. Мақалада Рособрнадзордың жауабы туралы ақпарат жоқ. Мәтін — партияның мәлімдемесі, ведомстволық шешім емес.",
+    "de": "Am 22. Dezember 2026 hat die Abgeordnete Daria Golubewa von der LDPR, Mitglied der Staatsduma, eine Anfrage an die Aufsichtsbehörde Rosobrnadsor gerichtet. Sie bittet um Klärung, auf welcher Grundlage Kinder mit Typ-1-Diabetes, die Sensoren zur kontinuierlichen Glukosemessung tragen, zu Probe- und Diagnoseprüfungen zugelassen werden.\n\nAuslöser ist eine Beschwerde der Stiftung „Привет, диабет“ („Hallo, Diabetes“). Darin heißt es, solche Schülerinnen und Schüler würden nicht zu den Probeprüfungen für EGE und OGE zugelassen. Golubewa zufolge übermitteln die Sensoren Glukosewerte an ein Telefon, und Lehrkräfte seien unsicher, ob diese Schüler in die Prüfungsräume gelassen werden dürfen.\n\nGolubewa wies darauf hin, dass ein Schreiben von Rosobrnadsor aus dem Jahr 2024 den Zugang von Kindern mit Diabetes zu EGE und OGE regelt, aber keine direkten Hinweise für diagnostische Probeprüfungen enthält. Die größte Schwierigkeit besteht laut ihr darin, dass nach allgemeinen Regeln Telefone und andere elektronische Geräte während der Prüfung an einem dafür vorgesehenen Ort abgegeben werden müssen, ein Kind mit Diabetes aber dauerhaft Zugriff auf die Gesundheitskontrolle braucht. Die LDPR fordert nach ihren Worten ein einheitliches Vorgehen und gleiche Rechte für alle Prüfungsteilnehmenden.\n\nDie Abgeordnete bittet die Behörde, zu erläutern, wie in solchen Fällen vorzugehen ist, damit dem Kind keine unnötigen Hürden entstehen und keine Regeln verletzt werden. Der Artikel berichtet nicht, ob Rosobrnadsor geantwortet hat. Der Text ist eine Erklärung der Partei und keine Entscheidung der Behörde.",
+    "es": "El 22 de diciembre de 2026, la diputada de la Duma Estatal por el partido LDPR Daria Golubeva envió una solicitud a Rosobrnadzor, la agencia federal de supervisión educativa. Pide que se explique en qué base los niños con diabetes tipo 1 que llevan sensores de monitoreo continuo de glucosa pueden realizar exámenes de prueba y diagnósticos.\n\nEl detonante es una queja de la fundación «Привет, диабет» («Hola, diabetes»), que afirma que estos escolares no son admitidos en los exámenes de prueba del EGE y el OGE. Según Golubeva, los sensores envían las lecturas de glucosa al teléfono, y los docentes no saben si pueden permitir la entrada de estos alumnos a las aulas de examen.\n\nGolubeva señaló que una carta de Rosobrnadzor de 2024 regula el acceso de los niños con diabetes al EGE y al OGE, pero no contiene orientaciones directas para los exámenes diagnósticos de prueba. Según ella, la principal dificultad es que las normas generales exigen dejar los teléfonos y otros dispositivos electrónicos en un lugar designado durante el examen, mientras que un niño con diabetes necesita acceso constante al control de su salud. La LDPR, según dijo, reclama un enfoque único e igualdad de derechos para todos los participantes en los exámenes.\n\nLa diputada pide a la agencia que aclare qué hacer en estos casos, para que el niño no encuentre barreras innecesarias y no se incumplan las normas. El artículo no informa de si Rosobrnadzor ha respondido. El texto es una declaración del partido, no una decisión de la agencia."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Документ, на который ссылается депутат",
+      "en": "Document cited by the deputy",
+      "kk": "Депутат сілтеме жасаған құжат",
+      "de": "Vom Abgeordneten genanntes Dokument",
+      "es": "Documento citado por la diputada"
+     },
+     "v": {
+      "ru": "Письмо Рособрнадзора 2024 года о допуске детей с диабетом на ЕГЭ и ОГЭ",
+      "en": "Rosobrnadzor letter of 2024 on admission of children with diabetes to the EGE and OGE",
+      "kk": "Диабеті бар балаларды ЕГЭ мен ОГЭ-ге жіберу туралы 2024 жылғы Рособрнадзор хаты",
+      "de": "Schreiben von Rosobrnadsor aus dem Jahr 2024 zur Zulassung von Kindern mit Diabetes zu EGE und OGE",
+      "es": "Carta de Rosobrnadzor de 2024 sobre el acceso de niños con diabetes al EGE y al OGE"
+     }
+    },
+    {
+     "k": {
+      "ru": "Тип диабета у детей, о которых идёт речь",
+      "en": "Diabetes type of the children concerned",
+      "kk": "Әңгіме болатын балалардың диабет түрі",
+      "de": "Diabetestyp der betroffenen Kinder",
+      "es": "Tipo de diabetes de los niños afectados"
+     },
+     "v": {
+      "ru": "Сахарный диабет первого типа; дети носят сенсоры непрерывного мониторинга глюкозы",
+      "en": "Type 1 diabetes; the children wear continuous glucose monitoring sensors",
+      "kk": "1-типті қант диабеті; балалар глюкозаны үздіксіз бақылау сенсорларын тағады",
+      "de": "Typ-1-Diabetes; die Kinder tragen Sensoren zur kontinuierlichen Glukosemessung",
+      "es": "Diabetes tipo 1; los niños llevan sensores de monitoreo continuo de glucosa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nVXWT9vYz01",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-22",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "Учёные нашли скрытую поломку в ДНК, которая вызывает диабет у младенцев",
+    "en": "Scientists Find Hidden DNA Defect Causing Diabetes in Infants",
+    "kk": "Ғалымдар нәрестелердегі қант диабетін туғызатын ДНҚ-дағы жасырын ақауды анықтады",
+    "de": "Forscher finden verborgenen DNA-Defekt, der Diabetes bei Säuglingen verursacht",
+    "es": "Científicos hallan un defecto oculto en el ADN que causa diabetes en bebés"
+   },
+   "text": {
+    "ru": "Исследователи выявили скрытый дефект ДНК, который может вызывать диабет у младенцев.",
+    "en": "Researchers have identified a hidden DNA defect that can cause diabetes in infants.",
+    "kk": "Зерттеушілер нәрестелерде қант диабетін туғызуы мүмкін жасырын ДНҚ ақауын анықтады.",
+    "de": "Forscher haben einen verborgenen DNA-Defekt identifiziert, der bei Säuglingen Diabetes auslösen kann.",
+    "es": "Los investigadores han identificado un defecto oculto del ADN que puede causar diabetes en bebés."
+   },
+   "url": "https://pharmmedprom.ru/news/uchenye-nashli-skrytuyu-polomku-v-dnk-kotoraya-vyzyvaet-diabet-u-mladenczev/",
+   "src": "ФармМедПром",
+   "photoQuery": "DNA double helix model",
+   "photo": {
+    "id": "u_YALXhsEstjo",
+    "url": "https://images.unsplash.com/photo-1790746693745-eeeaabb7cfc2?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTB8fEROQSUyMGRvdWJsZSUyMGhlbGl4JTIwbW9kZWx8ZW58MXwwfHx8MTc5ODAxNTk0Nnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Brecht Corbeel",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/double-helix-structure-with-genetic-letters-YALXhsEstjo?utm_source=dia_news&utm_medium=referral",
+    "alt": "A double helix structure with letters A, T, G, and C on a dark background"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Международная группа учёных во главе с исследователями Эксетерского университета (Великобритания) выявила ранее неизвестную причину аутоиммунного диабета у младенцев. Впервые показано, что болезнь могут вызывать мутации в участках ДНК, которые не кодируют белки и которые при стандартной диагностике обычно не проверяют. Сведения опубликованы на сайте ФармМедПром 22 декабря 2026 года со ссылкой на сайт университета.\n\nОбычно генетики в первую очередь изучают гены, содержащие инструкции для производства белков. В этом исследовании учёные секвенировали геномы нескольких сотен пациентов и обнаружили мутации в двух некодирующих генах, RNU4ATAC и RNU6ATAC, у 19 детей из разных стран. Эти гены не создают белки, но производят молекулы РНК, которые регулируют работу других генов и влияют на то, как клетка интерпретирует генетическую информацию.\n\nУ всех 19 детей аутоиммунный диабет развился в первые шесть месяцев жизни: иммунная система ошибочно атаковала бета-клетки поджелудочной железы, вырабатывающие инсулин. Анализ образцов крови показал, что нарушение работы только этих двух РНК-генов сбивает активность примерно 800 других генов, многие из которых связаны с контролем иммунитета.\n\nАвторы считают, что открытие поможет находить причину болезни у людей с редкими состояниями и ускорит поиск способов лечения диабета первого типа. Руководитель исследования Элиза Де Франко отметила, что до половины пациентов с редкими патологиями сегодня живут без точного диагноза, и проверка «нечитаемых» участков ДНК может это исправить. Изучение 800 генов может помочь понять механизмы более распространённых форм диабета первого типа и определить новые мишени для лекарств. В публикации не сообщается о дальнейших испытаниях или сроках.",
+    "en": "An international team of scientists led by researchers at the University of Exeter in the United Kingdom has identified a previously unknown cause of autoimmune diabetes in infants. For the first time, the team showed that mutations in stretches of DNA that do not code for proteins can cause the disease, and these regions are usually not checked in standard diagnostics. The report appeared on the FarmMedProm website on 22 December 2026, citing the university's website.\n\nGeneticists usually look first at genes that contain instructions for making proteins. In this study, researchers sequenced the genomes of several hundred patients and found mutations in two non-coding genes, RNU4ATAC and RNU6ATAC, in 19 children from different countries. These genes do not make proteins; instead, they produce RNA molecules that regulate other genes and affect how a cell interprets genetic information.\n\nAll 19 children developed autoimmune diabetes within their first six months of life, as their immune systems mistakenly attacked the insulin-producing beta cells of the pancreas. Analysis of the patients' blood samples showed that a defect in just these two RNA genes disrupts the activity of roughly 800 other genes, many of which are linked to immune control.\n\nThe authors believe the discovery could help identify the cause of disease in people with rare conditions and speed progress toward treatments for type 1 diabetes. Study leader Elisa De Franco noted that up to half of patients with rare disorders currently live without a precise diagnosis, and checking these \"unreadable\" DNA regions could help. Studying the 800 genes may clarify mechanisms behind more common forms of type 1 diabetes and reveal new drug targets. The report does not mention further trials or timelines.",
+    "kk": "Ұлыбританиядағы Эксетер университетінің мамандары бастаған халықаралық ғалымдар тобы нәрестелердегі аутоиммундық диабеттің бұрын белгісіз себебін анықтады. Зерттеушілер алғаш рет осы ауруды ДНҚ-ның ақуыз кодтамайтын учаскелеріндегі мутациялардың туғызатынын дәлелдеді; әдеттегі диагностикада дәрігерлер бұл учаскелерді әдетте тексермейді. Мәлімет 2026 жылғы 22 желтоқсанда ФармМедПром сайтында университет сайтына сілтеме жасалып жарияланды.\n\nГенетиктер әдетте алдымен ақуыздарды өндіруге арналған нұсқаулар сақтайтын гендерді зерттейді. Бұл зерттеуде ғалымдар бірнеше жүз пациенттің геномын секвенирлеп, әр түрлі елдердегі 19 балада ақуыз кодтамайтын екі гендегі, RNU4ATAC және RNU6ATAC, мутацияларды тапты. Бұл гендер ақуыз жасамайды, бірақ басқа гендердің жұмысын реттейтін және жасушаның генетикалық ақпаратты қалай түсінетініне әсер ететін РНҚ молекулаларын шығарады.\n\n19 баланың барлығында өмірдің алғашқы алты айында аутоиммундық диабет дамыды: олардың иммун жүйесі ұйқы безінің инсулин өндіретін бета-жасушаларына қателесіп шабуыл жасады. Пациенттердің қан үлгілерін талдау көрсеткендей, тек осы екі РНҚ генінің ақаулығы иммунитетті бақылауға қатысатын шамамен 800 басқа гендің жұмысын бұзады.\n\nАвторлар бұл ашылым сирек ауруы бар адамдардағы себепті анықтауға көмектесіп, 1 типті диабетті емдеуге бағытталған жұмысты жеделдетуі мүмкін деп санайды. Зерттеу жетекшісі Элиза Де Франко сирек патологиясы бар пациенттердің жартысына дейіні қазір дәл диагнозсыз өмір сүретінін және ДНҚ-ның \"оқылмайтын\" учаскелерін тексеру бұл мәселені шешуі мүмкін екенін атап өтті. 800 genes зерттеу 1 типті диабеттің жиі кездесетін түрлерінің механизмін түсінуге және дәрі-дәрмектің жаңа нысаналарын табуға көмектесуі мүмкін. Мақалада әрі қарайғы сынақтар немесе мерзімдер туралы айтылмаған.",
+    "de": "Eine internationale Forschergruppe unter Leitung von Spezialisten der Universität Exeter (Großbritannien) hat eine bislang unbekannte Ursache für Autoimmundiabetes bei Säuglingen entdeckt. Erstmals zeigten die Forscher, dass Mutationen in DNA-Abschnitten, die keine Proteine kodieren, die Krankheit auslösen können; diese Bereiche prüfen Ärzte bei der Standarddiagnostik meist nicht. Die Meldung erschien am 22. Dezember 2026 auf der Website von FarmMedProm und verweist auf die Seite der Universität.\n\nGenetiker schauen bei erblichen Erkrankungen üblicherweise zuerst auf Gene, die Anleitungen zur Herstellung von Proteinen enthalten. In der Studie sequenzierten die Forscher das Genom mehrerer hundert Patienten und fanden bei 19 Kindern aus verschiedenen Ländern Mutationen in zwei nicht kodierenden Genen, RNU4ATAC und RNU6ATAC. Diese Gene bilden keine Proteine, sondern produzieren RNA-Moleküle, die die Aktivität anderer Gene steuern und beeinflussen, wie eine Zelle genetische Informationen verarbeitet.\n\nBei allen 19 Kindern entwickelte sich der Autoimmundiabetes innerhalb der ersten sechs Lebensmonate, weil das Immunsystem die insulinproduzierenden Beta-Zellen der Bauchspeicheldrüse irrtümlich angriff. Die Analyse der Blutproben ergab, dass allein der Defekt in diesen beiden RNA-Genen die Aktivität von etwa 800 weiteren Genen stört, von denen viele mit der Immunkontrolle zusammenhängen.\n\nDie Autoren glauben, dass die Entdeckung helfen kann, die Ursache der Krankheit bei Menschen mit seltenen Erkrankungen zu finden, und den Fortschritt bei der Behandlung von Typ-1-Diabetes beschleunigen könnte. Die Studienleiterin Elisa De Franco merkte an, dass heute bis zu die Hälfte der Patienten mit seltenen Erkrankungen ohne genaue Diagnose lebt und dass die Untersuchung dieser „unlesbaren“ DNA-Abschnitte dies ändern könnte. Die Untersuchung der 800 Gene könnte helfen, die Mechanismen häufigerer Formen des Typ-1-Diabetes zu verstehen und neue Wirkstoffziele zu finden. Weitere Studien oder Zeitpläne werden in der Meldung nicht genannt.",
+    "es": "Un grupo internacional de científicos dirigido por especialistas de la Universidad de Exeter (Reino Unido) ha identificado una causa hasta ahora desconocida de la diabetes autoinmune en bebés. Por primera vez, los investigadores demostraron que mutaciones en regiones del ADN que no codifican proteínas pueden provocar la enfermedad, y esas zonas suelen no revisarse en el diagnóstico estándar. La información se publicó el 22 de diciembre de 2026 en el sitio de FarmMedProm, con referencia al sitio de la universidad.\n\nLos genetistas suelen examinar primero los genes que contienen las instrucciones para fabricar proteínas. En este estudio, los investigadores secuenciaron el genoma de varios cientos de pacientes y encontraron mutaciones en dos genes no codificantes, RNU4ATAC y RNU6ATAC, en 19 niños de distintos países. Estos genes no producen proteínas, sino moléculas de ARN que regulan la actividad de otros genes e influyen en cómo la célula interpreta la información genética.\n\nEn los 19 niños, la diabetes autoinmune apareció durante los primeros seis meses de vida, porque su sistema inmunitario atacó por error las células beta del páncreas que producen insulina. El análisis de muestras de sangre mostró que un defecto solo en estos dos genes de ARN altera la actividad de unos 800 genes más, muchos de ellos relacionados con el control inmunitario.\n\nLos autores consideran que el hallazgo podría ayudar a identificar la causa de la enfermedad en personas con afecciones raras y acelerar el avance hacia tratamientos para la diabetes tipo 1. La líder del estudio, Elisa De Franco, señaló que hasta la mitad de los pacientes con enfermedades raras vive hoy sin un diagnóstico preciso, y que revisar estas regiones ilegibles del ADN puede remediarlo. Estudiar esos 800 genes podría aclarar los mecanismos de formas más comunes de diabetes tipo 1 y revelar nuevos objetivos para fármacos. El texto no menciona más ensayos ni plazos."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Дети с аутоиммунным диабетом, у которых выявлены мутации",
+      "en": "Children with autoimmune diabetes and identified mutations",
+      "kk": "Аутоиммундық диабеті бар және мутациялары анықталған балалар",
+      "de": "Kinder mit Autoimmundiabetes und nachgewiesenen Mutationen",
+      "es": "Niños con diabetes autoinmune y mutaciones identificadas"
+     },
+     "v": {
+      "ru": "19",
+      "en": "19",
+      "kk": "19",
+      "de": "19",
+      "es": "19"
+     }
+    },
+    {
+     "k": {
+      "ru": "Другие гены, активность которых нарушается при дефекте двух РНК-генов",
+      "en": "Other genes whose activity is disrupted by the defect in the two RNA genes",
+      "kk": "Екі РНҚ генінің ақауымен жұмысы бұзылатын басқа гендер",
+      "de": "Weitere Gene, deren Aktivität durch den Defekt in den zwei RNA-Genen gestört wird",
+      "es": "Otros genes cuya actividad se altera por el defecto en los dos genes de ARN"
+     },
+     "v": {
+      "ru": "примерно 800",
+      "en": "roughly 800",
+      "kk": "шамамен 800",
+      "de": "etwa 800",
+      "es": "unos 800"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nSGM_b2M9NQ",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-22",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "Семаглутид обеспечивает многостороннюю защиту почек в клиническом исследовании",
+    "en": "Semaglutide Offers Multifaceted Kidney Protection in Clinical Trial",
+    "kk": "Семаглутид клиникалық зерттеуде бүйректі көпқырлы қорғайтыны көрсетілді",
+    "de": "Semaglutid bietet in einer klinischen Studie vielseitigen Nierenschutz",
+    "es": "Semaglutida ofrece protección renal multifacética en un ensayo clínico"
+   },
+   "text": {
+    "ru": "Клиническое исследование показало, что семаглутид защищает почки по нескольким механизмам.",
+    "en": "A clinical trial shows semaglutide protects the kidneys through several mechanisms.",
+    "kk": "Клиникалық зерттеу семаглутидтің бүйректі бірнеше механизм арқылы қорғайтынын көрсетті.",
+    "de": "Eine klinische Studie zeigt, dass Semaglutid die Nieren über mehrere Mechanismen schützt.",
+    "es": "Un ensayo clínico muestra que la semaglutida protege los riñones mediante varios mecanismos."
+   },
+   "url": "https://www.docwirenews.com/post/semaglutide-offers-multifaceted-kidney-protection-in-clinical-trial",
+   "src": "DocWireNews",
+   "photoQuery": "kidney anatomy model",
+   "photo": {
+    "id": "u_ZggLwp5-Ajg",
+    "url": "https://images.unsplash.com/photo-1715527498501-4eb81f7ce451?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8a2lkbmV5JTIwYW5hdG9teSUyMG1vZGVsfGVufDF8MHx8fDE3OTgwMTU5NDh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Europeana",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-drawing-of-the-kidney-and-kidney-ZggLwp5-Ajg?utm_source=dia_news&utm_medium=referral",
+    "alt": "a drawing of the kidney and kidney"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Более раннее исследование показало, что семаглутид, агонист рецепторов ГПП-1, защищает функцию почек у людей с хронической болезнью почек и диабетом 2 типа. Механизмы этого эффекта изучены не полностью, поэтому группа под руководством Кэтрин Р. Таттл (Katherine R. Tuttle, MD) решила их исследовать. DocWire News сообщил о результатах 22 декабря 2026 года.\n\nВ исследовании REMODEL 106 участников на 28 площадках в 8 странах были случайным образом распределены на получение семаглутида или плацебо. Эксперимент длился 52 недели: сначала 0,25 мг раз в неделю в течение 4 недель, затем 0,5 мг раз в неделю в течение 4 недель, после чего дозу довели до 1,0 мг раз в неделю. Далее последовали 5 недель наблюдения после лечения. Исследователи провели МРТ почек и биопсию для гистологии (n=33), а также анализ одноядерной (n=22) и пространственной транскриптомики (n=13) парных образцов.\n\nАнализ МРТ не выявил значимых различий между семаглутидом и плацебо. Вторичные показатели, однако, связали семаглутид со стабилизацией коэффициента диффузии и значимым снижением индекса резистентности почечной артерии, что авторы расценивают как признак защиты от прогрессирования фиброза. Результаты транскриптомики указали на существенное влияние на эндотелиальные клетки клубочков, а пространственный анализ показал меньше иммунных клеток рядом с ними.\n\nАвторы заключили, что семаглутид обеспечивает несколько видов защиты почек: уменьшение жира в почке и вокруг нее, ослабление фиброзно-воспалительной и метаболической сигнализации эндотелия, улучшение гемодинамики клубочков и более здоровую экспрессию генов в эндотелиальных клетках. По их мнению, вместе эти изменения могут снижать стресс эндотелия и способствовать восстановлению фильтрационного барьера. Работу они описывают как механистическое доказательство прямого действия агониста рецепторов ГПП-1 на почки, выходящего за рамки контроля глюкозы и снижения веса.\n\nСреди ограничений стоит отметить, что сравнение по МРТ не показало значимой разницы, а механистические подгруппы были небольшими: от 13 до 33 участников. В статье не описаны планируемые дальнейшие шаги.",
+    "en": "An earlier trial found that semaglutide, a GLP-1 receptor agonist, protects kidney function in people with chronic kidney disease and type 2 diabetes. Since the mechanisms behind this effect remain incompletely understood, a team led by Katherine R. Tuttle, MD, set out to examine them. DocWire News reported the findings on December 22, 2026.\n\nIn the REMODEL study, 106 participants at 28 sites in 8 countries were randomized to semaglutide or placebo. The 52-week experiment began with 0.25 mg once weekly for 4 weeks, followed by 0.5 mg once weekly for 4 weeks, then 1.0 mg once weekly. Five weeks of follow-up after treatment came next. The researchers performed kidney MRI and a biopsy for histology (n=33), plus single-nucleus (n=22) and spatial transcriptomic (n=13) analyses on paired samples.\n\nThe MRI analysis found no significant differences between semaglutide and placebo. Secondary outcomes, however, linked semaglutide to a stabilized apparent diffusion coefficient and a significantly lower renal artery resistive index, which the authors read as a sign of protection against fibrosis progression. Transcriptomic results pointed to substantial effects on glomerular endothelial cells, and spatial analysis showed fewer immune cells near those cells.\n\nThe authors concluded that semaglutide offers several kidney benefits: less fat in and around the kidney, dampened endothelial fibroinflammatory and metabolic signaling, better glomerular hemodynamics, and healthier endothelial gene expression. Together, they suggested, these changes could ease endothelial stress and support repair of the filtration barrier. They describe the work as mechanistic evidence of direct kidney effects beyond glycemic control and weight loss.\n\nCaveats include the MRI result, which showed no significant difference, and the small mechanistic subsets, with 13 to 33 participants each. The article does not describe any planned next steps.",
+    "kk": "Алдыңғы зерттеу семаглутидтің (ГПП-1 рецепторының агонисті) созылмалы бүйрек ауруы және 2 типті қант диабеті бар адамдардың бүйрек функциясын қорғайтынын көрсетті. Бұл әсердің механизмдері толық зерттелмегендіктен, Кэтрин Р. Таттл (Katherine R. Tuttle, MD) бастаған топ оларды зерттеуге кірісті. DocWire News нәтижелер туралы хабарламаны 2026 жылғы 22 желтоқсанда жариялады.\n\nREMODEL зерттеуіне 8 елдегі 28 орыннан 106 қатысушы кездейсоқ түрде семаглутидке немесе плацебоға бөлінді. Тәжірибе 52 апта созылды: алдымен 4 апта бойы аптасына бір рет 0,25 мг, содан кейін 4 апта бойы аптасына бір рет 0,5 мг, кейін аптасына бір рет 1,0 мг дейін арттырылды. Емнен кейін 5 апталық бақылау жүргізілді. Зерттеушілер бүйректің МРТ-сын және гистология үшін биопсияны (n=33), сондай-ақ жұп үлгілерге жасалған жекеленген ядролық (n=22) және кеңістіктік транскриптомикалық (n=13) талдауларды орындады.\n\nМРТ талдауы семаглутид пен плацебо арасында айтарлықтай айырмашылық таппады. Екінші дәрежелі көрсеткіштер бойынша семаглутид диффузияның көрінетін коэффициентінің тұрақтануымен және бүйрек артериясының резистенттілік индексінің айтарлықтай төмендеуімен байланысты болды; авторлар мұны фиброздың дамуынан қорғаныс белгісі деп түсіндіреді. Транскриптомдық нәтижелер клубочктардың эндотелий жасушаларына елеулі әсерді көрсетті, ал кеңістіктік талдау осы жасушалардың жанындағы иммундық жасушалардың азайғанын анықтады.\n\nАвторлардың қорытындысы бойынша семаглутид бүйрекке бірнеше пайда береді: бүйрек ішіндегі және айналасындағы майдың азаюы, эндотелийдің қабыну-фиброздық және метаболикалық сигналдарының әлсіреуі, клубочктік гемодинамиканың жақсаруы және эндотелий жасушаларындағы гендік экспрессияның сауығуы. Олардың пікірінше, бұл өзгерістер бірге эндотелий стрессін азайтып, сүзгі тосқауылының қалпына келуіне көмектесуі мүмкін. Авторлар жұмысты глюкозаны бақылау мен салмақ жоғалтудан тыс, бүйрекке тікелей әсерді көрсететін механистік дәлел ретінде сипаттайды.\n\nШектеулер ретінде МРТ нәтижесінде айырмашылықтың болмауын және механистік ішкі топтардың шағын болуын атап өткен жөн: әр топта 13-тен 33-ке дейін қатысушы бар. Мақалада жоспарланған келесі қадамдар сипатталмаған.",
+    "de": "Eine frühere Studie hatte gezeigt, dass Semaglutid, ein GLP-1-Rezeptoragonist, die Nierenfunktion bei Menschen mit chronischer Nierenerkrankung und Typ-2-Diabetes schützt. Da die zugrunde liegenden Mechanismen nicht vollständig bekannt sind, untersuchte ein Team um Katherine R. Tuttle, MD, diese. DocWire News berichtete am 22. Dezember 2026 über die Ergebnisse.\n\nIn der Studie REMODEL wurden 106 Teilnehmende an 28 Standorten in 8 Ländern nach dem Zufallsprinzip Semaglutid oder Placebo zugeteilt. Der 52-wöchige Versuch begann mit 0,25 mg einmal wöchentlich über 4 Wochen, gefolgt von 0,5 mg einmal wöchentlich über 4 Wochen, danach 1,0 mg einmal wöchentlich. Es folgten 5 Wochen Nachbeobachtung nach der Behandlung. Das Team führte eine Magnetresonanztomographie der Niere und eine Biopsie für die Histologie (n=33) durch, dazu Einzelkern- (n=22) und räumliche Transkriptomanalysen (n=13) an gepaarten Proben.\n\nDie MRT-Auswertung ergab keine signifikanten Unterschiede zwischen Semaglutid und Placebo. Bei den sekundären Endpunkten zeigte sich jedoch, dass Semaglutid mit einer Stabilisierung des scheinbaren Diffusionskoeffizienten und einem signifikant verringerten renalen Resistance-Index der Nierenarterie einherging, was die Autorinnen und Autoren als Hinweis auf Schutz vor fortschreitender Fibrose deuten. Transkriptomische Ergebnisse wiesen auf deutliche Effekte auf glomeruläre Endothelzellen hin; die räumlichen Analysen zeigten in deren Nähe weniger Immunzellen.\n\nDie Autorinnen und Autoren schlossen, dass Semaglutid mehrere Vorteile für die Niere bietet: weniger Fett in und um die Niere, eine gedämpfte fibroinflammatorische und metabolische Signalgebung im Endothel, eine verbesserte glomeruläre Hämodynamik und eine gesündere Genexpression in Endothelzellen. Zusammen könnten diese Veränderungen den Stress der Endothelzellen lindern und die Reparatur der Filtrationsbarriere unterstützen. Die Arbeit wird als mechanistischer Beleg für direkte Nierenwirkungen eines GLP-1-Rezeptoragonisten beschrieben, die über Blutzuckerkontrolle und Gewichtsabnahme hinausgehen.\n\nEinschränkend ist festzuhalten, dass der MRT-Vergleich keinen signifikanten Unterschied zeigte und die mechanistischen Teilauswertungen klein waren (13 bis 33 Teilnehmende). Der Artikel beschreibt keine geplanten weiteren Schritte.",
+    "es": "Un estudio previo había mostrado que la semaglutida, un agonista del receptor GLP-1, protege la función renal en personas con enfermedad renal crónica y diabetes tipo 2. Como los mecanismos subyacentes no se conocen por completo, un equipo encabezado por Katherine R. Tuttle, MD, los investigó. DocWire News informó sobre los resultados el 22 de diciembre de 2026.\n\nEn el ensayo REMODEL, 106 participantes en 28 centros de 8 países fueron asignados aleatoriamente a semaglutida o placebo. El experimento de 52 semanas comenzó con 0,25 mg una vez por semana durante 4 semanas, seguidas de 0,5 mg una vez por semana durante 4 semanas, y después se elevó a 1,0 mg una vez por semana. Luego hubo 5 semanas de seguimiento posterior al tratamiento. Los investigadores realizaron resonancia magnética renal y biopsia para histología (n=33), además de análisis de núcleo único (n=22) y de transcriptómica espacial (n=13) en muestras pareadas.\n\nEl análisis por resonancia magnética no mostró diferencias significativas entre la semaglutida y el placebo. En cambio, los resultados secundarios vincularon la semaglutida con la estabilización del coeficiente de difusión aparente y con una reducción significativa del índice de resistencia de la arteria renal, lo que los autores interpretan como señal de protección frente a la progresión de la fibrosis. Los resultados transcriptómicos apuntaron a efectos importantes en las células endoteliales glomerulares, y el análisis espacial mostró menos células inmunitarias cerca de ellas.\n\nLos autores concluyeron que la semaglutida ofrece varios beneficios renales: menos grasa dentro y alrededor del riñón, atenuación de la señalización endotelial fibroinflamatoria y metabólica, mejor hemodinámica glomerular y una expresión génica más saludable en las células endoteliales. En conjunto, según sugieren, estos cambios podrían aliviar el estrés endotelial y favorecer la reparación de la barrera de filtración. Describen el trabajo como evidencia mecanicista de efectos renales directos de un agonista del receptor GLP-1, más allá del control glucémico y la pérdida de peso.\n\nEntre las limitaciones cabe señalar que la comparación por resonancia no mostró diferencias significativas y que los subgrupos mecanicistas fueron pequeños, de entre 13 y 33 participantes. El artículo no describe pasos siguientes previstos."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники рандомизации",
+      "en": "Participants randomized",
+      "kk": "Кездейсоқ бөлінген қатысушылар",
+      "de": "Randomisierte Teilnehmende",
+      "es": "Participantes aleatorizados"
+     },
+     "v": {
+      "ru": "106 участников на 28 площадках в 8 странах",
+      "en": "106 participants at 28 sites in 8 countries",
+      "kk": "8 елдегі 28 орыннан 106 қатысушы",
+      "de": "106 Teilnehmende an 28 Standorten in 8 Ländern",
+      "es": "106 participantes en 28 centros de 8 países"
+     }
+    },
+    {
+     "k": {
+      "ru": "Длительность исследования",
+      "en": "Study duration",
+      "kk": "Зерттеу ұзақтығы",
+      "de": "Studiendauer",
+      "es": "Duración del estudio"
+     },
+     "v": {
+      "ru": "52 недели, затем 5 недель наблюдения после лечения",
+      "en": "52 weeks, followed by 5 weeks of posttreatment follow-up",
+      "kk": "52 апта, кейін емнен кейінгі 5 апталық бақылау",
+      "de": "52 Wochen, danach 5 Wochen Nachbeobachtung",
+      "es": "52 semanas, seguidas de 5 semanas de seguimiento posterior al tratamiento"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nJSUT9vYz01",
+   "cat": "drugs",
+   "stage": "policy",
+   "date": "2026-12-22",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "В США метформин перевели на третью линию лечения диабета 2 типа",
+    "en": "US Moves Metformin to Third-Line Treatment for Type 2 Diabetes",
+    "kk": "АҚШ-та метформин 2 типті қант диабетін емдеудің үшінші сатысына ауыстырылды",
+    "de": "In den USA wird Metformin in der Typ-2-Diabetes-Therapie auf die dritte Linie verschoben",
+    "es": "En EE. UU. la metformina pasa a tercera línea en el tratamiento de la diabetes tipo 2"
+   },
+   "text": {
+    "ru": "Сообщается, что в США метформин переведён на третью линию лечения диабета 2 типа.",
+    "en": "Reports say metformin has been moved to third-line therapy for type 2 diabetes in the US.",
+    "kk": "АҚШ-та метформин 2 типті қант диабетін емдеудің үшінші сатысына ауыстырылғаны хабарланады.",
+    "de": "Berichten zufolge wurde Metformin in den USA in der Typ-2-Diabetes-Therapie auf die dritte Linie verschoben.",
+    "es": "Según los informes, en EE. UU. la metformina se ha trasladado a la tercera línea de tratamiento de la diabetes tipo 2."
+   },
+   "url": "https://www.sciencealert.com/us-doctors-issue-new-guidelines-for-how-to-manage-diabetes-with-a-major-change-on-weight-loss-drugs",
+   "src": "UA.NEWS",
+   "photoQuery": "metformin tablets",
+   "local": true,
+   "photo": {
+    "id": "u_iPl3q-gEGzY",
+    "url": "https://images.unsplash.com/photo-1573883430697-4c3479aae6b9?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8bWV0Zm9ybWluJTIwdGFibGV0c3xlbnwxfDB8fHwxNzk4MDE1OTUwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Hal Gatewood",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/round-white-pills-iPl3q-gEGzY?utm_source=dia_news&utm_medium=referral",
+    "alt": "round white pills"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Американская диабетическая ассоциация (ADA) опубликовала «Стандарты медицинской помощи при диабете — 2027», ежегодное руководство, которым пользуются врачи США. Документ вышел 14 декабря 2026 года. Согласно ему, при диабете 2 типа препараты группы агонистов рецепторов GLP-1 и ингибиторы SGLT2 теперь рекомендуется рассматривать раньше метформина, который долгие десятилетия часто назначали первым после постановки диагноза. Метформин в целом отнесен к терапии третьей линии.\n\nОснование — доказанная польза новых классов для профилактики сердечно-сосудистых заболеваний и хронической болезни почек; препараты GLP-1 также известны как средство для снижения веса. Метформин сохраняет место в рекомендациях, в частности для пациентов, которые не переносят эти препараты.\n\nВпервые ADA выделила отдельной категорией диабет, связанный с недостаточным питанием. Он касается молодых худощавых людей с выраженной гипергликемией, без кетоацидоза и с недостаточной выработкой инсулина; наиболее актуален в регионах с низким доходом и нехваткой продуктов. По оценкам, им может страдать до 25 миллионов человек в мире. Способы лечения пока неясны.\n\nСреди других изменений: мониторинг глюкозы рекомендован с момента диагноза для всех, кто получает инсулин или другую терапию; порог для одновременного назначения двух препаратов от давления снижен с 150/90 до 140/90 мм рт. ст.; при хронической болезни почек при возможности стремиться к систолическому давлению ниже 120 мм рт. ст.; начальная цель снижения веса — 5–7% массы тела; теплизумаб назван вариантом для детей и подростков с недавно диагностированным диабетом 1 типа; суточную норму белка для пожилых предлагается повысить с фиксированных 0,8 г/кг до 0,8–1,2 г/кг.\n\nРекомендации ежегодно готовит междисциплинарная группа экспертов, их поддержали шесть медицинских организаций. Полный текст «Стандартов» будет опубликован в январском номере журнала Diabetes Care.",
+    "en": "The American Diabetes Association (ADA) has published its Standards of Care in Diabetes – 2027, the annual best-practice guide US clinicians use to diagnose and manage diabetes. The document, released on 14 December 2026, places GLP-1 receptor agonists and SGLT2 inhibitors ahead of metformin for type 2 diabetes. Metformin, which for decades was often the first medicine prescribed after diagnosis, is now generally regarded as third-line therapy.\n\nThe ADA's reasoning rests on the proven benefits of the newer drug classes in preventing cardiovascular and chronic kidney disease, although GLP-1 drugs are also known for helping with weight loss. Metformin stays in the recommendations, particularly for patients who cannot tolerate these newer drugs.\n\nFor the first time, the ADA recognizes malnutrition-related diabetes as its own category. It describes young, lean people with severe high blood sugar who do not develop ketoacidosis and produce too little insulin; it is most relevant in low-income, food-insecure settings and is estimated to affect up to 25 million people worldwide. How it should be treated remains unclear.\n\nOther updates include glucose monitoring recommended from diagnosis for anyone taking insulin or other diabetes therapy; a lower threshold, from 150/90 to 140/90 mmHg, for starting two blood pressure drugs at once; a systolic target below 120 mmHg where safely achievable for people with chronic kidney disease; an initial weight-loss goal of 5–7% of body weight; teplizumab named as an option for children and teens with newly diagnosed type 1 diabetes; and daily protein for older adults raised from a fixed 0.8 g/kg to a range of 0.8–1.2 g/kg.\n\nAn interprofessional expert group prepares the guidelines each year, and six medical bodies have endorsed them. The full Standards are set to appear in the January issue of the journal Diabetes Care.",
+    "kk": "Американың диабет қауымдастығы (ADA) 2027 жылға арналған «Диабетті емдеу стандарттары» нұсқаулығын жариялады. АҚШ дәрігерлері диабетті анықтау және емдеу үшін жыл сайын пайдаланатын бұл құжат 2026 жылғы 14 желтоқсанда шықты. Онда 2-типті диабетте GLP-1 рецепторлы агонистері мен SGLT2 ингибиторлары метформиннен бұрын қаралуы керек деп көрсетілген. Онжылдықтар бойы диагноз қойылғаннан кейін алғашқы тағайындалатын дәрі болған метформин енді, әдетте, үшінші желідегі терапия ретінде саналады.\n\nБұл ұсыныстың негізі — жаңа дәрі топтарының жүрек-қан тамырлары аурулары мен созылмалы бүйрек ауруын алдын алудағы дәлелденген пайдасы; GLP-1 препараттары салмақ азайтуға көмектесетіні де белгілі. Метформин ұсыныстар тізімінде қалады, әсіресе осы жаңа дәрілерге төзбейтін науқастар үшін.\n\nADA алғаш рет тамақтану жеткіліксіздігіне байланысты диабетті жеке санат ретінде таныды. Ол жас, арық адамдарда байқалады: қатты гипергликемия бар, кетоацидоз дамымайды және инсулин жеткіліксіз өндіріледі. Ең көбі төмен табысты және азық-түлік тапшы аймақтарда кездеседі; әлемде 25 миллионға дейін адамға әсер етуі мүмкін деп бағаланады. Оны қалай емдеу керек екені әлі нақты емес.\n\nБасқа өзгерістер: инсулин немесе басқа диабет терапиясын алатын барлығына диагноз қойылған сәттен бастап глюкозаны бақылау ұсынылады; екі қан қысымы дәрісін бір мезгілде бастау шегі 150/90-нан 140/90 мм сын. бағ. дейін төмендетілді; созылмалы бүйрек ауруы бар адамдарда мүмкіндік болса, систолалық қысым 120 мм сын. бағ. төмен болуы мақсат етіледі; салмақ азайтудың бастапқы мақсаты — дене салмағының 5–7%; 1-типті диабетпен жаңа диагноз қойылған балалар мен жасөспірімдерге теплизумаб нұсқа ретінде аталды; егде жастағылар үшін тәуліктік ақуыз мөлшері бекітілген 0,8 г/кг-нан 0,8–1,2 г/кг аралығына дейін көтерілді.\n\nҰсыныстарды жыл сайын пәнаралық сарапшылар тобы әзірлейді, оларды алты медициналық ұйым мақұлдаған. «Стандарттардың» толық мәтіні Diabetes Care журналының қаңтардағы санында жарияланады.",
+    "de": "Die American Diabetes Association (ADA) hat ihre jährlichen Standards of Care in Diabetes – 2027 veröffentlicht, den Praxisleitfaden, den US-Ärzte zur Diagnose und Behandlung von Diabetes nutzen. Das Dokument erschien am 14. Dezember 2026. Demnach sollen bei Typ-2-Diabetes GLP-1-Rezeptoragonisten und SGLT2-Hemmer vor Metformin erwogen werden. Metformin, das jahrzehntelang oft das erste Medikament nach der Diagnose war, gilt nun in der Regel als Therapie der dritten Linie.\n\nDie ADA begründet dies mit dem belegten Nutzen der neueren Wirkstoffklassen bei der Vorbeugung von Herz-Kreislauf- und chronischen Nierenerkrankungen; GLP-1-Medikamente sind außerdem für ihre gewichtsreduzierende Wirkung bekannt. Metformin bleibt empfohlen, besonders für Patienten, die die neueren Mittel nicht vertragen.\n\nErstmals erkennt die ADA die mangelernährungsbedingte Diabetesform als eigene Kategorie an. Sie betrifft junge, schlanke Menschen mit schwerer Hyperglykämie, ohne Ketoazidose und mit zu geringer Insulinproduktion; relevant ist sie vor allem in einkommensschwachen Regionen mit Nahrungsmangel. Weltweit könnten bis zu 25 Millionen Menschen betroffen sein. Wie sie behandelt werden sollte, ist noch unklar.\n\nWeitere Änderungen: Glukosemonitoring wird ab der Diagnose für alle empfohlen, die Insulin oder eine andere Diabetestherapie erhalten; die Schwelle für den gleichzeitigen Start zweier Blutdruckmittel sinkt von 150/90 auf 140/90 mmHg; bei chronischer Nierenerkrankung wird ein systolischer Zielwert unter 120 mmHg angestrebt, wenn dies sicher erreichbar ist; das anfängliche Gewichtsziel liegt bei 5–7 % des Körpergewichts; Teplizumab wird als Option für Kinder und Jugendliche mit neu diagnostiziertem Typ-1-Diabetes genannt; die tägliche Proteinzufuhr für ältere Menschen steigt von festen 0,8 g/kg auf 0,8–1,2 g/kg.\n\nDie Empfehlungen erarbeitet jährlich eine interprofessionelle Expertengruppe; sechs medizinische Fachgesellschaften haben sie unterstützt. Die vollständigen Standards erscheinen in der Januarausgabe der Fachzeitschrift Diabetes Care.",
+    "es": "La Asociación Estadounidense de Diabetes (ADA) publicó sus Estándares de atención en diabetes – 2027, la guía anual de buenas prácticas que usan los médicos de EE. UU. para diagnosticar y tratar la diabetes. El documento salió el 14 de diciembre de 2026. Según él, en la diabetes tipo 2 los agonistas del receptor GLP-1 y los inhibidores de SGLT2 deben considerarse antes que la metformina, que durante décadas solía ser el primer fármaco recetado tras el diagnóstico. Ahora la metformina se considera, en general, terapia de tercera línea.\n\nLa razón es el beneficio demostrado de estas clases más nuevas para prevenir enfermedades cardiovasculares y renales crónicas; los fármacos GLP-1 también son conocidos por favorecer la pérdida de peso. La metformina sigue recomendada, en particular para pacientes que no toleran los fármacos más nuevos.\n\nPor primera vez, la ADA reconoce la diabetes relacionada con la desnutrición como categoría propia. Afecta a personas jóvenes y delgadas con hiperglucemia grave, sin cetoacidosis y con producción insuficiente de insulina; es más relevante en regiones de bajos ingresos con inseguridad alimentaria. Se estima que puede afectar a hasta 25 millones de personas en el mundo. Aún no está claro cómo tratarla.\n\nOtros cambios: se recomienda monitorear la glucosa desde el diagnóstico a todas las personas que reciben insulina u otra terapia para la diabetes; el umbral para iniciar dos fármacos para bajar la presión arterial a la vez pasa de 150/90 a 140/90 mm Hg; en la enfermedad renal crónica se propone una meta sistólica inferior a 120 mm Hg cuando sea seguro; la meta inicial de pérdida de peso es del 5–7 % del peso corporal; el teplizumab se menciona como opción para niños y adolescentes con diabetes tipo 1 recién diagnosticada; y la ingesta diaria de proteínas en adultos mayores pasa de 0,8 g/kg fijos a 0,8–1,2 g/kg.\n\nLas recomendaciones las elabora cada año un grupo de expertos interprofesional, y seis entidades médicas las han avalado. Los Estándares completos se publicarán en el número de enero de la revista Diabetes Care."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Оценка числа людей с диабетом, связанным с недостаточным питанием, в мире",
+      "en": "Estimated number of people worldwide with malnutrition-related diabetes",
+      "kk": "Әлемде тамақтану жеткіліксіздігіне байланысты диабетпен ауыруы мүмкін адамдар саны",
+      "de": "Geschätzte Zahl der Menschen weltweit mit mangelernährungsbedingtem Diabetes",
+      "es": "Estimación de personas en el mundo con diabetes relacionada con la desnutrición"
+     },
+     "v": {
+      "ru": "до 25 миллионов человек",
+      "en": "up to 25 million people",
+      "kk": "25 миллионға дейін адам",
+      "de": "bis zu 25 Millionen Menschen",
+      "es": "hasta 25 millones de personas"
+     }
+    },
+    {
+     "k": {
+      "ru": "Порог для одновременного назначения двух препаратов от артериального давления",
+      "en": "Threshold for starting two blood pressure drugs at once",
+      "kk": "Екі қан қысымы дәрісін бір мезгілде бастау шегі",
+      "de": "Schwelle für den gleichzeitigen Start zweier Blutdruckmittel",
+      "es": "Umbral para iniciar dos fármacos para la presión arterial a la vez"
+     },
+     "v": {
+      "ru": "снижен с 150/90 до 140/90 мм рт. ст.",
+      "en": "lowered from 150/90 to 140/90 mmHg",
+      "kk": "150/90-нан 140/90 мм сын. бағ. дейін төмендетілді",
+      "de": "von 150/90 auf 140/90 mmHg gesenkt",
+      "es": "de 150/90 a 140/90 mm Hg"
+     }
+    },
+    {
+     "k": {
+      "ru": "Начальная цель снижения веса",
+      "en": "Initial weight-loss goal",
+      "kk": "Салмақ азайтудың бастапқы мақсаты",
+      "de": "Anfängliches Gewichtsziel",
+      "es": "Meta inicial de pérdida de peso"
+     },
+     "v": {
+      "ru": "5–7% массы тела",
+      "en": "5–7% of body weight",
+      "kk": "дене салмағының 5–7%",
+      "de": "5–7 % des Körpergewichts",
+      "es": "5–7 % del peso corporal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "n15MD9vYz01",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-22",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "Аптеки в обществе могут играть ключевую роль в помощи при диабете, показало исследование",
+    "en": "Community Pharmacies Can Play Key Role in Diabetes Care, Study Shows",
+    "kk": "Зерттеу көрсеткендей, қоғамдық дәріханалар қант диабетін емдеуде маңызды рөл атқара алады",
+    "de": "Öffentliche Apotheken können in der Diabetesversorgung eine Schlüsselrolle spielen, zeigt eine Studie",
+    "es": "Las farmacias comunitarias pueden desempeñar un papel clave en la atención a la diabetes, según un estudio"
+   },
+   "text": {
+    "ru": "Исследование показывает, что аптеки могут играть важную роль в уходе за пациентами с диабетом.",
+    "en": "A study shows that pharmacies can play an important role in caring for people with diabetes.",
+    "kk": "Зерттеу дәріханалардың қант диабеті бар адамдарға көмек көрсетудегі маңызды рөлін көрсетеді.",
+    "de": "Eine Studie zeigt, dass Apotheken eine wichtige Rolle bei der Betreuung von Menschen mit Diabetes spielen können.",
+    "es": "Un estudio muestra que las farmacias pueden desempeñar un papel importante en la atención de personas con diabetes."
+   },
+   "url": "https://medicalxpress.com/news/2026-12-community-pharmacies-play-key-role.html",
+   "src": "Medical Xpress",
+   "photoQuery": "community pharmacy shelves",
+   "photo": {
+    "id": "u_FOSgYGDktlE",
+    "url": "https://images.unsplash.com/photo-1765031092161-a9ebe556117e?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8Y29tbXVuaXR5JTIwcGhhcm1hY3klMjBzaGVsdmVzfGVufDF8MHx8fDE3OTgwMTU5NTN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Bernd 📷 Dittrich",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/people-inside-a-well-stocked-pharmacy-with-glass-doors-FOSgYGDktlE?utm_source=dia_news&utm_medium=referral",
+    "alt": "People inside a well-stocked pharmacy with glass doors"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Оценка, опубликованная в 2026 году в журнале Preventing Chronic Disease, показывает, что аптеки в обществе могут играть более значимую роль в помощи людям с диабетом. Исследователи Университета Баффало совместно с Министерством здравоохранения штата Нью-Йорк изучили программу, в рамках которой фармацевты проводили обучение по самоконтролю диабета. У взрослых с диабетом 2 типа на фоне программы отмечались лучший контроль уровня глюкозы в крови и качество жизни.\n\nВ инициативе участвовали 44 независимые аптеки, шесть из них находятся в Западном Нью-Йорке. Участники получили 10 часов аккредитованного обучения по диабету и индивидуальные встречи с фармацевтом. Более 90% участвующих аптек работают в районах с умеренной или высокой социальной уязвимостью, то есть с более низкими доходами, более низким образовательным уровнем или большими потребностями в медицинской помощи.\n\nПо словам организаторов, проект сработал благодаря сотрудничеству аптек и департамента здравоохранения штата. Ключевым стало решение проблем с кадрами и возмещением затрат, которые часто мешают небольшим аптекам предлагать такие услуги; сокращение бумажной работы освободило время фармацевтов для ухода за пациентами.\n\nКристофер Дейли, клинический доцент практики фармации Университета Баффало, считает фармацевтов недостаточно используемым ресурсом и надеется, что результаты помогут сделать аптеки более известными местами постоянной помощи при диабете. В доступных материалах не приводятся размеры изменений уровня сахара в крови, поэтому связь описана как ассоциация, а не доказанный эффект.",
+    "en": "A statewide evaluation published in 2026 in Preventing Chronic Disease suggests that community pharmacies can take a larger part in caring for people with diabetes. Researchers from the University at Buffalo, working with the New York State Department of Health, studied a program in which pharmacists delivered education on managing diabetes at home. Adults with type 2 diabetes who took part were linked to better blood glucose control and improved quality of life.\n\nThe initiative involved 44 independent pharmacies, six of them in Western New York. Participants received 10 hours of accredited diabetes education and one-on-one meetings with a pharmacist. More than 90% of the participating pharmacies serve communities with moderate to high social vulnerability, meaning lower incomes, lower educational attainment or greater health care needs.\n\nProject organizers said it worked because of cooperation between pharmacies and the state health department. A key step was tackling staffing and reimbursement problems that often stop smaller pharmacies from offering such services; less paperwork gave pharmacists more time for patient care.\n\nChristopher Daly, a clinical associate professor of pharmacy practice at UB, considers pharmacists an underused resource and hopes the findings will help make pharmacies better known as places for ongoing diabetes care. The available materials do not give the size of the blood sugar changes, so the link is described as an association rather than a proven effect.",
+    "kk": "2026 жылы Preventing Chronic Disease журналында жарияланған бағалау қоғамдағы дәріханалардың қант диабеті бар адамдарға көмек көрсетуде үлкенірек рөл атқара алатынын көрсетеді. Баффало университетінің зерттеушілері Нью-Йорк штатының денсаулық сақтау департаментімен бірлесіп, фармацевттер диабетті өздігінен бақылау бойынша оқыту өткізген бағдарламаны зерттеді. 2-типті қант диабеті бар ересектерде қандағы глюкоза деңгейінің бақылауы мен өмір сапасының жақсаруы байқалған.\n\nБастамаға 44 тәуелсіз дәріхана қатысты, олардың алтауы Батыс Нью-Йоркте орналасқан. Қатысушылар 10 сағат акредиттелген диабет бойынша оқыту алып, фармацевтпен жеке кездесулерге қатысты. Қатысқан дәріханалардың 90%-дан астамы әлеуметтік осалдығы орташадан жоғарыға дейін болатын аймақтарда жұмыс істейді, яғни табысы төмен, білім деңгейі төмен немесе денсаулық сақтауға қажеттілігі жоғары халқы бар аудандарда.\n\nҰйымдастырушылардың айтуынша, жоба дәріханалар мен штаттың денсаулық сақтау департаменті арасындағы ынтымақтастық арқасында сәтті болған. Шешуші қадам — кіші дәріханалардың мұндай қызметтерді ұсынуына кедергі болатын кадр және өтемақы мәселелерін шешу; қағаз жұмысының азаюы фармацевттерге пациенттерге көбірек уақыт беруге мүмкіндік берді.\n\nБаффало университетінің фармация практикасының клиникалық доценті Кристофер Дейли фармацевттерді пайдаланылмай жатқан ресурс деп санайды және нәтижелер дәріханаларды диабетті үнемі бақылау орны ретінде кеңінен танытуға көмектеседі деп үміттенеді. Қолжетімді материалдарда қандағы қант деңгейіндегі өзгерістердің көлемі көрсетілмеген, сондықтан байланыс дәлелденген әсер емес, ассоциация ретінде сипатталған.",
+    "de": "Eine landesweite Auswertung, die 2026 in Preventing Chronic Disease veröffentlicht wurde, legt nahe, dass Apotheken vor Ort eine größere Rolle in der Betreuung von Menschen mit Diabetes übernehmen können. Forschende der University at Buffalo untersuchten gemeinsam mit dem Gesundheitsministerium des Bundesstaates New York ein Programm, bei dem Apothekerinnen und Apotheker Schulungen zur Selbstkontrolle des Diabetes anboten. Bei Erwachsenen mit Typ-2-Diabetes ging dies mit einer besseren Blutzuckerkontrolle und einer höheren Lebensqualität einher.\n\nAn der Initiative beteiligten sich 44 unabhängige Apotheken, sechs davon im Westen von New York. Die Teilnehmenden erhielten 10 Stunden akkreditierte Diabetesschulung sowie Einzelgespräche mit einer Apothekerin oder einem Apotheker. Mehr als 90 % der teilnehmenden Apotheken liegen in Gemeinden mit mittlerer bis hoher sozialer Verwundbarkeit, also mit niedrigeren Einkommen, geringerem Bildungsniveau oder höherem Gesundheitsbedarf.\n\nLaut den Projektbeteiligten funktionierte das Vorhaben dank der Zusammenarbeit zwischen den Apotheken und dem Gesundheitsministerium des Staates. Entscheidend war, Personal- und Vergütungsprobleme anzugehen, die kleinere Apotheken oft davon abhalten, solche Angebote zu machen; weniger Verwaltungsaufwand verschaffte den Apothekerinnen und Apothekern mehr Zeit für die Patientenbetreuung.\n\nChristopher Daly, klinischer außerordentlicher Professor für Pharmaziepraxis an der UB, bezeichnet Apotheker als untergenutzte Ressource und hofft, dass die Ergebnisse Apotheken als feste Anlaufstellen für die laufende Diabetesbetreuung bekannter machen. Die verfügbaren Berichte nennen keine Größenordnung der Blutzuckerveränderungen, weshalb der Zusammenhang als Assoziation und nicht als nachgewiesene Wirkung beschrieben wird.",
+    "es": "Una evaluación estatal publicada en 2026 en Preventing Chronic Disease sugiere que las farmacias comunitarias pueden asumir un papel más importante en la atención a personas con diabetes. Investigadores de la Universidad de Búfalo, junto con el Departamento de Salud del estado de Nueva York, analizaron un programa en el que farmacéuticos impartían educación para el autocontrol de la diabetes. En adultos con diabetes tipo 2, la participación se asoció con un mejor control de la glucosa en sangre y una mejor calidad de vida.\n\nLa iniciativa incluyó 44 farmacias independientes, seis de ellas en el oeste de Nueva York. Los participantes recibieron 10 horas de educación acreditada sobre diabetes y reuniones individuales con un farmacéutico. Más del 90 % de las farmacias participantes se ubican en comunidades con vulnerabilidad social moderada a alta, es decir, con ingresos más bajos, menor nivel educativo o mayores necesidades de atención sanitaria.\n\nSegún los responsables del proyecto, este funcionó gracias a la colaboración entre las farmacias y el Departamento de Salud estatal. Un elemento clave fue resolver los problemas de personal y de reembolso que suelen impedir que las farmacias pequeñas ofrezcan estos programas; la reducción del papeleo liberó a los farmacéuticos para dedicar más tiempo al cuidado del paciente.\n\nChristopher Daly, profesor clínico asociado de práctica farmacéutica en la UB, considera que los farmacéuticos son un recurso poco aprovechado frente a la epidemia de diabetes y espera que los hallazgos ayuden a que las farmacias sean reconocidas como lugares de atención continua. Los materiales disponibles no detallan la magnitud de los cambios en la glucosa en sangre, por lo que la relación se describe como asociación y no como un efecto demostrado."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Часы аккредитованного обучения",
+      "en": "Hours of accredited education",
+      "kk": "Акредиттелген оқыту сағаттары",
+      "de": "Stunden akkreditierter Schulung",
+      "es": "Horas de educación acreditada"
+     },
+     "v": {
+      "ru": "10 часов",
+      "en": "10 hours",
+      "kk": "10 сағат",
+      "de": "10 Stunden",
+      "es": "10 horas"
+     }
+    },
+    {
+     "k": {
+      "ru": "Независимые аптеки, участвовавшие в программе",
+      "en": "Independent pharmacies in the program",
+      "kk": "Бағдарламаға қатысқан тәуелсіз дәріханалар",
+      "de": "Unabhängige Apotheken im Programm",
+      "es": "Farmacias independientes en el programa"
+     },
+     "v": {
+      "ru": "44",
+      "en": "44",
+      "kk": "44",
+      "de": "44",
+      "es": "44"
+     }
+    },
+    {
+     "k": {
+      "ru": "Доля аптек в районах с умеренной и высокой социальной уязвимостью",
+      "en": "Share of pharmacies in areas with moderate to high social vulnerability",
+      "kk": "Орташадан жоғары әлеуметтік осалдығы бар аудандардағы дәріханалар үлесі",
+      "de": "Anteil der Apotheken in Gebieten mit mittlerer bis hoher sozialer Verwundbarkeit",
+      "es": "Proporción de farmacias en zonas con vulnerabilidad social moderada a alta"
+     },
+     "v": {
+      "ru": "более 90%",
+      "en": "more than 90%",
+      "kk": "90%-дан астам",
+      "de": "mehr als 90 %",
+      "es": "más del 90 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nVkdz9vYz01",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-22",
+   "added": "2026-12-23T08:52:05.512Z",
+   "title": {
+    "ru": "Поддержка физической активности повышает активность участниц исследования гестационного диабета",
+    "en": "Exercise Support Increases Activity in Gestational Diabetes Trial",
+    "kk": "Жаттығу бойынша қолдау гестациялық қант диабеті зерттеуінде белсенділікті арттырды",
+    "de": "Unterstützung bei Bewegung steigert Aktivität in Studie zu Schwangerschaftsdiabetes",
+    "es": "El apoyo al ejercicio aumenta la actividad en un ensayo sobre diabetes gestacional"
+   },
+   "text": {
+    "ru": "В исследовании при гестационном диабете поддержка физической активности повысила уровень активности участниц.",
+    "en": "In a gestational diabetes trial, exercise support increased participants' activity levels.",
+    "kk": "Гестациялық қант диабетіне арналған зерттеуде жаттығуға қолдау қатысушылардың белсенділігін арттырды.",
+    "de": "In einer Studie zu Schwangerschaftsdiabetes steigerte die Unterstützung bei Bewegung das Aktivitätsniveau der Teilnehmerinnen.",
+    "es": "En un ensayo sobre diabetes gestacional, el apoyo al ejercicio aumentó el nivel de actividad de las participantes."
+   },
+   "url": "https://www.emjreviews.com/general-healthcare/news/exercise-support-lifts-activity-in-gestational-diabetes-trial/",
+   "src": "EMJ",
+   "photoQuery": "pregnant woman exercise",
+   "photo": {
+    "id": "u_gJVtewEfyOg",
+    "url": "https://images.unsplash.com/photo-1758599878949-4c612c619219?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8cHJlZ25hbnQlMjB3b21hbiUyMGV4ZXJjaXNlfGVufDF8MHx8fDE3OTgwMTU5NTR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Vitaly Gariev",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/woman-practicing-yoga-on-a-mat-in-a-living-room-gJVtewEfyOg?utm_source=dia_news&utm_medium=referral",
+    "alt": "Woman practicing yoga on a mat in a living room"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Рандомизированное клиническое исследование показало, что структурированная программа поддержки физической активности повышает активность беременных с гестационным диабетом. Врачи рекомендуют таким пациенткам двигаться, однако многие не достигают рекомендуемого уровня нагрузки. Авторы проверили, поможет ли программа, основанная на модели изменения поведения HAPA, сократить этот разрыв.\n\nИсследование проводилось в одном центре, в третичном стационаре города Фучжоу (Китай), с июля по декабрь 2024 года. Беременным, у которых гестационный диабет был диагностирован на сроке 24–26 недель, предлагали либо обычное амбулаторное наблюдение, либо то же наблюдение плюс 10-недельную программу. Дополнительная программа включала ходьбу и силовые упражнения, поведенческую поддержку с учётом этапа, на котором находилась участница, ношение носимых датчиков и домашнее наблюдение.\n\nВ исследование включили 86 участниц (средний возраст 32,1 года), 82 из них предоставили данные на 10-й неделе. Общая физическая активность, измеренная опросником по MET-часам в неделю, составила 183,8 в группе вмешательства и 156,7 в контрольной группе; скорректированная разница равнялась 29,0 MET-ч/нед (p<0,001). Уровень глюкозы натощак и через 2 часа также был ниже в группе вмешательства: скорректированные разницы составили −6,49 мг/дл и −16,76 мг/дл. Кесарево сечение было проведено у 32,6% участниц группы вмешательства и у 54,8% контрольной группы (относительный риск 0,59). Серьёзных нежелательных явлений, связанных с физическими нагрузками, не отмечено.\n\nАвторы указывают на ограничения: выборка была небольшой, исследование проводилось в одном центре, а физическую активность оценивали с помощью опросника, что может ограничивать применимость результатов. Исследователи призвали провести многоцентровые исследования с наблюдением в послеродовом периоде.",
+    "en": "A randomized clinical trial found that a structured exercise support program increased physical activity in pregnant women with gestational diabetes. Guidelines advise these patients to be active, yet many fall short of the recommended level. The authors tested whether a program built on the health action process approach (HAPA), a behavior change model, could narrow that gap.\n\nThe single-center study ran from July to December 2024 at a tertiary hospital in Fuzhou, China. Women diagnosed with gestational diabetes at 24 to 26 weeks of pregnancy were assigned either to usual outpatient care or to that care plus a 10-week program. The add-on combined walking and resistance exercise, behavioral support adapted to each participant's stage, wearable monitoring and home follow-up.\n\nOf 86 randomized participants (mean age 32.1 years), 82 provided data at week 10. Total activity, measured with a questionnaire in MET-hours per week, averaged 183.8 in the intervention group versus 156.7 in the control group; the adjusted difference was 29.0 MET-h/week (p<0.001). Fasting and 2-hour glucose were also lower in the intervention group, by adjusted differences of −6.49 mg/dL and −16.76 mg/dL. Cesarean delivery occurred in 32.6% of the intervention group and 54.8% of controls (risk ratio 0.59), and no exercise-related serious adverse events were observed.\n\nThe authors acknowledge limitations: the trial was small, involved one center and measured activity with a questionnaire, which may restrict how widely the findings apply. They called for multicenter studies with postpartum follow-up.",
+    "kk": "Рандомизацияланған клиникалық зерттеу құрылымдалған дене белсенділігін қолдау бағдарламасы гестациялық қантты диабеті бар жүкті әйелдердің белсенділігін арттырғанын анықтады. Нұсқаулар бұл пациенттерге белсенді болуды ұсынады, алайда көпшілігі ұсынылған деңгейге жете алмайды. Авторлар мінез-құлықты өзгерту моделі болып табылатын HAPA негізіндегі бағдарлама осы алшақтықты азайта ала ма, соны тексерді.\n\nБір орталықта жүргізілген зерттеу 2024 жылдың шілдесінен желтоқсанына дейін Қытайдың Фучжоу қаласындағы үшінші деңгейлі ауруханада өтті. Жүктіліктің 24–26 аптасында гестациялық қантты диабет анықталған әйелдер кәдімгі амбулаторлық бақылауға немесе сол бақылау плюс 10 аптalық бағдарламаға бөлінді. Қосымша бағдарлама серуендеуді және күш жаттығуларын, әрбір қатысушының кезеңіне бейімделген мінез-құлықтық қолдауды, киілетін датчиктермен бақылауды және үйде бақылауды біріктірді.\n\nРандомизацияланған 86 қатысушының (орташа жасы 32,1 жас) 82-сі 10-аптада деректер берді. Сауалнамамен өлшенген жалпы белсенділік апталық MET-сағатпен алғанда, араласу тобында орта есеппен 183,8, бақылау тобында 156,7 болды; түзетілген айырмашылық 29,0 MET-са/апта (p<0,001) болды. Араласу тобында ашқарын және 2 сағаттық глюкоза да төмен болды: түзетілген айырмашылықтар −6,49 мг/дл және −16,76 мг/дл. Араласу тобының 32,6%-ында және бақылау тобының 54,8%-ында кесарь тілігімен босану болды (қатер қатынасы 0,59). Жаттығуға байланысты ауыр жағымсыз оқиғалар байқалмады.\n\nАвторлар шектеулерді атап өтті: зерттеу шағын болды, бір орталықта жүргізілді және белсенділік сауалнамамен өлшенді, бұл нәтижелердің қолданылу аясын шектеуі мүмкін. Олар туғаннан кейінгі бақылаумен көпорталықты зерттеулерге шақырды.",
+    "de": "Eine randomisierte klinische Studie ergab, dass ein strukturiertes Bewegungsprogramm mit Unterstützung die körperliche Aktivität von Schwangeren mit Gestationsdiabetes erhöhte. Leitlinien empfehlen diesen Patientinnen, aktiv zu sein, doch viele erreichen das empfohlene Niveau nicht. Die Autorinnen und Autoren prüften, ob ein Programm auf Basis des Health Action Process Approach (HAPA), eines Verhaltensänderungsmodells, diese Lücke verkleinern kann.\n\nDie Studie an einem einzigen Zentrum lief von Juli bis Dezember 2024 in einem Krankenhaus der Maximalversorgung in Fuzhou, China. Frauen mit einer Gestationsdiabetes-Diagnose in der 24. bis 26. Schwangerschaftswoche wurden entweder der üblichen ambulanten Betreuung oder dieser Betreuung plus einem 10-wöchigen Programm zugeteilt. Der Zusatz kombinierte Gehen und Krafttraining, auf die jeweilige Phase der Teilnehmerin abgestimmte Verhaltensunterstützung, tragbare Messgeräte und Nachsorge zu Hause.\n\nVon 86 randomisierten Teilnehmerinnen (mittleres Alter 32,1 Jahre) lieferten 82 in Woche 10 Daten. Die gesamte körperliche Aktivität, mit einem Fragebogen in MET-Stunden pro Woche erfasst, lag in der Interventionsgruppe im Mittel bei 183,8 und in der Kontrollgruppe bei 156,7; die adjustierte Differenz betrug 29,0 MET-h/Woche (p<0,001). Auch die Nüchtern- und 2-Stunden-Glukose waren in der Interventionsgruppe niedriger, mit adjustierten Differenzen von −6,49 mg/dl bzw. −16,76 mg/dl. Ein Kaiserschnitt erfolgte bei 32,6 % der Interventionsgruppe und bei 54,8 % der Kontrollgruppe (Risikoverhältnis 0,59). Bewegungsbedingte schwerwiegende unerwünschte Ereignisse wurden nicht beobachtet.\n\nDie Autorinnen und Autoren nennen Einschränkungen: Die Studie war klein, fand an einem einzigen Zentrum statt und maß die Aktivität mithilfe eines Fragebogens, was die Übertragbarkeit der Ergebnisse begrenzen kann. Sie forderten multizentrische Studien mit Nachbeobachtung nach der Geburt.",
+    "es": "Un ensayo clínico aleatorizado halló que un programa estructurado de apoyo al ejercicio aumentó la actividad física de embarazadas con diabetes gestacional. Las guías recomiendan que estas pacientes se mantengan activas, pero muchas no alcanzan el nivel recomendado. Los autores comprobaron si un programa basado en el enfoque de proceso de acción en salud (HAPA), un modelo de cambio de conducta, podía reducir esa brecha.\n\nEl estudio, realizado en un solo centro, se desarrolló de julio a diciembre de 2024 en un hospital de tercer nivel en Fuzhou, China. Las mujeres diagnosticadas de diabetes gestacional entre las semanas 24 y 26 del embarazo fueron asignadas a la atención ambulatoria habitual o a esa misma atención más un programa de 10 semanas. El complemento combinaba caminar y ejercicio de resistencia, apoyo conductual adaptado a la etapa de cada participante, monitorización con dispositivos portátiles y seguimiento en el domicilio.\n\nDe las 86 participantes aleatorizadas (edad media de 32,1 años), 82 aportaron datos en la semana 10. La actividad física total, medida con un cuestionario en MET-horas por semana, fue en promedio de 183,8 en el grupo de intervención frente a 156,7 en el grupo control; la diferencia ajustada fue de 29,0 MET-h/semana (p<0,001). La glucemia en ayunas y la glucemia a las 2 horas también fueron menores en el grupo de intervención, con diferencias ajustadas de −6,49 mg/dl y −16,76 mg/dl. La cesárea se produjo en el 32,6 % del grupo de intervención y en el 54,8 % del grupo control (riesgo relativo 0,59), y no se observaron eventos adversos graves relacionados con el ejercicio.\n\nLos autores reconocen limitaciones: el ensayo fue pequeño, se realizó en un solo centro y midió la actividad con un cuestionario, lo que puede restringir la generalización de los resultados. Pidieron estudios multicéntricos con seguimiento posparto."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Разница общей физической активности (скорректированная)",
+      "en": "Adjusted difference in total physical activity",
+      "kk": "Жалпы дене белсенділігінің түзетілген айырмашылығы",
+      "de": "Adjustierte Differenz der körperlichen Gesamtaktivität",
+      "es": "Diferencia ajustada en la actividad física total"
+     },
+     "v": {
+      "ru": "29,0 MET-ч/нед (p<0,001)",
+      "en": "29.0 MET-h/week (p<0.001)",
+      "kk": "29,0 MET-са/апта (p<0,001)",
+      "de": "29,0 MET-h/Woche (p<0,001)",
+      "es": "29,0 MET-h/semana (p<0,001)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Разница глюкозы натощак (скорректированная)",
+      "en": "Adjusted difference in fasting glucose",
+      "kk": "Ашқарын глюкозасының түзетілген айырмашылығы",
+      "de": "Adjustierte Differenz der Nüchternglukose",
+      "es": "Diferencia ajustada en la glucemia en ayunas"
+     },
+     "v": {
+      "ru": "−6,49 мг/дл",
+      "en": "−6.49 mg/dL",
+      "kk": "−6,49 мг/дл",
+      "de": "−6,49 mg/dl",
+      "es": "−6,49 mg/dl"
+     }
+    },
+    {
+     "k": {
+      "ru": "Участницы, родившие кесаревым сечением (вмешательство / контроль)",
+      "en": "Cesarean delivery (intervention / control)",
+      "kk": "Кесарь тілігімен босанғандар (араласу / бақылау)",
+      "de": "Kaiserschnitt (Intervention / Kontrolle)",
+      "es": "Cesárea (intervención / control)"
+     },
+     "v": {
+      "ru": "32,6% / 54,8%",
+      "en": "32.6% / 54.8%",
+      "kk": "32,6% / 54,8%",
+      "de": "32,6 % / 54,8 %",
+      "es": "32,6 % / 54,8 %"
+     }
+    }
+   ]
+  },
   {
    "id": "njFWP29jPTU",
    "cat": "cure",
@@ -1657,842 +2527,6 @@ const DIA_NEWS={
    ]
   },
   {
-   "id": "naEo_b2M9NQ",
-   "cat": "drugs",
-   "stage": "results",
-   "date": "2026-12-19",
-   "added": "2026-12-20T08:16:23.802Z",
-   "title": {
-    "ru": "Средняя потеря веса на тирзепатиде: результаты испытаний и их значение для реальной практики",
-    "en": "Average weight loss with tirzepatide: clinical trial results and what they mean in practice",
-    "kk": "Тирзепатидпен салмақ жоғалту орташа мәні: клиникалық зерттеу нәтижелері және оның практикадағы маңызы",
-    "de": "Durchschnittlicher Gewichtsverlust unter Tirzepatid: Studienergebnisse und ihre Bedeutung für die Praxis",
-    "es": "Pérdida de peso media con tirzepatida: resultados de ensayos clínicos y su significado en la práctica"
-   },
-   "text": {
-    "ru": "Разбор результатов клинических испытаний тирзепатида по снижению веса и того, что они могут означать для реальных результатов пациентов.",
-    "en": "A review of tirzepatide weight-loss trial results and what they may mean for real-world outcomes.",
-    "kk": "Тирзепатидтің салмақ азайту бойынша клиникалық зерттеу нәтижелеріне шолу және олардың нақты нәтижелерге қатысты мағынасы.",
-    "de": "Eine Übersicht zu den Gewichtsverlust-Studienergebnissen von Tirzepatid und ihrer Bedeutung für reale Ergebnisse.",
-    "es": "Un repaso de los resultados de los ensayos de pérdida de peso con tirzepatida y lo que podrían significar en la vida real."
-   },
-   "url": "https://www.ntnu.no/ojs/public/journals/4/submission_6778_7097_coverImage_en.html?acv=2GIKGu",
-   "src": "NTNU",
-   "photoQuery": "prescription medication vial",
-   "photoTried": true,
-   "bodyTries": 3
-  },
-  {
-   "id": "nzFCP29jPTU",
-   "cat": "events",
-   "stage": "conference",
-   "date": "2026-12-19",
-   "added": "2026-12-20T08:16:23.802Z",
-   "title": {
-    "ru": "На форуме «МЕДиалог: Глюкоза» обсудили вопросы эндокринологии",
-    "en": "Endocrinology issues discussed at the MEDialog: Glucose forum",
-    "kk": "«МЕДиалог: Глюкоза» форумында эндокринология мәселелері талқыланды",
-    "de": "Fragen der Endokrinologie beim Forum „MEDialog: Glukose“ diskutiert",
-    "es": "Cuestiones de endocrinología debatidas en el foro «MEDialog: Glucosa»"
-   },
-   "text": {
-    "ru": "На форуме «МЕДиалог: Глюкоза» специалисты обсудили актуальные вопросы эндокринологии.",
-    "en": "Specialists discussed current endocrinology issues at the MEDialog: Glucose forum.",
-    "kk": "«МЕДиалог: Глюкоза» форумында мамандар эндокринологияның өзекті мәселелерін талқылады.",
-    "de": "Fachleute diskutierten beim Forum „MEDialog: Glukose“ aktuelle Fragen der Endokrinologie.",
-    "es": "Especialistas debatieron cuestiones actuales de endocrinología en el foro «MEDialog: Glucosa»."
-   },
-   "url": "https://www.sechenov.ru/news/news/voprosy-endokrinologii-obsudili-na-forume-medialog-glyukoza/",
-   "src": "Сеченовский Университет",
-   "photoQuery": "medical conference auditorium",
-   "photoTried": true,
-   "body": {
-    "ru": "Сеченовский Университет рассказал о медицинском форуме «МЕДиалог: Глюкоза», где студенты 3–6 курсов и ординаторы разобрали актуальные подходы к диагностике и лечению диабета, побеседовали с экспертами и выбрали темы для будущих исследований. Форум подготовил Совет землячеств при Совете обучающихся вместе с кафедрой эндокринологии и метаболического здоровья вуза. Публикация вышла 19 декабря 2026 года.\n\nОрганизаторы подчеркивают, что диабет касается почти всех направлений медицины, поэтому знания о гипо- и гипергликемии и осложнениях нужны не только эндокринологам, но и терапевтам, хирургам, анестезиологам, педиатрам. В Конгресс-центре Научно-технологического парка биомедицины параллельно работали три зала, где выступили 13 докладчиков. Слушателями стали студенты Сеченовского Университета и других московских вузов, в том числе немедицинских. Мероприятие поддержали 22 спонсора. Для иностранных студентов отдельная аудитория вела программу на английском языке.\n\nТематика выступлений была широкой. Врач-эндокринолог проследил, как менялись представления о диабете на протяжении тысячелетий; кардиолог рассказал, как препараты от диабета начали применять для лечения сердца и почему в работе с пациентом важен междисциплинарный подход; психиатр посвятил доклад расстройствам пищевого поведения у детей и подростков с диабетом.\n\nУчастники проходили станции, решали ситуационные задачи и посещали мастер-классы. Разбирали тактику экстренной помощи при гипо- и гипергликемии, учились считать хлебные единицы и знакомились с УЗИ щитовидной железы. Круглый стол с людьми, живущими с диабетом, дал студентам возможность услышать личные истории и трудности.\n\nРуководитель форума Марат Гибизов назвал круглый стол с пациентами особенно ценным для авторов проекта; цель, по его словам, — помочь будущим врачам лучше понять профессию и людей, с которыми им предстоит работать. В сообщении не приводятся число участников и планы на последующие мероприятия.",
-    "en": "Sechenov University has reported on the \"MEDialog: Glucose\" medical forum, where students in years 3 to 6 and residents reviewed current approaches to diagnosing and treating diabetes, spoke with experts and chose topics for future research. The forum was prepared by the Council of Regional Student Communities under the Students' Council, together with the university's Department of Endocrinology and Metabolic Health. The report was published on 19 December 2026.\n\nThe organisers stress that diabetes touches almost every area of medicine, so knowledge of hypo- and hyperglycaemia and of complications is needed not only by endocrinologists but also by therapists, surgeons, anaesthesiologists and paediatricians. Three halls ran in parallel at the Conference Center of the Scientific and Technological Park of Biomedicine, with 13 speakers. The audience included students from Sechenov University and other Moscow universities, among them non-medical students. The event was backed by 22 sponsors. A separate room delivered its programme for international students in English.\n\nThe talks covered a wide range of subjects. An endocrinologist traced how views on diabetes changed over thousands of years; a cardiologist explained how diabetes drugs came to be used in treating the heart and why an interdisciplinary approach matters when caring for a patient; a psychiatrist addressed eating disorders in children and adolescents with diabetes.\n\nParticipants moved through stations, solved situational tasks and attended master classes. Sessions covered emergency care for hypo- and hyperglycaemia, counting bread units and thyroid ultrasound. A round table with people living with diabetes gave students the chance to hear personal stories and challenges.\n\nForum head Marat Gibizov called the round table with patients especially valuable for the project's organisers. The goal, he said, is to help future doctors better understand their profession and the people they will work with. The report does not give the number of participants or plans for follow-up events.",
-    "kk": "Сеченов университеті «МЕДиалог: Глюкоза» медициналық форумы туралы хабарлады. Онда 3–6-курс студенттері мен ординаторлар диабетті диагностикалау және емдеудің қазіргі тәсілдерін талқылап, сарапшылармен сөйлесіп, болашақ зерттеулердің тақырыптарын таңдады. Форумды Студенттер кеңесі жанындағы землячестволар кеңесі университеттің эндокринология және метаболикалық денсаулық кафедрасымен бірлесіп дайындады. Хабарлама 2026 жылдың 19 желтоқсанында жарияланды.\n\nҰйымдастырушылар диабеттің медицинаның дерлік барлық саласына әсер ететінін атап өтеді, сондықтан гипо- және гипергликемия мен асқынулар туралы білім тек эндокринологтарға ғана емес, терапевттерге, хирургтарға, анестезиологтарға және педиатрларға да қажет. Биомедицина ғылыми-технологиялық паркінің конгресс-орталығында қатар үш зал жұмыс істеді, онда 13 баяндамашы сөз сөйледі. Тыңдаушылар арасында Сеченов университетінің және басқа мәскеулік жоғары оқу орындарының студенттері, соның ішінде медицинаға қатысы жоқтары да болды. Іс-шараны 22 демеуші қолдады. Шетелдік студенттерге арналған бөлек аудиторияда бағдарлама ағылшын тілінде жүргізілді.\n\nБаяндамалардың тақырыбы кең болды. Бір эндокринолог диабет туралы түсініктің мыңдаған жыл ішінде қалай өзгергенін баяндады; кардиолог диабет препараттарының жүректі емдеуде қалай қолданыла бастағанын және пациентпен жұмыста пәнаралық тәсілдің неге маңызды екенін түсіндірді; психиатр диабеті бар балалар мен жасөспірімдердегі тамақтану тәртібінің бұзылыстарына арнайы тоқталды.\n\nҚатысушылар станциялардан өтіп, жағдаяттық тапсырмаларды шешіп, шеберлік сағаттарына қатысты. Гипо- және гипергликемия кезіндегі шұғыл көмек тактикасы, нан бірліктерін санау және қалқанша безінің УДЗ-сы талқыланды. Диабетпен өмір сүретін адамдармен өткен дөңгелек үстел студенттерге жеке әңгімелерді және қиындықтарды тыңдау мүмкіндігін берді.\n\nФорум жетекшісі Марат Гибизов дөңгелек үстелді жоба авторлары үшін аса құнды деп атады. Оның айтуынша, мақсат — болашақ дәрігерлерге өз мамандығын және бірге жұмыс істейтін адамдарды жақсырақ түсінуге көмектесу. Хабарламада қатысушылар саны мен кейінгі іс-шаралар жоспарлары көрсетілмеген.",
-    "de": "Die Sechenov-Universität hat über das medizinische Forum „MEDialog: Glukose“ berichtet, bei dem Studierende ab dem dritten bis sechsten Studienjahr sowie Assistenzärztinnen und -ärzte aktuelle Ansätze zur Diagnostik und Behandlung von Diabetes besprachen, mit Fachleuten sprachen und Themen für künftige Forschungsarbeiten auswählten. Das Forum bereitete der Rat der regionalen Studierendengemeinschaften im Studierendenrat gemeinsam mit dem Lehrstuhl für Endokrinologie und metabolische Gesundheit der Hochschule vor. Der Bericht erschien am 19. Dezember 2026.\n\nDie Veranstalter betonen, dass Diabetes fast alle Bereiche der Medizin berührt. Wissen über Hypo- und Hyperglykämie sowie über Folgeerkrankungen sei daher nicht nur für Endokrinologen, sondern auch für Internisten, Chirurgen, Anästhesisten und Kinderärzte wichtig. Im Kongresszentrum des Wissenschafts- und Technologieparks Biomedizin liefen drei Säle parallel, in denen 13 Referentinnen und Referenten sprachen. Zu den Zuhörenden gehörten Studierende der Sechenov-Universität und anderer Moskauer Hochschulen, darunter auch nichtmedizinische Studierende. Die Veranstaltung wurde von 22 Sponsoren unterstützt. Ein eigener Raum bediente ausländische Studierende vollständig auf Englisch.\n\nDie Vorträge deckten ein breites Spektrum ab. Ein Facharzt für Endokrinologie zeichnete nach, wie sich die Vorstellungen von Diabetes über Jahrtausende gewandelt haben. Ein Kardiologe erläuterte, wie Diabetesmedikamente in der Herzbehandlung eingesetzt wurden, und warum ein interdisziplinärer Ansatz in der Patientenbetreuung wichtig ist. Ein Psychiater befasste sich mit Essstörungen bei Kindern und Jugendlichen mit Diabetes.\n\nDie Teilnehmenden durchliefen Stationen, lösten Fallaufgaben und besuchten Meisterklassen. Behandelt wurden das Vorgehen bei Notfällen mit Hypo- und Hyperglykämie, das Berechnen von Broteinheiten und die Schilddrüsensonographie. Ein Runder Tisch mit Menschen, die mit Diabetes leben, gab den Studierenden die Gelegenheit, persönliche Geschichten und Schwierigkeiten zu hören.\n\nForumsleiter Marat Gibisow nannte den Runden Tisch mit Patientinnen und Patienten für die Projektverantwortlichen besonders wertvoll. Ziel sei es, angehenden Ärztinnen und Ärzten zu helfen, ihren Beruf und die Menschen, mit denen sie arbeiten werden, besser zu verstehen. Der Bericht nennt weder Teilnehmerzahlen noch Pläne für Folgeveranstaltungen.",
-    "es": "La Universidad Sechenov informó sobre el foro médico «MEDialog: Glucosa», en el que estudiantes de tercero a sexto curso y residentes repasaron los enfoques actuales para diagnosticar y tratar la diabetes, conversaron con expertos y eligieron temas para futuras investigaciones. El foro fue preparado por el Consejo de Comunidades Regionales de Estudiantes, dentro del Consejo de Estudiantes, junto con el Departamento de Endocrinología y Salud Metabólica de la institución. La información se publicó el 19 de diciembre de 2026.\n\nLos organizadores subrayan que la diabetes afecta a casi todas las áreas de la medicina, por lo que los conocimientos sobre hipo e hiperglucemia y sus complicaciones son necesarios no solo para endocrinólogos, sino también para internistas, cirujanos, anestesiólogos y pediatras. En el Centro de Congresos del Parque Científico y Tecnológico de Biomedicina funcionaron en paralelo tres salas, con 13 ponentes. Entre el público hubo estudiantes de la Universidad Sechenov y de otras universidades de Moscú, incluidos estudiantes no médicos. El evento contó con el apoyo de 22 patrocinadores. Una sala aparte ofreció el programa completo en inglés para estudiantes extranjeros.\n\nLas ponencias abarcaron temas variados. Un especialista en endocrinología describió cómo han cambiado las ideas sobre la diabetes a lo largo de miles de años; un cardiólogo explicó cómo los fármacos para la diabetes llegaron a usarse en el tratamiento del corazón y por qué el enfoque interdisciplinario es importante en la atención al paciente; un psiquiatra abordó los trastornos de la conducta alimentaria en niños y adolescentes con diabetes.\n\nLos participantes recorrieron estaciones, resolvieron casos prácticos y asistieron a clases magistrales. Se abordaron la atención de urgencia ante hipo e hiperglucemia, el cálculo de unidades de pan y la ecografía de tiroides. Una mesa redonda con personas que viven con diabetes permitió a los estudiantes escuchar historias personales y dificultades.\n\nEl responsable del foro, Marat Gibizov, calificó la mesa redonda con pacientes como especialmente valiosa para los organizadores. Según dijo, el objetivo es ayudar a los futuros médicos a comprender mejor su profesión y a las personas con las que trabajarán. La información no incluye el número de participantes ni planes para actividades posteriores."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Докладчики",
-      "en": "Speakers",
-      "kk": "Баяндамашылар",
-      "de": "Referenten",
-      "es": "Ponentes"
-     },
-     "v": {
-      "ru": "13 докладчиков в трех залах",
-      "en": "13 speakers across three halls",
-      "kk": "Үш залда 13 баяндамашы",
-      "de": "13 Referenten in drei Sälen",
-      "es": "13 ponentes en tres salas"
-     }
-    },
-    {
-     "k": {
-      "ru": "Спонсоры",
-      "en": "Sponsors",
-      "kk": "Демеушілер",
-      "de": "Sponsoren",
-      "es": "Patrocinadores"
-     },
-     "v": {
-      "ru": "22 спонсора поддержали мероприятие",
-      "en": "22 sponsors supported the event",
-      "kk": "Іс-шараны 22 демеуші қолдады",
-      "de": "22 Sponsoren unterstützten die Veranstaltung",
-      "es": "22 patrocinadores apoyaron el evento"
-     }
-    }
-   ]
-  },
-  {
-   "id": "njNNP29jPTU",
-   "cat": "access",
-   "date": "2026-12-19",
-   "added": "2026-12-20T08:16:23.802Z",
-   "title": {
-    "ru": "Прокуратура Приморья помогла диабетику получить лекарства",
-    "en": "Primorye prosecutors help a diabetic patient obtain medicines",
-    "kk": "Приморье прокуратурасы қант диабеті бар науқасқа дәрі алуға көмектесті",
-    "de": "Staatsanwaltschaft der Region Primorje hilft Diabetiker bei der Medikamentenbeschaffung",
-    "es": "La fiscalía de Primorie ayuda a un paciente diabético a obtener medicamentos"
-   },
-   "text": {
-    "ru": "После вмешательства прокуратуры пациент с диабетом получил необходимые лекарства.",
-    "en": "After prosecutors intervened, a patient with diabetes obtained the medicines they needed.",
-    "kk": "Прокуратура араласқаннан кейін қант диабеті бар науқас қажетті дәрілерді алды.",
-    "de": "Nach dem Eingreifen der Staatsanwaltschaft erhielt ein Patient mit Diabetes die benötigten Medikamente.",
-    "es": "Tras la intervención de la fiscalía, un paciente con diabetes obtuvo los medicamentos que necesitaba."
-   },
-   "url": "https://vladnews.ru/2026-12-20/278717/prokuratura_primorya",
-   "src": "VladNews",
-   "photoQuery": "insulin pen and vial",
-   "local": true,
-   "photo": {
-    "id": "u_S5y5jdRCCsk",
-    "url": "https://images.unsplash.com/photo-1745939931505-da371555a603?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTN8fGluc3VsaW4lMjBwZW4lMjBhbmQlMjB2aWFsfGVufDF8MHx8fDE3OTc3NTQ1OTl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Haberdoedas",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/insulin-pen-and-its-packaging-are-shown-S5y5jdRCCsk?utm_source=dia_news&utm_medium=referral",
-    "alt": "Insulin pen and its packaging are shown"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Жительница Дальнереченска Приморского края, страдающая сахарным диабетом, осталась без препарата, который врачи сочли жизненно необходимым для её лечения. Нужного лекарства не оказалось на складе, а льготный рецепт долгое время был по сути лишь бумажкой, и получить назначенное лечение она не могла.\n\nДобиваясь исправления ситуации, женщина обратилась в прокуратуру Приморского края. По результатам проверки подтвердилось, что её права были нарушены.\n\nВедомство подало в суд иск, требуя возложить на ответственные структуры обязанность передать пациентке назначенный препарат, а также присудить ей денежную компенсацию морального вреда. Судебное решение полностью совпало с позицией прокуроров: требования были удовлетворены в полном объёме.\n\nИсполнение решения находится на строгом контроле прокуроров, которые проследят, чтобы пациентка как можно скорее получила всё необходимое. В публикации не названы препарат, размер компенсации и ответственные органы. Информацию распространила пресс-служба прокуратуры края, её передал РИА VladNews.",
-    "en": "A resident of Dalnerechensk in Primorsky Krai, who has diabetes, was left without a medicine that doctors judged vital for her treatment. The drug was not available at the warehouse, and for a long time her preferential prescription remained, in practice, only a piece of paper, so she could not get the treatment she needed.\n\nSeeking to have the situation put right, she appealed to the Primorsky Krai prosecutor's office. A check confirmed that her rights had been violated, the report says.\n\nProsecutors then took the matter to court with a lawsuit. They asked the court to oblige the responsible authorities to supply the prescribed drug to the patient and to pay her compensation for moral harm. The ruling matched the prosecutors' position, and the court granted their claims in full.\n\nEnforcement of the ruling is now under close supervision by prosecutors, who will check that the patient receives everything she needs as quickly as possible. The report does not name the medicine, the amount of compensation, or the authorities involved. The information was released by the prosecutor's press service and passed on by RIA VladNews.",
-    "kk": "Приморье өлкесі Дальнереченск қаласының тұрғыны, қант диабетімен ауыратын әйел дәрігерлер өмірлік маңызды деп санаған дәрі-дәрмектен қалды. Қоймада қажетті препарат болмады, ал оның жеңілдетілген рецепті ұзақ уақыт бойы іс жүзінде тек қағаз күйінде қалды, сондықтан ол тағайындалған емді ала алмады.\n\nЖағдайды түзету үшін ол Приморье өлкесінің прокуратурасына жүгінді. Хабарда айтылуынша, тексеру оның құқықтары бұзылғанын растады.\n\nСодан кейін прокуратура істі талап арыз арқылы сотқа жеткізді. Олар жауапты органдарды тағайындалған дәріні пациентке беруге және моральдық зиян үшін өтемақы төлеуге міндеттеуді сұрады. Соттың шешімі прокурорлардың ұстанымымен толық сәйкес келді, талаптар толық қанағаттандырылды.\n\nШешімнің орындалуы қазір прокурорлардың қатаң бақылауында, олар пациенттің қажетті нәрсенің бәрін мүмкіндігінше тез алуын қадағалайды. Хабарда дәрінің атауы, өтемақы мөлшері және тартылған органдар көрсетілмеген. Ақпаратты Приморье өлкесі прокуратурасының баспасөз қызметі таратып, RIA VladNews жеткізді.",
-    "de": "Eine Einwohnerin von Dalnerechensk in der Region Primorje, die an Diabetes leidet, blieb ohne ein Medikament, das Ärzte für ihre Behandlung als unverzichtbar einstuften. Das Präparat war im Lager nicht vorrätig, und ihr vergünstigtes Rezept blieb lange Zeit praktisch nur ein Stück Papier, sodass sie die verordnete Behandlung nicht erhalten konnte.\n\nUm die Lage zu klären, wandte sie sich an die Staatsanwaltschaft der Region Primorje. Laut Bericht bestätigte eine Prüfung, dass ihre Rechte verletzt worden waren.\n\nDie Staatsanwälte brachten daraufhin eine Klage vor Gericht ein. Sie verlangten, die zuständigen Behörden zur Abgabe des verordneten Medikaments an die Patientin zu verpflichten und ihr eine Entschädigung für immateriellen Schaden zuzusprechen. Das Urteil entsprach der Position der Staatsanwaltschaft; das Gericht gab den Forderungen vollständig statt.\n\nDie Vollstreckung des Urteils steht nun unter strenger Aufsicht der Staatsanwälte, die darauf achten, dass die Patientin alles Notwendige so schnell wie möglich erhält. Der Bericht nennt weder das Medikament noch die Höhe der Entschädigung oder die beteiligten Behörden. Die Informationen stammen von der Pressestelle der Staatsanwaltschaft der Region Primorje und wurden von RIA VladNews weitergegeben.",
-    "es": "Una residente de Dalnerechensk, en el Krai de Primorie, que padece diabetes, se quedó sin un medicamento que los médicos consideraban imprescindible para su tratamiento. El fármaco no estaba disponible en el almacén y, durante mucho tiempo, su receta preferencial siguió siendo, en la práctica, solo un papel, de modo que no pudo acceder al tratamiento prescrito.\n\nPara intentar resolver la situación, acudió a la Fiscalía del Krai de Primorie. Según el informe, una verificación confirmó que se habían vulnerado sus derechos.\n\nLos fiscales presentaron entonces una demanda ante el tribunal. Pidieron obligar a las autoridades responsables a entregar a la paciente el medicamento prescrito y a pagarle una indemnización por daño moral. La sentencia coincidió con la postura de la Fiscalía, y el tribunal estimó íntegramente sus pretensiones.\n\nLa ejecución de la sentencia está ahora bajo estricta supervisión de los fiscales, que vigilarán que la paciente reciba todo lo necesario lo antes posible. El informe no menciona el nombre del medicamento, el importe de la indemnización ni las autoridades implicadas. La información fue difundida por el servicio de prensa de la Fiscalía del Krai de Primorie y transmitida por RIA VladNews."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Результат суда",
-      "en": "Court outcome",
-      "kk": "Соттың нәтижесі",
-      "de": "Gerichtsergebnis",
-      "es": "Resultado judicial"
-     },
-     "v": {
-      "ru": "Требования прокуратуры удовлетворены в полном объёме",
-      "en": "Prosecutors' claims granted in full",
-      "kk": "Прокуратураның талаптары толық қанағаттандырылды",
-      "de": "Forderungen der Staatsanwaltschaft vollständig stattgegeben",
-      "es": "Pretensiones de la Fiscalía estimadas íntegramente"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nlZCP29jPTU",
-   "cat": "community",
-   "date": "2026-12-19",
-   "added": "2026-12-20T08:16:23.802Z",
-   "title": {
-    "ru": "Передаётся ли сахарный диабет по наследству и как снизить риск",
-    "en": "Is diabetes inherited, and how to lower the risk",
-    "kk": "Қант диабеті тұқым қуалай ма және қаупін қалай азайтуға болады",
-    "de": "Wird Diabetes vererbt und wie lässt sich das Risiko senken?",
-    "es": "¿Se hereda la diabetes y cómo reducir el riesgo?"
-   },
-   "text": {
-    "ru": "Разбор того, передаётся ли сахарный диабет по наследству и какие шаги помогают снизить риск заболевания.",
-    "en": "An explainer on whether diabetes is inherited and which steps can help reduce the risk.",
-    "kk": "Қант диабетінің тұқым қуалайтындығы және аурудың қаупін азайтуға көмектесетін қадамдар туралы түсіндірме.",
-    "de": "Eine Erklärung, ob Diabetes vererbt wird und welche Schritte das Risiko senken können.",
-    "es": "Explicación sobre si la diabetes es hereditaria y qué pasos ayudan a reducir el riesgo."
-   },
-   "url": "https://tengrihealth.kz/article/v-rodu-s-diabetom-kazahstanskiy-vrach-obyyasnila-izbejat-4844/",
-   "src": "tengrihealth.kz",
-   "photoQuery": "family health history documents",
-   "photo": {
-    "id": "u_-QlhP3h8exI",
-    "url": "https://images.unsplash.com/photo-1781775795345-cdc2ce3feedb?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NXx8ZmFtaWx5JTIwaGVhbHRoJTIwaGlzdG9yeSUyMGRvY3VtZW50c3xlbnwxfDB8fHwxNzk3NzU0NjAwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Amadeus Ménestrel",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/old-photographs-handwritten-notes-and-a-childs-drawing-spread-out--QlhP3h8exI?utm_source=dia_news&utm_medium=referral",
-    "alt": "Old photographs, handwritten notes, and a child's drawing spread out"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "19 декабря 2026 года портал Tengri Health опубликовал материал о том, насколько наследственность влияет на диабет первого и второго типа. Редакция начинает с двух историй: 33-летний Илья болеет с 12 лет, а в его семье до него никто с диабетом не сталкивался. У 40-летней Ирины диабетом болели несколько близких родственников, и после обследования ей выявили предиабет.\n\nЭндокринолог Гульмира Туксаитова считает, что фраза «диабет передаётся по наследству» неточна. По её словам, можно унаследовать предрасположенность, но болезнь не обязательно появится. При первом типе иммунная система разрушает клетки, вырабатывающие инсулин, и здесь важна генетическая предрасположенность. Второй тип полигенный: на него влияет сочетание многих генов и внешних факторов. Редкая форма MODY вызвана мутацией одного гена и подтверждается генетическим исследованием.\n\nПо словам врача, при втором типе по наследству могут передаваться особенности бета-клеток и склонность к отложению жира во внутренних органах. Важно учитывать, у какого родственника был диабет, в каком возрасте он появился, и есть ли избыточный вес.\n\nВрач ссылается на исследование Diabetes Prevention Program: участники с предиабетом меняли питание, больше двигались и снижали вес. Интенсивная смена образа жизни уменьшила риск диабета второго типа на 58 процентов за три года по сравнению с группой плацебо. Также приводится пример 54-летнего пациента, который сбросил более 20 килограммов и стабилизировал состояние.\n\nТуксаитова подчёркивает, что универсальной схемы профилактики нет, а изменение питания и активности не гарантирует предотвращение диабета первого типа. Семьям с диабетом в родне советуют следить за массой тела, питаться сбалансированно, регулярно двигаться и проверять уровень глюкозы. Текст в загруженной версии обрывается на этом месте.",
-    "en": "On December 19, 2026, the Tengri Health portal published a feature on how much heredity affects type 1 and type 2 diabetes. The story opens with two cases: 33-year-old Ilya has lived with diabetes since age 12, and no one else in his family had the condition. Forty-year-old Irina has several close relatives with diabetes, and after a medical check-up she was found to have prediabetes.\n\nEndocrinologist Gulmira Tuksaitova says the statement \"diabetes is inherited\" is not quite accurate. In her view, a person can inherit a predisposition, but the disease does not necessarily develop. In type 1, the immune system destroys the insulin-producing cells, and genetic predisposition can play a role. Type 2 is polygenic, meaning a combination of many genes and external factors influences it. The rare MODY form is caused by a mutation in a single gene and is confirmed by genetic testing.\n\nAccording to the doctor, in type 2 diabetes what can be passed down includes traits of the pancreatic beta cells and a tendency to store fat around internal organs. Families should consider which relative had diabetes, at what age it appeared, and whether the person has excess weight.\n\nThe doctor cites the Diabetes Prevention Program study, in which participants with prediabetes changed their diet, became more active and worked on losing weight. Intensive lifestyle change reduced the risk of type 2 diabetes by 58 percent over three years compared with the placebo group. The article also describes a 54-year-old patient who lost more than 20 kilograms and stabilized his condition.\n\nTuksaitova stresses that there is no universal prevention scheme, and that changes in diet and activity do not guarantee prevention of type 1 diabetes. Families with diabetes in the family are advised to monitor body weight, eat a balanced diet, move regularly and check glucose levels. In the version available to us, the text breaks off at this point.",
-    "kk": "2026 жылдың 19 желтоқсанында Tengri Health порталы тұқым қуалаушылықтың бірінші және екінші типті қант диабетіне қаншалықты әсер ететіні туралы материал жариялады. Редакция екі оқиғамен бастайды: 33 жастағы Илья 12 жасынан бері диабетпен өмір сүреді, ал оның отбасында одан бұрын ешкім бұл ауруға тап болмаған. 40 жастағы Иринаның жақын туыстарының бірнешеуі диабетпен ауырған, ал тексеруден кейін оған преддиабет анықталған.\n\nЭндокринолог Гульмира Туксаитова «диабет тұқым қуалайды» деген тұжырымды дәл емес деп санайды. Оның айтуынша, адам генетикалық бейімділікті мұра ете алады, бірақ ауру міндетті түрде дамымайды. Бірінші түрде иммундық жүйе инсулин өндіретін жасушаларды бұзады, мұнда генетикалық бейімділік маңызды. Екінші түрі полигендік: оған көптеген гендер мен сыртқы факторлардың тіркесімі әсер етеді. Сирек кездесетін MODY түрі бір геннің мутациясынан туындайды және генетикалық зерттеу арқылы расталады.\n\nДәрігердің айтуынша, екінші түрде мұра ретінде ұйқы безінің бета-жасушаларының ерекшеліктері және ішкі ағзаларда майдың жиналуға бейімділік берілуі мүмкін. Отбасылар диабеті бар туысының кім екенін, ауру қай жаста пайда болғанын және адамда артық салмақ бар-жоғын ескеруі керек.\n\nДәрігер Diabetes Prevention Program зерттеуіне сілтеме жасайды: преддиабеті бар қатысушылар тағамын өзгертіп, белсенділігін арттырып, салмағын азайтуға жұмыс істеген. Өмір салтын қарқынды өзгерту үш жыл ішінде екінші типті диабет қаупін плацебо тобымен салыстырғанда 58 пайызға төмендеткен. Мақалада 54 жастағы пациенттің 20 килограммнан астам салмақ түсіріп, жағдайын тұрақтандыруы да сипатталған.\n\nТуксаитова профилактиканың әмбебап схемасы жоқ екенін және тамақтану мен белсенділіктің өзгеруі бірінші типтегі диабеттің алдын алуға кепілдік бермейтінін атап өтеді. Отбасында диабет бар адамдарға дене салмағын бақылауды, теңгерімді тамақтануды, үнемі қозғалуды және глюкоза деңгейін тексеруді ұсынады. Бізге қолжетімді нұсқада мәтін осы жерде үзіледі.",
-    "de": "Am 19. Dezember 2026 veröffentlichte das Portal Tengri Health einen Beitrag darüber, wie stark die Vererbung Diabetes des ersten und zweiten Typs beeinflusst. Die Redaktion beginnt mit zwei Fällen: Der 33-jährige Ilja lebt seit seinem zwölften Lebensjahr mit Diabetes, und in seiner Familie hatte vor ihm niemand die Krankheit. Die 40-jährige Irina hat mehrere nahe Verwandte mit Diabetes; nach einer Untersuchung wurde bei ihr ein Prädiabetes festgestellt.\n\nDie Endokrinologin Gulmira Tuksaitova hält die Aussage „Diabetes wird vererbt“ für nicht ganz zutreffend. Man könne eine genetische Veranlagung erben, die Krankheit entstehe dadurch aber nicht zwingend. Beim ersten Typ zerstört das Immunsystem die insulinproduzierenden Zellen, wobei die genetische Veranlagung eine Rolle spielen kann. Der zweite Typ ist polygen, das heißt, er wird durch das Zusammenspiel vieler Gene und äußerer Faktoren beeinflusst. Die seltene Form MODY wird durch die Mutation eines einzelnen Gens verursacht und durch eine genetische Untersuchung bestätigt.\n\nLaut der Ärztin können beim zweiten Typ die Eigenschaften der Beta-Zellen der Bauchspeicheldrüse sowie eine Neigung zur Fetteinlagerung in den inneren Organen weitergegeben werden. Wichtig sei zu beachten, welcher Verwandte Diabetes hatte, in welchem Alter er auftrat und ob ein Übergewicht vorliegt.\n\nDie Ärztin verweist auf die Studie Diabetes Prevention Program, in der Teilnehmer mit Prädiabetes ihre Ernährung umstellten, sich mehr bewegten und abnehmen wollten. Eine intensive Veränderung des Lebensstils senkte das Risiko für Diabetes des zweiten Typs über drei Jahre im Vergleich zur Placebogruppe um 58 Prozent. Außerdem wird der Fall eines 54-jährigen Patienten geschildert, der mehr als 20 Kilogramm abnahm und seinen Zustand stabilisierte.\n\nTuksaitova betont, dass es kein allgemeingültiges Präventionsschema gibt und dass Änderungen bei Ernährung und Aktivität einen Diabetes des ersten Typs nicht sicher verhindern. Familien mit Diabetes in der Verwandtschaft wird geraten, ihr Körpergewicht zu kontrollieren, sich ausgewogen zu ernähren, sich regelmäßig zu bewegen und den Glukosewert zu prüfen. In der uns vorliegenden Fassung bricht der Text an dieser Stelle ab.",
-    "es": "El 19 de diciembre de 2026, el portal Tengri Health publicó un reportaje sobre cuánto influye la herencia en la diabetes de tipo 1 y de tipo 2. La historia comienza con dos casos: Ilya, de 33 años, vive con diabetes desde los 12, y en su familia nadie la había padecido antes. Irina, de 40 años, tiene varios familiares cercanos con diabetes y, tras un chequeo médico, le detectaron prediabetes.\n\nLa endocrinóloga Gulmira Tuksaitova considera que la frase «la diabetes se hereda» no es del todo exacta. Según explica, una persona puede heredar una predisposición, pero eso no significa que la enfermedad vaya a aparecer necesariamente. En la diabetes de tipo 1, el sistema inmunitario destruye las células que producen insulina, y la predisposición genética puede tener un papel. La de tipo 2 es poligénica: la afectan la combinación de muchos genes y factores externos. La forma poco frecuente MODY se debe a la mutación de un solo gen y se confirma con un estudio genético.\n\nSegún la especialista, en el tipo 2 pueden transmitirse rasgos de las células beta del páncreas y una tendencia a acumular grasa alrededor de los órganos internos. Conviene tener en cuenta qué familiar tuvo diabetes, a qué edad apareció y si la persona tiene sobrepeso.\n\nLa médica cita el estudio Diabetes Prevention Program, en el que los participantes con prediabetes cambiaron su alimentación, aumentaron su actividad y trabajaron para bajar de peso. Un cambio intensivo de estilo de vida redujo el riesgo de diabetes de tipo 2 en un 58 por ciento a lo largo de tres años, en comparación con el grupo placebo. El texto también describe el caso de un paciente de 54 años que perdió más de 20 kilogramos y estabilizó su estado.\n\nTuksaitova subraya que no existe un esquema universal de prevención y que los cambios en la dieta y la actividad no garantizan evitar la diabetes de tipo 1. A las familias con diabetes entre sus parientes se les aconseja vigilar el peso corporal, comer de forma equilibrada, moverse con regularidad y controlar los niveles de glucosa. En la versión que tenemos disponible, el texto se corta en este punto."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Снижение риска диабета второго типа при интенсивной смене образа жизни",
-      "en": "Reduction in type 2 diabetes risk with intensive lifestyle change",
-      "kk": "Өмір салтын қарқынды өзгерткенде екінші типті диабет қаупінің төмендеуі",
-      "de": "Senkung des Typ-2-Diabetes-Risikos durch intensive Lebensstiländerung",
-      "es": "Reducción del riesgo de diabetes tipo 2 con un cambio intensivo de estilo de vida"
-     },
-     "v": {
-      "ru": "58 процентов за три года по сравнению с группой плацебо",
-      "en": "58 percent over three years compared with the placebo group",
-      "kk": "үш жылда плацебо тобымен салыстырғанда 58 пайыз",
-      "de": "58 Prozent über drei Jahre im Vergleich zur Placebogruppe",
-      "es": "58 por ciento en tres años frente al grupo placebo"
-     }
-    },
-    {
-     "k": {
-      "ru": "Тип диабета, при котором иммунная система разрушает клетки, вырабатывающие инсулин",
-      "en": "Diabetes type in which the immune system destroys insulin-producing cells",
-      "kk": "Иммундық жүйе инсулин өндіретін жасушаларды бұзатын диабет түрі",
-      "de": "Diabetes-Typ, bei dem das Immunsystem die insulinproduzierenden Zellen zerstört",
-      "es": "Tipo de diabetes en el que el sistema inmunitario destruye las células productoras de insulina"
-     },
-     "v": {
-      "ru": "Диабет первого типа",
-      "en": "Type 1 diabetes",
-      "kk": "Бірінші типті диабет",
-      "de": "Typ-1-Diabetes",
-      "es": "Diabetes tipo 1"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nWnc_b2M9NQ",
-   "cat": "research",
-   "date": "2026-12-19",
-   "added": "2026-12-19T07:59:03.614Z",
-   "title": {
-    "ru": "Искусственный интеллект повышает эффективность лечения гипертонии и диабета",
-    "en": "Artificial intelligence improves treatment effectiveness for hypertension and diabetes",
-    "kk": "Жасанды интеллект гипертония мен диабетті емдеудің тиімділігін арттырады",
-    "de": "Künstliche Intelligenz verbessert die Behandlung von Hypertonie und Diabetes",
-    "es": "La inteligencia artificial mejora la eficacia del tratamiento de la hipertensión y la diabetes"
-   },
-   "text": {
-    "ru": "Сообщается, что применение искусственного интеллекта повышает эффективность лечения гипертонии и диабета.",
-    "en": "Reports say the use of artificial intelligence improves the effectiveness of treating hypertension and diabetes.",
-    "kk": "Хабарламада жасанды интеллектті қолдану гипертония мен диабетті емдеу тиімділігін арттыратыны айтылған.",
-    "de": "Berichten zufolge verbessert der Einsatz künstlicher Intelligenz die Wirksamkeit der Behandlung von Hypertonie und Diabetes.",
-    "es": "Según se informa, el uso de inteligencia artificial mejora la eficacia del tratamiento de la hipertensión y la diabetes."
-   },
-   "url": "https://thanhnien.vn/bat-tay-ung-dung-ai-nang-cao-hieu-qua-quan-ly-tang-huyet-ap-va-tieu-duong-185260612205616016.htm",
-   "src": "Vietnam.vn",
-   "photoQuery": "artificial intelligence medical screen",
-   "photo": {
-    "id": "u_23PFamjvVLw",
-    "url": "https://images.unsplash.com/photo-1770171323762-7b9a517a7094?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZSUyMG1lZGljYWwlMjBzY3JlZW58ZW58MXwwfHx8MTc5NzY2NzE0NHww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Zach M",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/the-letters-ai-are-displayed-on-a-blurred-background-23PFamjvVLw?utm_source=dia_news&utm_medium=referral",
-    "alt": "The letters ai are displayed on a blurred background"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "12 июня 2026 года Больница Университета медицины и фармации города Хошимин и компания Servier Vietnam Co., Ltd. подписали меморандум о сотрудничестве. Документ рассчитан на 2026–2030 годы и направлен на развитие возможностей по информированию о гипертонии и диабете и по ведению пациентов с этими болезнями.\n\nПартнёры планируют работать по трём направлениям: цифровая трансформация медицинского просвещения, укрепление навыков медсестёр в уходе за пациентами и клиническое обучение вместе с управлением системой помощи.\n\nВ цифровой части предусмотрена разработка материалов для населения в электронной медицинской библиотеке, где применяется искусственный интеллект. Также запланированы конференции и семинары, опросы потребностей и исследование того, насколько цифровые коммуникации помогают пациентам придерживаться лечения.\n\nДля медсестёр будут организованы программы обучения, подготовлены справочники и методические материалы. Клиническое обучение рассчитано на базовый и первичный уровни медицинской помощи с учётом условий каждого уровня.\n\nДиректор больницы Нгуен Хоанг Бак назвал обе болезни распространёнными неинфекционными заболеваниями, требующими согласованной профилактики, лечения и ведения. Генеральный директор Servier Vietnam Серж Поль Николера назвал меморандум важной вехой. В статье не приводятся результаты, число участников или данные, подтверждающие, что ИИ повышает эффективность лечения; ИИ упоминается только в связи с обучающими материалами. Сроки отдельных мероприятий в статье не указаны.",
-    "en": "On June 12, 2026, the University of Medicine and Pharmacy Hospital in Ho Chi Minh City and Servier Vietnam Co., Ltd. signed a cooperation memorandum. The agreement covers 2026–2030 and aims to build capacity for informing people about hypertension and diabetes and for managing patients with these conditions.\n\nThe partners plan to work in three areas: digital transformation of medical education, strengthening nurses' skills in patient care, and clinical training alongside health-system management.\n\nOn the digital side, they will develop materials for the public in an electronic health library that uses artificial intelligence. Conferences and workshops, needs surveys, and research into whether digital communication helps patients stick with treatment are also planned.\n\nNurses will receive training programs, along with handbooks and professional materials. Clinical training targets basic and primary-care levels and is meant to fit the conditions of each level.\n\nHospital director Nguyen Hoang Bac described hypertension and diabetes as common noncommunicable diseases that require coordinated prevention, treatment and management. Serge Paul Nicollerat, general director of Servier Vietnam, called the memorandum an important milestone. The article reports no results, participant numbers or data showing that AI improves treatment effectiveness; AI is mentioned only in connection with educational materials. It gives no timetable for individual activities.",
-    "kk": "2026 жылдың 12 маусымында Хошимин қаласындағы Медицина және фармация университетінің ауруханасы мен Servier Vietnam Co., Ltd компаниясы ынтымақтастық туралы меморандумға қол қойды. Құжат 2026–2030 жылдарға арналған және гипертония мен қант диабеті туралы халыққа ақпарат беру мен осы науқастарды басқару мүмкіндіктерін арттыруға бағытталған.\n\nСеріктестер үш бағытта жұмыс істеуді жоспарлап отыр: медициналық білім берудің цифрлық трансформациясы, мейірбикелердің науқастарға күтім жасау дағдыларын арттыру және клиникалық оқыту мен денсаулық сақтау жүйесін басқаруды бірге жүргізу.\n\nЦифрлық бөлікте жасанды интеллект қолданылатын электрондық денсаулық кітапханасында халыққа арналған материалдар дайындалады. Сонымен қатар конференциялар мен семинарлар, қажеттіліктерді зерттейтін сауалнамалар және цифрлық байланыстың науқастардың емді жалғастыруына көмектесетінін зерттеу жоспарланған.\n\nМейірбикелерге арналған оқыту бағдарламалары, анықтамалықтар мен кәсіби материалдар дайындалады. Клиникалық оқыту медициналық көмектің бастапқы және негізгі деңгейлеріне арналған және әр деңгейдің жағдайына сәйкес келеді.\n\nАуруханаың директоры Нгуен Хоанг Бак екі ауруды да таралған жұқпалы емес аурулар деп атап, олардың алдын алу, ем беру және басқару үйлестірілуі керек екенін айтты. Servier Vietnam компаниясының бас директоры Серж Поль Николера меморандумды маңызды кезең деп бағалады. Мақалада нәтижелер, қатысушылар саны немесе жасанды интеллект емнің тиімділігін арттыратынын дәлелдейтін деректер келтірілмеген; ЖИ тек білім беру материалдарына қатысты ғана айтылған. Жеке іс-шаралардың мерзімі көрсетілмеген.",
-    "de": "Am 12. Juni 2026 unterzeichneten das Universitätskrankenhaus für Medizin und Pharmazie in Ho-Chi-Minh-Stadt und Servier Vietnam Co., Ltd. eine Kooperationsvereinbarung. Sie gilt für die Jahre 2026 bis 2030 und soll die Fähigkeiten zur Aufklärung über Bluthochdruck und Diabetes sowie zur Betreuung der Betroffenen stärken.\n\nDie Partner wollen in drei Bereichen zusammenarbeiten: digitale Transformation der medizinischen Aufklärung, Stärkung der Pflegekompetenz in der Patientenbetreuung sowie klinische Weiterbildung zusammen mit dem Management des Gesundheitswesens.\n\nIm digitalen Teil sollen Materialien für die Bevölkerung in einer elektronischen Gesundheitsbibliothek entstehen, die künstliche Intelligenz nutzt. Außerdem sind Konferenzen und Workshops, Bedarfsumfragen und Untersuchungen geplant, ob digitale Kommunikation Patienten hilft, bei der Behandlung zu bleiben.\n\nFür Pflegekräfte sind Schulungsprogramme sowie Handbücher und Fachmaterialien vorgesehen. Die klinische Weiterbildung richtet sich an die Grund- und Primärversorgung und soll den Bedingungen jeder Ebene entsprechen.\n\nKlinikdirektor Nguyen Hoang Bac bezeichnete Bluthochdruck und Diabetes als verbreitete nichtübertragbare Krankheiten, die abgestimmte Prävention, Behandlung und Betreuung erfordern. Serge Paul Nicollerat, Generaldirektor von Servier Vietnam, sprach von einem wichtigen Meilenstein. Der Artikel nennt keine Ergebnisse, keine Teilnehmerzahlen und keine Daten, die belegen, dass KI die Behandlung wirksamer macht; KI wird nur im Zusammenhang mit Aufklärungsmaterialien erwähnt. Einen Zeitplan für einzelne Maßnahmen gibt es nicht.",
-    "es": "El 12 de junio de 2026, el Hospital de la Universidad de Medicina y Farmacia de Ciudad Ho Chi Minh y Servier Vietnam Co., Ltd. firmaron un memorando de cooperación. El acuerdo abarca 2026–2030 y busca desarrollar la capacidad para informar sobre la hipertensión y la diabetes y para atender a los pacientes que las padecen.\n\nLas partes prevén trabajar en tres áreas: transformación digital de la educación médica, fortalecimiento de las habilidades del personal de enfermería en la atención a pacientes y formación clínica junto con la gestión del sistema sanitario.\n\nEn la parte digital, se elaborarán materiales para la población en una biblioteca sanitaria electrónica que utiliza inteligencia artificial. También se programan conferencias y talleres, encuestas de necesidades e investigaciones sobre si la comunicación digital ayuda a los pacientes a seguir con el tratamiento.\n\nHabrá programas de formación para enfermeras, así como manuales y materiales profesionales. La formación clínica se dirige a los niveles de atención básica y primaria y se adaptará a las condiciones de cada nivel.\n\nEl director del hospital, Nguyen Hoang Bac, describió la hipertensión y la diabetes como enfermedades no transmisibles frecuentes que requieren prevención, tratamiento y manejo coordinados. Serge Paul Nicollerat, director general de Servier Vietnam, calificó el memorando de hito importante. El artículo no aporta resultados, cifras de participantes ni datos que demuestren que la IA mejore la eficacia del tratamiento; la IA se menciona solo en relación con materiales educativos. No se indica un calendario para las actividades concretas."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Период меморандума",
-      "en": "Memorandum period",
-      "kk": "Меморандум мерзімі",
-      "de": "Laufzeit des Memorandums",
-      "es": "Periodo del memorando"
-     },
-     "v": {
-      "ru": "2026–2030 годы",
-      "en": "2026–2030",
-      "kk": "2026–2030 жылдар",
-      "de": "2026 bis 2030",
-      "es": "2026–2030"
-     }
-    },
-    {
-     "k": {
-      "ru": "Дата подписания",
-      "en": "Signing date",
-      "kk": "Қол қойылған күн",
-      "de": "Unterzeichnungsdatum",
-      "es": "Fecha de firma"
-     },
-     "v": {
-      "ru": "12 июня 2026 года",
-      "en": "June 12, 2026",
-      "kk": "2026 жылдың 12 маусымы",
-      "de": "12. Juni 2026",
-      "es": "12 de junio de 2026"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nJVUT9vYz01",
-   "cat": "research",
-   "date": "2026-12-18",
-   "added": "2026-12-21T09:00:47.494Z",
-   "title": {
-    "ru": "Учёные выяснили, как диабет влияет на заживление после стоматологических процедур",
-    "en": "Scientists find how diabetes affects healing after dental procedures",
-    "kk": "Ғалымдар диабеттің тіс емдеу процедураларынан кейінгі жазылуға қалай әсер ететінін анықтады",
-    "de": "Wissenschaftler untersuchen, wie Diabetes die Heilung nach zahnmedizinischen Eingriffen beeinflusst",
-    "es": "Científicos determinan cómo la diabetes afecta la cicatrización tras procedimientos dentales"
-   },
-   "text": {
-    "ru": "Исследование посвящено влиянию диабета на заживление после стоматологических процедур.",
-    "en": "A study looks at how diabetes affects healing after dental procedures.",
-    "kk": "Зерттеу диабеттің тіс емдеу процедураларынан кейінгі жазылуға әсерін қарастырады.",
-    "de": "Eine Studie untersucht den Einfluss von Diabetes auf die Heilung nach zahnmedizinischen Eingriffen.",
-    "es": "Un estudio analiza cómo la diabetes influye en la cicatrización tras procedimientos dentales."
-   },
-   "url": "https://regions.ru/zdorove/uchenye-vyjasnili-kak-diabet-vlijaet-na-zazhivlenie-posle-stomatologicheskih-protsedur",
-   "src": "REGIONS.ru",
-   "photoQuery": "dental instruments dentist tools",
-   "photo": {
-    "id": "u_t3Z9mIBv-kY",
-    "url": "https://images.unsplash.com/photo-1643660527095-bfb19b49994a?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8ZGVudGFsJTIwaW5zdHJ1bWVudHMlMjBkZW50aXN0JTIwdG9vbHN8ZW58MXwwfHx8MTc5Nzg0MzY3NHww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Ozkan Guner",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-group-of-dental-tools-sitting-on-top-of-a-table-t3Z9mIBv-kY?utm_source=dia_news&utm_medium=referral",
-    "alt": "a group of dental tools sitting on top of a table"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Учёные Университета Ниигаты (Япония) выяснили, что повышенный уровень сахара в крови может замедлять восстановление тканей, которые удерживают зуб и снабжают его питанием. Результаты опубликованы в журнале Journal of Dentistry; материал 18 декабря 2026 года вышел на REGIONS.ru со ссылкой на «Ленту.ру».\n\nИсследователи изучали ткани здоровых крыс и крыс с диабетом первого типа. Основное внимание уделили периодонтальной связке, которая соединяет корень зуба с челюстной костью, и пульпе, мягкой ткани внутри зуба с нервами и сосудами.\n\nУ крыс с диабетом обнаружили больше адипонектина, белка, участвующего в обмене веществ, а вокруг сосудов выявили белки, связанные с фиброзом, то есть чрезмерным разрастанием соединительной ткани. В отдельном опыте клетки периодонтальной связки крыс и пульпы человеческих зубов выращивали в средах с разной концентрацией глюкозы. При высокой концентрации клетки хуже формировали минеральные отложения, необходимые для восстановления твёрдых тканей, а гены, связанные с образованием жировых клеток и фиброзом, работали активнее.\n\nАвторы полагают, что эти изменения могут объяснять, почему у людей с диабетом ткани дольше заживают после стоматологических процедур. Исследование проведено на животных и клеточных культурах; статья не сообщает о испытаниях на людях и не описывает дальнейших планов. Поэтому результаты пока нельзя напрямую переносить на пациентов.",
-    "en": "x",
-    "kk": "x",
-    "de": "x",
-    "es": "x"
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Исследовательский центр",
-      "en": "Research institution",
-      "kk": "Зерттеу орталығы",
-      "de": "Forschungseinrichtung",
-      "es": "Institución investigadora"
-     },
-     "v": {
-      "ru": "Университет Ниигаты, Япония; результаты опубликованы в журнале Journal of Dentistry",
-      "en": "Niigata University, Japan; results published in the Journal of Dentistry",
-      "kk": "Ниигата университеті, Жапония; нәтижелер Journal of Dentistry журналында жарияланды",
-      "de": "Universität Niigata, Japan; Ergebnisse im Journal of Dentistry veröffentlicht",
-      "es": "Universidad de Niigata, Japón; resultados publicados en Journal of Dentistry"
-     }
-    },
-    {
-     "k": {
-      "ru": "Модель исследования",
-      "en": "Study model",
-      "kk": "Зерттеу моделі",
-      "de": "Studienmodell",
-      "es": "Modelo del estudio"
-     },
-     "v": {
-      "ru": "Здоровые крысы и крысы с диабетом первого типа; клетки периодонтальной связки крыс и пульпы человеческих зубов",
-      "en": "Healthy rats and rats with type 1 diabetes; rat periodontal ligament cells and human tooth pulp cells",
-      "kk": "Сау масалар және бірінші типтегі қант диабеті бар масалар; масалардың периодонттық байлам жасушалары және адам тісінің пульпа жасушалары",
-      "de": "Gesunde Ratten und Ratten mit Typ-1-Diabetes; Zellen des Parodontalbands von Ratten und der menschlichen Zahnpulpa",
-      "es": "Ratas sanas y ratas con diabetes tipo 1; células del ligamento periodontal de ratas y de pulpa dental humana"
-     }
-    }
-   ]
-  },
-  {
-   "id": "n2F3P29jPTU",
-   "cat": "community",
-   "stage": "report",
-   "date": "2026-12-18",
-   "added": "2026-12-20T08:16:23.802Z",
-   "title": {
-    "ru": "«Про Диабет» подводит итоги ноября",
-    "en": "Pro Diabet sums up November",
-    "kk": "«Про Диабет» қарашаның қорытындысын шығарды",
-    "de": "„Pro Diabet“ zieht Bilanz für November",
-    "es": "«Pro Diabet» resume noviembre"
-   },
-   "text": {
-    "ru": "Проект «Про Диабет» подвёл итоги публикаций за ноябрь.",
-    "en": "The Pro Diabet project summarized its November coverage.",
-    "kk": "«Про Диабет» жобасы қараша айындағы материалдардың қорытындысын шығарды.",
-    "de": "Das Projekt „Pro Diabet“ fasste seine Berichterstattung für November zusammen.",
-    "es": "El proyecto «Pro Diabet» resumió sus publicaciones de noviembre."
-   },
-   "url": "https://tetyushy.ru/news/obshchestvo/pro-diabet-podvodit-itogi-noiabria",
-   "src": "Авангард",
-   "photoQuery": "diabetes awareness notebook",
-   "photo": {
-    "id": "u_bPRZiasA8SM",
-    "url": "https://images.unsplash.com/photo-1684157127180-f7ffd7b67db9?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8Z2x1Y29zZSUyMG1ldGVyJTIwdGVzdCUyMHN0cmlwc3xlbnwxfDB8fHwxNzk3NzU0NjA2fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sweet Life",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-person-testing-blood-sugar-bPRZiasA8SM?utm_source=dia_news&utm_medium=referral",
-    "alt": "a person testing blood sugar"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "18 декабря 2026 года тетюшская газета «Авангард» опубликовала обзор самых читаемых материалов за ноябрь с информационного ресурса «Про Диабет». Текст и фотографии подготовила Тетюшская центральная районная больница. Ресурс задуман как общая площадка, где специалисты рассказывают о достижениях диабетологии, разбирают распространённые медицинские заблуждения и дают повседневные практические советы.\n\nСогласно обзору, в ноябре сильнее всего читателей заинтересовали три вопроса: какие новые возможности лечения появляются у людей с диабетом, насколько обоснованы опасения по поводу статинов и почему нужно уделять внимание состоянию полости рта и кожи стоп. В публикации нет результатов исследований, данных испытаний или цифр по этим темам — приведены только названия материалов.\n\nНазвания делятся на несколько групп. В разделе лечения и безопасности препаратов есть материал о диагностике и лечении диабета 2 типа, текст о симптомах гипотиреоза, похожих на проявления диабета 2 типа, материал в формате «Говорят, что…» о новом препарате для защиты почек при диабете 1 типа и материал о статинах. Последний помечен как утверждение о вреде статинов для печени с пометкой «неправда»; в тексте спрашивается, что говорят научные данные. Раздел питания включает суточный рацион, который помогает сохранить результат похудения, десять продуктов для завтрака при диабете 2 типа и советы, как не набрать вес после похудения. Другие материалы посвящены нервной системе и её связи с глюкозой, проблемам с дёснами и уходу за стопами осенью: сухости кожи, трещинам и грибковым инфекциям.\n\nВ последнем блоке речь идёт о повседневном управлении: материал о том, когда повышенную гликемию лучше не трогать, и чек-лист вещей для поездки при диабете 1 типа, приуроченный к новогодним праздникам и поездкам. Редакция призывает подписаться на ресурс и рекомендовать его пациентам. Дальнейших шагов, кроме продолжения публикаций, обзор не описывает.",
-    "en": "On 18 December 2026, the Tetyushy newspaper Avangard published a monthly roundup of the most-read materials from the \"Pro Diabet\" information resource for November. The text and photos were provided by the Tetyushy Central District Hospital. The resource is designed as a shared space where specialists explain advances in diabetes care, examine common medical misconceptions and offer practical everyday advice.\n\nAccording to the roundup, readers were most interested in three questions: which new treatment options are emerging for people with diabetes, how justified concerns about statins are, and why the condition of the mouth and the skin of the feet deserves attention. The publication includes no study results, trial data or figures on these topics; it only lists the titles of the materials.\n\nThe titles fall into several groups. Under treatment and drug safety there is a piece on diagnosing and treating type 2 diabetes, a text on hypothyroidism symptoms that resemble those of type 2 diabetes, a \"They say that...\" item about a new drug to protect the kidneys in type 1 diabetes, and a piece on statins. The statin item is headed as a claim that statins harm the liver, marked as untrue, and the text asks what scientific data show. The nutrition section covers a daily meal plan that helps keep weight loss, ten breakfast foods for type 2 diabetes, and tips on avoiding weight regain after losing weight. Other materials address the nervous system and its link to glucose, gum problems, and autumn foot care, including dry skin, cracks and fungal infections.\n\nThe last block deals with day-to-day management: a piece on when it may be better not to act on elevated blood glucose, and a checklist of items to take on a trip for people with type 1 diabetes, timed to the New Year holidays and travel. The editors urge readers to subscribe to the resource and recommend it to patients. Apart from continued publication, the roundup does not describe any further steps.",
-    "kk": "2026 жылғы 18 желтоқсанда «Авангард» газеті «Про Диабет» ақпараттық ресурсының қараша айындағы ең көп оқылған материалдарына шолу жариялады. Мәтін мен суреттерді Тетюш орталық аудандық ауруханасы ұсынған. Ресурс диабетология жетістіктерін мамандардың түсіндіретін, жиі кездесетін медициналық түсінбеушіліктерді талдайтын және күнделікті практикалық кеңестер беретін ортақ алаң ретінде құрылған.\n\nШолуға сәйкес, оқырмандарды қарашада ең көп қызықтырған үш сұрақ: диабеті бар адамдар үшін қандай жаңа емдеу мүмкіндіктері пайда болып жатыр, статиндерге қатысты алаңдаушылық қаншалықты негізді және неге аузының және аяғының терісінің жағдайына назар аудару керек. Жарияламада осы тақырыптар бойынша зерттеу нәтижелері, сынақ деректері немесе сандар жоқ — тек материалдардың атаулары берілген.\n\nАтаулар бірнеше топқа бөлінеді. Емдеу мен препараттардың қауіпсіздігі бөлімінде 2-тип диабетті диагностикалау және емдеу туралы материал, 2-тип диабеттің белгілеріне ұқсас гипотиреоз симптомдары туралы мәтін, 1-тип диабетте бүйректі қорғайтын жаңа препарат туралы «Айтады, that...» форматындағы материал және статиндер туралы мақала бар. Статин туралы материал статиндер бауырға зиян келтіреді деген пікір ретінде берілген және «өтірік» деп белгіленген; мәтінде ғылыми деректердің не көрсетіп тұрғаны сұралады. Тамақтану бөлімі салмақ азаюының нәтижесін сақтауға көмектесетін күнделікті рацион, 2-тип диабеті бар адамдарға арналған таңертеңгі асқа арналған он өнім және арықтағаннан кейін салмақты қайта жинамау кеңестерін қамтиды. Басқа материалдар жүйке жүйесі мен глюкоза арасындағы байланысқа, милардағы проблемаларға және күзде аяқ күтіміне — терінің құрғауына, жарықтарға және саңырауқұлақ инфекцияларына арналған.\n\nСоңғы блокта күнделікті басқару туралы айтылады: жоғары қант деңгейіне әрекет етпеу қашан дұрыс екені туралы материал және 1-тип диабеті бар адамның сапарына арналған тізім, ол жаңа жылдық мерекелер мен сапарлар кезеңіне сай келеді. Редакция оқырмандарды ресурсқа жазылуға және пациенттерге ұсынуға шақырады. Шолуда жалғасқан жарияланымдардан басқа нақты келесі қадамдар сипатталмаған.",
-    "de": "Am 18. Dezember 2026 veröffentlichte die Zeitung Avangard aus Tetjuschi einen monatlichen Überblick über die meistgelesenen Beiträge des Informationsportals „Pro Diabet“ im November. Text und Fotos stammten vom Zentralen Kreiskrankenhaus Tetjuschi. Das Portal soll ein gemeinsamer Raum sein, in dem Fachleute Fortschritte in der Diabetesversorgung erläutern, verbreitete medizinische Missverständnisse aufarbeiten und praktische Alltagstipps geben.\n\nLaut dem Überblick interessierten sich die Leserinnen und Leser im November vor allem für drei Fragen: Welche neuen Behandlungsmöglichkeiten sich für Menschen mit Diabetes abzeichnen, wie berechtigt die Sorgen rund um Statine sind und warum Mundgesundheit und die Haut der Füße besondere Beachtung verdienen. Die Veröffentlichung enthält jedoch keine Studienergebnisse, Testdaten oder Zahlen zu diesen Themen; sie nennt nur die Titel der Beiträge.\n\nDie Titel lassen sich in mehrere Gruppen einteilen. Zu Behandlung und Arzneimittelsicherheit gehören ein Beitrag zur Diagnose und Therapie des Typ-2-Diabetes, ein Text zu Symptomen einer Schilddrüsenunterfunktion, die denen eines Typ-2-Diabetes ähneln, ein Beitrag im Format „Es heißt, dass …“ über ein neues Medikament zum Schutz der Nieren bei Typ-1-Diabetes und ein Beitrag zu Statinen. Der Statin-Beitrag ist als Behauptung überschrieben, Statine schädigten die Leber, und dort als unwahr gekennzeichnet; im Text wird gefragt, was die wissenschaftlichen Daten zeigen. Der Ernährungsbereich umfasst einen täglichen Speiseplan, der einen erreichten Gewichtsverlust halten helfen soll, zehn Lebensmittel für das Frühstück bei Typ-2-Diabetes sowie Tipps, wie man nach dem Abnehmen nicht wieder zunimmt. Weitere Beiträge behandeln das Nervensystem und seinen Zusammenhang mit dem Blutzucker, Zahnfleischprobleme und die Fußpflege im Herbst, etwa trockene Haut, Risse und Pilzinfektionen.\n\nDer letzte Block befasst sich mit dem Alltagsmanagement: ein Beitrag darüber, wann es besser sein kann, einen erhöhten Blutzucker nicht zu behandeln, sowie eine Checkliste für die Reise bei Typ-1-Diabetes, abgestimmt auf Neujahrsfeiertage und Reisen. Die Redaktion bittet die Leser, das Portal zu abonnieren und Patientinnen und Patienten weiterzuempfehlen. Über die weitere Veröffentlichung hinaus beschreibt der Überblick keine konkreten nächsten Schritte.",
-    "es": "El 18 de diciembre de 2026, el periódico tetyushense Avangard publicó un resumen mensual de los materiales más leídos del recurso informativo «Pro Diabet» durante noviembre. El texto y las fotos fueron aportados por el Hospital Central de Distrito de Tetyushi. La plataforma se presenta como un espacio común donde especialistas explican los avances en la atención de la diabetes, analizan mitos médicos frecuentes y ofrecen consejos prácticos para el día a día.\n\nSegún el resumen, los lectores se interesaron sobre todo por tres preguntas: qué nuevas opciones de tratamiento surgen para las personas con diabetes, hasta qué punto están justificadas las dudas sobre las estatinas y por qué conviene prestar atención a la salud bucal y a la piel de los pies. La publicación no ofrece resultados de estudios, datos de ensayos ni cifras sobre estos temas; solo enumera los títulos de los materiales.\n\nLos títulos se agrupan en varios bloques. En tratamiento y seguridad de los fármacos aparecen una guía sobre el diagnóstico y el tratamiento de la diabetes tipo 2, un texto sobre síntomas del hipotiroidismo que se parecen a los de la tipo 2, un artículo con el formato «Dicen que…» sobre un nuevo fármaco para proteger los riñones en la diabetes tipo 1 y un material sobre estatinas. Este último lleva un titular que afirma que las estatinas dañan el hígado, marcado como falso, y el texto pregunta qué dicen los datos científicos. En nutrición, los materiales abordan un plan de comidas diario que ayuda a mantener la pérdida de peso, diez alimentos para el desayuno en la diabetes tipo 2 y cómo evitar recuperar peso. Otros textos tratan la salud nerviosa y su relación con la glucosa, los problemas de encías y el cuidado de los pies en otoño: piel seca, grietas e infecciones por hongos.\n\nEl último bloque se centra en la gestión diaria: un artículo sobre cuándo puede ser mejor no intervenir ante una glucemia elevada y una lista de lo que conviene llevar de viaje con diabetes tipo 1, pensada para las fiestas de Año Nuevo y los desplazamientos. La redacción pide a los lectores suscribirse al recurso y recomendarlo a los pacientes. Más allá de la continuidad de las publicaciones, el resumen no describe pasos concretos posteriores."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Продукты для завтрака при диабете 2 типа в материале",
-      "en": "Breakfast foods for type 2 diabetes in the material",
-      "kk": "2-тип диабетке арналған таңғы ас өнімдері",
-      "de": "Frühstücksprodukte bei Typ-2-Diabetes im Beitrag",
-      "es": "Alimentos para el desayuno en la diabetes tipo 2 del artículo"
-     },
-     "v": {
-      "ru": "10 продуктов",
-      "en": "10 foods",
-      "kk": "10 өнім",
-      "de": "10 Lebensmittel",
-      "es": "10 alimentos"
-     }
-    },
-    {
-     "k": {
-      "ru": "Главные вопросы читателей в ноябре",
-      "en": "Readers' main questions in November",
-      "kk": "Қарашадағы оқырмандардың негізгі сұрақтары",
-      "de": "Hauptfragen der Leser im November",
-      "es": "Principales preguntas de los lectores en noviembre"
-     },
-     "v": {
-      "ru": "3 вопроса",
-      "en": "3 questions",
-      "kk": "3 сұрақ",
-      "de": "3 Fragen",
-      "es": "3 preguntas"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVEZz9vYz01",
-   "cat": "community",
-   "date": "2026-12-18",
-   "added": "2026-12-20T08:16:23.802Z",
-   "title": {
-    "ru": "Какие фрукты и ягоды можно есть при сахарном диабете",
-    "en": "Which fruits and berries can be eaten with diabetes",
-    "kk": "Қант диабеті кезінде қандай жемістер мен жидектерді жеуге болады",
-    "de": "Welche Früchte und Beeren sind bei Diabetes erlaubt",
-    "es": "Qué frutas y bayas se pueden comer con diabetes"
-   },
-   "text": {
-    "ru": "Эндокринолог рассказала, какие фрукты и ягоды можно включать в рацион при сахарном диабете.",
-    "en": "An endocrinologist explained which fruits and berries can be included in a diet with diabetes.",
-    "kk": "Эндокринолог қант диабеті кезінде рационға қандай жемістер мен жидектерді қосуға болатынын түсіндірді.",
-    "de": "Eine Endokrinologin erklärte, welche Früchte und Beeren bei Diabetes in den Speiseplan passen.",
-    "es": "Una endocrinóloga explicó qué frutas y bayas pueden incluirse en la dieta con diabetes."
-   },
-   "url": "https://www.justmedia.ru/news/russiaandworld/endokrinolog-rasskazala-kakiye-frukty-i-yagody-mozhno-yest-pri-sakharnom-diabete",
-   "src": "JustMedia.ru",
-   "photoQuery": "fresh berries bowl",
-   "photo": {
-    "id": "u_0fvGZHMyUcE",
-    "url": "https://images.unsplash.com/photo-1653164751482-f30e4cdb5788?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8ZnJlc2glMjBiZXJyaWVzJTIwYm93bHxlbnwxfDB8fHwxNzk3NzU0NjA4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Metin Ozer",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-wooden-bowl-filled-with-berries-and-grapes-0fvGZHMyUcE?utm_source=dia_news&utm_medium=referral",
-    "alt": "a wooden bowl filled with berries and grapes"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "18 декабря 2026 года JustMedia.ru опубликовал материал, в котором Галина Федорченко, эндокринолог городской поликлиники № 4 Омска, объяснила, какие фрукты и ягоды можно включать в рацион при сахарном диабете и от чего стоит отказаться. По её словам, цельные плоды предпочтительнее, так как клетчатка замедляет поступление сахара в организм, а природные сахара фруктов нельзя сравнивать с конфетами.\n\nСогласно публикации, людям с диабетом не рекомендуются соки, варенье, сухофрукты и сладости. Ориентиром врач называет гликемический индекс, который показывает, как быстро углеводы продукта превращаются в глюкозу. К разрешённым продуктам она отнесла яблоки (желательно с кожурой), груши, цитрусовые, вишню, сливы, персики, а также клубнику, чернику и смородину; в ягодах отмечены антоцианы, которые, по её словам, повышают чувствительность к инсулину. Бананы (лучше чуть недозрелые), манго, ананас и хурму допускают в ограниченном количестве при контроле сахара крови. Арбуз, дыню, финики, инжир и изюм советуют употреблять осторожно.\n\nВрач даёт три правила. Одна порция — один средний плод или горсть ягод, то есть 100–150 г. Таких порций 1–2 в день, всего до 200–250 г. Фрукты лучше есть после основного приёма пищи или в составе блюда, например в каше или твороге, так как белок делает усвоение сахара более плавным, а перекус яблоком между делом — не лучший вариант. Кислые и зелёные яблоки не безопаснее сладких, поскольку количество углеводов не зависит ни от вкуса, ни от цвета.\n\nМинздрав региона, цитируемый в материале, подчеркнул, что питание при диабете подбирается индивидуально и его нужно согласовывать с лечащим врачом, а показания глюкометра надёжнее любых индексов. В публикации не упоминается новое исследование: она передаёт рекомендации одного специалиста.",
-    "en": "On 18 December 2026, JustMedia.ru published a report in which Galina Fedorchenko, an endocrinologist at City Polyclinic No. 4 in Omsk, explained which fruits and berries people with diabetes can include in their diet and which ones to avoid. She said whole fruit is the better choice, because its fiber slows how fast sugar enters the body, and that natural fruit sugars cannot be compared with candy.\n\nAccording to the report, juice, jam, dried fruit and sweets are not recommended for people with diabetes. The doctor points to the glycemic index as a guide, a measure of how quickly a food's carbohydrates turn into glucose. Among the permitted foods she lists apples (ideally with the skin), pears, citrus fruits, cherries, plums and peaches, as well as strawberries, blueberries and currants; berries are noted for anthocyanins, which she says improve insulin sensitivity. Bananas (preferably slightly unripe), mango, pineapple and persimmon are allowed in limited amounts while blood sugar is monitored. Watermelon, melon, dates, figs and raisins are to be eaten with caution.\n\nThe doctor gives three rules. One portion is one medium fruit or a handful of berries, or 100–150 g. There should be 1–2 portions a day, up to 200–250 g in total. Fruit is best eaten after a main meal or as part of a dish, such as porridge or cottage cheese, since protein makes sugar absorption more gradual; grabbing an apple as a snack is not the best option. Sour and green apples are no safer than sweet ones, as carbohydrate content depends on neither taste nor color.\n\nThe regional health ministry, quoted in the piece, stressed that diabetes nutrition is chosen individually and should be agreed with the treating doctor, and that glucose meter readings are more reliable than any index. The report does not mention a new study; it passes on the recommendations of one specialist.",
-    "kk": "2026 жылғы 18 желтоқсанда JustMedia.ru порталы Омбы қаласындағы №4 қалалық емхананың эндокринологы Галина Федорченко диабеті бар адамдар қандай жемістер мен жидектерді рационына қосуға болатынын және нені шектеу керектігін түсіндіргенін жариялады. Оның айтуынша, бүтін жеміс артық, себебі оның талшығы қанттың ағзаға түсу жылдамдығын баяулатады, ал жемістердегі табиғи қанттарды кәмпитпен салыстыруға болмайды.\n\nМатериалға сәйкес, диабеті бар адамдарға шырын, қоймалжың, құрғақ жемістер және тәттілер ұсынылмайды. Дәрігер бағдар ретінде гликемиялық индексті атайды — ол өнімдегі көмірсулардың глюкозаға қаншалықты тез айналатынын көрсетеді. Рұқсат етілген өнімдер қатарына ол алма (қабығымен жеген дұрыс), алмұрт, цитрустар, шие, алхоры және шабдалыны, сондай-ақ құлпынай, көкжидек пен қарақатты жатқызады; жидектерде антоцианлар бар, олар инсулинге сезімталдықты арттырады деп айтылған. Банан (жартылай піспегені жақсы), манго, ананас және хурманы қан қантын бақылай отырып, шектеулі мөлшерде ұсынады. Қарбыз, қауын, құрма, інжір және мейізді сақтықпен жеу керек.\n\nДәрігер үш ереже береді. Бір порция — орташа бір жеміс немесе бір уыс жидек, яғни 100–150 г. Күніне 1–2 порция, барлығы 200–250 г дейін. Жемісті негізгі тамақтан кейін немесе ботқа, ірімшік сияқты тағам құрамында жеген дұрыс, себебі ақуыз қантты біркелкі сіңіруге көмектеседі; ал аралық тамақ ретінде алма жеу үздік шешім емес. Қышқыл және жасыл алмалар тәттілерден қауіпсіз емес, өйткені көмірсу мөлшері дәмге де, түске де байланысты емес.\n\nМатериалда келтірілген өңірлік денсаулық сақтау министрлігі диабеттегі тамақтанудың жеке таңдалатынын және оны емдеуші дәрігермен келісу керектігін, ал глюкометр көрсеткіштері кез келген индекстен сенімдірек екенін атап өтті. Публикацияда жаңа зерттеу туралы айтылмайды: ол бір маманның ұсынымдарын жеткізеді.",
-    "de": "Am 18. Dezember 2026 veröffentlichte JustMedia.ru einen Beitrag, in dem Galina Fedorchenko, Endokrinologin an der städtischen Poliklinik Nr. 4 in Omsk, erläuterte, welche Früchte und Beeren Menschen mit Diabetes in ihren Speiseplan aufnehmen können und worauf sie verzichten sollten. Ganze Früchte seien laut ihr die bessere Wahl, da der Ballaststoff das Tempo der Zuckeraufnahme bremst; natürlicher Fruchtzucker lasse sich zudem nicht mit Süßigkeiten vergleichen.\n\nLaut dem Bericht sind Säfte, Konfitüre, Trockenobst und Süßwaren für Menschen mit Diabetes nicht empfohlen. Als Orientierung nennt die Ärztin den glykämischen Index, der angibt, wie schnell die Kohlenhydrate eines Lebensmittels in Glukose umgewandelt werden. Zu den erlaubten Sorten zählt sie Äpfel (am besten mit Schale), Birnen, Zitrusfrüchte, Kirschen, Pflaumen und Pfirsiche sowie Erdbeeren, Blaubeeren und Johannisbeeren; Beeren enthalten laut ihr Anthocyane, die die Insulinempfindlichkeit verbessern sollen. Bananen (vorzugsweise leicht unreif), Mango, Ananas und Kaki sind in begrenzter Menge erlaubt, während der Blutzucker kontrolliert wird. Wassermelone, Melone, Datteln, Feigen und Rosinen sollten nur mit Vorsicht verzehrt werden.\n\nDie Ärztin gibt drei Regeln vor. Eine Portion entspricht einer mittelgroßen Frucht oder einer Handvoll Beeren, also 100–150 g. Es sollten 1–2 Portionen am Tag sein, insgesamt bis zu 200–250 g. Obst isst man am besten nach der Hauptmahlzeit oder als Bestandteil eines Gerichts, etwa in Haferbrei oder Quark, weil Eiweiß die Zuckeraufnahme gleichmäßiger macht; ein zwischendurch gegessener Apfel ist keine gute Lösung. Saure und grüne Äpfel sind laut ihr nicht sicherer als süße, denn der Kohlenhydratgehalt hängt weder vom Geschmack noch von der Farbe ab.\n\nDas Gesundheitsministerium der Region, das im Beitrag zitiert wird, betonte, dass die Ernährung bei Diabetes individuell festgelegt und mit der behandelnden Ärztin oder dem Arzt abgestimmt werden sollte; Messwerte des Blutzuckermessgeräts seien verlässlicher als jeder Index. Die Veröffentlichung nennt keine neue Studie, sie gibt die Empfehlungen einer einzelnen Fachärztin wieder.",
-    "es": "El 18 de diciembre de 2026, JustMedia.ru publicó un artículo en el que Galina Fedorchenko, endocrinóloga de la Policlínica Municipal n.º 4 de Omsk, explicó qué frutas y bayas pueden incluir en su dieta las personas con diabetes y cuáles conviene evitar. Según ella, la fruta entera es la mejor opción, porque su fibra frena la entrada de azúcar en el organismo, y los azúcares naturales de la fruta no son comparables a los caramelos.\n\nSegún el texto, a las personas con diabetes no se les recomiendan zumos, mermeladas, frutas secas ni dulces. La médica toma como referencia el índice glucémico, que indica con qué rapidez los carbohidratos de un alimento se convierten en glucosa. Entre los alimentos permitidos menciona las manzanas (idealmente con piel), las peras, los cítricos, las cerezas, las ciruelas y los melocotones, además de las fresas, los arándanos y las grosellas; en las bayas destaca las antocianinas, que, según dice, mejoran la sensibilidad a la insulina. El plátano (preferiblemente algo verde), el mango, la piña y el caqui se permiten en cantidades limitadas, con control de la glucemia. La sandía, el melón, los dátiles, los higos y las pasas deben consumirse con precaución.\n\nLa especialista da tres reglas. Una porción equivale a una fruta mediana o a un puñado de bayas, es decir, 100–150 g. Se recomiendan entre 1 y 2 porciones al día, hasta un total de 200–250 g. La fruta se toma mejor después de la comida principal o dentro de un plato, como una avena o un requesón, ya que la proteína hace que el azúcar se absorba de forma más gradual; picar una manzana entre comidas no es la mejor opción. Las manzanas ácidas o verdes no son más seguras que las dulces, porque su contenido de carbohidratos no depende del sabor ni del color.\n\nEl ministerio de salud regional, citado en el texto, subrayó que la alimentación en la diabetes se adapta de forma individual y debe acordarse con el médico que atiende al paciente, y que las lecturas del glucómetro son más fiables que cualquier índice. La publicación no menciona un estudio nuevo: recoge las recomendaciones de una sola especialista."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Одна порция фруктов или ягод",
-      "en": "One portion of fruit or berries",
-      "kk": "Бір порция жеміс немесе жидек",
-      "de": "Eine Portion Obst oder Beeren",
-      "es": "Una porción de fruta o bayas"
-     },
-     "v": {
-      "ru": "один средний плод или горсть ягод — 100–150 г",
-      "en": "one medium fruit or a handful of berries — 100–150 g",
-      "kk": "орташа бір жеміс немесе бір уыс жидек — 100–150 г",
-      "de": "eine mittelgroße Frucht oder eine Handvoll Beeren — 100–150 g",
-      "es": "una fruta mediana o un puñado de bayas — 100–150 g"
-     }
-    },
-    {
-     "k": {
-      "ru": "Допустимый объём в день",
-      "en": "Allowed amount per day",
-      "kk": "Күніне рұқсат етілген көлем",
-      "de": "Erlaubte Menge pro Tag",
-      "es": "Cantidad permitida al día"
-     },
-     "v": {
-      "ru": "1–2 порции, всего до 200–250 г",
-      "en": "1–2 portions, up to 200–250 g in total",
-      "kk": "1–2 порция, барлығы 200–250 г дейін",
-      "de": "1–2 Portionen, insgesamt bis zu 200–250 g",
-      "es": "1–2 porciones, hasta 200–250 g en total"
-     }
-    }
-   ]
-  },
-  {
-   "id": "ndsMz9vYz01",
-   "cat": "cure",
-   "stage": "early",
-   "date": "2026-12-18",
-   "added": "2026-12-19T07:59:03.614Z",
-   "title": {
-    "ru": "Kriya ввела первую дозу пациенту в исследовании генной терапии диабета 1 типа",
-    "en": "Kriya doses first patient in type 1 diabetes gene therapy study",
-    "kk": "Kriya 1 типті диабетке арналған гендік терапия зерттеуінде алғашқы пациентке доза берді",
-    "de": "Kriya verabreicht erstem Patienten Dosis in Gentherapie-Studie bei Typ-1-Diabetes",
-    "es": "Kriya administra la primera dosis a un paciente en un estudio de terapia génica para la diabetes tipo 1"
-   },
-   "text": {
-    "ru": "Компания Kriya начала исследование генной терапии in vivo у людей с диабетом 1 типа, первый пациент получил дозу.",
-    "en": "Kriya has begun a study of in vivo gene therapy in people with type 1 diabetes, with the first patient dosed.",
-    "kk": "Kriya 1 типті диабеті бар адамдарда in vivo гендік терапия зерттеуін бастады, алғашқы пациент доза алды.",
-    "de": "Kriya hat eine Studie zur In-vivo-Gentherapie bei Menschen mit Typ-1-Diabetes begonnen; der erste Patient hat eine Dosis erhalten.",
-    "es": "Kriya ha iniciado un estudio de terapia génica in vivo en personas con diabetes tipo 1, y el primer paciente ya recibió una dosis."
-   },
-   "url": "https://www.clinicaltrialsarena.com/news/kriya-doses-first-patient-type-1-diabetes/",
-   "src": "Clinical Trials Arena",
-   "photoQuery": "gene therapy laboratory",
-   "photoTried": true,
-   "body": {
-    "ru": "Американская биотехнологическая компания Kriya Therapeutics ввела первого пациента в рамках исследования фазы I/II RELIEVE своей экспериментальной генной терапии in vivo KRIYA.288 при диабете 1 типа. Об этом сообщили 18 декабря 2026 года. Исследование зарегистрировано под номером NCT07831798.\n\nИсследование оценивает безопасность и переносимость терапии на основе аденоассоциированного вируса у людей, уровень глюкозы у которых остаётся недостаточно контролируемым, даже когда они пользуются системами автоматизированной доставки инсулина. Препарат вводится однократной внутримышечной процедурой. Его задача — улучшить регуляцию уровня сахара в крови, не завися от функции поджелудочной железы и не требуя постоянной иммуносупрессии. Поскольку клетки скелетных мышц живут долго, кандидат должен обеспечивать длительную выработку глюкокиназы — фермента, который помогает организму усваивать глюкозу при высоком уровне сахара.\n\nДиабет 1 типа — хроническое заболевание, при котором иммунная система разрушает бета-клетки поджелудочной железы, вырабатывающие инсулин, поэтому пациентам нужен внешний инсулин на всю жизнь. Сооснователь и генеральный директор Kriya Шанкар Рамасвами заявил, что, несмотря на прогресс в доставке инсулина, людям с этим заболеванием по-прежнему трудно ежедневно справляться с колебаниями уровня глюкозы в крови. По данным статьи, болезнь подвергает многих пациентов риску сердечно-сосудистых заболеваний, почечной недостаточности и слепоты.\n\nТерапия остаётся экспериментальной: её безопасность и эффективность не установлены, и она не одобрена Управлением по контролю за продуктами и лекарствами США (FDA) или любым другим регулятором. В статье не указаны число участников, уровни доз и сроки получения результатов. Штаб-квартира Kriya находится в Research Triangle Park в Северной Каролине; компания также ведёт программы в офтальмологии, гепатологии и неврологии.",
-    "en": "Kriya Therapeutics, a US-based biotechnology company, has dosed the first patient in the Phase I/II RELIEVE study of its investigational in vivo gene therapy, KRIYA.288, for type 1 diabetes. The announcement was dated 18 December 2026. The study is registered as NCT07831798.\n\nThe trial is assessing the safety and tolerability of the adeno-associated virus-based therapy in people whose blood glucose remains poorly controlled even when they use automated insulin delivery systems. The treatment is given as a single intramuscular procedure. It is designed to improve blood sugar regulation without depending on the pancreas and without requiring long-term immunosuppression. Because skeletal muscle cells live a long time, the candidate aims to sustain production of glucokinase, an enzyme that helps the body process glucose when blood sugar is high.\n\nType 1 diabetes is a lifelong condition in which the immune system destroys the insulin-producing beta cells of the pancreas, so patients need external insulin for life. Kriya's co-founder and chief executive, Shankar Ramaswamy, said that despite progress in insulin delivery, people with the condition still struggle daily with fluctuations in blood glucose. According to the article, the disease exposes many patients to risks of cardiovascular disease, kidney failure and blindness.\n\nThe therapy is still experimental. Its safety and efficacy have not been established, and it has not been approved by the US Food and Drug Administration or any other regulator. The article does not report the number of participants, dose levels or timelines for results. Kriya is headquartered in Research Triangle Park, North Carolina, and also runs programmes in ophthalmology, hepatology and neurology.",
-    "kk": "АҚШ-та орналасқан биотехнология компаниясы Kriya Therapeutics 1 типті қант диабеті бойынша KRIYA.288 in vivo гендік терапиясын зерттеудің RELIEVE I/II фазасында алғашқы пациентке дозаны енгізді. Бұл туралы 2026 жылғы 18 желтоқсанда хабарланды. Зерттеу NCT07831798 нөмірімен тіркелген.\n\nЗерттеу аденоассоциирленген вирусқа негізделген терапияның қауіпсіздігі мен төзімділігін бағалайды; қатысушылардың қан глюкозасы автоматтандырылған инсулин беру жүйелерін пайдаланған кезде де жеткілікті бақыланбайды. Препарат бір рет бұлшық ет ішіне енгізу процедурасы арқылы беріледі. Оның мақсаты — қан қантын реттеуді жақсарту, бұл ретте ұйқы безінің жұмысына тәуелді болмау және ұзақ мерзімді иммуносупрессия қажет етпеу. Қаңқа бұлшықет жасушалары ұзақ өмір сүретіндіктен, кандидат қан қанты жоғары болғанда глюкозаны өңдеуге көмектесетін глюкокиназа ферментін ұзақ уақыт бойы өндіруді қамтамасыз етуді көздейді.\n\n1 типті қант диабеті — иммундық жүйенің ұйқы безіндегі инсулин өндіретін бета-жасушаларды жоятын созылмалы ауру, сондықтан науқастарға өмір бойы сыртқы инсулин қажет. Kriya компаниясының бірін-бірі құрушысы әрі бас директоры Шанкар Рамасвами инсулин беру саласындағы жетістіктерге қарамастан, бұл ауруы бар адамдардың күнделікті қан глюкозасының ауытқуымен күресуі қиын екенін айтты. Мақалаға сәйкес, ауру көптеген науқастарды жүрек-қан тамырлары аурулары, бүйрек жеткіліксіздігі және соқырлық қаупіне ұшыратады.\n\nТерапия әлі эксперименталды: оның қауіпсіздігі мен тиімділігі дәлелденбеген, ол АҚШ-тың Дәрі-дәрмектер мен медициналық бұйымдарды бақылау басқармасы (FDA) немесе басқа реттеуші орган тарапынан мақұлданбаған. Мақалада қатысушылар саны, доза деңгейлері және нәтижелер алу мерзімдері көрсетілмеген. Kriya штаб-пәтері Солтүстік Каролина штатындағы Research Triangle Park қаласында орналасқан; компания офтальмология, гепатология және неврология бағыттары бойынша бағдарламаларды да жүргізеді.",
-    "de": "Das US-Biotechnologieunternehmen Kriya Therapeutics hat den ersten Patienten in der Phase-I/II-Studie RELIEVE mit seiner in-vivo-Gentherapie KRIYA.288 gegen Typ-1-Diabetes behandelt. Darüber wurde am 18. Dezember 2026 berichtet. Die Studie ist unter der Kennung NCT07831798 registriert.\n\nDie Studie prüft die Sicherheit und Verträglichkeit der auf Adeno-assoziierten Viren basierenden Therapie bei Menschen, deren Blutzuckerwerte trotz automatisierter Insulinabgabesysteme unzureichend eingestellt bleiben. Das Präparat wird in einem einzigen intramuskulären Eingriff verabreicht. Es soll die Blutzuckerregulation verbessern, ohne von der Bauchspeicheldrüse abhängig zu sein und ohne dauerhafte Immununterdrückung zu erfordern. Da Skelettmuskelzellen langlebig sind, soll der Kandidat die anhaltende Bildung von Glukokinase ermöglichen, einem Enzym, das den Glukosestoffwechsel bei erhöhtem Blutzucker unterstützt.\n\nTyp-1-Diabetes ist eine chronische Erkrankung, bei der das Immunsystem die insulinproduzierenden Beta-Zellen der Bauchspeicheldrüse zerstört, weshalb Betroffene lebenslang Insulin von außen benötigen. Mitgründer und CEO Shankar Ramaswamy erklärte, dass Menschen mit dieser Erkrankung trotz deutlicher Fortschritte bei der Insulinabgabe weiterhin täglich mit schwankenden Blutzuckerwerten zu kämpfen haben. Laut Artikel setzt die Krankheit viele Patienten Risiken wie Herz-Kreislauf-Erkrankungen, Nierenversagen und Erblindung aus.\n\nDie Therapie ist noch experimentell. Ihre Sicherheit und Wirksamkeit sind nicht belegt, und sie wurde weder von der US-Arzneimittelbehörde FDA noch von einer anderen Zulassungsbehörde genehmigt. Der Artikel nennt keine Teilnehmerzahl, Dosisstufen oder Zeitpläne für Ergebnisse. Kriya hat seinen Sitz in Research Triangle Park, North Carolina, und verfolgt außerdem Programme in Ophthalmologie, Hepatologie und Neurologie.",
-    "es": "La empresa estadounidense de biotecnología Kriya Therapeutics ha administrado la primera dosis a un paciente en el estudio de fase I/II RELIEVE de su terapia génica in vivo en investigación, KRIYA.288, para la diabetes tipo 1. La información se publicó el 18 de diciembre de 2026. El estudio está registrado con el código NCT07831798.\n\nEl ensayo valora la seguridad y la tolerabilidad de esta terapia basada en un virus adenoasociado en personas cuyo control glucémico sigue siendo insuficiente pese al uso de sistemas automatizados de administración de insulina. El tratamiento se aplica mediante un único procedimiento intramuscular. Su objetivo es mejorar la regulación del azúcar en sangre sin depender de la función del páncreas y sin necesidad de inmunosupresión prolongada. Como las células del músculo esquelético son de larga vida, el candidato busca mantener la expresión sostenida de glucoquinasa, una enzima que ayuda a metabolizar la glucosa cuando los niveles de azúcar son elevados.\n\nLa diabetes tipo 1 es una enfermedad crónica en la que el sistema inmunitario destruye las células beta productoras de insulina del páncreas, por lo que los pacientes necesitan insulina externa de por vida. El cofundador y director ejecutivo de Kriya, Shankar Ramaswamy, afirmó que, pese a los avances en la administración de insulina, las personas con esta enfermedad siguen enfrentando a diario las fluctuaciones de la glucosa en sangre. Según el artículo, la enfermedad expone a muchos pacientes a riesgos de enfermedad cardiovascular, insuficiencia renal y ceguera.\n\nLa terapia sigue siendo experimental: su seguridad y eficacia no están establecidas y no ha sido aprobada por la Administración de Alimentos y Medicamentos de EE. UU. (FDA) ni por ningún otro regulador. El artículo no informa del número de participantes, de los niveles de dosis ni de los plazos para obtener resultados. Kriya, con sede en Research Triangle Park (Carolina del Norte), también tiene programas en oftalmología, hepatología y neurología."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Фаза исследования",
-      "en": "Study phase",
-      "kk": "Зерттеу фазасы",
-      "de": "Studienphase",
-      "es": "Fase del estudio"
-     },
-     "v": {
-      "ru": "Фаза I/II (RELIEVE)",
-      "en": "Phase I/II (RELIEVE)",
-      "kk": "I/II фаза (RELIEVE)",
-      "de": "Phase I/II (RELIEVE)",
-      "es": "Fase I/II (RELIEVE)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Идентификатор исследования",
-      "en": "Study identifier",
-      "kk": "Зерттеу идентификаторы",
-      "de": "Studienkennung",
-      "es": "Identificador del estudio"
-     },
-     "v": {
-      "ru": "NCT07831798",
-      "en": "NCT07831798",
-      "kk": "NCT07831798",
-      "de": "NCT07831798",
-      "es": "NCT07831798"
-     }
-    },
-    {
-     "k": {
-      "ru": "Способ введения",
-      "en": "Administration",
-      "kk": "Енгізу тәсілі",
-      "de": "Verabreichung",
-      "es": "Administración"
-     },
-     "v": {
-      "ru": "Однократная внутримышечная процедура",
-      "en": "Single intramuscular procedure",
-      "kk": "Бір рет бұлшық ет ішіне енгізу",
-      "de": "Einmaliger intramuskulärer Eingriff",
-      "es": "Un único procedimiento intramuscular"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVSQj9vYz01",
-   "cat": "cure",
-   "date": "2026-12-18",
-   "added": "2026-12-19T07:59:03.614Z",
-   "title": {
-    "ru": "Eledon получит до 20 млн долларов от Breakthrough T1D на испытание при диабете",
-    "en": "Eledon receives up to $20M grant from Breakthrough T1D for diabetes trial",
-    "kk": "Eledon Breakthrough T1D-тен диабет сынағына 20 млн долларға дейін грант алды",
-    "de": "Eledon erhält bis zu 20 Mio. USD Förderung von Breakthrough T1D für Diabetes-Studie",
-    "es": "Eledon recibe hasta 20 millones de dólares de Breakthrough T1D para un ensayo de diabetes"
-   },
-   "text": {
-    "ru": "Breakthrough T1D выделит Eledon грант до 20 млн долларов на клиническое испытание при диабете 1 типа.",
-    "en": "Breakthrough T1D will provide Eledon a grant of up to $20 million for a type 1 diabetes clinical trial.",
-    "kk": "Breakthrough T1D Eledon компаниясына 1 типті диабет бойынша клиникалық сынаққа 20 млн долларға дейінгі грант береді.",
-    "de": "Breakthrough T1D stellt Eledon einen Zuschuss von bis zu 20 Mio. USD für eine klinische Studie bei Typ-1-Diabetes zur Verfügung.",
-    "es": "Breakthrough T1D concederá a Eledon una subvención de hasta 20 millones de dólares para un ensayo clínico de diabetes tipo 1."
-   },
-   "url": "https://app.dealroom.co/news/note/eledon-lands-up-to-20m-grant-from-breakthrough-t1d-for-diabetes-trial",
-   "src": "Dealroom",
-   "photoQuery": "laboratory test tubes",
-   "photo": {
-    "id": "u_0jE8ynV4mis",
-    "url": "https://images.unsplash.com/photo-1606206591513-adbfbdd7a177?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8bGFib3JhdG9yeSUyMHRlc3QlMjB0dWJlc3xlbnwxfDB8fHwxNzk3NjY3MTU0fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Testalize.me",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/blood-collection-tubes-in-laboratory-rack-0jE8ynV4mis?utm_source=dia_news&utm_medium=referral",
-    "alt": "Rows of medical blood collection tubes with colorful caps in a laboratory rack"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Компания Eledon Pharmaceuticals, торгующаяся на Nasdaq и базирующаяся в Ирвайне (Калифорния), может получить от Breakthrough T1D до 20 миллионов долларов. Деньги поступают частями, привязанными к этапам разработки, и пока пришли только 2 миллиона. Средства пойдут на продвижение тегопрубарта, иммунотерапии, призванной защитить пересаженные островковые клетки от отторжения у людей с диабетом 1 типа.\n\nГрант выдан в рамках программы Breakthrough T1D Industry Discovery and Development Partnership и поможет финансировать первое собственное испытание компании на пути к регистрации препарата. Управление США по контролю за продуктами и лекарствами одобрило это исследование в октябре. По описанию, тегопрубарт — более мягкая альтернатива стандартной иммуносупрессии на основе такролимуса, которая может повреждать почки и сами пересаженные островки.\n\nОбнадёживающие данные получены в исследовании, которое вели исследователи Медицинского центра Чикагского университета. Все 12 леченных пациентов перестали нуждаться в инсулине, а функция трансплантата оставалась стабильной в течение 22 месяцев наблюдения. Eledon согласилась вернуть Breakthrough T1D до 80 миллионов долларов, но только при одобрении FDA и достижении будущих показателей продаж.\n\nОграничения очевидны: группа из 12 человек мала и не спонсирована компанией, поэтому она не доказывает эффективность. Решающим тестом станет регистрационное исследование. Эти 20 миллионов — условные, а не наличные, и покрывают только один путь разработки, а не все финансовые потребности Eledon.\n\nИсполнительный директор Breakthrough T1D Аарон Ковальски назвал ускорение разработки островковой клеточной терапии и менее токсичных способов защиты пересаженных островков главным приоритетом. Грант входит в число крупнейших, выданных организацией, и, по мнению издания, отражает растущие инвестиции институтов в клеточную терапию как возможный путь к излечению диабета 1 типа.",
-    "en": "Eledon Pharmaceuticals, listed on Nasdaq and based in Irvine, California, may receive up to $20 million from Breakthrough T1D. The money arrives in tranches tied to development milestones, and so far only $2 million has come in. The funds will advance tegoprubart, an immune therapy designed to protect transplanted islet cells from rejection in people with type 1 diabetes.\n\nThe grant is made under Breakthrough T1D's Industry Discovery and Development Partnership program and will finance the company's first company-sponsored trial on a path toward registration. The US Food and Drug Administration cleared that study in October. According to the report, tegoprubart is a gentler option than standard tacrolimus-based immunosuppression, which can harm the kidneys and the transplanted islets themselves.\n\nEncouraging data come from an investigator-led study at the University of Chicago Medicine. All 12 treated patients became insulin-independent, and graft function remained stable over 22 months of follow-up. Eledon has agreed to repay Breakthrough T1D up to $80 million, but only if the FDA approves the drug and future sales targets are met.\n\nThe limitations are clear: the group of 12 patients is small and was not sponsored by the company, so it does not prove effectiveness. The registrational study will be the decisive test. The $20 million is milestone-based rather than cash in hand, and it covers only one development pathway, not all of Eledon's financing needs.\n\nBreakthrough T1D chief executive Aaron Kowalski called speeding up islet cell therapies and less toxic ways to protect transplanted islets a top priority. The grant ranks among the largest the organization has made, which the outlet reads as a sign of growing institutional investment in cell therapies as a possible route toward a cure for type 1 diabetes.",
-    "kk": "Nasdaq-та тіркелген, Калифорнияның Ирвайн қаласында орналасқан Eledon Pharmaceuticals компаниясы Breakthrough T1D-дан 20 миллион долларға дейін қаржы алуы мүмкін. Ақша даму кезеңдеріне байланған бөліктермен төленеді, ал қазірге дейін тек 2 миллион доллар түсті. Қаражат 1-типті диабеті бар адамдарда көшірілген аралшық жасушаларын қабылдамау реакциясынан қорғауға арналған иммундық терапия — тегопрубартты алға жылжытуға жұмсалады.\n\nГрант Breakthrough T1D-дің Industry Discovery and Development Partnership бағдарламасы аясында беріліп, компанияның тіркеуге бағытталған алғашқы өз демеушілігіндегі сынағын қаржыландырады. АҚШ Азық-түлік және дәрі-дәрмек басқармасы бұл зерттеуді қазан айында мақұлдады. Сипаттамасы бойынша тегопрубарт — жиі қолданылатын такролимусқа негізделген иммуносупрессияға қарағанда жұмсақ балама; ол бүйректерге және көшірілген аралшықтарға зиян келтіруі мүмкін.\n\nОң нәтижелер Чикаго университетінің медицина орталығы зерттеушілері жүргізген зерттеуде алынды. Емделген 12 пациенттің барлығы инсулинге мұқтаж болмай қалды, ал трансплантат қызметі 22 айлық бақылау кезінде тұрақты болды. Eledon FDA мақұлдауына және болашақ сату көрсеткіштеріне қол жеткізгенде ғана Breakthrough T1D-ға 80 миллион долларға дейін қайтаруға келісті.\n\nШектеулері анық: 12 адамнан тұратын топ шағын және компания демеушілік етпеген, сондықтан тиімділікті дәлелдемейді. Шешуші сынақ — тіркеу зерттеуі болады. 20 миллион — қолма-қол ақша емес, шарттарға байланысты, және ол Eledon-ның барлық қаржылық қажеттіліктерін емес, тек бір даму бағытын қаржыландырады.\n\nBreakthrough T1D бас директоры Аарон Ковальски аралшық жасушалық терапиясын жеделдетуді және көшірілген аралшықтарды қорғаудың аз уытты тәсілдерін басым міндет деп атады. Грант ұйым берген ең ірі гранттардың қатарына кіреді, ал басылым мұны 1-типті диабетті емдеудің ықтимал жолы ретінде жасушалық терапияға институционалдық инвестициялардың өсіп келе жатқанының белгісі деп бағалайды.",
-    "de": "Das Unternehmen Eledon Pharmaceuticals (Nasdaq: ELDN) mit Sitz in Irvine, Kalifornien, kann von Breakthrough T1D bis zu 20 Millionen US-Dollar erhalten. Die Summe fließt in Teilbeträgen, die an Entwicklungsziele geknüpft sind; bisher sind 2 Millionen Dollar eingegangen. Damit soll Tegoprubart vorangebracht werden, eine Immuntherapie, die transplantierte Inselzellen bei Menschen mit Typ-1-Diabetes vor Abstoßung schützen soll.\n\nDie Förderung läuft über das Programm Industry Discovery and Development Partnership von Breakthrough T1D und finanziert die erste vom Unternehmen selbst gesponserte Studie, die auf eine Zulassung abzielt. Die US-Arzneimittelbehörde FDA hat diese im Oktober freigegeben. Laut Bericht gilt Tegoprubart als mildere Alternative zur üblichen, auf Tacrolimus basierenden Immunsuppression, die Nieren und die transplantierten Inseln schädigen kann.\n\nErmutigende Ergebnisse stammen aus einer von Prüfern geleiteten Studie an der University of Chicago Medicine. Alle 12 behandelten Patienten wurden insulinunabhängig, und die Transplantatfunktion blieb über 22 Monate Nachbeobachtung stabil. Eledon hat zugesagt, Breakthrough T1D bis zu 80 Millionen Dollar zurückzuzahlen, allerdings nur bei FDA-Zulassung und künftigen Umsatzzielen.\n\nEinschränkend ist, dass die Gruppe mit zwölf Personen klein ist und nicht vom Unternehmen gesponsert wurde; sie belegt daher keine Wirksamkeit. Die registrierungsorientierte Studie wird der aussagekräftigere Test sein. Die 20 Millionen Dollar sind an Meilensteine gebunden statt sofort als Bargeld verfügbar und decken nur einen Entwicklungsweg ab, nicht den gesamten Finanzbedarf von Eledon.\n\nBreakthrough-T1D-Chef Aaron Kowalski bezeichnete die Weiterentwicklung von Inselzelltherapien und einen weniger toxischen Schutz transplantierter Inseln als oberste Priorität. Der Zuschuss gehört zu den größten Förderungen der Organisation. Die Redaktion sieht darin ein Zeichen wachsender institutioneller Investitionen in Zelltherapien als möglichen Weg zur Heilung von Typ-1-Diabetes.",
-    "es": "Eledon Pharmaceuticals (Nasdaq: ELDN), con sede en Irvine, California, podría recibir de Breakthrough T1D hasta 20 millones de dólares. Los fondos llegan por tramos ligados a hitos de desarrollo, y hasta ahora han entrado 2 millones. Se destinarán a impulsar el tegoprubart, una inmunoterapia diseñada para proteger de el rechazo las células de los islotes trasplantadas en personas con diabetes tipo 1.\n\nLa ayuda se concede en el marco del programa Industry Discovery and Development Partnership de Breakthrough T1D y financiará el primer ensayo patrocinado por la propia empresa orientado a la vía de registro. La Administración de Alimentos y Medicamentos de EE. UU. (FDA) autorizó ese estudio en octubre. Según la información, el tegoprubart es una alternativa más suave a la inmunosupresión estándar basada en tacrolimus, que puede dañar los riñones y los propios islotes trasplantados.\n\nLos resultados alentadores proceden de un estudio dirigido por investigadores de University of Chicago Medicine. Los 12 pacientes tratados dejaron de depender de la insulina, y la función del injerto se mantuvo estable durante 22 meses de seguimiento. Eledon ha acordado devolver a Breakthrough T1D hasta 80 millones de dólares, condicionado a la aprobación de la FDA y a metas futuras de ventas.\n\nHay limitaciones: el grupo de 12 pacientes es pequeño y no fue patrocinado por la empresa, por lo que no demuestra eficacia; el ensayo de registro será la prueba decisiva. Los 20 millones dependen de hitos y no son efectivo disponible, y financian solo una vía de desarrollo, no todas las necesidades financieras de Eledon.\n\nEl director ejecutivo de Breakthrough T1D, Aaron Kowalski, afirmó que acelerar el desarrollo de terapias con células de islotes y formas menos tóxicas de proteger los islotes trasplantados es una prioridad máxima. La ayuda figura entre las más grandes que ha concedido la organización, lo que el medio interpreta como señal de apuestas institucionales crecientes en terapias celulares como posible camino hacia la cura de la diabetes tipo 1."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Объём гранта Breakthrough T1D",
-      "en": "Breakthrough T1D grant size",
-      "kk": "Breakthrough T1D грантының көлемі",
-      "de": "Höhe des Breakthrough-T1D-Zuschusses",
-      "es": "Monto de la ayuda de Breakthrough T1D"
-     },
-     "v": {
-      "ru": "До 20 млн долларов по этапам; 2 млн выплачено сразу",
-      "en": "Up to $20 million tied to milestones; $2 million upfront",
-      "kk": "Кезеңдерге байланған 20 млн долларға дейін; 2 млн алдын ала төленді",
-      "de": "Bis zu 20 Mio. US-Dollar an Meilensteine geknüpft; 2 Mio. Dollar vorab",
-      "es": "Hasta 20 millones de dólares ligados a hitos; 2 millones por adelantado"
-     }
-    },
-    {
-     "k": {
-      "ru": "Результаты исследования в Чикаго",
-      "en": "University of Chicago study results",
-      "kk": "Чикаго зерттеуінің нәтижелері",
-      "de": "Ergebnisse der Studie in Chicago",
-      "es": "Resultados del estudio de Chicago"
-     },
-     "v": {
-      "ru": "Все 12 леченных пациентов перестали нуждаться в инсулине; наблюдение 22 месяца",
-      "en": "All 12 treated patients became insulin-independent; 22 months of follow-up",
-      "kk": "Емделген 12 пациенттің барлығы инсулинсіз болды; 22 ай бақылау",
-      "de": "Alle 12 Behandelten wurden insulinunabhängig; 22 Monate Nachbeobachtung",
-      "es": "Los 12 pacientes tratados dejaron de depender de la insulina; 22 meses de seguimiento"
-     }
-    },
-    {
-     "k": {
-      "ru": "Возврат средств Eledon",
-      "en": "Eledon repayment obligation",
-      "kk": "Eledon-ның қайтару міндеттемесі",
-      "de": "Rückzahlungspflicht von Eledon",
-      "es": "Obligación de devolución de Eledon"
-     },
-     "v": {
-      "ru": "До 80 млн долларов, при одобрении FDA и будущих показателях продаж",
-      "en": "Up to $80 million, contingent on FDA approval and future sales milestones",
-      "kk": "80 млн долларға дейін, FDA мақұлдауы және болашақ сату көрсеткіштеріне байланысты",
-      "de": "Bis zu 80 Mio. Dollar, abhängig von FDA-Zulassung und künftigen Umsatzzielen",
-      "es": "Hasta 80 millones de dólares, condicionado a la aprobación de la FDA y a metas de ventas"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nMVo_b2M9NQ",
-   "cat": "devices",
-   "stage": "results",
-   "date": "2026-12-18",
-   "added": "2026-12-19T07:59:03.614Z",
-   "title": {
-    "ru": "Автоматизированная подача инсулина показала перспективу для беременных",
-    "en": "Automated insulin shows promise for pregnant patients",
-    "kk": "Автоматтандырылған инсулин жеткізу жүкті пациенттер үшін перспективалы екені көрсетілді",
-    "de": "Automatisierte Insulinabgabe zeigt Potenzial für schwangere Patientinnen",
-    "es": "La insulina automatizada muestra resultados prometedores en pacientes embarazadas"
-   },
-   "text": {
-    "ru": "Автоматизированные системы подачи инсулина показали хорошие перспективы при беременности у пациенток с диабетом.",
-    "en": "Automated insulin delivery shows promise for pregnant people with diabetes.",
-    "kk": "Автоматтандырылған инсулин жеткізу диабеті бар жүкті адамдар үшін перспективалы болып шықты.",
-    "de": "Automatisierte Insulinabgabe erweist sich bei Schwangeren mit Diabetes als vielversprechend.",
-    "es": "La administración automatizada de insulina resulta prometedora para embarazadas con diabetes."
-   },
-   "url": "https://www.medscape.com/viewarticle/automated-insulin-shows-promise-pregnant-patients-2026a1001d7h",
-   "src": "Medscape",
-   "photoQuery": "insulin pump device",
-   "photo": {
-    "id": "u_0rXHOonM9Ug",
-    "url": "https://images.unsplash.com/photo-1683027611367-055941a0380d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8aW5zdWxpbiUyMHB1bXAlMjBkZXZpY2V8ZW58MXwwfHx8MTc5NzY2NzE1Nnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sweet Life",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-person-holding-an-insulin-injection-0rXHOonM9Ug?utm_source=dia_news&utm_medium=referral",
-    "alt": "a person holding an insulin injection"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Системы автоматизированной подачи инсулина (AID) могут помочь беременным с сахарным диабетом 1 типа лучше поддерживать уровень глюкозы, чем при традиционной инсулинотерапии, говорится в новом исследовании, о котором 18 декабря 2026 года сообщил Medscape. Такие системы объединяют датчик непрерывного мониторинга глюкозы, инсулиновую помпу и компьютерный алгоритм, который автоматически меняет дозы инсулина по мере изменения уровня глюкозы.\n\nПо приведённым данным, средний показатель времени в целевом диапазоне составил 69,67 %. Маркони Абреу, соавтор исследования и доцент кафедры внутренних болезней Медицинского центра Юго-Западного университета Техаса в Далласе, считает, что обсуждать нужно уже не то, стоит ли использовать AID во время беременности, а то, как врачам настраивать алгоритмы для беременных пациенток, хотя многие из этих систем не разрабатывались специально для беременности.\n\nЗилбермин также отметил значительные эмоциональные и психологические нагрузки, которые испытывают пациентки. По его словам, женщинам с диабетом 1 типа стоит рассмотреть автоматизированную подачу инсулина, желательно ещё до зачатия.",
-    "en": "Automated insulin delivery (AID) systems may help pregnant women with type 1 diabetes keep glucose levels better controlled than conventional insulin therapy, according to new research reported by Medscape on December 18, 2026. These systems combine a continuous glucose monitor, an insulin pump and a computer algorithm that adjusts insulin doses automatically as glucose levels shift.\n\nIn the reported findings, average time in range reached 69.67%. Marconi Abreu, a study co-author and associate professor of internal medicine at the University of Texas Southwestern Medical Center in Dallas, argued that the discussion should move from whether AID belongs in pregnancy to how clinicians can tune these algorithms for pregnant patients, even though many were not designed specifically for pregnancy.\n\nZilbermint also pointed to the significant emotional and psychological demands placed on patients. He said women living with type 1 diabetes could explore automated insulin delivery, ideally before conception.",
-    "kk": "Инсулинді автоматты түрде беру (AID) жүйелері 1-типті қант диабеті бар жүкті әйелдерге глюкоза деңгейін дәстүрлі инсулин терапиясына қарағанда жақсырақ ұстауға көмектесуі мүмкін, деп Medscape 2026 жылғы 18 желтоқсанда хабарлаған жаңа зерттеуде айтылған. Бұл жүйелер үздіксіз глюкоза мониторының датчигін, инсулин сорғысын және глюкоза деңгейі өзгергенде инсулин мөлшерін автоматты түрде реттейтін компьютерлік алгоритмді біріктіреді.\n\nХабарланған нәтижелер бойынша, мақсатты диапазондағы орташа уақыт 69,67 % болған. Зерттеудің бірлескен авторы, Даллас қаласындағы Техас Оңтүстік-батыс университетінің медициналық орталығының ішкі аурулар кафедрасының доценті Маркони Абреу AID-ді жүктілікте қолдану керек пе деген сұрақтан гөрі, дәрігерлер бұл алгоритмдерді жүкті пациенттерге қалай бейімдей алатынын талқылау керек деп санайды, тіпті көп жүйе жүктілікке арнайы жасалмағанына қарамастан.\n\nЗилбермин пациенттерге түсетін айтарлықтай эмоционалды және психологиялық жүктемеге де назар аударды. Оның айтуынша, 1-типті диабеті бар әйелдер автоматты инсулин беруді қарастыруы мүмкін, мүмкіндігінше жүктілікке дейін.",
-    "de": "Automatisierte Insulinabgabesysteme (AID) könnten schwangeren Frauen mit Typ-1-Diabetes helfen, ihre Glukosewerte besser im Griff zu behalten als mit konventioneller Insulintherapie, so neue Forschungsergebnisse, über die Medscape am 18. Dezember 2026 berichtete. Diese Systeme verbinden einen kontinuierlichen Glukosesensor, eine Insulinpumpe und einen Computeralgorithmus, der die Insulinabgabe automatisch an schwankende Glukosewerte anpasst.\n\nIn den berichteten Ergebnissen lag die durchschnittliche Zeit im Zielbereich bei 69,67 %. Marconi Abreu, Mitautor der Studie und außerordentlicher Professor für Innere Medizin am University of Texas Southwestern Medical Center in Dallas, meint, die Debatte solle sich davon lösen, ob AID in der Schwangerschaft eingesetzt werden sollte, und stattdessen fragen, wie Behandelnde die Algorithmen für schwangere Patientinnen anpassen können, obwohl viele nicht eigens für die Schwangerschaft entwickelt wurden.\n\nZilbermint wies außerdem auf die erheblichen emotionalen und psychischen Belastungen hin, denen Betroffene ausgesetzt sind. Frauen mit Typ-1-Diabetes könnten automatisierte Insulinabgabe prüfen, idealerweise bereits vor der Empfängnis.",
-    "es": "Los sistemas de administración automatizada de insulina (AID) podrían ayudar a las mujeres embarazadas con diabetes tipo 1 a mantener mejor controlados sus niveles de glucosa que con la terapia convencional con insulina, según nuevas investigaciones recogidas por Medscape el 18 de diciembre de 2026. Estos sistemas combinan un monitor continuo de glucosa, una bomba de insulina y un algoritmo informático que ajusta automáticamente las dosis de insulina según cambian los niveles de glucosa.\n\nEn los resultados informados, el tiempo medio en rango fue del 69,67 %. Marconi Abreu, coautor del estudio y profesor asociado de medicina interna en el Centro Médico de la Universidad de Texas Suroeste en Dallas, sostiene que el debate debería pasar de si estos sistemas deben usarse durante el embarazo a cómo pueden los profesionales ajustar los algoritmos para pacientes embarazadas, aunque muchos no fueron diseñados específicamente para ello.\n\nZilbermint también señaló las considerables exigencias emocionales y psicológicas que enfrentan las pacientes. Dijo que las mujeres con diabetes tipo 1 podrían explorar la administración automatizada de insulina, idealmente antes de la concepción."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Средний показатель времени в целевом диапазоне",
-      "en": "Average time in range",
-      "kk": "Мақсатты диапазондағы орташа уақыт",
-      "de": "Durchschnittliche Zeit im Zielbereich",
-      "es": "Tiempo medio en rango"
-     },
-     "v": {
-      "ru": "69,67 %",
-      "en": "69.67%",
-      "kk": "69,67 %",
-      "de": "69,67 %",
-      "es": "69,67 %"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVITT9vYz01",
-   "cat": "access",
-   "stage": "policy",
-   "date": "2026-12-18",
-   "added": "2026-12-19T07:59:03.614Z",
-   "title": {
-    "ru": "Брянский депздрав закупит более миллиона таблеток от диабета почти за 53 млн рублей",
-    "en": "Bryansk health department to buy over a million diabetes tablets for nearly 53 million rubles",
-    "kk": "Брянск облысының денсаулық басқармасы диабетке қарсы бір миллионнан astam таблетка сатып алады, шамамен 53 млн рубль",
-    "de": "Gesundheitsbehörde von Brjansk kauft über eine Million Diabetes-Tabletten für rund 53 Mio. Rubel",
-    "es": "El departamento de salud de Brianks comprará más de un millón de tabletas para la diabetes por unos 53 millones de rublos"
-   },
-   "text": {
-    "ru": "Брянская область закупает более миллиона таблеток от диабета на сумму почти 53 млн рублей.",
-    "en": "The Bryansk region is purchasing more than a million diabetes tablets for almost 53 million rubles.",
-    "kk": "Брянск облысы диабетке қарсы бір миллионнан astam таблетканы шамамен 53 млн рубльге сатып алуда.",
-    "de": "Die Region Brjansk kauft mehr als eine Million Diabetes-Tabletten für knapp 53 Mio. Rubel.",
-    "es": "La región de Brianks compra más de un millón de tabletas para la diabetes por casi 53 millones de rublos."
-   },
-   "url": "https://newsbryansk.ru/fn_2021705.html",
-   "src": "Новости Брянска и Брянской области",
-   "photoQuery": "pharmacy shelves medication boxes",
-   "local": true,
-   "photo": {
-    "id": "u_ZWXBPqf0rlI",
-    "url": "https://images.unsplash.com/photo-1611072965169-e1534f6f300c?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8cGhhcm1hY3klMjBzaGVsdmVzJTIwbWVkaWNhdGlvbiUyMGJveGVzfGVufDF8MHx8fDE3OTc2NjcxNTh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "THLT LCX",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/white-plastic-bottles-on-brown-wooden-shelf-ZWXBPqf0rlI?utm_source=dia_news&utm_medium=referral",
-    "alt": "white plastic bottles on brown wooden shelf"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Департамент здравоохранения Брянской области объявил аукцион на закупку сахароснижающего препарата «Алоглиптин». Лекарство планируется бесплатно выдавать жителям региона, которые проходят амбулаторное лечение. Начальная цена контракта составляет 52 899 840 рублей.\n\nСредства выделят из бюджета Брянской области на 2027 год. По условиям закупки поставщик должен доставить 1 148 000 таблеток дозировкой 25 мг по адресу в Брянске: проспект Станке Димитрова, дом 49А.\n\nПобедителя выберут на электронном аукционе на площадке «РТС-тендер». Заявки от компаний с фармацевтической или производственной лицензией и подтвержденным опытом исполнения контрактов не менее 20% от начальной цены принимают до 22 декабря 2026 года, итоги подведут 24 декабря. Закупка предусматривает ограничения на иностранные лекарства и преимущество для российских препаратов.\n\nПоставщик обязан исполнить контракт до 31 декабря 2027 года. Материал, опубликованный 18 декабря 2026 года, не сообщает, сколько пациентов получат препарат и как рассчитан объем закупки.",
-    "en": "The Department of Health of the Bryansk Region has announced an auction to buy the blood-sugar-lowering drug alogliptin. The medicine is planned to be given free of charge to residents receiving outpatient treatment. The starting contract price is 52,899,840 rubles.\n\nThe funds will come from the Bryansk regional budget for 2027. Under the purchase terms, the supplier must deliver 1,148,000 tablets with a 25 mg dose to an address in Bryansk on Stanke Dimitrova Avenue, building 49A.\n\nThe winner will be chosen in an electronic auction on the RTS-Tender platform. Applications from companies holding a pharmaceutical or manufacturing license and with confirmed experience fulfilling contracts worth at least 20% of the starting price are accepted until 22 December 2026, with results due on 24 December. The purchase includes restrictions on foreign medicines and gives preference to Russian-made drugs.\n\nThe winning supplier must complete the contract by 31 December 2027. The report, published on 18 December 2026, does not say how many patients will receive the drug or how the purchase volume was calculated.",
-    "kk": "Брян облысының денсаулық сақтау департаменті қант деңгейін төмендететін «Алоглиптин» препаратын сатып алуға аукцион жариялады. Дәрі амбулаториялық емделіп жүрген өңір тұрғындарына тегін беріледі деп жоспарланған. Шарттың бастапқы бағасы 52 899 840 рубль.\n\nҚаражат Брян облысының 2027 жылға арналған бюджетінен бөлінеді. Сатып алу шарты бойынша жеткізуші Брянск қаласындағы Станке Димитров даңғылы, 49А үйге 25 мг дозадағы 1 148 000 таблетка жеткізуі тиіс.\n\nЖеңімпазды «РТС-тендер» алаңындағы электрondық аукцион арқылы анықтайды. Фармацевтикалық немесе өндірістік лицензиясы бар және бастапқы бағаның кем дегенде 20%-ына тең шарттарды орындау тәжірибесі расталған компанияларның өтінімдері 2026 жылғы 22 желтоқсанға дейін қабылданады, нәтижелері 24 желтоқсанда шығарылады. Сатып алуда шетелдік дәрілерге шектеу қойылып, ресейлік препараттарға басымдық берілген.\n\nЖеңімпаз жеткізуші шартты 2027 жылғы 31 желтоқсанға дейін орындауы тиіс. 2026 жылғы 18 желтоқсанда жарияланған хабарламада препаратты нешe пациент алатыны және сатып алу көлемі қалай есептелгені айтылмаған.",
-    "de": "Die Gesundheitsbehörde des Gebiets Brjansk hat eine Ausschreibung für den Kauf des blutzuckersenkenden Präparats Alogliptin angekündigt. Das Medikament soll Einwohnern, die ambulant behandelt werden, kostenlos zur Verfügung gestellt werden. Der Ausgangspreis des Vertrags liegt bei 52.899.840 Rubel.\n\nDie Mittel stammen aus dem Haushalt des Gebiets Brjansk für das Jahr 2027. Nach den Bedingungen muss der Lieferant 1.148.000 Tabletten mit 25 mg Dosierung an eine Adresse in Brjansk liefern: Prospekt Stanke Dimitrova, Gebäude 49A.\n\nDer Gewinner wird in einer elektronischen Auktion auf der Plattform RTS-Tender ermittelt. Angebote von Unternehmen mit pharmazeutischer oder Produktionslizenz und nachgewiesener Erfahrung mit Verträgen von mindestens 20 Prozent des Ausgangspreises werden bis zum 22. Dezember 2026 angenommen; die Ergebnisse sollen am 24. Dezember vorliegen. Die Beschaffung sieht Beschränkungen für ausländische Arzneimittel vor und bevorzugt russische Präparate.\n\nDer Gewinner muss den Vertrag bis zum 31. Dezember 2027 erfüllen. Der am 18. Dezember 2026 veröffentlichte Bericht nennt nicht, wie viele Patienten das Medikament erhalten werden und wie das Beschaffungsvolumen berechnet wurde.",
-    "es": "El Departamento de Salud de la región de Briansk anunció una subasta para comprar el medicamento hipoglucemiante alogliptina. Está previsto entregarlo gratuitamente a los residentes que reciben tratamiento ambulatorio. El precio inicial del contrato es de 52 899 840 rublos.\n\nLos fondos saldrán del presupuesto regional de Briansk para 2027. Según las condiciones de la compra, el proveedor debe entregar 1 148 000 comprimidos de 25 mg en una dirección de Briansk: avenida Stanke Dimitrova, edificio 49A.\n\nEl ganador se elegirá en una subasta electrónica en la plataforma RTS-Tender. Las solicitudes de empresas con licencia farmacéutica o de fabricación y experiencia comprobada en contratos de al menos el 20 % del precio inicial se aceptan hasta el 22 de diciembre de 2026, y los resultados se conocerán el 24 de diciembre. La compra incluye restricciones a los medicamentos extranjeros y da preferencia a los fármacos rusos.\n\nEl proveedor ganador debe cumplir el contrato antes del 31 de diciembre de 2027. La información, publicada el 18 de diciembre de 2026, no indica cuántos pacientes recibirán el medicamento ni cómo se calculó el volumen de compra."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Начальная цена контракта",
-      "en": "Starting contract price",
-      "kk": "Шарттың бастапқы бағасы",
-      "de": "Ausgangspreis des Vertrags",
-      "es": "Precio inicial del contrato"
-     },
-     "v": {
-      "ru": "52 899 840 рублей",
-      "en": "52,899,840 rubles",
-      "kk": "52 899 840 рубль",
-      "de": "52.899.840 Rubel",
-      "es": "52 899 840 rublos"
-     }
-    },
-    {
-     "k": {
-      "ru": "Количество таблеток алоглиптина 25 мг",
-      "en": "Alogliptin 25 mg tablets to be supplied",
-      "kk": "Жеткізілетін 25 мг алоглиптин таблеткасы",
-      "de": "Zu liefernde Alogliptin-Tabletten 25 mg",
-      "es": "Comprimidos de alogliptina de 25 mg a suministrar"
-     },
-     "v": {
-      "ru": "1 148 000 таблеток",
-      "en": "1,148,000 tablets",
-      "kk": "1 148 000 таблетка",
-      "de": "1.148.000 Tabletten",
-      "es": "1 148 000 comprimidos"
-     }
-    },
-    {
-     "k": {
-      "ru": "Срок исполнения контракта",
-      "en": "Contract completion deadline",
-      "kk": "Шартты орындау мерзімі",
-      "de": "Frist für die Vertragserfüllung",
-      "es": "Plazo para cumplir el contrato"
-     },
-     "v": {
-      "ru": "до 31 декабря 2027 года",
-      "en": "by 31 December 2027",
-      "kk": "2027 жылғы 31 желтоқсанға дейін",
-      "de": "bis 31. Dezember 2027",
-      "es": "antes del 31 de diciembre de 2027"
-     }
-    }
-   ]
-  },
-  {
    "id": "cure-katie-beth-hand",
    "cat": "cure",
    "stage": "results",
@@ -2977,6 +3011,42 @@ const DIA_NEWS={
   }
  ],
  "seen": [
+  "https://www.severinfo.ru/society/93265-svyshe-12-tysjach-grazhdan-proshli-obuchenie-v-shkolah-saharnogo-diabeta-na-vologodchine.html",
+  "свыше 12 тысяч жителей вологодчины прошли обучение в школах сахарного диабета",
+  "over 12 000 residents of the vologda region trained in diabetes schools",
+  "https://www.amur.life/news/2026/12/23/trevozhnaya-tendenciya-v-amurskoy-oblasti-u-detey-stali-vyyavlyat-diabet-vzroslyh",
+  "тревожная тенденция в амурской области у детей выявляют диабет характерный для взрослых",
+  "alarming trend children in amur region diagnosed with adult type diabetes",
+  "https://bioengineer.org/serum-proteins-differ-in-exploratory-study-of-diabetic-foot-gangrene/",
+  "белки сыворотки крови отличаются при гангрене диабетической стопы пилотное исследование",
+  "serum proteins differ in exploratory study of diabetic foot gangrene",
+  "https://www.vremyan.ru/analitycs/618505",
+  "согаз мед помог более чем 2 7 тысячи диабетикам за год",
+  "sogaz med helped over 2 700 people with diabetes in a year",
+  "https://www.breakthrought1d.org/news-and-updates/protect-insulin-you-make-after-diagnosis/",
+  "можно ли защитить инсулин который организм ещё вырабатывает после диагноза диабета 1 типа",
+  "can we protect the insulin you still make after a t1d diagnosis",
+  "https://rus.lsm.lv/statja/novosti/obschestvo/22.12.2026-vzroslym-pacientam-s-diabetom-1-go-tipa-budut-kompensirovat-75-stoimosti-datcikovov-gliukozy.a677289/",
+  "взрослым пациентам с диабетом 1 типа в латвии будут компенсировать 75 стоимости датчиков глюкозы",
+  "adults with type 1 diabetes in latvia to get 75 of glucose sensor costs reimbursed",
+  "http://ldpr.ru/event/darya-golubeva-detyam-s-diabetom-dolzhny-razreshit-sdavat-ekzameny-s-sensorami-monitoringa-glyukozy/",
+  "лдпр детям с диабетом должны разрешить сдавать экзамены с сенсорами мониторинга глюкозы",
+  "ldpr children with diabetes should be allowed to take exams with glucose monitoring sensors",
+  "https://pharmmedprom.ru/news/uchenye-nashli-skrytuyu-polomku-v-dnk-kotoraya-vyzyvaet-diabet-u-mladenczev/",
+  "учёные нашли скрытую поломку в днк которая вызывает диабет у младенцев",
+  "scientists find hidden dna defect causing diabetes in infants",
+  "https://www.docwirenews.com/post/semaglutide-offers-multifaceted-kidney-protection-in-clinical-trial",
+  "семаглутид обеспечивает многостороннюю защиту почек в клиническом исследовании",
+  "semaglutide offers multifaceted kidney protection in clinical trial",
+  "https://www.sciencealert.com/us-doctors-issue-new-guidelines-for-how-to-manage-diabetes-with-a-major-change-on-weight-loss-drugs",
+  "в сша метформин перевели на третью линию лечения диабета 2 типа",
+  "us moves metformin to third line treatment for type 2 diabetes",
+  "https://medicalxpress.com/news/2026-12-community-pharmacies-play-key-role.html",
+  "аптеки в обществе могут играть ключевую роль в помощи при диабете показало исследование",
+  "community pharmacies can play key role in diabetes care study shows",
+  "https://www.emjreviews.com/general-healthcare/news/exercise-support-lifts-activity-in-gestational-diabetes-trial/",
+  "поддержка физической активности повышает активность участниц исследования гестационного диабета",
+  "exercise support increases activity in gestational diabetes trial",
   "https://www.geekwire.com/2026/seattle-biotech-sana-raises-100m-gets-fda-go-ahead-to-test-one-time-treatment-for-type-1-diabetes/",
   "sana привлекла 100 млн долларов и получила одобрение fda на испытания однократной терапии диабета 1 типа",
   "sana raises 100m and gets fda go ahead to test one time type 1 diabetes treatment",
@@ -3043,6 +3113,24 @@ const DIA_NEWS={
   "https://www.medicaldaily.com/mounjaro-vs-ozempic-type-2-diabetes-study-482600",
   "пациенты с диабетом 2 типа на mounjaro чаще достигали целевых показателей сахара и веса чем на ozempic",
   "mounjaro users with type 2 diabetes more often reach blood sugar and weight goals than ozempic users",
+  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
+  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
+  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
+  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
+  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
+  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
+  "https://investors.vrtx.com/node/35101/pdf",
+  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
+  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
+  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
+  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
+  "islet transplants with tegoprubart all 12 participants are living without insulin",
+  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
+  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
+  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
+  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
+  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
+  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://www.ntnu.no/ojs/public/journals/4/submission_6778_7097_coverImage_en.html?acv=2GIKGu",
   "средняя потеря веса на тирзепатиде результаты испытаний и их значение для реальной практики",
   "average weight loss with tirzepatide clinical trial results and what they mean in practice",
@@ -3079,24 +3167,6 @@ const DIA_NEWS={
   "https://newsbryansk.ru/fn_2021705.html",
   "брянский депздрав закупит более миллиона таблеток от диабета почти за 53 млн рублей",
   "bryansk health department to buy over a million diabetes tablets for nearly 53 million rubles",
-  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
-  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
-  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
-  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
-  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
-  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
-  "https://investors.vrtx.com/node/35101/pdf",
-  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
-  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
-  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
-  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
-  "islet transplants with tegoprubart all 12 participants are living without insulin",
-  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
-  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
-  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
-  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
-  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
-  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://severpost.ru/read/217535/",
   "кольская больница снова оставила девочку с диабетом без медизделий",
   "kola hospital again left girl with diabetes without medical devices",
@@ -4440,43 +4510,7 @@ const DIA_NEWS={
   "https://minzdrav.gov.ru/regional_news/33339-v-komi-osnaschayut-endokrinologicheskie-tsentry-i-razvivayut-shkoly-dlya-patsientov-s-diabetom",
   "в коми оснащают эндокринологические центры и развивают школы для пациентов с диабетом",
   "komi republic is equipping endocrinology centers and developing schools for diabetes patients",
-  "https://riac34.ru/news/230828/",
-  "более 18 4 тысячи волгоградцев прошли обучение в школах сахарного диабета",
-  "over 18 400 residents of volgograd region have completed training at diabetes schools",
-  "https://myslo.ru/news/tula/2026-11-10-v-tule-projdet-vstrecha-ko-vsemirnomu-dnyu-bor-by-s-diabetom",
-  "в туле пройдет встреча ко всемирному дню борьбы с диабетом",
-  "meeting to mark world diabetes day to be held in tula",
-  "https://vecherka-spb.ru/2026/11/10/v-peterburge-proidet-aktsiya-stop-diabet-vibiraem-zdorove-segodnya",
-  "в петербурге пройдет акция стоп диабет выбираем здоровье сегодня",
-  "st petersburg to hold stop diabetes choose health today campaign",
-  "https://ua.news/ru/dovkolo-svitu/pripinennia-glp-1-poviazali-z-maizhe-vdvichi-vishchoiu-chastotoiu-nespriiatlivikh-podii-abc-news-australia",
-  "прекращение приёма препаратов glp 1 связали с более высокой частотой событий",
-  "stopping glp 1 drugs linked to higher rate of events",
-  "https://casrai.org/guides/time-in-range-diabetes",
-  "время в целевом диапазоне tir при диабете консенсусные метрики нмг и конечные точки исследований",
-  "time in range in diabetes consensus cgm metrics and trial endpoints",
-  "https://www.vedomosti.ru/society/articles/2026/11/10/1243864-test-na-risk-diabeta",
-  "финский тест на риск диабета предлагают импортозаместить в россии",
-  "finnish diabetes risk test proposed for import substitution in russia",
-  "https://novvedomosti.ru/news/medicine/117199/",
-  "в новгородской области с сахарным диабетом живут 21 тысяча жителей",
-  "about 21 000 residents of novgorod region live with diabetes",
-  "https://radio1.ru/news/podmoskove/v-niki-detstva-pomogayut-yunim-bolnim-diabetom-i-ih-roditelyam/",
-  "в ники детства помогают юным пациентам с диабетом и их родителям",
-  "childhood research institute helps young diabetes patients and their parents",
-  "https://news.day.az/medicine/1869534.html",
-  "ученые предупредили о последствиях слишком строгого контроля уровня сахара при диабете",
-  "scientists warn of risks from overly strict blood sugar control in diabetes",
-  "https://pobeda26.ru/news/zdravookhranenie/2026-11-09/17-tys-stavropoltsev-posetili-shkolu-diabeta-v-2025-godu-376087",
-  "17 тыс ставропольцев посетили школу диабета в 2025 году",
-  "17 000 stavropol residents attended the diabetes school in 2025",
-  "https://spbdnevnik.ru/news/2026-11-09/v-sankt-peterburge-startovala-nedelia-borby-s-diabetom",
-  "в санкт петербурге стартовала неделя борьбы с диабетом",
-  "diabetes awareness week starts in st petersburg",
-  "https://kaktus.media/doc/556513_obratit_vspiat_preddiabet._vrach_rasskazala_kogda_kyrgyzstancam_proveriat_sahar_v_krovi.html",
-  "врач рассказала когда кыргызстанцам проверять сахар в крови",
-  "doctor explains when kyrgyz residents should check blood sugar",
-  "https://www.kp40.ru/news/society/150063/"
+  "https://riac34.ru/news/230828/"
  ],
  "stats": {
   "year": "2024–2025",
