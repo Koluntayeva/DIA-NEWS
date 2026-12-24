@@ -7,8 +7,936 @@
    events[]: {name, start, end?, place?, url?}: the conference calendar. Empty hides it. */
 const DIA_NEWS={
  "demo": false,
- "updated": "2026-12-23T08:52:05.512Z",
+ "updated": "2026-12-24T08:56:10.948Z",
  "items": [
+  {
+   "id": "ntXQT9vYz01",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-24",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "Средиземноморская диета с физическими упражнениями снижает риск диабета 2 типа на 31%: шестилетнее исследование",
+    "en": "Mediterranean diet with exercise cuts type 2 diabetes risk by 31%, six-year trial finds",
+    "kk": "Жерорта теңізі диетасы мен жаттығу 2 типті қант диабетінің қаupпын 31%-ға азайтады: алты жылдық сынақ",
+    "de": "Mittelmeerdiät mit Bewegung senkt Diabetes-Typ-2-Risiko um 31 %: sechsjährige Studie",
+    "es": "La dieta mediterránea con ejercicio reduce un 31 % el riesgo de diabetes tipo 2, según un ensayo de seis años"
+   },
+   "text": {
+    "ru": "Шестилетний эксперимент показал, что сочетание средиземноморской диеты и физической активности заметно снижает риск диабета 2 типа.",
+    "en": "A six-year trial found that combining a Mediterranean diet with exercise noticeably lowers the risk of type 2 diabetes.",
+    "kk": "Алты жылдық эксперимент Жерорта теңізі диетасын дене жаттығуымен қосу 2 типті қант диабетінің қаупін едәуір азайтатынын көрсетті.",
+    "de": "Eine sechsjährige Studie zeigt, dass die Kombination aus Mittelmeerdiät und Bewegung das Risiko für Typ-2-Diabetes deutlich senkt.",
+    "es": "Un ensayo de seis años muestra que combinar la dieta mediterránea con ejercicio reduce notablemente el riesgo de diabetes tipo 2."
+   },
+   "url": "https://theindianpractitioner.com/mediterranean-diet-with-exercise-cuts-type-2-diabetes-risk-by-31-six-year-trial-finds/",
+   "src": "The Indian Practitioner",
+   "photoQuery": "Mediterranean diet olive oil vegetables",
+   "photo": {
+    "id": "u_LuoTygdyXaI",
+    "url": "https://images.unsplash.com/photo-1770119027724-cc85afb2cae5?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTJ8fE1lZGl0ZXJyYW5lYW4lMjBkaWV0JTIwb2xpdmUlMjBvaWwlMjB2ZWdldGFibGVzfGVufDF8MHx8fDE3OTgxMDI1NzF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "björn maser",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-platter-of-grilled-vegetables-with-herbs-and-nuts-LuoTygdyXaI?utm_source=dia_news&utm_medium=referral",
+    "alt": "A platter of grilled vegetables with herbs and nuts"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Шестилетнее клиническое исследование, проведённое в Испании, указывает на то, что сочетание улучшенной средиземноморской диеты с физической активностью и поддержкой в управлении весом может снизить вероятность развития диабета 2 типа. Результаты опубликованы в журнале Annals of Internal Medicine. Комбинированную программу сравнили с обычной средиземноморской диетой, и относительный риск в группе комбинированной программы оказался на 31% ниже.\n\nИсследование проходило в рамках испытания PREDIMED-Plus и включало 4746 взрослых в возрасте 55–75 лет с избыточным весом или ожирением и метаболическим синдромом. Ранее диабет или сердечно-сосудистые заболевания ни у кого из участников не диагностировали. Участников разделили на две группы. Первая придерживалась улучшенной средиземноморской диеты с сокращением суточной энергетической ценности примерно на 600 ккал, регулярно занималась умеренными упражнениями, включая быструю ходьбу и силовые тренировки, и получала профессиональные рекомендации по управлению весом. Вторая группа получала советы по традиционной средиземноморской диете без конкретных ограничений калорий и без структурированных рекомендаций по физической активности.\n\nЗа шесть лет расчётная доля людей, у которых развился диабет 2 типа, составила 9,5% в группе вмешательства против 12% в контрольной группе. Участники улучшенной программы в среднем похудели на 3,3 кг и уменьшили окружность талии на 3,6 см, тогда как во второй группе снижение составило 0,6 кг и 0,3 см. Один из главных исследователей, Мигель Анхель Мартинес-Гонсалес, профессор Наваррского университета, заявил, что результаты показывают потенциал сочетания снижения калорийности, физической активности и контроля веса со средиземноморской диетой.\n\nАвторы отмечают, что исследование касалось пожилых людей с избыточным весом или ожирением и метаболическим синдромом, поэтому его выводы нельзя автоматически распространять на все группы населения. Исследователи подчеркнули важность включения консультаций по питанию, физических упражнений и длительной поддержки образа жизни в профилактическую медицину, но также отметили, что необходимы дальнейшие исследования.",
+    "en": "A six-year clinical trial conducted in Spain suggests that adding exercise and weight-management support to an improved Mediterranean eating plan may lower the chance of developing type 2 diabetes. The findings were published in Annals of Internal Medicine. The combined program was compared with a traditional Mediterranean diet, and the relative risk in the program group came out 31% lower.\n\nThe study was part of the PREDIMED-Plus trial and included 4,746 adults aged 55 to 75 with overweight or obesity and metabolic syndrome. None of the participants had previously been diagnosed with diabetes or cardiovascular disease. Participants were split into two groups. One followed an improved Mediterranean diet that cut daily energy intake by roughly 600 kcal, took part in regular moderate activity such as brisk walking and strength training, and received professional guidance on weight management. The other group was advised to follow a traditional Mediterranean diet, with no specific calorie limits and no structured exercise recommendations.\n\nAfter six years, the estimated share of people who developed type 2 diabetes was 9.5% in the intervention group, compared with 12% in the comparison group. Participants in the enhanced program lost an average of 3.3 kg and reduced their waist circumference by 3.6 cm, while the comparison group lost 0.6 kg and reduced its waist by 0.3 cm. Miguel Ángel Martínez-González, a professor at the University of Navarra and one of the principal investigators, said the results point to the potential of combining calorie reduction, physical activity and weight management with a Mediterranean diet.\n\nThe authors note that the study focused on older adults with excess weight and metabolic syndrome, so its findings should not automatically be applied to all populations. The researchers stressed that dietary counselling, exercise and sustained lifestyle support should be part of preventive care, while noting that further research is needed.",
+    "kk": "Испаниядағы алты жылдық клиникалық зерттеу көрсеткендей, жақсартылған Жерорта теңізі диетасына дене белсенділігін және салмақты басқаруға қолдауды қосу 2 типті қант диабетінің пайда болу мүмкіндігін төмендетуі мүмкін. Нәтижелер Annals of Internal Medicine журналында жарияланды. Кешенді бағдарлама дәстүрлі Жерорта теңізі диетасымен салыстырылды, және бағдарлама тобындағы салыстырмалы қауіп 31%-ға төмен болды.\n\nЗерттеу PREDIMED-Plus сынағының бөлігі болды және 55–75 жас аралығындағы, артық салмағы немесе семіздігі және метаболикалық синдромы бар 4 746 ересекті қамтыды. Қатысушылардың ешқайсысында бұрын диабет немесе жүрек-қан тамырлары ауруы анықталмаған. Қатысушылар екі топқа бөлінді. Бірінші топ жақсартылған Жерорта теңізі диетасын ұстанып, тәуліктік энергия қабылдауын шамамен 600 ккал азайтты, жылдам жүріс және күш жаттығулары сияқты тұрақты орташа белсенділікке қатысты және салмақты басқару бойынша кәсіби кеңес алды. Екінші топқа калорияға нақты шектеу мен құрылымдалған жаттығу ұсынылмаған, дәстүрлі Жерорта теңізі диетасын ұстану туралы кеңес берілді.\n\nАлты жылдан кейін 2 типті диабет дамыған адамдардың болжамды үлесі араласу тобында 9,5%, салыстыру тобында 12% болды. Жақсартылған бағдарламаға қатысқандар орта есеппен 3,3 кг салмақ тастап, бел шеңберін 3,6 см азайтты, ал салыстыру тобы 0,6 кг салмақ тастап, белін 0,3 см азайтты. Зерттеушілердің бірі, Наварра университетінің профессоры Мигель Анхель Мартинес-Гонсалес калорияны азайтуды, дене белсенділігін және салмақты басқаруды Жерорта теңізі диетасымен үйлестірудің әлеуетін көрсететінін айтты.\n\nАвторлар зерттеу артық салмағы немесе семіздігі және метаболикалық синдромы бар үлкен жастағы адамдарға бағытталғанын атап өтеді, сондықтан нәтижелерді барлық популяцияға автоматты түрде қолдануға болмайды. Зерттеушілер диеталық кеңес беру, жаттығу және өмір салтын ұзақ мерзімді қолдауды профилактикалық күтімнің бөлігі ретінде қарастыру қажеттігін атап өтті, сонымен бірге қосымша зерттеу қажет екенін айтты.",
+    "de": "Eine sechsjährige klinische Studie in Spanien deutet darauf hin, dass die Kombination einer verbesserten mediterranen Ernährung mit Bewegung und professioneller Unterstützung beim Gewichtsmanagement das Risiko senken kann, an Typ-2-Diabetes zu erkranken. Die Ergebnisse wurden in den Annals of Internal Medicine veröffentlicht. Das kombinierte Programm wurde mit einer traditionellen mediterranen Ernährung verglichen; das relative Risiko in der Programmgruppe lag um 31 % niedriger.\n\nDie Untersuchung war Teil der PREDIMED-Plus-Studie und umfasste 4.746 Erwachsene im Alter von 55 bis 75 Jahren mit Übergewicht oder Adipositas sowie einem metabolischen Syndrom. Bei keinem Teilnehmer war zuvor ein Diabetes oder eine Herz-Kreislauf-Erkrankung diagnostiziert worden. Die Teilnehmenden wurden in zwei Gruppen eingeteilt. Die erste Gruppe hielt sich an eine verbesserte mediterrane Ernährung mit einer täglichen Energiezufuhr, die um etwa 600 kcal reduziert war, betrieb regelmäßig moderate Bewegung wie zügiges Gehen und Krafttraining und erhielt professionelle Beratung zum Gewichtsmanagement. Die zweite Gruppe wurde angeleitet, eine traditionelle mediterrane Ernährung einzuhalten, ohne konkrete Kalorienbegrenzung und ohne strukturierte Bewegungsempfehlungen.\n\nNach sechs Jahren lag der geschätzte Anteil der Menschen, die einen Typ-2-Diabetes entwickelten, in der Interventionsgruppe bei 9,5 %, in der Vergleichsgruppe bei 12 %. Die Teilnehmenden des erweiterten Programms verloren im Durchschnitt 3,3 kg und verringerten ihren Taillenumfang um 3,6 cm, während die Vergleichsgruppe 0,6 kg verlor und ihren Taillenumfang um 0,3 cm reduzierte. Miguel Ángel Martínez-González, Professor an der Universität Navarra und einer der leitenden Forscher, sagte, die Ergebnisse zeigten das Potenzial, Kalorienreduktion, körperliche Aktivität und Gewichtsmanagement mit einer mediterranen Ernährung zu verbinden.\n\nDie Autoren merken an, dass die Studie auf ältere Erwachsene mit Übergewicht und metabolischem Syndrom ausgerichtet war, weshalb sich die Ergebnisse nicht automatisch auf alle Bevölkerungsgruppen übertragen lassen. Die Forschenden betonten, dass Ernährungsberatung, Bewegung und dauerhafte Unterstützung des Lebensstils Teil der Vorsorge sein sollten, verwiesen aber zugleich darauf, dass weitere Forschung nötig ist.",
+    "es": "Un ensayo clínico de seis años realizado en España sugiere que añadir ejercicio y apoyo profesional para el control del peso a una dieta mediterránea mejorada puede reducir la probabilidad de desarrollar diabetes tipo 2. Los resultados se publicaron en Annals of Internal Medicine. El programa combinado se comparó con una dieta mediterránea tradicional, y el riesgo relativo en el grupo del programa resultó un 31 % menor.\n\nEl estudio formó parte del ensayo PREDIMED-Plus e incluyó a 4.746 adultos de 55 a 75 años con sobrepeso u obesidad y síndrome metabólico. Ninguno de los participantes tenía un diagnóstico previo de diabetes o enfermedad cardiovascular. Los participantes se dividieron en dos grupos. Uno siguió una dieta mediterránea mejorada que redujo la ingesta energética diaria en unas 600 kcal, practicó actividad moderada y regular, como caminata rápida y entrenamiento de fuerza, y recibió orientación profesional sobre control del peso. El otro grupo recibió recomendaciones para seguir una dieta mediterránea tradicional, sin límites calóricos específicos ni pautas de ejercicio estructurado.\n\nTras seis años, la proporción estimada de personas que desarrollaron diabetes tipo 2 fue del 9,5 % en el grupo de intervención, frente al 12 % en el grupo de comparación. Los participantes del programa mejorado perdieron un promedio de 3,3 kg y redujeron su perímetro de cintura en 3,6 cm, mientras que el grupo de comparación perdió 0,6 kg y redujo la cintura en 0,3 cm. Miguel Ángel Martínez-González, catedrático de la Universidad de Navarra y uno de los investigadores principales, afirmó que los resultados apuntan al potencial de combinar la reducción calórica, la actividad física y el control del peso con la dieta mediterránea.\n\nLos autores señalan que el estudio se centró en adultos mayores con exceso de peso y síndrome metabólico, por lo que sus conclusiones no deben aplicarse automáticamente a todas las poblaciones. Los investigadores subrayaron que el asesoramiento dietético, el ejercicio y un apoyo sostenido al estilo de vida deberían formar parte de la atención preventiva, aunque indicaron que se necesita más investigación."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Снижение относительного риска диабета 2 типа через 6 лет",
+      "en": "Relative reduction in type 2 diabetes risk after 6 years",
+      "kk": "6 жылдан кейін 2 типті диабет қаупінің салыстырмалы төмендеуі",
+      "de": "Relative Senkung des Typ-2-Diabetes-Risikos nach 6 Jahren",
+      "es": "Reducción relativa del riesgo de diabetes tipo 2 tras 6 años"
+     },
+     "v": {
+      "ru": "31% (9,5% против 12%)",
+      "en": "31% (9.5% vs 12%)",
+      "kk": "31% (9,5% қарсы 12%)",
+      "de": "31 % (9,5 % gegenüber 12 %)",
+      "es": "31 % (9,5 % frente a 12 %)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Участники исследования PREDIMED-Plus",
+      "en": "PREDIMED-Plus study participants",
+      "kk": "PREDIMED-Plus зерттеуінің қатысушылары",
+      "de": "Teilnehmende der PREDIMED-Plus-Studie",
+      "es": "Participantes del estudio PREDIMED-Plus"
+     },
+     "v": {
+      "ru": "4746 взрослых в возрасте 55–75 лет",
+      "en": "4,746 adults aged 55–75",
+      "kk": "55–75 жастағы 4 746 ересек",
+      "de": "4.746 Erwachsene im Alter von 55–75 Jahren",
+      "es": "4.746 adultos de 55–75 años"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nVJRP29jPTU",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-24",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "Здоровая растительная диета снижает риск болезней сердца и диабета даже при ультрапереработке",
+    "en": "Healthy plant-based diet lowers heart disease and diabetes risk even with ultra-processed foods",
+    "kk": "Сау өсімдік диетасы ультраөңдеуге ұшыраған тағамдар болған жағдайда да жүрек ауруы мен қант диабеті қаупін азайтады",
+    "de": "Gesunde pflanzliche Ernährung senkt Herzerkrankungs- und Diabetesrisiko auch bei ultraverarbeiteten Lebensmitteln",
+    "es": "Una dieta vegetal saludable reduce el riesgo de enfermedades cardíacas y diabetes incluso con alimentos ultraprocesados"
+   },
+   "text": {
+    "ru": "Согласно исследованию, растительная диета связана с меньшим риском болезней сердца и диабета, даже если часть продуктов ультрапереработана.",
+    "en": "According to the study, a plant-based diet is linked to lower risk of heart disease and diabetes, even when some foods are ultra-processed.",
+    "kk": "Зерттеу бойынша өсімдік диетасы кейбір тағамдар ультраөңдеуден өткен болса да жүрек ауруы мен қант диабеті қаупінің төмендеуімен байланысты.",
+    "de": "Laut Studie ist eine pflanzenbasierte Ernährung mit geringerem Risiko für Herzkrankheiten und Diabetes verbunden, auch wenn einige Lebensmittel ultraverarbeitet sind.",
+    "es": "Según el estudio, una dieta vegetal se asocia con menor riesgo de enfermedades cardíacas y diabetes, incluso si algunos alimentos son ultraprocesados."
+   },
+   "url": "https://infohub.kz/ru/article/rastitelnaia-dieta-snijaet-risk-boleznei-serdsa",
+   "src": "infohub.kz",
+   "photoQuery": "fresh vegetable salad bowl",
+   "photo": {
+    "id": "u_PUem1HziEqY",
+    "url": "https://images.unsplash.com/photo-1757596057470-19d36962705d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTF8fGZyZXNoJTIwdmVnZXRhYmxlJTIwc2FsYWQlMjBib3dsfGVufDF8MHx8fDE3OTgxMDI1NzR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Vikas Kumar",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/bowl-of-fresh-vegetable-salad-with-carrots-and-herbs-PUem1HziEqY?utm_source=dia_news&utm_medium=referral",
+    "alt": "Bowl of fresh vegetable salad with carrots and herbs"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Исследователи, результаты которых опубликованы в журнале European Heart Journal, изучили данные более 200 тысяч участников трех крупных американских когорт. Их вывод: здоровый растительный рацион связан со снижением риска сердечно-сосудистых заболеваний, диабета 2 типа и преждевременной смерти, и это верно независимо от того, сколько ультрапереработанных продуктов человек употребляет.\n\nПо сообщению, которое передает издание со ссылкой на Medical News Today, здоровый растительный рацион с небольшим количеством ультрапереработанных продуктов ассоциировался со снижением риска болезней сердца на 18%, а при большей доле таких продуктов — на 14%. Для диабета 2 типа эти показатели составили 34% и 33%. В полезную растительную группу вошли цельнозерновые продукты, фрукты, овощи, орехи и бобовые.\n\n«Нездоровый» растительный рацион, где преобладают рафинированные злаки, картофель, сладости, десерты, фруктовые соки и сладкие напитки, наоборот, был связан с ростом риска сердечно-сосудистых заболеваний на 17–21% и диабета 2 типа на 11–14%. Закономерность сохранялась вне зависимости от степени обработки пищи.\n\nКардиологи Чен-Хан Чен и Рэнди Гулд, не участвовавшие в исследовании, напомнили, что не все растительные продукты одинаково полезны. Вместо полного отказа от переработанной еды они советуют следить за общим качеством рациона: есть больше клетчатки и ограничивать добавленный сахар, насыщенные жиры, натрий и быстро усваиваемые углеводы.\n\nВ статье не указана дата публикации исследования, а также не описаны дальнейшие шаги или планы новых исследований.",
+    "en": "Researchers whose findings appeared in the European Heart Journal analyzed data from more than 200,000 participants across three large US cohorts. Their conclusion is that a healthy plant-based diet is linked to lower rates of cardiovascular disease, type 2 diabetes and premature death, and this holds regardless of how much ultra-processed food a person eats.\n\nAccording to a report citing Medical News Today, a healthy plant-based diet with little ultra-processed food was associated with an 18% lower risk of heart disease, while a diet with a higher share of such foods showed a 14% reduction. For type 2 diabetes, the figures were 34% and 33%. The beneficial plant group included whole grains, fruit, vegetables, nuts and legumes.\n\nAn \"unhealthy\" plant-based pattern, dominated by refined grains, potatoes, sweets, desserts, fruit juices and sugary drinks, by contrast, was tied to a 17–21% higher risk of cardiovascular disease and an 11–14% higher risk of type 2 diabetes. The pattern persisted regardless of how processed the food was.\n\nCardiologists Chen-Han Chen and Randy Gould, who were not involved in the study, noted that not all plant foods are equally beneficial. Rather than cutting out processed food entirely, they advise paying attention to overall diet quality: eating more fiber and limiting added sugar, saturated fat, sodium and fast-digesting carbohydrates.\n\nThe article does not state when the study was published, and it does not describe next steps or planned follow-up research.",
+    "kk": "European Heart Journal журналында нәтижелері жарияланған зерттеушілер үш ірі америкалық когортаның 200 мыңнан астам қатысушысының деректерін талдады. Олардың қорытындысы: сау өсімдік негізіндегі рацион жүрек-қан тамыр аурулары, 2-тип қант диабеті және мерзімінен бұрынғы өлім қаупінің төмендеуімен байланысты, және бұл адам қанша ультраөңделген тағам жейтініне қарамастан дұрыс.\n\nMedical News Today сайтына сілтеме жасаған хабарламаға сәйкес, ультраөңделген өнімі аз сау өсімдік рационы жүрек ауруы қаупінің 18%-ға төмендеуімен, ал мұндай өнім үлесі жоғары болғанда 14%-ға төмендеумен байланысты болған. 2-тип қант диабеті үшін бұл көрсеткіштер 34% және 33% болды. Пайдалы өсімдік тобына толық дәнді өнімдер, жемістер, көкөністер, жаңғақтар және бұршақ тұқымдас дақылдар кірді.\n\nКерісінше, тазартылған дәндер, картоп, тәттілер, десерттер, жеміс шырындары және қантты сусындар басым «сау емес» өсімдік рационы жүрек-қан тамыр аурулары қаупінің 17–21%-ға, 2-тип қант диабеті қаупінің 11–14%-ға артуымен байланысты болған. Бұл заңдылық тағамның өңделу дәрежесіне қарамастан сақталған.\n\nЗерттеуге қатыспаған кардиологтар Чен-Хан Чен мен Рэнди Гулд өсімдік өнімдерінің бәрі бірдей пайдалы емес екенін атап өтті. Өңделген тағамнан толық бас тарту орнына, олар рацион сапасын жалпы бақылауды ұсынады: клетчаткаға бай тағамды көбірек жеу және қосылған қантты, қаныққан майларды, натрийді және тез сіңетін көмірсуларды шектеу.\n\nМақалада зерттеудің жарияланған күні көрсетілмеген, сондай-ақ одан кейінгі қадамдар немесе жаңа зерттеу жоспарлары сипатталмаған.",
+    "de": "Forschende, deren Ergebnisse im European Heart Journal erschienen sind, werteten Daten von mehr als 200.000 Teilnehmenden aus drei großen Kohorten in den USA aus. Ihr Befund: Eine gesunde pflanzenbetonte Ernährung geht mit einem geringeren Risiko für Herz-Kreislauf-Erkrankungen, Typ-2-Diabetes und vorzeitigen Tod einher – unabhängig davon, wie viele hochverarbeitete Lebensmittel konsumiert werden.\n\nLaut einem Bericht, der sich auf Medical News Today stützt, war eine gesunde pflanzliche Kost mit wenig hochverarbeiteten Produkten mit einem um 18 % geringeren Herzerkrankungsrisiko verbunden; bei höherem Anteil solcher Produkte betrug die Verringerung 14 %. Beim Typ-2-Diabetes lagen die Werte bei 34 % und 33 %. Zu den vorteilhaften pflanzlichen Lebensmitteln zählten Vollkornprodukte, Obst, Gemüse, Nüsse und Hülsenfrüchte.\n\nEine „ungesunde“ pflanzliche Ernährung mit raffiniertem Getreide, Kartoffeln, Süßigkeiten, Desserts, Fruchtsäften und gezuckerten Getränken ging dagegen mit einem um 17–21 % erhöhten Risiko für Herz-Kreislauf-Erkrankungen und einem um 11–14 % erhöhten Risiko für Typ-2-Diabetes einher. Dieser Zusammenhang blieb unabhängig vom Verarbeitungsgrad der Lebensmittel bestehen.\n\nDie Kardiologen Chen-Han Chen und Randy Gould, die nicht an der Studie beteiligt waren, betonten, dass nicht alle pflanzlichen Lebensmittel gleich gesund sind. Statt jegliche verarbeitete Nahrung zu meiden, rieten sie, auf die Gesamtqualität der Ernährung zu achten: mehr Ballaststoffe, weniger zugesetzter Zucker, gesättigte Fette, Natrium und schnell verfügbare Kohlenhydrate.\n\nDer Artikel nennt weder das Veröffentlichungsdatum der Studie noch weitere Schritte oder geplante Folgeuntersuchungen.",
+    "es": "Investigadores cuyos resultados aparecieron en el European Heart Journal analizaron datos de más de 200.000 participantes de tres grandes cohortes en Estados Unidos. Concluyeron que una dieta vegetal saludable se asocia con menor riesgo de enfermedad cardiovascular, diabetes tipo 2 y muerte prematura, sin importar cuántos alimentos ultraprocesados consuma una persona.\n\nSegún un informe que cita a Medical News Today, una dieta vegetal saludable con poco contenido de ultraprocesados se relacionó con un riesgo de enfermedad cardíaca un 18 % menor, mientras que con una mayor proporción de estos alimentos la reducción fue del 14 %. En la diabetes tipo 2, las cifras fueron del 34 % y el 33 %. Entre los alimentos vegetales beneficiosos se incluyeron cereales integrales, frutas, verduras, frutos secos y legumbres.\n\nEn cambio, una dieta vegetal poco saludable, basada en cereales refinados, patatas, dulces, postres, zumos de frutas y bebidas azucaradas, se asoció con un aumento del 17–21 % en el riesgo cardiovascular y del 11–14 % en el de diabetes tipo 2. La tendencia se mantuvo independientemente del grado de procesamiento de los alimentos.\n\nLos cardiólogos Chen-Han Chen y Randy Gould, que no participaron en el estudio, señalaron que no todos los alimentos vegetales son igual de beneficiosos. En lugar de eliminar por completo los alimentos procesados, recomendaron cuidar la calidad general de la dieta: consumir más fibra y limitar el azúcar añadido, las grasas saturadas, el sodio y los carbohidratos de absorción rápida.\n\nEl artículo no indica la fecha de publicación del estudio ni describe próximos pasos o investigaciones de seguimiento."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Снижение риска болезней сердца при здоровой растительной диете с малым количеством ультрапереработанных продуктов",
+      "en": "Lower heart disease risk with a healthy plant-based diet and little ultra-processed food",
+      "kk": "Ультраөңделген өнімі аз сау өсімдік рационымен жүрек ауруы қаупінің төмендеуі",
+      "de": "Geringeres Herzerkrankungsrisiko bei gesunder pflanzlicher Kost mit wenig hochverarbeiteten Produkten",
+      "es": "Menor riesgo de enfermedad cardíaca con una dieta vegetal saludable y pocos ultraprocesados"
+     },
+     "v": {
+      "ru": "на 18%",
+      "en": "18%",
+      "kk": "18%",
+      "de": "18 %",
+      "es": "18 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Снижение риска диабета 2 типа при здоровой растительной диете с малым количеством ультрапереработанных продуктов",
+      "en": "Lower type 2 diabetes risk with a healthy plant-based diet and little ultra-processed food",
+      "kk": "Ультраөңделген өнімі аз сау өсімдік рационымен 2-тип қант диабеті қаупінің төмендеуі",
+      "de": "Geringeres Typ-2-Diabetes-Risiko bei gesunder pflanzlicher Kost mit wenig hochverarbeiteten Produkten",
+      "es": "Menor riesgo de diabetes tipo 2 con una dieta vegetal saludable y pocos ultraprocesados"
+     },
+     "v": {
+      "ru": "на 34%",
+      "en": "34%",
+      "kk": "34%",
+      "de": "34 %",
+      "es": "34 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nVVE_b2M9NQ",
+   "cat": "research",
+   "date": "2026-12-24",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "Могут ли волосяные фолликулы залечивать диабетические раны и спасать конечности? Новое испытание проверит это",
+    "en": "Can hair follicles heal diabetic wounds and save limbs? A new trial will test it",
+    "kk": "Шаш фолликулдары диабеттік жараларды емдеп, аяқ-қолды сақтай ала ма? Жаңа сынақ мұны тексереді",
+    "de": "Können Haarfollikel diabetische Wunden heilen und Gliedmaßen retten? Eine neue Studie prüft das",
+    "es": "¿Pueden los folículos capilares curar las heridas diabéticas y salvar extremidades? Un nuevo ensayo lo comprobará"
+   },
+   "text": {
+    "ru": "Запланировано новое испытание, которое должно проверить, могут ли волосяные фолликулы помочь заживлению диабетических ран.",
+    "en": "A new trial is planned to test whether hair follicles can help heal diabetic wounds.",
+    "kk": "Шаш фолликулдарының қант диабетіндегі жараларды емдеуге көмектесетінін тексеруге арналған жаңа сынақ жоспарланған.",
+    "de": "Eine neue Studie soll prüfen, ob Haarfollikel bei der Heilung diabetischer Wunden helfen können.",
+    "es": "Se prevé un nuevo ensayo para comprobar si los folículos capilares pueden ayudar a cicatrizar heridas diabéticas."
+   },
+   "url": "https://www.theweek.in/news/health/2026/12/15/how-hair-follicles-could-prevent-diabetic-amputations.html",
+   "src": "India Today",
+   "photoQuery": "diabetic foot wound care",
+   "photo": {
+    "id": "u_w0MNOldQXjo",
+    "url": "https://images.unsplash.com/photo-1746806942505-7215c07810ae?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTF8fGRpYWJldGljJTIwZm9vdCUyMHdvdW5kJTIwY2FyZXxlbnwxfDB8fHwxNzk4MTAyNTc2fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Judy Beth Morris",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-healthcare-worker-examines-a-patients-feet-w0MNOldQXjo?utm_source=dia_news&utm_medium=referral",
+    "alt": "A healthcare worker examines a patient's feet"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "15 декабря 2026 года индийский исследователь Колин Джамора, старший профессор Shiv Nadar Institution of Eminence, опубликовал в The Week авторскую статью о плане проверить, могут ли фолликулы волос самого пациента помочь заживлению диабетических язв стопы. По оценкам, в Индии с диабетом живут 101 миллион человек, а обзор 2017 года оценивал число ампутаций ног из-за диабета примерно в 100 000 в год. В одной государственной больнице Ченнаи лечение язв стопы в среднем съедало 52,55% годового дохода семьи.\n\nПодход основан на исследовании 2021 года, опубликованном в JID Innovations. В нём 10 пациентам с 14 застарелыми язвами ног, не поддававшимися стандартному лечению, брали неповреждённые фолликулярные единицы с кожи пациента и пересаживали их в рану. Все 14 язв закрылись в течение восьми–двенадцати недель. Образцы ткани из заживших участков показали восстановление кровеносных сосудов, нервных волокон и структур потовых желёз. В отличие от методов со стволовыми клетками, выращенными в лаборатории, метод не требует размножения клеток.\n\nАвтор подчёркивает ограничения. Раннее исследование было небольшим, и пока не доказано, что метод надёжно предотвращает ампутации или что восстановленная ткань полностью восстанавливает все функции здоровой кожи. Базовый уход — очистка ран, удаление омертвевшей ткани, разгрузка, лечение инфекции и контроль глюкозы в крови — остаётся необходимым.\n\nДалее команда планирует контролируемое исследование с участием 120 человек с диабетическими язвами стопы, в котором пересадка фолликулов будет сравниваться со стандартным лечением. Цель — выяснить, насколько долговечно заживление, безопасна ли и выполнима ли процедура и можно ли проводить её в сообществах далеко от специализированных центров. Работу также поддержит премия Tata Transformation Prize 2026 года. Доступность такого метода в масштабе пока не доказана.",
+    "en": "On December 15, 2026, Indian researcher Colin Jamora, a senior professor at Shiv Nadar Institution of Eminence, published an opinion piece in The Week describing a plan to test whether a patient's own hair follicles can help heal diabetic foot ulcers. India has an estimated 101 million people with diabetes, and a 2017 review put diabetes-related leg amputations at about 100,000 per year. In one government hospital in Chennai, ulcer treatment consumed on average 52.55% of a family's annual income.\n\nThe approach is based on a 2021 study published in JID Innovations. Ten patients with 14 long-standing leg ulcers that had not responded to standard care had intact follicular units taken from their skin and grafted into the wounds. All 14 ulcers closed within eight to twelve weeks. Tissue samples from the healed areas showed the return of blood vessels, nerve fibres and sweat-gland structures. Unlike lab-grown stem-cell methods, the technique does not require expanding the cells.\n\nThe author stresses the limits. The early study was small, and it has not yet been shown that the treatment reliably prevents amputations, or that regenerated tissue recovers every function of normal skin. Standard care, including cleaning wounds, removing dead tissue, relieving pressure, treating infection and managing blood glucose, remains essential.\n\nThe team next plans a controlled study of 120 people with diabetic foot ulcers, comparing follicle grafting with standard care. It aims to learn whether healing is durable, whether the procedure is safe and feasible, and whether it can be delivered in communities far from specialist centres. The work will also be supported by the 2026 Tata Transformation Prize. Whether the method can be affordable at scale remains unproven.",
+    "kk": "2026 жылдың 15 желтоқсанында Үндістанның зерттеуші ғалымы Колин Джамора (Shiv Nadar Institution of Eminence, аға профессор) The Week басылымында авторлық мақала жариялады. Онда пациенттің өз шаш фолликулдары диабеттік табан жараларын емдеуге көмектесе ала ма, соны тексеру жоспары сипатталған. Бағалауға сәйкес, Үндістанда 101 миллион адам диабетпен өмір сүреді; 2017 жылғы шолу диабетке байланысты аяқ ампутациясының жылына шамамен 100 000 жағдай болатынын көрсетті. Ченнаидегі бір мемлекеттік ауруханада табан жарасын емдеу отбасы жылдық табысының орта есеппен 52,55%-ын жұмсаған.\n\nТәсіл 2021 жылы JID Innovations журналында жарияланған зерттеуге негізделген. Онда стандартты емге жауап бермеген 10 пациенттің 14 ескі аяқ жарасына пациенттің терісінен алынған бүтін фолликулалық бірліктер отырғызылған. Барлық 14 жара 8–12 апта ішінде жабылды. Жазылған учаскелерден алынған ұлпа үлгілерінде қан тамырлары, жүйке талшықтары және тер бездерінің құрылымдары қалпына келгені көрсетілген. Зертханада өсірілген бағаналы жасушалар әдісінен айырмашылығы, бұл әдіс жасушаларды көбейтуді қажет етпейді.\n\nАвтор шектеулерді атап көрсетеді. Алғашқы зерттеу шағын болды, ал әдістің ампутацияның алдын алатыны немесе қалпына келген ұлпаның сау тері функцияларының барлығын толық қалпына келтіретіні әлі дәлелденбеген. Негізгі күтім, яғни жараны тазалау, өлі ұлпаны алу, қысымды азайту, инфекцияны емдеу және қан глюкозасын бақылау, маңызды күйінде қалады.\n\nОдан кейін топ табан диабеттік жарасы бар 120 адамға бақыланатын зерттеу жүргізуді жоспарлап отыр; онда фолликулаларды отырғызу стандартты емменен салыстырылады. Мақсаты — емнің тұрақтылығын, процедураның қауіпсіздігі мен орындалу мүмкіндігін, сондай-ақ оны мамандандырылған орталықтардан алыс қауымдастықтарда қолдану мүмкіндігін анықтау. Жұмысты 2026 жылғы Tata Transformation Prize сыйлығы да қолдайды. Әдістің көлемде қолжетімді бола алатыны әлі дәлелденбеген.",
+    "de": "Am 15. Dezember 2026 veröffentlichte der indische Forscher Colin Jamora, Senior Professor an der Shiv Nadar Institution of Eminence, in The Week einen Gastbeitrag über ein geplantes Vorhaben: Es soll geprüft werden, ob Haarfollikel des Patienten selbst helfen können, diabetische Fußgeschwüre zu heilen. In Indien leben schätzungsweise 101 Millionen Menschen mit Diabetes; eine Übersicht aus dem Jahr 2017 bezifferte diabetesbedingte Beinamputationen auf rund 100.000 pro Jahr. In einem staatlichen Krankenhaus in Chennai verschlang die Behandlung von Fußgeschwüren im Schnitt 52,55 % des Jahreseinkommens einer Familie.\n\nDer Ansatz stützt sich auf eine Studie aus dem Jahr 2021 in JID Innovations. Bei 10 Patienten mit 14 langwierigen Beingeschwüren, die auf die Standardbehandlung nicht angesprochen hatten, wurden intakte Haarfollikel-Einheiten aus der Haut des Patienten entnommen und in die Wunden eingesetzt. Alle 14 Geschwüre schlossen sich innerhalb von acht bis zwölf Wochen. Gewebeproben aus den verheilten Bereichen zeigten das Wiederauftreten von Blutgefäßen, Nervenfasern und Schweißdrüsenstrukturen. Anders als bei laborgezüchteten Stammzellverfahren ist keine Vermehrung der Zellen nötig.\n\nDer Autor benennt Grenzen. Die frühe Studie war klein; bisher ist nicht belegt, dass die Behandlung Amputationen zuverlässig verhindert oder dass das neu gebildete Gewebe alle Funktionen gesunder Haut wiederherstellt. Die Standardversorgung – Wunden reinigen, abgestorbenes Gewebe entfernen, Druck entlasten, Infektionen behandeln und den Blutzucker einstellen – bleibt unverzichtbar.\n\nAls Nächstes plant das Team eine kontrollierte Studie mit 120 Menschen mit diabetischen Fußgeschwüren, in der die Follikeltransplantation mit der Standardbehandlung verglichen wird. Ziel ist herauszufinden, wie dauerhaft die Heilung ist, ob das Verfahren sicher und praktikabel ist und ob es auch in Gemeinden fern von Spezialzentren angeboten werden kann. Die Arbeit wird außerdem durch den Tata Transformation Prize 2026 unterstützt. Ob sich das Verfahren im großen Maßstab bezahlbar umsetzen lässt, ist noch nicht erwiesen.",
+    "es": "El 15 de diciembre de 2026, el investigador indio Colin Jamora, catedrático sénior de la Shiv Nadar Institution of Eminence, publicó en The Week un artículo de opinión sobre un plan para comprobar si los folículos pilosos del propio paciente pueden ayudar a cicatrizar las úlceras diabéticas del pie. Se calcula que en la India viven 101 millones de personas con diabetes, y una revisión de 2017 estimó unas 100 000 amputaciones de piernas al año relacionadas con la diabetes. En un hospital público de Chennai, el tratamiento de las úlceras del pie consumió en promedio el 52,55 % de los ingresos anuales de una familia.\n\nEl enfoque se basa en un estudio de 2021 publicado en JID Innovations. En él, 10 pacientes con 14 úlceras crónicas en la pierna que no habían respondido al tratamiento habitual recibieron injertos de unidades foliculares intactas tomadas de su propia piel y colocadas en la herida. Las 14 úlceras cerraron en un plazo de ocho a doce semanas. Las muestras de tejido de las zonas curadas mostraron la reaparición de vasos sanguíneos, fibras nerviosas y estructuras de glándulas sudoríparas. A diferencia de los métodos con células madre cultivadas en laboratorio, esta técnica no requiere expandir las células.\n\nEl autor subraya las limitaciones. El estudio inicial fue pequeño, y todavía no se ha demostrado que el tratamiento evite de forma fiable las amputaciones, ni que el tejido regenerado recupere todas las funciones de la piel sana. La atención estándar —limpiar las heridas, retirar el tejido muerto, aliviar la presión, tratar las infecciones y controlar la glucosa en sangre— sigue siendo esencial.\n\nA continuación, el equipo planea un estudio controlado con 120 personas con úlceras diabéticas del pie, que comparará el injerto de folículos con la atención estándar. Busca saber si la cicatrización es duradera, si el procedimiento es seguro y viable, y si puede aplicarse en comunidades alejadas de centros especializados. El trabajo también cuenta con el apoyo del Tata Transformation Prize 2026. Aún no se ha demostrado que el método pueda ofrecerse a un coste asequible a gran escala."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники планируемого контролируемого испытания",
+      "en": "Participants in the planned controlled trial",
+      "kk": "Жоспарланған бақыланатын сынақтың қатысушылары",
+      "de": "Teilnehmer der geplanten kontrollierten Studie",
+      "es": "Participantes del ensayo controlado previsto"
+     },
+     "v": {
+      "ru": "120 человек",
+      "en": "120 people",
+      "kk": "120 адам",
+      "de": "120 Personen",
+      "es": "120 personas"
+     }
+    },
+    {
+     "k": {
+      "ru": "Язвы, закрывшиеся в раннем исследовании 2021 года",
+      "en": "Ulcers that closed in the early 2021 study",
+      "kk": "2021 жылғы алғашқы зерттеуде жабылған жаралар",
+      "de": "Geschwüre, die in der frühen Studie von 2021 verheilten",
+      "es": "Úlceras que cerraron en el estudio inicial de 2021"
+     },
+     "v": {
+      "ru": "14 язв у 10 пациентов, за 8–12 недель",
+      "en": "14 ulcers in 10 patients, within 8–12 weeks",
+      "kk": "10 пациенттегі 14 жара, 8–12 апта ішінде",
+      "de": "14 Geschwüre bei 10 Patienten, innerhalb von 8–12 Wochen",
+      "es": "14 úlceras en 10 pacientes, en 8–12 semanas"
+     }
+    },
+    {
+     "k": {
+      "ru": "Доля годового дохода семьи, уходящая на лечение язв стопы (больница в Ченнаи)",
+      "en": "Share of annual family income spent on foot ulcer treatment (Chennai hospital)",
+      "kk": "Табан жарасын емдеуге жұмсалатын отбасы жылдық табысының үлесі (Ченнаи ауруханасы)",
+      "de": "Anteil des Jahreseinkommens einer Familie für die Behandlung von Fußgeschwüren (Krankenhaus in Chennai)",
+      "es": "Parte de los ingresos anuales de una familia destinada al tratamiento de úlceras del pie (hospital de Chennai)"
+     },
+     "v": {
+      "ru": "52,55%",
+      "en": "52.55%",
+      "kk": "52,55%",
+      "de": "52,55 %",
+      "es": "52,55 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "na0U_b2M9NQ",
+   "cat": "cure",
+   "stage": "phase12",
+   "date": "2026-12-23",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "Kriya Therapeutics ввела первому участнику KRIYA.288 в испытании фазы 1/2 RELIEVE при диабете 1 типа",
+    "en": "Kriya Therapeutics doses first participant with KRIYA.288 in phase 1/2 RELIEVE trial for type 1 diabetes",
+    "kk": "Kriya Therapeutics 1 типті қант диабетіне арналған RELIEVE 1/2-фаза сынағында KRIYA.288 препаратын алғашқы қатысушыға енгізді",
+    "de": "Kriya Therapeutics dosiert ersten Teilnehmer mit KRIYA.288 in der Phase-1/2-Studie RELIEVE bei Typ-1-Diabetes",
+    "es": "Kriya Therapeutics administra la primera dosis de KRIYA.288 a un participante en el ensayo de fase 1/2 RELIEVE para la diabetes tipo 1"
+   },
+   "text": {
+    "ru": "Первый участник получил препарат KRIYA.288 в рамках исследования RELIEVE фазы 1/2 у людей с диабетом 1 типа.",
+    "en": "The first participant has received KRIYA.288 in the phase 1/2 RELIEVE trial for people with type 1 diabetes.",
+    "kk": "RELIEVE 1/2-фаза зерттеуінде 1 типті қант диабеті бар алғашқы қатысушы KRIYA.288 препаратын алды.",
+    "de": "Der erste Teilnehmer hat in der Phase-1/2-Studie RELIEVE KRIYA.288 erhalten, die Menschen mit Typ-1-Diabetes untersucht.",
+    "es": "El primer participante recibió KRIYA.288 en el ensayo de fase 1/2 RELIEVE, dirigido a personas con diabetes tipo 1."
+   },
+   "url": "https://www.2minutemedicine.com/kriya-therapeutics-doses-first-participant-with-kriya-288-in-the-phase-1-2-relieve-trial-for-type-1-diabetes/",
+   "src": "2 Minute Medicine",
+   "photoQuery": "cell therapy laboratory",
+   "photo": {
+    "id": "u_mbL91Lg56zc",
+    "url": "https://images.unsplash.com/photo-1631048005681-79a19681e4fd?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8cGFuY3JlYXRpYyUyMGlzbGV0JTIwY2VsbHMlMjBtaWNyb3Njb3BlfGVufDF8MHx8fDE3OTgxMDI1Nzh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "National Cancer Institute",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/stained-cells-with-red-inclusions-mbL91Lg56zc?utm_source=dia_news&utm_medium=referral",
+    "alt": "Microscopic view of stained cells with prominent red inclusions in a blue field"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Компания Kriya Therapeutics сообщила о введении KRIYA.288 первому участнику фазы 1/2 испытания RELIEVE. В исследование набираются взрослые с диабетом 1 типа (СД1), у которых уровень глюкозы остаётся плохо контролируемым, несмотря на использование системы автоматизированной доставки инсулина. KRIYA.288 — экспериментальная генная терапия, которая вводится однократно.\n\nПрепарат основан на аденоассоциированном вирусе (AAV) и вводится однократной внутримышечной процедурой. По словам разработчика, терапия должна заставлять клетки скелетных мышц вырабатывать глюкокиназу — фермент, призванный усиливать метаболизм глюкозы при повышении её уровня в крови. Компания указывает, что эффект не зависит от функции поджелудочной железы и не требует постоянного приёма иммуносупрессоров.\n\nОсновная задача исследования — оценить безопасность и переносимость. В регистре ClinicalTrials.gov (NCT07831798) указан набор 29 участников; первичный показатель — частота и тяжесть нежелательных явлений, отклонений лабораторных показателей, результатов физикального осмотра и витальных функций. В регистре исследование называется VV-14300, тогда как в объявлении компании препарат обозначен как KRIYA.288.\n\nОграничения: результаты по эффективности и контролю глюкозы пока не опубликованы, данные не прошли рецензирование. KRIYA.288 не одобрен FDA или другим регулятором, поэтому безопасность и эффективность не установлены. В регистре исследование отмечено как набирающее участников. Сроки публикации результатов в материале не указаны.",
+    "en": "Kriya Therapeutics has announced that the first participant in the phase 1/2 RELIEVE trial has received KRIYA.288. The study enrolls adults with type 1 diabetes (T1D) whose blood glucose remains poorly controlled despite the use of an automated insulin delivery system. KRIYA.288 is an investigational gene therapy given as a single treatment.\n\nThe product is based on an adeno-associated virus (AAV) and is delivered through a one-time intramuscular procedure. According to the developer, the therapy is meant to make skeletal muscle cells produce glucokinase, an enzyme intended to enhance glucose metabolism when blood sugar rises. The company states that this effect does not depend on pancreatic function and does not require long-term immunosuppression.\n\nThe main aim of the trial is to assess safety and tolerability. The ClinicalTrials.gov registry entry (NCT07831798) lists an enrollment of 29 participants, with a primary outcome centered on adverse events, abnormal laboratory values, physical examination findings and vital signs. In that registry the study is titled under VV-14300, while the company's announcement identifies the therapy as KRIYA.288.\n\nLimitations: no efficacy or glucose-control results have been reported so far, and the findings have not been peer reviewed. KRIYA.288 has not been approved by the FDA or any other regulator, so its safety and effectiveness are not established. The registry lists the study as recruiting. The report does not say when results will become available.",
+    "kk": "Kriya Therapeutics компаниясы RELIEVE зерттеуінің 1/2 фазасына қатысқан алғашқы адамға KRIYA.288 енгізгенін хабарлады. Зерттеуге автоматтандырылған инсулин жеткізу жүйесін пайдалана тұрса да қан глюкозасы нашар бақыланатын 1 типті қант диабеті бар ересектер қатысады. KRIYA.288 — бір рет беріледі, әлі зерттелу үстіндегі гендік терапия.\n\nПрепарат аденоассоциирленген вирусқа (AAV) негізделген және бір реттік ішіне еті арқылы жасалатын процедурамен беріледі. Әзірлеушінің айтуынша, терапия қаңқа еті жасушаларын глюкокиназа өндіруге бағыттауы тиіс — бұл фермент қандағы глюкоза деңгейі көтерілгенде оның алмасуын жақсартуға арналған. Компания бұл әсердің ұйқы безінің жұмысына тәуелсіз болатынын және ұзақ мерзімді иммунодепрессанттарды қажет етпейтінін көрсетеді.\n\nЗерттеудің басты мақсаты — қауіпсіздік пен көтерімділікті бағалау. ClinicalTrials.gov тіркеуінде (NCT07831798) 29 қатысушының тізімделгені көрсетілген; негізгі нәтиже — жағымсыз оқиғалардың, зертханалық көрсеткіштердің, физикалық тексеру мен витал көрсеткіштердің ауытқуларына байланысты деректер. Тіркеуде зерттеу VV-14300 деп аталған, ал компанияның хабарламасында препарат KRIYA.288 деп белгіленген.\n\nШектеулер: тиімділік пен глюкоза бақылауы бойынша нәтижелер әлі жарияланбаған, деректер тәуелсіз рецензиядан өткен жоқ. KRIYA.288-ге FDA немесе басқа реттеуші орган рұқсат бермеген, сондықтан қауіпсіздігі мен тиімділігі дәлелденбеген. Тіркеуде зерттеу қатысушыларды қабылдауда деп көрсетілген. Нәтижелердің қашан шығатыны туралы мерзім хабарламада берілмеген.",
+    "de": "Kriya Therapeutics hat mitgeteilt, dass einem Teilnehmer der Phase-1/2-Studie RELIEVE als Erstem KRIYA.288 verabreicht wurde. Die Studie richtet sich an Erwachsene mit Typ-1-Diabetes (T1D), deren Blutzuckerwerte trotz eines automatisierten Insulinabgabesystems schlecht eingestellt sind. KRIYA.288 ist eine noch nicht zugelassene Gentherapie, die nur einmal gegeben wird.\n\nDas Präparat beruht auf einem Adeno-assoziierten Virus (AAV) als Vektor und wird über einen einmaligen intramuskulären Eingriff gegeben. Laut dem Unternehmen sollen Skelettmuskelzellen dadurch das Enzym Glukokinase bilden, das den Glukosestoffwechsel bei erhöhtem Blutzucker ankurbeln soll. Die Firma betont, dass dies unabhängig von der Bauchspeicheldrüse und ohne dauerhafte Immunsuppression geschieht.\n\nIm Vordergrund steht die Prüfung von Sicherheit und Verträglichkeit. Das Studienregister ClinicalTrials.gov (NCT07831798) nennt 29 Teilnehmende; der primäre Endpunkt umfasst Häufigkeit und Schwere unerwünschter Ereignisse sowie auffälliger Laborwerte, körperlicher Untersuchungen und Vitalzeichen. Dort wird die Studie unter der Bezeichnung VV-14300 geführt, während das Unternehmen das Präparat als KRIYA.288 bezeichnet.\n\nEinschränkungen: Bisher wurden keine Ergebnisse zur Wirksamkeit oder Blutzuckerkontrolle berichtet, und die Daten sind nicht begutachtet. KRIYA.288 ist weder von der FDA noch von einer anderen Behörde zugelassen; Sicherheit und Wirksamkeit sind daher nicht belegt. Im Register wird die Studie als laufende Rekrutierung geführt. Wann Ergebnisse vorliegen, geht aus dem Bericht nicht hervor.",
+    "es": "Kriya Therapeutics informó de que se administró KRIYA.288 al primer participante del ensayo de fase 1/2 RELIEVE. El estudio está dirigido a adultos con diabetes tipo 1 (DT1) cuyo control de la glucosa sigue siendo deficiente pese al uso de un sistema automatizado de administración de insulina. KRIYA.288 es una terapia génica experimental que se aplica una sola vez.\n\nSe trata de un vector basado en virus adenoasociados (AAV) que se administra mediante un procedimiento intramuscular único. Según la compañía, la terapia busca que las células del músculo esquelético produzcan glucocinasa, una enzima pensada para potenciar el metabolismo de la glucosa cuando sube el azúcar en sangre. El desarrollador afirma que esto ocurre sin depender del páncreas y sin inmunosupresión crónica.\n\nEl objetivo principal es evaluar la seguridad y la tolerabilidad. El registro ClinicalTrials.gov (NCT07831798) indica una inscripción de 29 participantes y un resultado primario centrado en la frecuencia y gravedad de eventos adversos, valores de laboratorio anormales, exploraciones físicas anormales y signos vitales anormales. En ese registro el estudio aparece con el nombre VV-14300, mientras que el anuncio de la empresa identifica la terapia como KRIYA.288.\n\nAún no se han publicado resultados de eficacia ni de control glucémico, y los datos no han sido revisados por pares. La FDA y otras autoridades no han aprobado KRIYA.288, por lo que su seguridad y eficacia no están establecidas. El registro figura como en reclutamiento. El informe no indica cuándo estarán disponibles los resultados."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Запланированный набор участников (регистр)",
+      "en": "Planned enrollment (registry)",
+      "kk": "Жоспарланған қатысушылар саны (тіркеу)",
+      "de": "Geplante Teilnehmerzahl (Register)",
+      "es": "Inscripción prevista (registro)"
+     },
+     "v": {
+      "ru": "29 участников",
+      "en": "29 participants",
+      "kk": "29 қатысушы",
+      "de": "29 Teilnehmende",
+      "es": "29 participantes"
+     }
+    },
+    {
+     "k": {
+      "ru": "Способ введения",
+      "en": "Route of administration",
+      "kk": "Енгізу әдісі",
+      "de": "Verabreichung",
+      "es": "Vía de administración"
+     },
+     "v": {
+      "ru": "Однократная внутримышечная процедура",
+      "en": "One-time intramuscular procedure",
+      "kk": "Бір реттік ішіне еті арқылы процедура",
+      "de": "Einmaliger intramuskulärer Eingriff",
+      "es": "Procedimiento intramuscular único"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ncwMj9vYz01",
+   "cat": "drugs",
+   "stage": "launch",
+   "date": "2026-12-23",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "«Промомед» начинает продажи препарата «Экзетта» для терапии ожирения и сахарного диабета",
+    "en": "Promomed starts sales of Exetta for obesity and diabetes therapy",
+    "kk": "Promomed компаниясы семіздік пен қант диабетін емдеуге арналған Exetta препаратын сата бастайды",
+    "de": "Promomed beginnt mit dem Verkauf von Exetta zur Behandlung von Adipositas und Diabetes",
+    "es": "Promomed inicia la venta de Exetta para el tratamiento de la obesidad y la diabetes"
+   },
+   "text": {
+    "ru": "Компания «Промомед» запускает продажи препарата «Экзетта», который применяется для терапии ожирения и сахарного диабета.",
+    "en": "Promomed is launching sales of Exetta, a medicine used to treat obesity and diabetes.",
+    "kk": "Promomed компаниясы семіздік пен қант диабетін емдеуде қолданылатын Exetta препаратын сатуды бастайды.",
+    "de": "Promomed startet den Verkauf von Exetta, einem Medikament zur Behandlung von Adipositas und Diabetes.",
+    "es": "Promomed lanza la venta de Exetta, un medicamento para tratar la obesidad y la diabetes."
+   },
+   "url": "https://www.finam.ru/publications/item/promomed-nachinaet-prodazhi-preparata-ekzetta-dlya-terapii-ozhireniya-i-sakharnogo-diabeta-20261223-1643/",
+   "src": "Финам",
+   "photoQuery": "insulin pen injection",
+   "photo": {
+    "id": "u_yxhxFkbfrVc",
+    "url": "https://images.unsplash.com/photo-1752658182261-6c96ea67f507?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8aW5zdWxpbiUyMHBlbiUyMGluamVjdGlvbnxlbnwxfDB8fHwxNzk4MTAyNTgyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-man-injects-himself-with-medication-yxhxFkbfrVc?utm_source=dia_news&utm_medium=referral",
+    "alt": "A man injects himself with medication"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "23 декабря 2026 года компания «Промомед» сообщила о начале продаж препарата «Экзетта», международное непатентованное название которого — тирзепатид. Согласно сообщению компании, средство предназначено для терапии ожирения и сахарного диабета 2 типа. Информация опубликована Финам.ру со ссылкой на заявление производителя.\n\nПрепарат выпускается в многодозовой шприц-ручке и представлен в шести дозировках — от 2,5 до 15 мг. Первые упаковки должны поступить в аптеки до конца декабря 2026 года, а в течение января 2027 года продажи развернутся на всей территории России.\n\n«Экзетта» — второй препарат на основе тирзепатида в портфеле «Промомеда». По словам компании, это первая отечественная разработка с этим МНН в многодозовом формате: количество используемых консервантов в ней сокращено вдвое, а бензиловый спирт полностью исключен. Производитель преподносит это как шаг к составу с меньшим числом вспомогательных веществ.\n\nВажно учитывать, что все сведения приведены по сообщению самой компании. В публикации нет независимых клинических данных об эффективности и безопасности препарата, результатов исследований или информации о цене. Поэтому дальнейшее расширение доступности в России — от аптек к общенациональным продажам в январе 2027 года — стоит отслеживать по официальным источникам.",
+    "en": "On 23 December 2026, Promomed announced the start of sales of Exetta, whose international non-proprietary name is tirzepatide. According to the company's statement, the medicine is intended for treating obesity and type 2 diabetes. The report, published by Finam.ru, relays the manufacturer's announcement.\n\nExetta comes in a multi-dose pen and is offered in six strengths, from 2.5 mg to 15 mg. The first packs are expected to reach pharmacies by the end of December 2026, and the product should be available across Russia during January 2027.\n\nExetta is the second tirzepatide-based product in Promomed's portfolio. The company describes it as the first domestic development with this INN in a multi-dose format, with preservative content cut by half and benzyl alcohol fully removed. Promomed presents this as a step toward a formulation with fewer added substances.\n\nThese details come from the company's own announcement. The report includes no independent clinical data on efficacy or safety, no trial results and no pricing information. Sales in Russia are therefore set to expand in stages, from pharmacy deliveries to nationwide availability in January 2027, and readers should follow official sources for further updates.",
+    "kk": "2026 жылдың 23 желтоқсанында «Промомед» компаниясы халықаралық патенттелмеген атауы тирзепатид болатын «Экзетта» препаратының сатылымын бастағанын хабарлады. Компанияның мәлімдемесіне сәйкес, құрал семіздікті және 2 типті қант диабетін емдеуге арналған. Ақпарат Finam.ru сайтында өндірушінің мәлімдемесіне сілтеме жасап жарияланған.\n\nПрепарат көпдозалы шприц-қалам түрінде шығарылады және 2,5 мг-нан 15 мг-ға дейінгі алты дозада қолжетімді. Алғашқы қаптамалар 2026 жылдың желтоқсан айының соңына дейін дәріханаларға жетеді деп күтілуде, ал 2027 жылдың қаңтар айы ішінде сатылым Ресейдің бүкіл аумағында жүргізіледі.\n\n«Экзетта» — «Промомед» портфеліндегі тирзепатид негізіндегі екінші препарат. Компанияның айтуынша, бұл осы МНН-мен көпдозалы форматта жасалған алғашқы отандық әзірлеме: консерванттардың мөлшері екі есе азайтылған, бензил спирті толық алынып тасталған. Өндіруші мұны қосымша заттары аз құрамға қарай жасалған қадам ретінде көрсетеді.\n\nБарлық мәліметтер компанияның өз мәлімдемесіне негізделгенін ескерген жөн. Мақалада препараттың тиімділігі мен қауіпсіздігі туралы тәуелсіз клиникалық деректер, зерттеу нәтижелері немесе баға туралы ақпарат жоқ. Сондықтан Ресейдегі қолжетімділік дәріханалардан бастап 2027 жылдың қаңтарындағы ел көлеміндегі сатылымға дейін кезең-кезеңмен кеңейеді, ал кейінгі жаңалықтарды ресми көздерден қадағалаған дұрыс.",
+    "de": "Am 23. Dezember 2026 gab Promomed den Beginn des Verkaufs von Exetta bekannt, dessen internationaler Freiname Tirzepatid lautet. Laut der Mitteilung des Unternehmens ist das Mittel zur Behandlung von Adipositas und Typ-2-Diabetes bestimmt. Der Bericht von Finam.ru gibt die Ankündigung des Herstellers wieder.\n\nExetta wird als Mehrdosen-Pen angeboten und ist in sechs Dosierungen von 2,5 mg bis 15 mg erhältlich. Die ersten Packungen sollen bis Ende Dezember 2026 in den Apotheken eintreffen, und im Januar 2027 soll das Präparat in ganz Russland verfügbar sein.\n\nExetta ist das zweite Präparat auf Tirzepatid-Basis im Portfolio von Promomed. Das Unternehmen beschreibt es als erste inländische Entwicklung mit diesem Wirkstoff im Mehrdosenformat, bei der der Anteil der Konservierungsmittel halbiert und Benzylalkohol vollständig entfernt wurde. Promomed stellt dies als Schritt hin zu einer Rezeptur mit weniger Zusatzstoffen dar.\n\nDiese Angaben stammen aus der eigenen Ankündigung des Unternehmens. Der Bericht enthält keine unabhängigen klinischen Daten zu Wirksamkeit oder Sicherheit, keine Studienergebnisse und keine Preisangaben. Die Verfügbarkeit in Russland soll daher schrittweise zunehmen, von der Belieferung der Apotheken bis zum landesweiten Verkauf im Januar 2027; weitere Neuigkeiten sollten Leserinnen und Leser in offiziellen Quellen verfolgen.",
+    "es": "El 23 de diciembre de 2026, la compañía Promomed anunció el inicio de la venta de Exetta, cuyo nombre genérico internacional es tirzepatida. Según el comunicado de la empresa, el medicamento está destinado al tratamiento de la obesidad y la diabetes tipo 2. El texto de Finam.ru recoge el anuncio del fabricante.\n\nExetta se presenta en un bolígrafo de dosis múltiples y se ofrece en seis dosis, desde 2,5 mg hasta 15 mg. Se prevé que los primeros envases lleguen a las farmacias antes de que termine diciembre de 2026, y que el producto esté disponible en toda Rusia durante enero de 2027.\n\nExetta es el segundo producto basado en tirzepatida dentro del catálogo de Promomed. La compañía lo describe como el primer desarrollo nacional con este principio activo en formato multidosis, en el que la cantidad de conservantes se redujo a la mitad y se eliminó por completo el alcohol bencílico. Promomed presenta esto como un paso hacia una fórmula con menos sustancias añadidas.\n\nEstos datos proceden del propio anuncio de la empresa. La información no incluye datos clínicos independientes sobre eficacia o seguridad, resultados de estudios ni precios. Por ello, la disponibilidad en Rusia se ampliará por etapas, desde la llegada a las farmacias hasta la venta en todo el país en enero de 2027, y conviene seguir las fuentes oficiales para conocer novedades."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Дозировки препарата «Экзетта»",
+      "en": "Exetta dosage strengths",
+      "kk": "«Экзетта» препаратының дозалары",
+      "de": "Dosierungen von Exetta",
+      "es": "Dosis de Exetta"
+     },
+     "v": {
+      "ru": "Шесть дозировок — от 2,5 до 15 мг, многодозовая шприц-ручка",
+      "en": "Six strengths, from 2.5 mg to 15 mg, in a multi-dose pen",
+      "kk": "2,5 мг-нан 15 мг-ға дейінгі алты доза, көпдозалы шприц-қалам",
+      "de": "Sechs Dosierungen von 2,5 mg bis 15 mg, im Mehrdosen-Pen",
+      "es": "Seis dosis, de 2,5 mg a 15 mg, en bolígrafo multidosis"
+     }
+    },
+    {
+     "k": {
+      "ru": "Сроки появления препарата",
+      "en": "Timing of availability",
+      "kk": "Препараттың қолжетімділік мерзімі",
+      "de": "Zeitplan der Verfügbarkeit",
+      "es": "Calendario de disponibilidad"
+     },
+     "v": {
+      "ru": "Первые упаковки в аптеках до конца декабря 2026 года; продажи по всей России в январе 2027 года",
+      "en": "First packs in pharmacies by end of December 2026; nationwide sales in January 2027",
+      "kk": "Алғашқы қаптамалар дәріханаларда 2026 жылдың желтоқсан айының соңына дейін; 2027 жылдың қаңтарында бүкіл Ресейде сатылым",
+      "de": "Erste Packungen bis Ende Dezember 2026 in Apotheken; landesweiter Verkauf im Januar 2027",
+      "es": "Primeros envases en farmacias antes de finales de diciembre de 2026; venta en todo el país en enero de 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nbG4_b2M9NQ",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-23",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "Курение может повысить риск сахарного диабета 2 типа на 30–40%",
+    "en": "Smoking may raise type 2 diabetes risk by 30–40%",
+    "kk": "Темекі шегу 2 типті қант диабеті қаупін 30–40%-ға арттыруы мүмкін",
+    "de": "Rauchen kann das Risiko für Typ-2-Diabetes um 30–40 % erhöhen",
+    "es": "Fumar podría aumentar el riesgo de diabetes tipo 2 entre un 30 y un 40 %"
+   },
+   "text": {
+    "ru": "Согласно данным, курение может заметно повышать риск развития диабета 2 типа.",
+    "en": "According to the reported findings, smoking may significantly increase the risk of developing type 2 diabetes.",
+    "kk": "Хабарланған деректер бойынша темекі шегу 2 типті қант диабетінің даму қаупін едәуір арттыруы мүмкін.",
+    "de": "Laut den berichteten Ergebnissen kann Rauchen das Risiko für Typ-2-Diabetes deutlich erhöhen.",
+    "es": "Según los datos publicados, fumar puede aumentar notablemente el riesgo de desarrollar diabetes tipo 2."
+   },
+   "url": "https://pharmvestnik.ru/content/news/kurenie-mojet-povysit-risk-razvitiya-saharnogo-diabeta-2-tipa-na-30-40.html",
+   "src": "Pharmvestnik",
+   "photoQuery": "cigarette smoking close-up",
+   "photo": {
+    "id": "u_wQv94mB3TcY",
+    "url": "https://images.unsplash.com/photo-1649430332289-65ee9fa56a4d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8N3x8Y2lnYXJldHRlJTIwc21va2luZyUyMGNsb3NlLXVwfGVufDF8MHx8fDE3OTgxMDI1ODV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Reza Mehrad",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-man-smoking-a-cigarette-in-the-dark-wQv94mB3TcY?utm_source=dia_news&utm_medium=referral",
+    "alt": "a man smoking a cigarette in the dark"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "23 декабря 2026 года портал «Фармвестник» опубликовал материал о том, что курение может повышать риск диабета 2-го типа на 30–40%. По словам экспертов, кардиометаболические нарушения, включая диабет 2-го типа, ожирение и артериальную гипертензию, остаются одной из ведущих причин преждевременной смерти в мире, а табак усиливает угрозу инфаркта, инсульта и других сосудистых осложнений.\n\nВыводы о 30–40% опираются, по статье, на крупные исследования с участием более 40 тысяч человек: у активных курильщиков риск заболеть диабетом 2-го типа оказался выше, чем у некурящих. Кардиолог, профессор Анна Чернова, отметила, что после отказа от сигарет пациенты с диабетом могут столкнуться с ростом аппетита и массы тела, колебаниями глюкозы и временным повышением давления. Чаще всего трудности возникают в первые недели и месяцы.\n\nПо данным, которые приводятся в материале, те, кто бросил курить без набора веса, имели сердечно-сосудистый риск на 23% ниже, чем продолжающие курить. Прибавка более пяти килограммов заметно ослабляла этот эффект, хотя общий риск смерти оставался ниже. Ретроспективное когортное исследование почти 11 тысяч пациентов с диабетом зафиксировало умеренный рост HbA1c в первый год после отказа от курения, а при длительном воздержании различия становились менее заметными.\n\nПри тяжелой табачной зависимости эксперт предлагает поэтапный подход к снижению риска. Статья рассматривает временный переход на сертифицированные бездымные продукты с нагреванием табака как промежуточный этап, но не как замену полному отказу; такой подход касается только совершеннолетних курильщиков, а доступ детей, подростков и молодежи к никотину должен оставаться запрещенным. Эксперт подчеркивает необходимость индивидуального мониторинга и своевременной корректировки терапии.\n\nМатериал помечен как партнерский, а в разделе компаний указана PMI Science.",
+    "en": "On 23 December 2026, the Russian pharmaceutical portal Pharmvestnik published a report saying that smoking may raise the risk of type 2 diabetes by 30–40%. According to experts quoted in the piece, cardiometabolic conditions, including type 2 diabetes, obesity and hypertension, remain among the leading causes of premature death worldwide, and tobacco use adds to the danger of heart attack, stroke and other vascular complications.\n\nThe article bases the 30–40% figure on large studies involving more than 40,000 people, which found that active smokers were more likely to develop type 2 diabetes than non-smokers. Cardiologist and professor Anna Chernova noted that after quitting, people with diabetes may face increased appetite and weight gain, fluctuating glucose levels and a temporary rise in blood pressure. Difficulties most often arise in the first weeks and months.\n\nThe data cited in the piece show that people who quit without gaining weight had a cardiovascular risk 23% lower than those who kept smoking. A gain of more than five kilograms noticeably weakened this benefit, although overall mortality risk stayed lower. A retrospective cohort study of nearly 11,000 patients with diabetes recorded a moderate rise in HbA1c during the first year after quitting, and the differences became smaller with long-term abstinence.\n\nFor severe tobacco dependence, the expert proposes a stepwise approach to reducing risk. The article treats a temporary switch to certified heated-tobacco products as an intermediate stage, not a substitute for quitting. It applies only to adult smokers, while children, adolescents and young people must remain barred from access to nicotine. The expert stresses individual monitoring and timely adjustment of therapy.\n\nThe material is marked as partner content, and PMI Science is listed in the companies section.",
+    "kk": "2026 жылдың 23 желтоқсанында «Фармвестник» порталы темекі шегу 2-типті қант диабетінің қаупін 30–40%-ға арттыруы мүмкін екені туралы хабар жариялады. Сарапшылардың пікірінше, 2-типті қант диабеті, семіздік және артериялық гипертензия сияқты кардиометаболикалық бұзылыстар әлемде мерзімінен бұрынғы өлімнің негізгі себептерінің бірі болып қалуда, ал темекі инфаркт, инсульт және басқа қан тамырлары асқынуларының қаупін күшейтеді.\n\nМақаладағы 30–40% көрсеткіші 40 мыңнан астам адамды қамтыған ірі зерттеулерге сүйенеді: белсенді темекі шегушілерде 2-типті диабет дамуы темекі шекпейтіндерге қарағанда жиірек байқалған. Кардиолог, профессор Анна Чернова темекіні тастағаннан кейін диабеті бар адамдарда тәбеттің артуы, салмақтың өсуі, глюкоза деңгейінің ауытқуы және қан қысымының уақытша көтерілуі мүмкін екенін атап өтті. Қиындықтар көбіне алғашқы апталар мен айларда туындайды.\n\nМатериалда келтірілген деректерге сәйкес, салмағы артпай темекіні тастаған адамдардың жүрек-қан тамыр қаупі темекі шегуін жалғастырғандарға қарағанда 23%-ға төмен болған. Бес килограммнан асатын салмақ қосылуы бұл пайданы едәуір әлсіреткен, дегенмен жалпы өлім қаупі төмен деңгейде қалған. Диабеті бар шамамен 11 мың пациентке жүргізілген ретроспективті когорталық зерттеу темекіні тастағаннан кейінгі бірінші жылда HbA1c деңгейінің орташа көтерілгенін тіркеген; ұзақ уақыт темекі шекпеген жағдайда айырмашылықтар азайған.\n\nАуыр темекіге тәуелділікте сарапшы қауіпті біртіндеп азайту тәсілін ұсынады. Мақалада сертификатталған, темекіні қыздыруға негізделген бездымсыз өнімдерге уақытша көшу темекіні толық тастаудың орнына емес, аралық кезең ретінде қарастырылады; бұл тек ересек темекі шегушілерге қатысты, ал балалар, жасөспірімдер мен жастардың никотинге қолжетімділігіне тыйым салынуы тиіс. Сарапшы жеке бақылаудың және емдеуді уақтылы түзетудің қажеттігін атап өтеді.\n\nМатериал серіктес материал ретінде белгіленген, ал компаниялар бөлімінде PMI Science көрсетілген.",
+    "de": "Am 23. Dezember 2026 veröffentlichte das russische Fachportal Pharmvestnik einen Beitrag, wonach Rauchen das Risiko für Typ-2-Diabetes um 30–40 % erhöhen kann. Laut Experten, die im Artikel zitiert werden, gehören kardiometabolische Störungen wie Typ-2-Diabetes, Adipositas und Bluthochdruck weltweit weiterhin zu den führenden Ursachen für vorzeitige Todesfälle, und Tabakkonsum verstärkt die Gefahr von Herzinfarkt, Schlaganfall und anderen Gefäßkomplikationen.\n\nDie Angabe von 30–40 % stützt sich auf große Studien mit mehr als 40.000 Teilnehmenden, die ergaben, dass aktive Raucher häufiger einen Typ-2-Diabetes entwickeln als Nichtraucher. Die Kardiologin und Professorin Anna Chernowa wies darauf hin, dass Menschen mit Diabetes nach dem Rauchstopp mit mehr Appetit, Gewichtszunahme, schwankenden Glukosewerten und einem vorübergehenden Blutdruckanstieg rechnen müssen. Schwierigkeiten treten meist in den ersten Wochen und Monaten auf.\n\nDie im Beitrag genannten Daten zeigen, dass Menschen, die ohne Gewichtszunahme aufhörten, ein um 23 % niedrigeres kardiovaskuläres Risiko hatten als Weiterrauchende. Eine Zunahme von mehr als fünf Kilogramm schwächte diesen Vorteil spürbar ab, das Gesamtsterberisiko blieb jedoch niedriger. Eine retrospektive Kohortenstudie mit knapp 11.000 Patienten mit Diabetes verzeichnete im ersten Jahr nach dem Rauchstopp einen moderaten HbA1c-Anstieg; bei langer Abstinenz wurden die Unterschiede geringer.\n\nBei starker Tabakabhängigkeit schlägt die Expertin einen stufenweisen Ansatz zur Risikoreduktion vor. Der Artikel sieht den vorübergehenden Wechsel zu zertifizierten Tabakerhitzer-Produkten als Zwischenschritt, nicht als Ersatz für den vollständigen Verzicht; dies betreffe nur erwachsene Raucher, während Kinder, Jugendliche und junge Menschen weiterhin keinen Zugang zu Nikotin haben dürfen. Die Expertin betont die Notwendigkeit individueller Überwachung und rechtzeitiger Therapieanpassungen.\n\nDer Beitrag ist als Partnerinhalt gekennzeichnet; im Bereich Unternehmen wird PMI Science aufgeführt.",
+    "es": "El 23 de diciembre de 2026, el portal ruso Pharmvestnik publicó un artículo según el cual fumar puede aumentar el riesgo de diabetes tipo 2 entre un 30 y un 40 %. Según los expertos citados, los trastornos cardiometabólicos, como la diabetes tipo 2, la obesidad y la hipertensión, siguen entre las principales causas de muerte prematura en el mundo, y el consumo de tabaco agrava el peligro de infarto, ictus y otras complicaciones vasculares.\n\nLa cifra de 30–40 % se apoya en grandes estudios con más de 40 000 participantes, que hallaron que los fumadores activos desarrollaban diabetes tipo 2 con más frecuencia que quienes nunca fumaron. La cardióloga y profesora Anna Chernova señaló que, tras dejar de fumar, las personas con diabetes pueden enfrentar más apetito, aumento de peso, oscilaciones de la glucosa y una subida temporal de la presión arterial. Las dificultades suelen aparecer en las primeras semanas y meses.\n\nLos datos mencionados en el texto indican que quienes dejaron de fumar sin ganar peso tuvieron un riesgo cardiovascular 23 % menor que quienes siguieron fumando. Una subida de más de cinco kilogramos debilitaba notablemente ese beneficio, aunque el riesgo de mortalidad total seguía siendo menor. Un estudio de cohortes retrospectivo con casi 11 000 pacientes con diabetes registró un aumento moderado de la HbA1c durante el primer año tras dejar de fumar, y las diferencias se reducían con la abstinencia prolongada.\n\nEn la dependencia grave del tabaco, la experta propone un abordaje gradual para reducir el riesgo. El artículo considera el cambio temporal a productos de tabaco calentado certificados como una etapa intermedia, no como sustituto de dejar de fumar; se aplica solo a fumadores adultos, mientras que el acceso a la nicotina debe seguir vedado a niños, adolescentes y jóvenes. La experta subraya la necesidad de un seguimiento individual y de ajustes oportunos del tratamiento.\n\nEl material aparece marcado como contenido de socio y la sección de empresas incluye a PMI Science."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Риск диабета 2-го типа у активных курильщиков",
+      "en": "Type 2 diabetes risk in active smokers",
+      "kk": "Белсенді темекі шегушілердегі 2-типті диабет қаупі",
+      "de": "Typ-2-Diabetes-Risiko bei aktiven Rauchern",
+      "es": "Riesgo de diabetes tipo 2 en fumadores activos"
+     },
+     "v": {
+      "ru": "на 30–40% выше, чем у некурящих",
+      "en": "30–40% higher than in non-smokers",
+      "kk": "темекі шекпейтіндерге қарағанда 30–40%-ға жоғары",
+      "de": "um 30–40 % höher als bei Nichtrauchern",
+      "es": "entre un 30 y un 40 % más alto que en quienes nunca fumaron"
+     }
+    },
+    {
+     "k": {
+      "ru": "Размер выборки крупных исследований",
+      "en": "Sample size of the large studies",
+      "kk": "Ірі зерттеулердің қатысушылар саны",
+      "de": "Teilnehmerzahl der großen Studien",
+      "es": "Tamaño de la muestra de los grandes estudios"
+     },
+     "v": {
+      "ru": "более 40 тыс. человек",
+      "en": "more than 40,000 people",
+      "kk": "40 мыңнан астам адам",
+      "de": "mehr als 40.000 Personen",
+      "es": "más de 40 000 personas"
+     }
+    },
+    {
+     "k": {
+      "ru": "Сердечно-сосудистый риск у бросивших без набора веса",
+      "en": "Cardiovascular risk in those who quit without weight gain",
+      "kk": "Салмақ қоспай темекіні тастаған адамдардың жүрек-қан тамыр қаупі",
+      "de": "Kardiovaskuläres Risiko bei Rauchstopp ohne Gewichtszunahme",
+      "es": "Riesgo cardiovascular en quienes dejaron de fumar sin ganar peso"
+     },
+     "v": {
+      "ru": "на 23% ниже, чем у продолжающих курить",
+      "en": "23% lower than in those who kept smoking",
+      "kk": "темекі шегуін жалғастырғандарға қарағанда 23%-ға төмен",
+      "de": "um 23 % niedriger als bei Weiterrauchenden",
+      "es": "23 % menor que en quienes siguieron fumando"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nkRRP29jPTU",
+   "cat": "devices",
+   "date": "2026-12-23",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "Как фармацевты могут поддерживать использование CGM при диабете 2 типа",
+    "en": "How pharmacists can support CGM use in type 2 diabetes",
+    "kk": "Фармацевттер 2 типті қант диабетінде CGM қолдануды қалай қолдай алады",
+    "de": "Wie Apotheker die CGM-Nutzung bei Typ-2-Diabetes unterstützen können",
+    "es": "Cómo los farmacéuticos pueden apoyar el uso de CGM en la diabetes tipo 2"
+   },
+   "text": {
+    "ru": "Материал рассказывает о роли фармацевтов в поддержке пациентов с диабетом 2 типа, использующих системы непрерывного мониторинга глюкозы.",
+    "en": "The article looks at how pharmacists can help patients with type 2 diabetes who use continuous glucose monitoring.",
+    "kk": "Мақала 2 типті қант диабеті бар және үздіксіз глюкозаны бақылау жүйесін қолданатын пациенттерге фармацевттердің көмегін қарастырады.",
+    "de": "Der Artikel beschreibt, wie Apotheker Patienten mit Typ-2-Diabetes bei der Nutzung der kontinuierlichen Glukosemessung unterstützen können.",
+    "es": "El artículo explica cómo los farmacéuticos pueden ayudar a pacientes con diabetes tipo 2 que usan monitorización continua de glucosa."
+   },
+   "url": "https://www.pharmacytimes.com/view/how-pharmacists-can-support-cgm-use-in-type-2-diabetes",
+   "src": "Pharmacy Times",
+   "photoQuery": "continuous glucose monitor sensor",
+   "photo": {
+    "id": "u_tIEsUnmLaKY",
+    "url": "https://images.unsplash.com/photo-1776761916500-f639da084b7b?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTJ8fGNvbnRpbnVvdXMlMjBnbHVjb3NlJTIwbW9uaXRvciUyMHNlbnNvcnxlbnwxfDB8fHwxNzk4MTAyNTg3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Salahuddin Ahmed",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-yellow-medical-sensor-attached-to-a-persons-arm-tIEsUnmLaKY?utm_source=dia_news&utm_medium=referral",
+    "alt": "A yellow medical sensor attached to a person's arm"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "23 декабря 2026 года Pharmacy Times опубликовал интервью с Роем Беком, MD, PhD, медицинским директором Jaeb Center for Health Research в Тампе (Флорида) и исследователем клинического испытания CONNECT. Он рассказал, какую роль фармацевты могли бы играть для пациентов, которые начинают пользоваться непрерывным мониторингом глюкозы (CGM), и как, по его мнению, будет развиваться покрытие расходов страховщиками.\n\nПо словам Бека, фармацевты хорошо подходят для того, чтобы замечать пациентов, которым может помочь CGM: они выдают лекарства и нередко консультируют по диабету. Он считает, что во многих штатах фармацевты могли бы работать вместе с врачом или другим уполномоченным назначающим специалистом, начиная и ведя CGM. Поскольку большинство людей с диабетом 2 типа, не использующих инсулин, наблюдаются в первичной помощи, где врачи очень загружены, передача этой задачи фармацевтам может быть удобна многим терапевтам.\n\nФармацевты могли бы помогать с выбором подходящего устройства, вести пациента через начало использования и направлять к онлайн-материалам для обучения. Со временем они могли бы показывать, как приемы пищи и физическая нагрузка влияют на уровень глюкозы, помогать читать графики CGM и согласовывать с врачами изменения терапии, если они нужны. Бек подчеркнул, что для этого фармацевтам понадобится обучение интерпретации данных CGM.\n\nБек ожидает, что Американская диабетологическая ассоциация в своих Стандартах медицинской помощи на 2027 год присвоит доказательствам применения CGM у людей, не использующих инсулин, уровень A. Поскольку плательщики придают этим стандартам большое значение, он оптимистично оценивает перспективу расширения покрытия. Это мнение эксперта, а не официальное решение; статья в качестве фона упоминает публикацию 2026 года в New England Journal of Medicine, но результаты испытаний в материале не приводятся.",
+    "en": "On December 23, 2026, Pharmacy Times published an interview with Roy Beck, MD, PhD, medical director of the Jaeb Center for Health Research in Tampa, Florida, and an investigator on the CONNECT clinical trial. He discussed the role pharmacists could play for patients who start and use continuous glucose monitoring (CGM), and the outlook for insurance coverage.\n\nBeck said pharmacists are well placed to spot patients who could benefit from CGM, because they dispense medications and often counsel people about diabetes. In many states, he believes, they could work with a physician or another authorized prescriber to start and manage CGM. Since most people with type 2 diabetes who do not use insulin are managed in primary care, where doctors are very busy, handing this work to pharmacists could suit many primary care physicians.\n\nPharmacists could help choose a suitable device, guide patients through starting it, and direct them to online learning resources. Over time, they could show how meals and exercise affect glucose levels, help read CGM tracings, and coordinate with primary care physicians when medication changes are needed. Beck stressed that pharmacists would need training in interpreting CGM data.\n\nBeck expects the American Diabetes Association to rate evidence for CGM in people not using insulin as level A in its 2027 Standards of Care. Because payers weigh these standards heavily, he is optimistic that coverage will expand. These remain expert views rather than formal decisions, and the article does not report trial results; it cites a 2026 New England Journal of Medicine paper on the topic.",
+    "kk": "2026 жылдың 23 желтоқсанында Pharmacy Times басылымы Джейб Center for Health Research орталығының (Тампа, Флорида) медициналық директоры, Рой Бек, MD, PhD-мен сұхбат жариялады; ол CONNECT клиникалық зерттеуінің зерттеушісі. Ол фармацевттердің үздіксіз глюкозаны бақылау (CGM) құралын бастайтын және қолданатын пациенттерге қандай рөл атқара алатынын, сондай-ақ сақтандыру төлемдерінің болашағын талқылады.\n\nБектің айтуынша, фармацевттер CGM-нен пайда көре алатын пациенттерді байқауға ыңғайлы орында, өйткені олар дәрі береді және жиі диабет бойынша кеңес береді. Оның пікірінше, көптеген штаттарда фармацевттер дәрігермен немесе басқа уәкілетті тағайындаушымен бірлесіп, CGM-ді бастап, басқара алады. Инсулин қолданбайтын 2 типті диабеті бар адамдардың көбі бастапқы медициналық көмекте қаралады, ал дәрігерлер өте жүктеме түсіріп отыр, сондықтан бұл жұмысты фармацевттерге беру көптеген дәрігерге ыңғайлы болуы мүмкін.\n\nФармацевттер лайықты құрылғыны таңдауға, пациентті бастапқы қолдануға бағыттауға және онлайн оқу материалдарына сілтеуге көмектесе алады. Уақыт өте келе олар тамақ пен дене жаттығуының глюкоза деңгейіне қалай әсер ететінін көрсетіп, CGM қисықтарын оқуға көмектесе алады, ал дәрі өзгерісі қажет болған кезде бастапқы медициналық көмек дәрігерлерімен үйлесе алады. Бек фармацевттерге CGM деректерін түсіндіру бойынша оқыту қажет екенін атап өтті.\n\nБек Американдық диабет қауымдастығының (ADA) 2027 жылғы Стандарттарында инсулин қолданбайтын адамдарға арналған CGM дәлелдемелеріне A деңгейін беретінін күтеді. Төлеушілер бұл стандарттарға көп мән беретіндіктен, ол қамтудың кеңейетініне үміттенеді. Бұл сарапшының пікірі, ресми шешім емес; мақалада фон ретінде 2026 жылғы New England Journal of Medicine басылымы аталады, бірақ зерттеу нәтижелері берілмеген.",
+    "de": "Am 23. Dezember 2026 veröffentlichte Pharmacy Times ein Interview mit Roy Beck, MD, PhD, medizinischer Leiter des Jaeb Center for Health Research in Tampa (Florida) und Ermittler der CONNECT-Studie. Er sprach darüber, welche Rolle Apotheker für Patienten spielen könnten, die eine kontinuierliche Glukosemessung (CGM) beginnen und nutzen, sowie über die Aussichten auf die Kostenübernahme durch Kostenträger.\n\nBeck zufolge sind Apotheker gut positioniert, um Patienten zu erkennen, die von CGM profitieren könnten, da sie Medikamente abgeben und Betroffene häufig zum Diabetes beraten. In vielen US-Bundesstaaten könnten sie seiner Einschätzung nach gemeinsam mit einem Arzt oder einem anderen berechtigten Verordner CGM einleiten und betreuen. Da die meisten Menschen mit Typ-2-Diabetes ohne Insulin in der Primärversorgung betreut werden, wo Hausärzte stark ausgelastet sind, könnte die Verlagerung dieser Aufgabe auf Apotheker für viele Hausärzte passend sein.\n\nApotheker könnten bei der Auswahl des passenden Geräts helfen, Patienten beim Start begleiten und sie zu Online-Lernangeboten führen. Mit der Zeit könnten sie zeigen, wie Mahlzeiten und Bewegung den Glukosewert beeinflussen, CGM-Verläufe deuten helfen und bei nötigen Medikamentenänderungen mit Hausärzten zusammenarbeiten. Beck betonte, dass Apotheker dafür im Umgang mit CGM-Daten geschult werden müssten.\n\nBeck erwartet, dass die American Diabetes Association in ihren Standards of Care 2027 die Evidenz für CGM bei Menschen ohne Insulin mit Stufe A bewertet. Da Kostenträger diese Standards stark gewichten, ist er optimistisch, dass die Kostenübernahme ausgeweitet wird. Es handelt sich um Expertenansichten und nicht um formelle Entscheidungen; der Artikel berichtet keine Studienergebnisse, sondern verweist auf eine Veröffentlichung von 2026 im New England Journal of Medicine.",
+    "es": "El 23 de diciembre de 2026, Pharmacy Times publicó una entrevista con Roy Beck, MD, PhD, director médico del Jaeb Center for Health Research en Tampa (Florida) e investigador del ensayo clínico CONNECT. Habló del papel que podrían desempeñar los farmacéuticos con pacientes que empiezan y usan la monitorización continua de glucosa (CGM), así como de las perspectivas de cobertura por parte de los aseguradores.\n\nSegún Beck, los farmacéuticos están bien posicionados para detectar a pacientes que podrían beneficiarse de la CGM, ya que dispensan medicamentos y a menudo aconsejan sobre diabetes. Cree que, en muchos estados, podrían colaborar con un médico u otro prescriptor autorizado para iniciar y gestionar la CGM. Como la mayoría de las personas con diabetes tipo 2 que no usan insulina son atendidas en atención primaria, donde los médicos tienen mucha carga de trabajo, trasladar esta tarea a los farmacéuticos podría resultar conveniente para muchos de ellos.\n\nLos farmacéuticos podrían ayudar a elegir el dispositivo adecuado, guiar a los pacientes durante el inicio y remitirlos a recursos educativos en línea. Con el tiempo, podrían mostrar cómo las comidas y el ejercicio afectan la glucosa, ayudar a interpretar los registros de CGM y coordinarse con los médicos de atención primaria cuando haga falta cambiar un medicamento. Beck subrayó que los farmacéuticos necesitarían formación para interpretar los datos de CGM.\n\nBeck prevé que la American Diabetes Association asigne nivel A a la evidencia sobre CGM en personas que no usan insulina en sus Estándares de Atención de 2027. Como los aseguradores dan mucho peso a estas normas, se muestra optimista sobre la ampliación de la cobertura. Se trata de opiniones de expertos, no de decisiones oficiales; el artículo no informa de resultados de ensayos, sino que cita como antecedente un estudio de 2026 en el New England Journal of Medicine."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Ожидаемая оценка доказательств ADA для CGM без инсулина",
+      "en": "Expected ADA evidence rating for CGM without insulin",
+      "kk": "CGM-ге арналған ADA күтілетін дәлелдеме деңгейі",
+      "de": "Erwartete ADA-Evidenzstufe für CGM ohne Insulin",
+      "es": "Nivel de evidencia esperado de la ADA para la CGM sin insulina"
+     },
+     "v": {
+      "ru": "Уровень A в Стандартах медицинской помощи на 2027 год",
+      "en": "Level A in the 2027 Standards of Care",
+      "kk": "2027 жылғы Стандарттардағы A деңгейі",
+      "de": "Stufe A in den Standards of Care 2027",
+      "es": "Nivel A en los Estándares de Atención de 2027"
+     }
+    },
+    {
+     "k": {
+      "ru": "Клиническое испытание",
+      "en": "Clinical trial",
+      "kk": "Клиникалық зерттеу",
+      "de": "Klinische Studie",
+      "es": "Ensayo clínico"
+     },
+     "v": {
+      "ru": "CONNECT (NCT06601166)",
+      "en": "CONNECT (NCT06601166)",
+      "kk": "CONNECT (NCT06601166)",
+      "de": "CONNECT (NCT06601166)",
+      "es": "CONNECT (NCT06601166)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nRkbj9vYz01",
+   "cat": "access",
+   "date": "2026-12-23",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "В Башкирии 150 жителей с диабетом остались без лекарств",
+    "en": "In Bashkortostan, 150 residents with diabetes left without medicines",
+    "kk": "Башқұртстанда қант диабеті бар 150 тұрғын дәрісіз қалды",
+    "de": "In Baschkortostan sind 150 Menschen mit Diabetes ohne Medikamente geblieben",
+    "es": "En Baskortostán, 150 residentes con diabetes se quedaron sin medicamentos"
+   },
+   "text": {
+    "ru": "В Башкирии около 150 человек с диабетом не получили необходимых лекарств.",
+    "en": "Around 150 people with diabetes in Bashkortostan have not received the medicines they need.",
+    "kk": "Башқұртстанда қант диабеті бар шамамен 150 адам қажетті дәрі-дәрмекті ала алмады.",
+    "de": "In Baschkortostan haben rund 150 Menschen mit Diabetes die nötigen Medikamente nicht erhalten.",
+    "es": "En Baskortostán, unas 150 personas con diabetes no han recibido los medicamentos que necesitan."
+   },
+   "url": "https://ufa-town.ru/bash/view/v-baskirii-150-diabetikov-ostalis-bez-lgotnyh-lekarstv-iz-za-vracebnyh-komissij",
+   "src": "ФедералПресс",
+   "photoQuery": "pharmacy shelves",
+   "local": true,
+   "photo": {
+    "id": "u_sWdaAZ5fXU8",
+    "url": "https://images.unsplash.com/photo-1671108503276-1d3d5ab23a3a?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTB8fHBoYXJtYWN5JTIwc2hlbHZlc3xlbnwxfDB8fHwxNzk4MTAyNTg5fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Jeff Trierweiler",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-shelf-filled-with-lots-of-white-and-orange-medicine-bottles-sWdaAZ5fXU8?utm_source=dia_news&utm_medium=referral",
+    "alt": "a shelf filled with lots of white and orange medicine bottles"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "23 декабря 2026 года региональное издание Ufa-Town сообщило, что в Башкирии более 150 человек с сахарным диабетом лишились доступа к льготным лекарствам и медицинским изделиям. Информация опирается на материал КП-Уфа и на результаты проверки прокуратуры республики.\n\nПроверка выявила нарушения в работе врачебных комиссий. Как сказано в публикации, комиссии меняли и отменяли назначенное пациентам лечение без соблюдения установленного порядка. Заседания проходили без участия законных представителей больных, протоколы оформлялись ненадлежащим образом, а решения с опозданием вносились в медицинские документы.\n\nИз-за этих нарушений возникали перебои с выдачей нужных препаратов. В тексте не названы конкретные лекарства, не указано, как долго длились перебои, и не приводится разбивка по районам или схемам лечения.\n\nПосле вмешательства прокуратуры врачебные комиссии исправили нарушения, а льготное обеспечение пациентов, по сообщению издания, наладили.",
+    "en": "On 23 December 2026, the regional outlet Ufa-Town reported that more than 150 people with diabetes in Bashkortostan had lost access to subsidised medicines and medical devices. The report draws on material from the local outlet KP-Ufa and on the results of an inspection by the republic's prosecutor's office.\n\nThe inspection found problems in the work of medical commissions. According to the report, these commissions changed or cancelled patients' prescribed treatment without following the established procedure. Sessions were held without the participation of patients' legal representatives, minutes were drawn up improperly, and decisions were entered into medical records late.\n\nThese irregularities caused interruptions in the issuing of the medicines patients needed. The article does not name the specific drugs, does not say how long the gaps lasted, and gives no breakdown of the affected people by district or treatment regimen.\n\nAfter the prosecutor's intervention, the commissions corrected the violations, and the provision of benefit medicines to patients was restored, the outlet reports.",
+    "kk": "23 желтоқсан 2026 жылы Ufa-Town аймақтық басылымы Башқұртстанда қант диабетімен ауыратын 150-ден астам адам жеңілдетілген дәрі-дәрмектер мен медициналық бұйымдарға қол жеткізе алмай қалғанын хабарлады. Мәлімет KP-Ufa басылымының материалына және республика прокуратурасының тексеру нәтижелеріне сүйенеді.\n\nБұл тексеру дәрігерлік комиссиялардың жұмысында бұзушылықтар анықтағанын көрсетті. Хабарламада айтылғандай, комиссиялар пациенттерге тағайындалған емдеуді белгіленген тәртіпсіз өзгертіп немесе жойған. Отырыстарға науқастардың заңды өкілдері қатыспаған, хаттамалар дұрыс рәсімделмеген, ал шешімдер медициналық құжаттарға кешігіп енгізілген.\n\nОсы бұзушылықтардан қажетті дәрілерді беруде үзілістер пайда болған. Мақалада нақты дәрі атаулары көрсетілмеген, үзілістердің қанша уақытқа созылғаны айтылмаған және адам санының аудандар немесе емдеу схемалары бойынша бөлінісі берілмеген.\n\nПрокуратура араласқаннан кейін дәрігерлік комиссиялар бұзушылықтарды түзетіп, пациенттерді жеңілдетілген дәрілермен қамтамасыз етуді қалпына келтірді, деп хабарлайды басылым.",
+    "de": "Am 23. Dezember 2026 meldete das regionale Portal Ufa-Town, dass in Baschkirien mehr als 150 Menschen mit Diabetes den Zugang zu vergünstigten Medikamenten und medizinischen Produkten verloren haben. Die Meldung stützt sich auf einen Bericht des Portals KP-Ufa sowie auf die Ergebnisse einer Prüfung der Staatsanwaltschaft der Republik.\n\nDie Prüfung stellte Mängel bei der Arbeit ärztlicher Kommissionen fest. Laut Bericht änderten oder strichen die Kommissionen die verordnete Behandlung der Patientinnen und Patienten, ohne das festgelegte Verfahren einzuhalten. Sitzungen fanden ohne gesetzliche Vertreter der Betroffenen statt, Protokolle wurden fehlerhaft erstellt, und Entscheidungen wurden verspätet in die Krankenakten eingetragen.\n\nDurch diese Verstöße kam es zu Lücken bei der Ausgabe der benötigten Arzneimittel. Der Text nennt keine konkreten Medikamente, gibt nicht an, wie lange die Engpässe dauerten, und schlüsselt die Zahl der Betroffenen nicht nach Bezirken oder Behandlungsschemata auf.\n\nNach dem Eingreifen der Staatsanwaltschaft behoben die Kommissionen die Verstöße, und die vergünstigte Versorgung der Patienten wurde wieder hergestellt, so das Portal.",
+    "es": "El 23 de diciembre de 2026, el medio regional Ufa-Town informó de que más de 150 personas con diabetes en Baskortostán perdieron el acceso a medicamentos subvencionados y productos sanitarios. La información se basa en un material del medio KP-Ufa y en los resultados de una inspección de la fiscalía de la república.\n\nLa inspección detectó fallos en el funcionamiento de las comisiones médicas. Según la publicación, estas comisiones modificaron o anularon tratamientos prescritos a los pacientes sin seguir el procedimiento establecido. Las sesiones se celebraron sin la presencia de los representantes legales de los enfermos, las actas se elaboraron de forma incorrecta y las decisiones se registraron tarde en la documentación médica.\n\nEsas irregularidades provocaron interrupciones en la entrega de los fármacos necesarios. El artículo no nombra los medicamentos concretos, no indica cuánto duraron las interrupciones ni desglosa a las personas afectadas por distrito o por pauta de tratamiento.\n\nTras la intervención de la fiscalía, las comisiones corrigieron las infracciones y se restableció la provisión de medicamentos con prestación a los pacientes, según el informe."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Пациенты, лишившиеся доступа к льготным лекарствам и медизделиям",
+      "en": "Patients who lost access to subsidised medicines and medical devices",
+      "kk": "Жеңілдетілген дәрілер мен медициналық бұйымдарға қол жеткізе алмаған пациенттер",
+      "de": "Patientinnen und Patienten ohne Zugang zu vergünstigten Medikamenten und Medizinprodukten",
+      "es": "Pacientes que perdieron el acceso a medicamentos con prestación y productos sanitarios"
+     },
+     "v": {
+      "ru": "более 150 человек с сахарным диабетом",
+      "en": "more than 150 people with diabetes",
+      "kk": "қант диабетімен ауыратын 150-ден астам адам",
+      "de": "mehr als 150 Menschen mit Diabetes",
+      "es": "más de 150 personas con diabetes"
+     }
+    },
+    {
+     "k": {
+      "ru": "Основа выявленных нарушений",
+      "en": "Basis of the identified violations",
+      "kk": "Анықталған бұзушылықтардың негізі",
+      "de": "Grundlage der festgestellten Verstöße",
+      "es": "Base de las irregularidades detectadas"
+     },
+     "v": {
+      "ru": "проверка прокуратуры республики, нарушения в работе врачебных комиссий",
+      "en": "inspection by the republic's prosecutor's office; violations in the work of medical commissions",
+      "kk": "республика прокуратурасының тексеруі; дәрігерлік комиссиялардың жұмысындағы бұзушылықтар",
+      "de": "Prüfung der Staatsanwaltschaft der Republik; Verstöße ärztlicher Kommissionen",
+      "es": "inspección de la fiscalía de la república; fallos en las comisiones médicas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nWTA_b2M9NQ",
+   "cat": "research",
+   "date": "2026-12-23",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "В Москве девять из десяти пациентов с диабетом регулярно сдают анализы на сахар",
+    "en": "In Moscow, nine in ten diabetes patients regularly get blood sugar tests",
+    "kk": "Мәскеуде қант диабеті бар пациенттердің тоғыз проценті қант деңгейін үнемі тексертеді",
+    "de": "In Moskau lassen neun von zehn Diabetes-Patienten regelmäßig ihren Blutzucker testen",
+    "es": "En Moscú, nueve de cada diez pacientes con diabetes se hacen regularmente análisis de azúcar"
+   },
+   "text": {
+    "ru": "По данным сообщения, в Москве большинство пациентов с диабетом регулярно проходят необходимые анализы на уровень сахара.",
+    "en": "According to the report, most diabetes patients in Moscow regularly take the necessary blood sugar tests.",
+    "kk": "Хабарға сәйкес, Мәскеуде қант диабеті бар пациенттердің басым бөлігі қант деңгейіне қажетті тексерулерден үнемі өтеді.",
+    "de": "Laut Bericht lassen sich in Moskau die meisten Diabetes-Patienten regelmäßig die nötigen Blutzuckerwerte messen.",
+    "es": "Según el informe, la mayoría de los pacientes con diabetes en Moscú se hacen regularmente los análisis de azúcar necesarios."
+   },
+   "url": "https://newsroom24.ru/moskva/news/zdorove/2026/news_398374/",
+   "src": "Newsroom24",
+   "photoQuery": "blood glucose test tubes laboratory",
+   "local": true,
+   "photoTried": true,
+   "body": {
+    "ru": "Новость о том, что в Москве большинство людей с диабетом регулярно проверяют уровень сахара, появилась 23 декабря 2026 года. Девять из десяти пациентов контролируют глюкозу с помощью анализов. Ранее за своим состоянием следила лишь половина больных.\n\nПо словам заместителя мэра Москвы по социальным вопросам Анастасии Раковой, в городе на диспансерном учёте состоят полмиллиона человек с сахарным диабетом. Лекарства для них закупаются за счёт города, а глюкометры помогают измерять содержание глюкозы в крови.\n\nАкадемик РАН Алексей Шабунин, директор Московского медицинского научно-клинического центра имени С.П. Боткина и главный хирург Москвы, в интервью рассказал, почему врачи столицы уделяют диабету особое внимание и как удалось убедить горожан следить за здоровьем, хотя болезнь долго не даёт о себе знать.\n\nДиабет заметно повышает риск сердечно-сосудистых заболеваний. Среди самых опасных осложнений специалисты называют ишемическую болезнь сердца, инфаркт миокарда, инсульт и поражение артерий нижних конечностей.\n\nВ материале не уточняется, за какой период произошли изменения в доле пациентов, которые проверяют сахар, и каким методом получены цифры. Публикация опирается на слова городских властей и интервью, а дальнейших шагов в тексте не описано. Источником сведений указана «Российская газета».",
+    "en": "Reports published on 23 December 2026 say that nine in ten people with diabetes in Moscow regularly check their blood sugar through lab tests. Previously, only half of patients monitored their glucose levels.\n\nDeputy Mayor for social affairs Anastasia Rakova said half a million Muscovites with diabetes are registered for dispensary care in the capital. The city pays for their medications, and glucose meters help them track blood glucose.\n\nIn an interview, Academy member Alexei Shabunin, director of the Botkin Moscow Scientific and Clinical Center and the city's chief surgeon, explained why capital doctors pay close attention to diabetes and how residents were persuaded to keep track of their health, even though the disease often shows no symptoms for a long time.\n\nDiabetes significantly raises the risk of cardiovascular disease. Specialists name coronary heart disease, myocardial infarction, stroke and damage to arteries in the lower limbs among the most dangerous complications.\n\nThe article does not say over what period the change occurred, or how the figures were gathered. It relies on statements from city officials and an interview, and it does not describe next steps. The original piece credits Rossiyskaya Gazeta as its source.",
+    "kk": "2026 жылдың 23 желтоқсанында жарияланған хабарларда Мәскеуде диабеті бар науқастардың тоғызы қант деңгейін үнемі анализ арқылы тексеретіні айтылған. Бұрын науқастардың тек жартысы ғана глюкоза деңгейін бақылап отырған.\n\nМәскеу мэрінің әлеуметтік мәселелер жөніндегі орынбасары Анастасия Ракова астанада диабеті бар жарты миллион тұрғын диспансерлік есепте тұрғанын айтты. Олардың дәрі-дәрмектерін қала сатып алады, ал глюкометрлер қандағы глюкозаны өлшеуге көмектеседі.\n\nРҒА академигі, С.П. Боткин атындағы Мәскеу медициналық ғылыми-клиникалық орталығының директоры әрі Мәскеудің бас хирургі Алексей Шабунин сұхбатында астана дәрігерлері диабетке неге ерекше назар аударатынын және ауру ұзақ уақыт білінбейтін болса да тұрғындарды өз денсаулығын бақылауға қалай көндіргенін түсіндірді.\n\nДиабет жүрек-қан тамырлары ауруларының қаупін айтарлықтай арттырады. Мамандар ең қауіpti асқынулар қатарына жүректің ишемиялық ауруын, миокард инфарктісін, инсультті және төменгі аяқ артерияларының зақымдалуын жатқызады.\n\nМақалада өзгерістің қай кезеңде болғаны және цифрлар қалай жиналғаны нақтыланбаған. Материал қала лауазымды тұлғаларының сөзіне және сұхбатқа негізделген, әрі кейінгі қадамдар сипатталмаған. Дереккөз ретінде «Российская газета» көрсетілген.",
+    "de": "Am 23. Dezember 2026 wurde berichtet, dass in Moskau neun von zehn Menschen mit Diabetes ihren Blutzucker regelmäßig per Laboruntersuchung kontrollieren lassen. Früher überwachte nur die Hälfte der Patienten ihre Glukosewerte.\n\nDie für Soziales zuständige Stellvertreterin des Moskauer Bürgermeisters, Anastasia Rakova, nannte eine halbe Million Hauptstädter mit Diabetes, die in der Dispensarbetreuung erfasst sind. Die Stadt finanziert die Medikamente, Glukometer helfen beim Messen des Glukosegehalts im Blut.\n\nIm Interview erläuterte der Akademiker Alexej Schabunin, Direktor des Botkin-Zentrums in Moskau und oberster Chirurg der Stadt, warum die Ärzte der Hauptstadt dem Diabetes so viel Aufmerksamkeit schenken und wie es gelang, die Bewohner zur Kontrolle zu bewegen, obwohl sich die Krankheit lange nicht bemerkbar macht.\n\nDiabetes erhöht das Risiko für Herz-Kreislauf-Erkrankungen deutlich. Fachleute zählen koronare Herzkrankheit, Herzinfarkt, Schlaganfall und Schäden an den Arterien der unteren Extremitäten zu den gefährlichsten Komplikationen.\n\nDer Beitrag nennt nicht, über welchen Zeitraum sich die Quote verändert hat und wie die Zahlen erhoben wurden. Er stützt sich auf Aussagen der Stadtverwaltung und ein Interview und beschreibt keine weiteren Schritte. Als Quelle wird die Zeitung Rossijskaja Gaseta angegeben.",
+    "es": "Según informó el 23 de diciembre de 2026 un medio ruso, nueve de cada diez pacientes con diabetes en Moscú se hacen análisis de azúcar con regularidad. Antes, solo la mitad de los enfermos seguía el nivel de glucosa.\n\nLa vicealcaldesa de Moscú para asuntos sociales, Anastasia Rakova, indicó que medio millón de moscovitas con diabetes están registrados en el seguimiento dispensarial de la capital. La ciudad compra los medicamentos para ellos y los glucómetros ayudan a medir la glucosa en sangre.\n\nEn una entrevista, el académico Alexéi Shabunin, director del Centro Científico y Clínico Botkin de Moscú y jefe de cirugía de la ciudad, explicó por qué los médicos de la capital prestan tanta atención a la diabetes y cómo lograron que los residentes vigilaran su estado, aunque la enfermedad tarda mucho en dar señales.\n\nLa diabetes aumenta notablemente el riesgo de enfermedades cardiovasculares. Los especialistas señalan como complicaciones más peligrosas la cardiopatía isquémica, el infarto de miocardio, el ictus y el daño en las arterias de las extremidades inferiores.\n\nEl texto no precisa en qué periodo se produjo el cambio ni cómo se obtuvieron las cifras. Se basa en declaraciones de las autoridades municipales y en una entrevista, y no describe próximos pasos. La fuente citada es el diario Rossiyskaya Gazeta."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Доля пациентов с диабетом в Москве, регулярно сдающих анализы на сахар",
+      "en": "Share of Moscow diabetes patients who regularly take blood sugar tests",
+      "kk": "Мәскеуде диабеті бар науқастардың қант деңгейін үнемі тексеретін үлесі",
+      "de": "Anteil der Moskauer Diabetes-Patienten, die regelmäßig Blutzuckertests machen",
+      "es": "Proporción de pacientes con diabetes en Moscú que se hacen análisis de azúcar con regularidad"
+     },
+     "v": {
+      "ru": "девять из десяти",
+      "en": "Nine in ten",
+      "kk": "Он науқастың тоғызы",
+      "de": "Neun von zehn",
+      "es": "Nueve de cada diez"
+     }
+    },
+    {
+     "k": {
+      "ru": "Пациенты с диабетом, состоящие на диспансерном учёте в Москве",
+      "en": "Moscow residents with diabetes registered for dispensary care",
+      "kk": "Мәскеуде диспансерлік есепте тұрған диабеті бар тұрғындар",
+      "de": "In Moskau in der Dispensarbetreuung erfasste Menschen mit Diabetes",
+      "es": "Residentes de Moscú con diabetes registrados en el seguimiento dispensarial"
+     },
+     "v": {
+      "ru": "полмиллиона человек",
+      "en": "Half a million people",
+      "kk": "Жарты миллион адам",
+      "de": "Eine halbe Million Menschen",
+      "es": "Medio millón de personas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nZHc_b2M9NQ",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-23",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "Исследование в Сеуле: высокое лечение, но низкое достижение целевых показателей",
+    "en": "Seoul diabetes study finds high treatment but low target attainment",
+    "kk": "Сеул зерттеуі: емдеу жоғары, бірақ мақсатты көрсеткіштерге жету төмен",
+    "de": "Studie aus Seoul: hohe Behandlungsquote, aber geringe Zielerreichung bei Diabetes",
+    "es": "Estudio en Seúl: alto nivel de tratamiento, pero bajo logro de los objetivos en diabetes"
+   },
+   "text": {
+    "ru": "Исследование в Сеуле показало, что большинство пациентов с диабетом получают лечение, но редко достигают целевых показателей.",
+    "en": "A Seoul study found that most diabetes patients receive treatment but rarely reach their target levels.",
+    "kk": "Сеулдегі зерттеу қант диабеті бар пациенттердің көпшілігі емдеу алғанымен, мақсатты деңгейге сирек жететінін көрсетті.",
+    "de": "Eine Studie aus Seoul zeigt, dass die meisten Diabetes-Patienten behandelt werden, ihre Zielwerte aber selten erreichen.",
+    "es": "Un estudio en Seúl halló que la mayoría de los pacientes con diabetes recibe tratamiento, pero rara vez alcanza sus objetivos."
+   },
+   "url": "https://bioengineer.org/seoul-diabetes-study-finds-high-treatment-low-target-attainment/",
+   "src": "Bioengineer.org",
+   "photoQuery": "medical chart clipboard clinic",
+   "local": true,
+   "photo": {
+    "id": "u_7n2suA0AmjY",
+    "url": "https://images.unsplash.com/photo-1777805865927-a6ee4c4eacb1?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8bWVkaWNhbCUyMGNoYXJ0JTIwY2xpcGJvYXJkJTIwY2xpbmljfGVufDF8MHx8fDE3OTgxMDI1OTN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sasun Bughdaryan",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/clipboard-with-stethoscope-on-a-brown-background-7n2suA0AmjY?utm_source=dia_news&utm_medium=referral",
+    "alt": "Clipboard with stethoscope on a brown background"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Исследование диабета в Сеуле, опубликованное в журнале Frontiers in Endocrinology, показало: большинство взрослых с диагнозом получают лечение, однако лишь меньшая часть леченых пациентов достигает рекомендованных уровней сахара в крови. По объединённым данным опросов о здоровье за 2013–2018 годы, 93,9% участников с диагнозом диабета принимали препараты. Среди получающих лечение у 23,0% уровень HbA1c был ниже 6,5%, а у 46,6% — ниже 7,0%.\n\nАвторы объединили три анализа. Первый опирался на Корейское национальное обследование здоровья и питания: данные шести лет по 6 125 жителям Сеула от 19 лет и старше. Второй использовал записи медицинских осмотров Службы национального медицинского страхования по жителям Сеула от 20 лет за 2009–2017 годы, чтобы оценить распространённость по районам. Третий сравнивал все 25 административных районов Сеула в 2017 году. По мнению исследователей, наборы данных дополняют друг друга, но не полностью сопоставимы.\n\nПо всему городу распространённость диабета среди взрослых жителей Сеула составила 10,2% с учётом весов выборки. Около 63,3% людей с диабетом имели врачебный диагноз; таким образом, 36,7% не знали о своём состоянии по критериям исследования. Целевые пороги HbA1c были фиксированными, а не индивидуальными: ниже 6,5% (ориентир Корейской ассоциации диабета) и ниже 7,0% (ориентир глобальных рекомендаций).\n\nВ районном анализе нескорректированная распространённость выросла с 8,4% в 2009 году до 10,6% в 2017-м, а стандартизованная по возрасту и полу оценка — с 8,0% до 8,9%. В 2017 году показатели по районам колебались от 8,1% в Сочхо-гу до 13,2% в Каннбук-гу. В исследовательской многофакторной модели из четырёх факторов только злоупотребление алкоголем значимо связывалось с распространённостью (β = 1,12; p = 0,015).\n\nРезультаты описывают прошлые закономерности в Сеуле, а не нынешнее положение дел, и не доказывают, что местный образ жизни или доходы вызвали различия между районами. Вмешательства в исследовании не проверялись; не учитывались такие факторы, как индекс массы тела, питание и доступ к медицинской помощи; часть данных получена от людей, проходивших медосмотры. Авторы отмечают, что для оценки текущей ситуации понадобились бы более свежие данные.",
+    "en": "A study of diabetes care in Seoul, published in the journal Frontiers in Endocrinology, found that treatment was widespread among adults with a diagnosis, but few treated patients reached recommended blood-sugar targets. In pooled health survey data from 2013 to 2018, 93.9% of participants with diagnosed diabetes were taking medication. Among those treated, 23.0% had HbA1c below 6.5%, and 46.6% were below 7.0%.\n\nThe researchers combined three analyses. One used the Korea National Health and Nutrition Examination Survey, pooling six years of data for 6,125 Seoul residents aged 19 or older. Another drew on National Health Insurance Service examination records for Seoul residents aged 20 or older from 2009 to 2017 to estimate prevalence by district. A third compared all 25 Seoul administrative districts in 2017. The authors note that the datasets are complementary rather than directly comparable.\n\nCitywide, survey-weighted diabetes prevalence among Seoul adults was 10.2%. About 63.3% of people with diabetes had a doctor's diagnosis, leaving 36.7% unaware of their condition under the study's definitions. The HbA1c thresholds were fixed rather than individualized: below 6.5%, cited from Korean Diabetes Association guidance, and below 7.0%, cited from global guidelines.\n\nIn the district analysis, crude prevalence rose from 8.4% in 2009 to 10.6% in 2017, while the age- and sex-standardized estimate moved from 8.0% to 8.9%. In 2017, district crude prevalence ranged from 8.1% in Seocho-gu to 13.2% in Gangbuk-gu. In an exploratory multivariable model of four district factors, only heavy drinking was significantly linked to prevalence (β = 1.12; p = 0.015).\n\nThe findings describe past patterns in Seoul, not current conditions, and they do not show that local lifestyle or income caused differences between districts. The study did not test interventions and did not adjust for factors such as body mass index, diet or healthcare access, and it relied partly on people who took part in health examinations. The authors say that assessing current conditions would require more recent data.",
+    "kk": "Сеулдағы диабетті емдеу туралы зерттеу, Frontiers in Endocrinology журналында жарияланған, диагноз қойылған ересектер арасында емнің кең таралғанын, бірақ емделушілердің азы ғана ұсынылған қант деңгейінің мақсатты көрсеткіштеріне жеткенін анықтаған. 2013–2018 жылдардағы біріктірілген денсаулық сауалнамасы деректері бойынша диабеті диагноз қойылған қатысушылардың 93,9%-ы дәрі қабылдаған. Емделушілер арасында HbA1c 6,5%-дан төмен 23,0%-да, ал 7,0%-дан төмен 46,6%-да болған.\n\nЗерттеушілер үш талдауды біріктірді. Біреуі Корея ұлттық денсаулық және тамақтану сауалнамасына (KNHANES) сүйенді: Сеул тұрғындарынан 19 жас және одан үлкен 6 125 адамның алты жылдық деректері біріктірілді. Екіншісі 2009–2017 жылдардағы Ұлттық денсаулық сақтау сақтандыру қызметінің (NHIS) тексеру жазбаларын пайдаланып, әр ауданның таралуын бағалады. Үшіншісі 2017 жылы Сеулдің 25 әкімшілік ауданын салыстырды. Авторлар деректер жиынтықтары бір-бірін толықтырады, бірақ тікелей салыстырылмайды деп атап өтеді.\n\nҚала бойынша Сеул ересектері арасындағы диабеттің таралуы сауалнама салмағымен есептегенде 10,2% болған. Диабеті бар адамдардың шамамен 63,3%-ы дәрігер диагнозын алған, яғни зерттеу анықтамалары бойынша 36,7% өз жағдайын білмеген. HbA1c шектері жеке мақсаттардың орнына бекітілген мәндер болды: Корей диабет қауымдастығының нұсқауына сілтеме жасалған 6,5%-дан төмен және жаһандық нұсқауларға сілтеме жасалған 7,0%-дан төмен.\n\nАудандық талдауда шикі таралу 2009 жылғы 8,4%-дан 2017 жылы 10,6%-ға дейін өсті, ал жасы мен жынысы бойынша стандартталған көрсеткіш 8,0%-дан 8,9%-ға дейін көтерілді. 2017 жылы аудандар бойынша шикі таралу Сочхо-гуда 8,1%-дан Каннбук-гуда 13,2%-ға дейін болды. Төрт факторлы зерттеушілік көпфакторлы модельде тек артық алкогольдік ішімдік ішу таралумен елеулі байланысты болды (β = 1,12; p = 0,015).\n\nНәтижелер Сеулдегі өткен заңдылықтарды сипаттайды, қазіргі жағдайды емес, және жергілікті өмір салты немесе табыс аудандар арасындағы айырмашылықтарға себеп болғанын дәлелдемейді. Зерттеуде араласу шаралары сыналмады; дене салмағы индексі, тамақтану және медициналық көмекке қолжетімділік сияқты факторлар ескерілмеген, ал деректердің бір бөлігі денсаулық тексеруінен өткен адамдардан алынған. Авторлардың айтуынша, қазіргі жағдайды бағалау үшін жаңартылған деректер қажет.",
+    "de": "Eine in der Fachzeitschrift Frontiers in Endocrinology veröffentlichte Studie zur Diabetesversorgung in Seoul ergab, dass die Behandlung bei diagnostizierten Erwachsenen weit verbreitet ist, aber nur wenige Behandelte die empfohlenen Blutzuckerzielwerte erreichen. In zusammengefassten Gesundheitsbefragungsdaten von 2013 bis 2018 nahmen 93,9 % der Teilnehmenden mit diagnostiziertem Diabetes Medikamente ein. Unter den Behandelten lag der HbA1c bei 23,0 % unter 6,5 % und bei 46,6 % unter 7,0 %.\n\nDie Forschenden kombinierten drei Analysen. Eine stützte sich auf die Korea National Health and Nutrition Examination Survey mit sechs zusammengefassten Erhebungsjahren und 6.125 Einwohnern Seouls ab 19 Jahren. Eine weitere nutzte Untersuchungsdaten der nationalen Krankenversicherung (NHIS) für Seouler ab 20 Jahren von 2009 bis 2017, um die Prävalenz je Bezirk zu schätzen. Eine dritte verglich alle 25 Verwaltungsbezirke Seouls im Jahr 2017. Die Autorinnen und Autoren betonen, dass sich die Datensätze ergänzen, aber nicht direkt vergleichbar sind.\n\nStadtweit lag die gewichtete Diabetesprävalenz bei Erwachsenen in Seoul bei 10,2 %. Rund 63,3 % der Menschen mit Diabetes waren ärztlich diagnostiziert; damit blieben 36,7 % nach den Studiendefinitionen ohne Kenntnis ihres Zustands. Die HbA1c-Schwellen waren feste Werte statt individueller Ziele: unter 6,5 % gemäß der Korean Diabetes Association und unter 7,0 % gemäß globalen Leitlinien.\n\nIn der Bezirksanalyse stieg die ungewichtete Prävalenz von 8,4 % (2009) auf 10,6 % (2017), während der alters- und geschlechtsstandardisierte Wert von 8,0 % auf 8,9 % kletterte. 2017 reichten die Bezirkswerte von 8,1 % in Seocho-gu bis 13,2 % in Gangbuk-gu. In einem explorativen multivariablen Modell mit vier Faktoren hing nur starker Alkoholkonsum signifikant mit der Prävalenz zusammen (β = 1,12; p = 0,015).\n\nDie Ergebnisse beschreiben frühere Muster in Seoul, nicht die heutige Lage, und sie belegen nicht, dass lokale Lebensstil- oder Einkommensunterschiede die Unterschiede zwischen den Bezirken verursachten. Interventionen wurden nicht getestet; Faktoren wie Body-Mass-Index, Ernährung und Zugang zur Gesundheitsversorgung flossen nicht ein, und ein Teil der Daten stammt von Personen, die an Untersuchungen teilnahmen. Für eine Einschätzung der aktuellen Situation wären laut den Autoren neuere Daten nötig.",
+    "es": "Un estudio sobre la atención de la diabetes en Seúl, publicado en la revista Frontiers in Endocrinology, halló que el tratamiento está muy extendido entre los adultos con diagnóstico, pero pocos pacientes tratados alcanzan los objetivos recomendados de azúcar en sangre. En datos combinados de encuestas de salud de 2013 a 2018, el 93,9 % de los participantes con diabetes diagnosticada tomaba medicación. Entre los tratados, el 23,0 % tenía una HbA1c inferior al 6,5 % y el 46,6 %, inferior al 7,0 %.\n\nLos investigadores combinaron tres análisis. Uno utilizó la Encuesta Nacional Coreana de Salud y Nutrición, con datos agrupados de seis años de 6.125 residentes de Seúl de 19 años o más. Otro se basó en registros de exámenes del Servicio Nacional de Seguro de Salud para residentes de Seúl de 20 años o más entre 2009 y 2017, con el fin de estimar la prevalencia por distrito. Un tercero comparó los 25 distritos administrativos de Seúl en 2017. Los autores señalan que los conjuntos de datos son complementarios, no directamente comparables.\n\nEn toda la ciudad, la prevalencia ponderada de diabetes entre los adultos de Seúl fue del 10,2 %. Alrededor del 63,3 % de las personas con diabetes tenía un diagnóstico médico, lo que deja al 36,7 % sin conocer su condición según las definiciones del estudio. Los umbrales de HbA1c fueron fijos, no individualizados: por debajo del 6,5 %, según la guía de la Asociación Coreana de Diabetes, y por debajo del 7,0 %, según guías globales.\n\nEn el análisis por distritos, la prevalencia bruta subió del 8,4 % en 2009 al 10,6 % en 2017, mientras que la cifra estandarizada por edad y sexo pasó del 8,0 % al 8,9 %. En 2017, la prevalencia bruta por distrito varió entre el 8,1 % en Seocho-gu y el 13,2 % en Gangbuk-gu. En un modelo multivariable exploratorio con cuatro factores, solo el consumo intensivo de alcohol se asoció significativamente con la prevalencia (β = 1,12; p = 0,015).\n\nLos hallazgos describen patrones pasados en Seúl, no la situación actual, y no demuestran que el estilo de vida o los ingresos locales causen las diferencias entre distritos. El estudio no evaluó intervenciones y no incluyó factores como el índice de masa corporal, la dieta o el acceso a la atención sanitaria; parte de los datos procede de personas que participaron en exámenes de salud. Según los autores, evaluar la situación actual requeriría datos más recientes."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Доля получающих лечение среди people с диагнозом диабета (2013–2018, объединённые данные опросов)",
+      "en": "Share of diagnosed diabetes participants receiving medication (pooled survey, 2013–2018)",
+      "kk": "Диабеті диагноз қойылған қатысушылардың дәрі қабылдау үлесі (2013–2018, біріктірілген сауалнама)",
+      "de": "Anteil der Teilnehmenden mit diagnostiziertem Diabetes, die Medikamente erhalten (gepoolte Befragung, 2013–2018)",
+      "es": "Proporción de participantes con diabetes diagnosticada que reciben medicación (encuesta agrupada, 2013–2018)"
+     },
+     "v": {
+      "ru": "93,9%",
+      "en": "93.9%",
+      "kk": "93,9%",
+      "de": "93,9 %",
+      "es": "93,9 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Доля леченых с HbA1c ниже 6,5%",
+      "en": "Share of treated participants with HbA1c below 6.5%",
+      "kk": "HbA1c 6,5%-дан төмен емделушілердің үлесі",
+      "de": "Anteil der Behandelten mit HbA1c unter 6,5 %",
+      "es": "Proporción de tratados con HbA1c inferior al 6,5 %"
+     },
+     "v": {
+      "ru": "23,0%",
+      "en": "23.0%",
+      "kk": "23,0%",
+      "de": "23,0 %",
+      "es": "23,0 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Нескорректированная распространённость диабета в Сеуле в 2017 году",
+      "en": "Crude diabetes prevalence across Seoul in 2017",
+      "kk": "Сеулдегі диабеттің шикі таралуы, 2017 жыл",
+      "de": "Ungewichtete Diabetesprävalenz in Seoul im Jahr 2017",
+      "es": "Prevalencia bruta de diabetes en Seúl en 2017"
+     },
+     "v": {
+      "ru": "10,6%",
+      "en": "10.6%",
+      "kk": "10,6%",
+      "de": "10,6 %",
+      "es": "10,6 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nFJRP29jPTU",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-23",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "Новое исследование подтверждает связь между воздействием пестицидов и диабетом",
+    "en": "Study reinforces link between pesticide exposure and diabetes",
+    "kk": "Жаңа зерттеу пестицидтерге ұшырау мен қант диабеті арасындағы байланысты растайды",
+    "de": "Studie bestätigt Zusammenhang zwischen Pestizidbelastung und Diabetes",
+    "es": "Un estudio refuerza la relación entre la exposición a pesticidas y la diabetes"
+   },
+   "text": {
+    "ru": "Исследование подтверждает связь между контактом с пестицидами и риском диабета.",
+    "en": "A study reinforces the link between pesticide exposure and the risk of diabetes.",
+    "kk": "Зерттеу пестицидтермен байланыс пен қант диабетінің қаупі арасындағы байланысты растайды.",
+    "de": "Eine Studie bestätigt den Zusammenhang zwischen Pestizidkontakt und dem Diabetesrisiko.",
+    "es": "Un estudio confirma la relación entre la exposición a pesticidas y el riesgo de diabetes."
+   },
+   "url": "https://beyondpesticides.org/dailynewsblog/2026/12/study-reinforces-pesticide-exposure-link-to-diabetes/",
+   "src": "Beyond Pesticides",
+   "photoQuery": "agricultural field crop sprayer",
+   "photo": {
+    "id": "u_ch1kOhA5_XM",
+    "url": "https://images.unsplash.com/photo-1655130944329-b3a63166f6b5?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8YWdyaWN1bHR1cmFsJTIwZmllbGQlMjBjcm9wJTIwc3ByYXllcnxlbnwxfDB8fHwxNzk4MTAyNTk1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "James Baltz",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-few-farm-machines-in-a-field-ch1kOhA5_XM?utm_source=dia_news&utm_medium=referral",
+    "alt": "a few farm machines in a field"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "23 декабря 2026 года издание Beyond Pesticides сообщило об исследовании, опубликованном в журнале International Journal of Environmental Research and Public Health. Авторы установили, что у работников, применяющих пестициды, уровень глюкозы натощак заметно выше у участников с диабетом, а также у тех, у кого диабет сочетается с гипертонией.\n\nВ исследование включали людей старше 21 года, у которых диабет 2 типа и/или гипертония были диагностированы не менее чем шесть месяцев назад. Анализ опирался на данные базы Agricultural Health Study, которую в 1993 году создали Национальный институт рака и Национальный институт наук о здоровье окружающей среды.\n\nПо данным статьи, результаты указывают на больший риск диабета при воздействии хлорорганических, фосфорорганических и карбаматных инсектицидов, фенокси- и других гербицидов, а также фумиганта «четыреххлористый углерод/дисульфид».\n\nВ материале отмечается, что сельскохозяйственные рабочие и иммигрантские сообщества несут непропорционально большие последствия воздействия пестицидов, включая нарушения обмена веществ, такие как диабет. Также упоминается отдельное исследование в журнале Toxics: хроническое воздействие фосфорорганических пестицидов связывали с метаболическим синдромом у сельскохозяйственных рабочих, а этот синдром тесно связан с диабетом 2 типа.",
+    "en": "On December 23, 2026, Beyond Pesticides reported on a study published in the International Journal of Environmental Research and Public Health. The authors found that pesticide applicators had markedly higher fasting blood glucose levels among participants with diabetes, and among those with diabetes combined with hypertension.\n\nEligible participants were over 21 years old and had been diagnosed with type 2 diabetes and/or hypertension for at least six months. The analysis drew on the Agricultural Health Study database, which the National Cancer Institute and the National Institute of Environmental Health Sciences set up in 1993.\n\nAccording to the article, the results point to a greater diabetes risk linked to exposure to organochlorine, organophosphate and carbamate insecticides, phenoxy and other herbicides, and the fumigant carbon tetrachloride/disulfide.\n\nThe article notes that farmworkers and immigrant communities bear a disproportionate burden from pesticide exposure, including metabolic conditions such as diabetes. It also cites a separate study in the journal Toxics, which linked chronic exposure to organophosphorus pesticides with metabolic syndrome in farmworkers, a condition strongly tied to type 2 diabetes.",
+    "kk": "2026 жылғы 23 желтоқсанда Beyond Pesticides басылымы International Journal of Environmental Research and Public Health журналында жарияланған зерттеу туралы хабарлады. Зерттеушілер пестицид қолданушыларда қант диабеті бар қатысушылардың, сондай-ақ диабеті мен гипертониясы қатар жүретіндердің ашқарнындағы глюкоза деңгейі айтарлықтай жоғары екенін анықтады.\n\nЗерттеуге 21 жастан асқан, 2 типті қант диабеті және/немесе гипертония диагнозы кем дегенде алты ай бұрын қойылған адамдар қатысты. Талдау 1993 жылы Ұлттық онкологиялық институт пен Ұлттық қоршаған орта денсаулығы ғылымдары институты іске қосқан Agricultural Health Study деректер базасына негізделді.\n\nМақалада көрсетілгендей, нәтижелер хлорорганикалық, фосфорорганикалық және карбаматты инсектицидтерге, фенокси және басқа гербицидтерге, сондай-ақ «көміртек тетрахлориді/дисульфиді» фумигантына ұшырау диабет қаупінің артуымен байланысты екенін көрсетеді.\n\nМатериалда ауыл шаруашылығы жұмысшылары мен көші-қон қауымдастықтары пестицидтердің әсерін басқаларға қарағанда көбірек көретіні, соның ішінде қант диабеті сияқты зат алмасу бұзылыстары туралы айтылады. Сондай-ақ Toxics журналындағы бөлек зерттеу еске алынады: ұзақ уақыт фосфорорганикалық пестицидтерге ұшырау ауыл шаруашылығы жұмысшыларында метаболикалық синдроммен байланыстырылған, ал бұл синдром 2 типті диабетпен тығыз байланысты.",
+    "de": "Am 23. Dezember 2026 berichtete Beyond Pesticides über eine Studie, die im International Journal of Environmental Research and Public Health veröffentlicht wurde. Die Forschenden stellten fest, dass Pestizidanwender mit Diabetes sowie mit Diabetes und Bluthochdruck deutlich höhere Nüchternblutglukosewerte aufweisen.\n\nEingeschlossen wurden Personen über 21 Jahre, bei denen seit mindestens sechs Monaten Typ-2-Diabetes und/oder Bluthochdruck diagnostiziert worden war. Die Auswertung stützte sich auf die Datenbank der Agricultural Health Study, die 1993 vom National Cancer Institute und vom National Institute of Environmental Health Sciences eingerichtet wurde.\n\nLaut dem Bericht deuten die Ergebnisse auf ein höheres Diabetesrisiko bei Kontakt mit chlororganischen, organophosphathaltigen und carbamathaltigen Insektiziden, Phenoxy- und anderen Herbiziden sowie dem Fumigans Kohlenstofftetrachlorid/-disulfid hin.\n\nDer Artikel hebt hervor, dass Landarbeitende und Einwanderergemeinschaften unverhältnismäßig stark von Pestizidbelastung und Stoffwechselfolgen wie Diabetes betroffen sind. Außerdem wird eine weitere Studie in der Zeitschrift Toxics genannt, die chronische Exposition gegenüber organophosphorhaltigen Pestiziden mit dem metabolischen Syndrom bei Landarbeitenden in Verbindung bringt; dieses ist eng mit Typ-2-Diabetes verknüpft.",
+    "es": "El 23 de diciembre de 2026, Beyond Pesticides informó sobre un estudio publicado en la revista International Journal of Environmental Research and Public Health. Los investigadores hallaron que los aplicadores de pesticidas presentan niveles de glucosa en ayunas notablemente más altos en los participantes con diabetes, y en quienes tienen diabetes combinada con hipertensión.\n\nPodían participar personas mayores de 21 años a las que se había diagnosticado diabetes tipo 2 y/o hipertensión durante al menos seis meses. El análisis se basó en la base de datos del Agricultural Health Study, creada en 1993 por el Instituto Nacional del Cáncer y el Instituto Nacional de Ciencias de la Salud Ambiental.\n\nSegún el artículo, los resultados apuntan a un mayor riesgo de diabetes asociado con la exposición a insecticidas organoclorados, organofosforados y carbamatos, a herbicidas fenoxi y otros, y al fumigante tetracloruro/disulfuro de carbono.\n\nEl texto señala que los trabajadores agrícolas y las comunidades inmigrantes sufren de forma desproporcionada los efectos de la exposición a pesticidas, incluidos problemas metabólicos como la diabetes. También menciona un estudio en la revista Toxics que vincula la exposición crónica a pesticidas organofosforados con el síndrome metabólico en trabajadores agrícolas, una condición fuertemente ligada a la diabetes tipo 2."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Возрастной критерий участников",
+      "en": "Participant age criterion",
+      "kk": "Қатысушылардың жас шегі",
+      "de": "Altersgrenze der Teilnehmenden",
+      "es": "Criterio de edad de los participantes"
+     },
+     "v": {
+      "ru": "Старше 21 года",
+      "en": "Over 21 years old",
+      "kk": "21 жастан асқан",
+      "de": "Über 21 Jahre",
+      "es": "Mayores de 21 años"
+     }
+    },
+    {
+     "k": {
+      "ru": "Срок диагноза для включения",
+      "en": "Diagnosis duration required for inclusion",
+      "kk": "Қосылу үшін диагноз қойылған мерзім",
+      "de": "Erforderliche Dauer der Diagnose für die Aufnahme",
+      "es": "Tiempo de diagnóstico requerido para la inclusión"
+     },
+     "v": {
+      "ru": "Не менее шести месяцев",
+      "en": "At least six months",
+      "kk": "Кем дегенде алты ай",
+      "de": "Mindestens sechs Monate",
+      "es": "Al menos seis meses"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nkpVP29jPTU",
+   "cat": "approval",
+   "stage": "launch",
+   "date": "2026-12-23",
+   "added": "2026-12-24T08:56:10.948Z",
+   "title": {
+    "ru": "Новое лекарство от диабета и ожирения появится в России до конца 2026 года",
+    "en": "New diabetes and obesity drug to appear in Russia by end of 2026",
+    "kk": "Қант диабеті мен семіздікке қарсы жаңа дәрі 2026 жылдың соңына дейін Ресейде пайда болады",
+    "de": "Neues Diabetes- und Adipositas-Medikament soll bis Ende 2026 in Russland erhältlich sein",
+    "es": "Un nuevo medicamento para la diabetes y la obesidad llegará a Rusia antes de finales de 2026"
+   },
+   "text": {
+    "ru": "Сообщается, что новый препарат для лечения диабета и ожирения появится в России до конца 2026 года.",
+    "en": "Reports say a new medicine for diabetes and obesity will become available in Russia by the end of 2026.",
+    "kk": "Хабарламада қант диабеті мен семіздікті емдеуге арналған жаңа дәрі 2026 жылдың соңына дейін Ресейде пайда болатыны айтылады.",
+    "de": "Berichten zufolge wird ein neues Medikament gegen Diabetes und Adipositas bis Ende 2026 in Russland verfügbar sein.",
+    "es": "Según informes, un nuevo medicamento para la diabetes y la obesidad estará disponible en Rusia antes de finales de 2026."
+   },
+   "url": "https://360.ru/news/zdorove/novoe-lekarstvo-ot-diabeta-i-ozhirenija-pojavitsja-v-rossii-do-kontsa-2026-goda/",
+   "src": "360.ru",
+   "photoQuery": "pharmaceutical pills blister pack",
+   "local": true,
+   "photo": {
+    "id": "u_4W-cqCMZdOg",
+    "url": "https://images.unsplash.com/photo-1789983361998-1cf433741217?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTF8fHBoYXJtYWNldXRpY2FsJTIwcGlsbHMlMjBibGlzdGVyJTIwcGFja3xlbnwxfDB8fHwxNzk4MTAyNTk4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Miles Burke",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/blister-packs-with-white-pills-4W-cqCMZdOg?utm_source=dia_news&utm_medium=referral",
+    "alt": "Two silver blister packs with white pills on a grey surface"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Новый российский препарат для лечения ожирения и сахарного диабета второго типа, по сообщению пресс-службы биофармацевтической компании «Промомед», поступит в аптеки до конца декабря 2026 года. Препарат назвали «Экзетта», его действующее вещество — тирзепатид.\n\nПроизводитель предусмотрел шесть дозировок — от 2,5 до 15 миллиграммов — и выбрал формат многодозовой шприц-ручки. Компания рассчитывает, что в течение января 2027 года лекарство станет доступно во всех регионах России.\n\nВыход нового средства происходит на фоне роста спроса на препараты от диабета и ожирения. По данным Центра развития перспективных технологий, которые приводит РИА «Новости», с января по октябрь 2026 года в стране продали 13,6 миллиона упаковок отечественных средств на основе семаглутида и тирзепатида.\n\nСроки опираются на планы производителя, поэтому реальная доступность препарата будет зависеть от того, выполнятся ли эти планы. Объём продаж относится к уже выпускаемым отечественным препаратам, так что новинка выходит на рынок, где такие лекарства и так расходятся большими партиями.",
+    "en": "A new Russian medicine for obesity and type 2 diabetes is expected to reach pharmacies in Russia by the end of December 2026, according to the press service of the biopharmaceutical company Promomed. The product is called Exetta, and its active ingredient is tirzepatide.\n\nThe manufacturer has planned six dosage strengths, from 2.5 mg to 15 mg, and has chosen a multi-dose pen injector format. The company expects the drug to be available in all Russian regions during January 2027.\n\nThe launch comes amid rising demand for diabetes and obesity medicines in Russia. According to data from the Center for Advanced Technology Development, cited by RIA Novosti, 13.6 million packs of domestic semaglutide- and tirzepatide-based drugs were sold between January and October 2026.\n\nThe timeline rests on the manufacturer's plans, so actual availability depends on whether those plans hold. The sales figure covers domestic drugs based on tirzepatide and semaglutide, so the new product enters a market where such medicines already sell in large numbers.",
+    "kk": "Семіздік пен 2-типті қант диабетін емдеуге арналған жаңа ресейлік препарат 2026 жылдың соңына дейін дәріханаларға түседі деп «Промомед» биофармацевтикалық компаниясының баспасөз қызметі хабарлады. Препараттың атауы — «Экзетта», белсенді заты — тирзепатид.\n\nӨндіруші алты дозалану нұсқасын жоспарлаған: 2,5 миллиграммнан 15 миллиграммға дейін, және көп дозалы шприц-қалам пішімін таңдаған. Компания 2027 жылдың қаңтар айы ішінде препараттың Ресейдің барлық өңірлерінде қолжетімді болуын күтеді.\n\nБұл шығарылым Ресейде диабет пен семіздікке арналған дәрілерге сұраныс өсіп тұрған кезеңде жүзеге асып отыр. РИА «Новости» таратқан «Перспективалық технологияларды дамыту орталығы» деректеріне сәйкес, 2026 жылдың қаңтарынан қазанына дейін елде семаглутид және тирзепатид негізіндегі отандық препараттардың 13,6 миллион орамы сатылған.\n\nМерзімдер өндірушінің жоспарларына сүйенеді, сондықтан препараттың нақты қолжетімділігі осы жоспарлардың орындалуына байланысты. Сатылым көрсеткіші қазірдің өзінде шығарылып жатқан отандық препараттарға қатысты, сондықтан жаңа өнім мұндай дәрілер үлкен көлемде сатылатын нарыққа шығады.",
+    "de": "Ein neues russisches Arzneimittel zur Behandlung von Adipositas und Typ-2-Diabetes soll laut der Pressestelle des Biopharmaunternehmens Promomed bis Ende Dezember 2026 in Apotheken erhältlich sein. Das Präparat trägt den Namen „Exetta“, sein Wirkstoff ist Tirzepatid.\n\nDer Hersteller hat sechs Dosierungen von 2,5 mg bis 15 mg vorgesehen und sich für einen Mehrdosen-Pen entschieden. Das Unternehmen rechnet damit, dass das Medikament im Januar 2027 in allen Regionen Russlands verfügbar ist.\n\nDie Markteinführung fällt in eine Zeit wachsender Nachfrage nach Arzneimitteln gegen Diabetes und Adipositas in Russland. Laut Daten des Zentrums für die Entwicklung moderner Technologien, zitiert von RIA Novosti, wurden von Januar bis Oktober 2026 13,6 Millionen Packungen inländischer Präparate auf Basis von Semaglutid und Tirzepatid verkauft.\n\nDer Zeitplan beruht auf den Plänen des Herstellers; ob die Verfügbarkeit tatsächlich zu den genannten Terminen erreicht wird, hängt davon ab, ob diese Pläne eingehalten werden. Die Verkaufszahl betrifft bereits erhältliche inländische Produkte, sodass das neue Mittel in einen Markt mit bereits hohen Absatzmengen eintritt.",
+    "es": "Un nuevo medicamento ruso para la obesidad y la diabetes tipo 2 llegará a las farmacias de Rusia antes de finales de diciembre de 2026, según informó el servicio de prensa de la compañía biofarmacéutica Promomed. El fármaco se llama Exetta y su principio activo es la tirzepatida.\n\nEl fabricante ha previsto seis dosis, de 2,5 mg a 15 mg, y ha optado por un formato de pluma inyectora multidosis. La empresa calcula que el producto estará disponible en todas las regiones de Rusia durante enero de 2027.\n\nEl lanzamiento se produce en un momento de creciente demanda de medicamentos para la diabetes y la obesidad en Rusia. Según datos del Centro para el Desarrollo de Tecnologías Avanzadas, citados por RIA Novosti, entre enero y octubre de 2026 se vendieron 13,6 millones de envases de fármacos nacionales basados en semaglutida y tirzepatida.\n\nEl calendario depende de los planes del fabricante, por lo que la disponibilidad real dependerá de que esos planes se cumplan. La cifra de ventas corresponde a productos nacionales ya comercializados, de modo que el nuevo medicamento entra en un mercado donde estos fármacos ya se venden en grandes volúmenes."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Дозировки препарата «Экзетта»",
+      "en": "Exetta dosage strengths",
+      "kk": "«Экзетта» препаратының дозалары",
+      "de": "Dosierungen von Exetta",
+      "es": "Dosis de Exetta"
+     },
+     "v": {
+      "ru": "Шесть дозировок от 2,5 до 15 мг",
+      "en": "Six dosage strengths, from 2.5 mg to 15 mg",
+      "kk": "Алты доза, 2,5 мг-нан 15 мг-ға дейін",
+      "de": "Sechs Dosierungen von 2,5 mg bis 15 mg",
+      "es": "Seis dosis, de 2,5 mg a 15 mg"
+     }
+    },
+    {
+     "k": {
+      "ru": "Продажи отечественных препаратов на основе семаглутида и тирзепатида",
+      "en": "Sales of domestic semaglutide- and tirzepatide-based drugs",
+      "kk": "Семаглутид және тирзепатид негізіндегі отандық препараттардың сатылымы",
+      "de": "Verkauf inländischer Semaglutid- und Tirzepatid-Präparate",
+      "es": "Ventas de fármacos nacionales basados en semaglutida y tirzepatida"
+     },
+     "v": {
+      "ru": "13,6 миллиона упаковок с января по октябрь 2026 года",
+      "en": "13.6 million packs, January to October 2026",
+      "kk": "2026 жылдың қаңтарынан қазанына дейін 13,6 миллион орам",
+      "de": "13,6 Millionen Packungen, Januar bis Oktober 2026",
+      "es": "13,6 millones de envases, de enero a octubre de 2026"
+     }
+    }
+   ]
+  },
   {
    "id": "nlUVT9vYz01",
    "cat": "community",
@@ -364,7 +1292,7 @@ const DIA_NEWS={
     "alt": "a person holding an insulin injection"
    },
    "photoV": 2,
-   "bodyTries": 1
+   "bodyTries": 2
   },
   {
    "id": "nZGUj9vYz01",
@@ -391,7 +1319,7 @@ const DIA_NEWS={
    "photoQuery": "glucose sensor device",
    "local": true,
    "photoTried": true,
-   "bodyTries": 1
+   "bodyTries": 2
   },
   {
    "id": "nnRCP29jPTU",
@@ -1655,878 +2583,6 @@ const DIA_NEWS={
    ]
   },
   {
-   "id": "nVGc_b2M9NQ",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-21",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "Препарат от диабета может защищать от инфаркта и инсульта",
-    "en": "Diabetes drug may protect against heart attack and stroke",
-    "kk": "Диабетке арналған препарат инфаркт пен инсультten қорғауы мүмкiн",
-    "de": "Diabetesmedikament könnte vor Herzinfarkt und Schlaganfall schützen",
-    "es": "Un fármaco para la diabetes podría proteger frente al infarto y el ictus"
-   },
-   "text": {
-    "ru": "Новые данные указывают, что лекарство от диабета может снижать риск инфаркта и инсульта.",
-    "en": "New findings suggest a diabetes drug may reduce the risk of heart attack and stroke.",
-    "kk": "Жаңа деректер диабетке арналған препарат инфаркт пен инсульт қаупiн азайтуы мүмкiн екенiн көрсетедi.",
-    "de": "Neue Befunde deuten darauf hin, dass ein Diabetesmedikament das Risiko für Herzinfarkt und Schlaganfall senken kann.",
-    "es": "Nuevos datos sugieren que un fármaco para la diabetes puede reducir el riesgo de infarto y de ictus."
-   },
-   "url": "https://poisknews.ru/zdorove/lekarstvo-ot-diabeta-okazalos-sposobno-zashhishhat-ot-infarkta-i-insulta/",
-   "src": "новости науки и техники",
-   "photoQuery": "heart health cardiology stethoscope",
-   "photo": {
-    "id": "u_2nV0wnVubAA",
-    "url": "https://images.unsplash.com/photo-1690785884403-2bff26562857?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTF8fGhlYXJ0JTIwaGVhbHRoJTIwY2FyZGlvbG9neSUyMHN0ZXRob3Njb3BlfGVufDF8MHx8fDE3OTc5MzAwMzl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Marek Studzinski",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-stethoscope-with-a-heart-on-top-of-it-2nV0wnVubAA?utm_source=dia_news&utm_medium=referral",
-    "alt": "a stethoscope with a heart on top of it"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Исследователи Мичиганского университета изучили, почему сотаглифлозин, относительно новый препарат от диабета, похоже, снижает риск инфаркта и инсульта. Результаты опубликованы в журнале The Journal of Clinical Investigation. Диабет второго типа заметно повышает риск сердечно-сосудистых болезней, а у людей, принимавших препарат, помимо контроля сахара в крови, отмечалось меньше инфарктов и инсультов.\n\nЧтобы найти причину, учёные провели опыты на мышах и на образцах человеческой крови. Оказалось, что препарат сдерживает избыточную активность тромбоцитов — мелких клеточных фрагментов, которые помогают остановить кровотечение. Если тромбоциты становятся слишком активными и слипаются, образуются тромбы, перекрывающие кровоток. Сотаглифлозин сравнили с эмпаглифлозином: оба блокируют белки, участвующие в обратном всасывании глюкозы, но эмпаглифлозин действует на один тип таких белков, в основном в почках, а сотаглифлозин — на два типа, в том числе в других тканях.\n\nРазница оказалась большой. У мышей с повреждёнными сосудами сотаглифлозин уменьшал образование тромбов примерно на 60%, эмпаглифлозин — лишь на 5–10%. В человеческой крови сотаглифлозин снижал активность тромбоцитов у здоровых добровольцев и у людей с диабетом второго типа, а у второго препарата заметного эффекта не нашли. Когда у мышей из тромбоцитов удалили один из белков, на который действует сотаглифлозин, тромбообразование сократилось на 40% — меньше, чем от самого препарата, поэтому, возможно, для максимального эффекта нужно блокировать оба типа белков. Не исключено и действие на клетки стенок сосудов.\n\nМеханизм действия учёные пока понимают не до конца. Авторы считают, что сотаглифлозин может стать перспективным способом предотвращать опасные тромбы без роста риска кровотечений, над чем исследователи бьются уже несколько десятилетий. В будущем препарат потенциально могут испытать у людей без диабета, в том числе при мерцательной аритмии и хронической болезни почек, но для этого нужны дополнительные исследования.",
-    "en": "Researchers from the University of Michigan examined why sotagliflozin, a relatively new diabetes drug, appears to lower the risk of heart attacks and strokes. The findings were published in The Journal of Clinical Investigation. Type 2 diabetes markedly raises the risk of cardiovascular disease, and people taking the drug showed fewer heart attacks and strokes in addition to better blood sugar control.\n\nTo find the reason, the scientists ran experiments on mice and on samples of human blood. The drug was found to hold back excessive activity of platelets, small cell fragments that help stop bleeding. When platelets become too active and clump together, clots can form and block blood flow. The team compared sotagliflozin with empagliflozin. Both block proteins involved in reabsorbing glucose, but empagliflozin acts on only one type, mainly in the kidneys, while sotagliflozin acts on two types, including in other tissues.\n\nThe difference was large. In mice with damaged blood vessels, sotagliflozin reduced clot formation by about 60%, while empagliflozin reduced it by only 5–10%. In human blood, sotagliflozin lowered platelet activity in healthy volunteers and in people with type 2 diabetes, whereas the other drug showed no noticeable effect. When one of the proteins targeted by sotagliflozin was removed from mouse platelets, clot formation fell by 40%, less than the drug itself achieved, so blocking both protein types may be needed for the strongest effect. An effect on the cells lining blood vessels cannot be ruled out.\n\nThe scientists do not yet fully understand how the drug works. The authors believe sotagliflozin could become a promising way to prevent dangerous clots without increasing the risk of bleeding, a problem researchers have pursued for several decades. In the future, the drug could potentially be tested in people without diabetes, including those with atrial fibrillation and chronic kidney disease, but additional studies are needed first.",
-    "kk": "Мичиган университетінің зерттеушілері салыстырмалы түрде жаңа диабетке қарсы препарат сотаглифлозиннің инфаркт пен инсульт қаупін неге азайтатынын зерттеді. Нәтижелері The Journal of Clinical Investigation журналында жарияланды. 2 типті диабет жүрек-қан тамыр ауруларының қаупін едәуір арттырады; препаратты қабылдаған адамдарда қант деңгейі бақыланумен қатар инфаркт пен инсульт жағдайлары азырақ байқалған.\n\nСебебін анықтау үшін ғалымдар тышқандарда және адам қанының үлгілерінде тәжірибе жасады. Препарат қанның ағуын тоқтатуға көмектесетін ұсақ жасуша бөлшектері — тромбоциттердің artық белсенділігін тежейтіні анықталды. Тромбоциттер тым белсенді болып, бір-біріне жабысқанда, қан ағымын бөгейтін тромбтар пайда болуы мүмкін. Топ сотаглифлозинді эмпаглифлозинмен салыстырды: екеуі де глюкозаның кері сорылуына қатысатын ақуыздарды блоктайды, бірақ эмпаглифлозин мұндай ақуыздың бір түрімен, негізінен бүйректе әрекет етеді, ал сотаглифлозин екі түрімен, соның ішінде басқа тіндерде де жұмыс істейді.\n\nАйырмашылық елеулі болды. Қан тамырлары зақымдалған тышқандарда сотаглифлозин тромб түзілуін шамамен 60%-ға азайтты, ал эмпаглифлозин — тек 5–10%-ға. Адам қанында да сотаглифлозин сау ерікті адамдарда және 2 типті диабеті бар адамдарда тромбоциттердің белсенділігін төмендетті, ал екінші препаратта байқалarlyқ әсер табылмады. Тышқандардың тромбоциттерінен сотаглифлозин әсер ететін ақуыздың бірін алып тастағанда, тромб түзілуі 40%-ға азайды — бұл препараттың өзінен аз, сондықтан ең жоғары нәтиже үшін екі ақуыз түрін де блоктау қажет болуы мүмкін. Қан тамырларының қабырғасын жабатын жасушаларға әсер ету мүмкіндігі де жоққа шығарылмайды.\n\nПрепараттың әрекет механизмі әлі толық түсінілмеген. Авторлардың пікірінде, сотаглифлозин қан кету қаупін арттырмай, қауіпті тромбтың алдын алудың перспективалы жолы бола алады; бұл мәселені зерттеушілер бірнеше ондаған жыл бойы шешуге тырысып келеді. Болашақта препаратты диабеті жоқ адамдарда, соның ішінде мерцательді аритмия мен созылмалы бүйрек ауруы бар адамдарда сынауға болады, бірақ алдымен қосымша зерттеулер қажет.",
-    "de": "Forschende der Universität Michigan haben untersucht, warum Sotagliflozin, ein vergleichsweise neues Diabetesmedikament, das Risiko für Herzinfarkte und Schlaganfälle zu senken scheint. Die Ergebnisse wurden im Journal of Clinical Investigation veröffentlicht. Typ-2-Diabetes erhöht das Risiko für Herz-Kreislauf-Erkrankungen deutlich; bei Menschen, die das Mittel einnahmen, traten neben einer besseren Blutzuckerkontrolle seltener Herzinfarkte und Schlaganfälle auf.\n\nUm die Ursache zu klären, führte das Team Versuche an Mäusen und mit Proben menschlichen Blutes durch. Das Medikament hemmte eine übermäßige Aktivität der Blutplättchen, winziger Zellbruchstücke, die helfen, Blutungen zu stoppen. Werden die Blutplättchen zu aktiv und verklumpen, können Blutgerinnsel entstehen, die den Blutfluss blockieren. Sotagliflozin wurde mit Empagliflozin verglichen. Beide Wirkstoffe blockieren Proteine, die an der Rückresorption von Glukose beteiligt sind; Empagliflozin wirkt jedoch nur auf einen Typ dieser Proteine, vor allem in der Niere, während Sotagliflozin zwei Typen beeinflusst, auch in anderen Geweben.\n\nDer Unterschied war deutlich. Bei Mäusen mit geschädigten Blutgefäßen verringerte Sotagliflozin die Bildung von Gerinnseln um etwa 60 %, Empagliflozin dagegen nur um 5–10 %. Im menschlichen Blut senkte Sotagliflozin die Aktivität der Blutplättchen bei gesunden Freiwilligen und bei Menschen mit Typ-2-Diabetes, während beim anderen Präparat kein nennenswerter Effekt feststellbar war. Wurde eines der von Sotagliflozin angesteuerten Proteine aus den Blutplättchen von Mäusen entfernt, sank die Gerinnselbildung um 40 %, also weniger als durch den Wirkstoff selbst. Womöglich ist für die stärkste Wirkung eine Blockade beider Proteintypen nötig. Auch eine Wirkung auf die Zellen der Gefäßwände ist nicht ausgeschlossen.\n\nDer Wirkmechanismus ist noch nicht vollständig verstanden. Die Autorinnen und Autoren halten Sotagliflozin für einen möglicherweise vielversprechenden Ansatz, gefährliche Blutgerinnsel ohne erhöhtes Blutungsrisiko zu verhindern – ein Problem, an dem die Forschung seit mehreren Jahrzehnten arbeitet. Künftig könnte das Mittel auch bei Menschen ohne Diabetes getestet werden, etwa bei Vorhofflimmern und chronischer Nierenerkrankung. Dafür sind jedoch zusätzliche Studien nötig.",
-    "es": "Investigadores de la Universidad de Michigan estudiaron por qué el sotagliflozina, un fármaco relativamente nuevo para la diabetes, parece reducir el riesgo de infarto y de ictus. Los resultados se publicaron en The Journal of Clinical Investigation. La diabetes tipo 2 eleva de forma notable el riesgo de enfermedad cardiovascular; en las personas que tomaban el medicamento se observaron menos infartos e ictus, además de un mejor control del azúcar en sangre.\n\nPara averiguar la causa, el equipo realizó experimentos con ratones y muestras de sangre humana. Se comprobó que el fármaco frena la actividad excesiva de las plaquetas, pequeños fragmentos celulares que ayudan a detener las hemorragias. Cuando las plaquetas se vuelven demasiado activas y se aglutinan, pueden formarse coágulos que bloquean el flujo sanguíneo. Los científicos compararon el sotagliflozina con la empagliflozina: ambos bloquean proteínas que participan en la reabsorción de glucosa, pero la empagliflozina actúa sobre un solo tipo, sobre todo en los riñones, mientras que el sotagliflozina actúa sobre dos tipos, también en otros tejidos.\n\nLa diferencia fue grande. En ratones con vasos sanguíneos dañados, el sotagliflozina redujo la formación de trombos alrededor de un 60 %, frente a un 5–10 % de la empagliflozina. En sangre humana, el sotagliflozina disminuyó la actividad plaquetaria tanto en voluntarios sanos como en personas con diabetes tipo 2, mientras que el otro fármaco no mostró un efecto apreciable. Al eliminar de las plaquetas de ratones una de las proteínas afectadas por el sotagliflozina, la formación de trombos cayó un 40 %, menos que con el propio fármaco; quizá el máximo efecto requiera bloquear ambos tipos de proteínas. Tampoco se descarta una acción sobre las células de las paredes de los vasos.\n\nEl mecanismo de acción aún no se comprende del todo. Los autores consideran que el sotagliflozina podría ser una vía prometedora para prevenir coágulos peligrosos sin aumentar el riesgo de sangrado, un problema que los investigadores llevan décadas tratando de resolver. En el futuro podría estudiarse en personas sin diabetes, incluidas las que tienen fibrilación auricular o enfermedad renal crónica, pero antes se necesitan más estudios."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Снижение образования тромбов у мышей с повреждёнными сосудами (сотаглифлозин)",
-      "en": "Reduction in clot formation in mice with damaged blood vessels (sotagliflozin)",
-      "kk": "Зақымдалған қан тамырлары бар тышқандарда тромб түзілуінің азаюы (сотаглифлозин)",
-      "de": "Verringerung der Gerinnselbildung bei Mäusen mit geschädigten Blutgefäßen (Sotagliflozin)",
-      "es": "Reducción de la formación de coágulos en ratones con vasos dañados (sotagliflozina)"
-     },
-     "v": {
-      "ru": "примерно на 60% (эмпаглифлозин — 5–10%)",
-      "en": "about 60% (empagliflozin: 5–10%)",
-      "kk": "шамамен 60% (эмпаглифлозин — 5–10%)",
-      "de": "etwa 60 % (Empagliflozin: 5–10 %)",
-      "es": "alrededor de un 60 % (empagliflozina: 5–10 %)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Снижение образования тромбов при удалении одного из белков, на которые действует сотаглифлозин, из тромбоцитов мышей",
-      "en": "Reduction in clot formation when one protein targeted by sotagliflozin was removed from mouse platelets",
-      "kk": "Сотаглифлозин әсер ететін ақуыздың бірін тышқан тромбоциттерінен алып тастағандағы тромб түзілуінің азаюы",
-      "de": "Verringerung der Gerinnselbildung, wenn eines der Zielproteine von Sotagliflozin aus den Blutplättchen von Mäusen entfernt wurde",
-      "es": "Reducción de la formación de coágulos al eliminar una de las proteínas afectadas por el sotagliflozina de las plaquetas de ratones"
-     },
-     "v": {
-      "ru": "на 40%",
-      "en": "40%",
-      "kk": "40%",
-      "de": "40 %",
-      "es": "un 40 %"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVFRP29jPTU",
-   "cat": "community",
-   "stage": "community",
-   "date": "2026-12-21",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "Липецкие хирурги спасли ногу пациентке с диабетом",
-    "en": "Lipetsk surgeons save leg of patient with diabetes",
-    "kk": "Липецк хирургтары диабетi бар науқастың аяғын сақтап қалды",
-    "de": "Chirurgen in Lipezk retten das Bein einer Patientin mit Diabetes",
-    "es": "Cirujanos de Lipetsk salvan la pierna de una paciente con diabetes"
-   },
-   "text": {
-    "ru": "Хирурги липецкой больницы сохранили ногу пациентке с диабетом.",
-    "en": "Surgeons at a Lipetsk hospital saved the leg of a patient with diabetes.",
-    "kk": "Липецк ауруханасының хирургтары диабетi бар науқастың аяғын сақтап қалды.",
-    "de": "Chirurgen eines Krankenhauses in Lipezk haben das Bein einer Patientin mit Diabetes gerettet.",
-    "es": "Los cirujanos de un hospital de Lipetsk salvaron la pierna de una paciente con diabetes."
-   },
-   "url": "https://lipetsknews.ru/novosti-regiona/74964",
-   "src": "Lipetsknews",
-   "photoQuery": "operating room surgical instruments",
-   "local": true,
-   "photo": {
-    "id": "u_GBVRyE4PRLk",
-    "url": "https://images.unsplash.com/photo-1463367620918-d4824d05ce0e?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTd8fGdsdWNvc2UlMjBtZXRlciUyMHRlc3QlMjBzdHJpcHN8ZW58MXwwfHx8MTc5NzkzMDAyOXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Kate",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/white-one-touch-at-67-remote-GBVRyE4PRLk?utm_source=dia_news&utm_medium=referral",
-    "alt": "white One Touch at 6.7 remote"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Хирурги Липецкой областной клинической больницы сохранили ногу 62-летней женщине, у которой сахарный диабет повредил кровеносные сосуды. Об этом 17 декабря сообщило регионального министерство здравоохранения.\n\nЖенщина многие годы живёт с диабетом. Со временем болезнь затронула сосуды её ног, и к моменту поступления в больницу поражение было тяжёлым. Обычной операции оказалось бы недостаточно, поэтому врачи совместили эндоваскулярное вмешательство с открытой хирургией.\n\nКроме того, пациентка жаловалась на сильную боль в спине. Обследование выявило межпозвоночную грыжу, которая и вызывала мучительный болевой синдром. Лечение провели в два этапа: сначала сосудистые хирурги восстановили кровоток, а через несколько дней нейрохирург удалил грыжу.\n\nПо информации издания, обе операции прошли успешно. Пациентка поблагодарила врачей, и сейчас она готовится к выписке. В материале не говорится о подробностях методик, долгосрочном прогнозе и показателях сахара в крови.",
-    "en": "Surgeons at the Lipetsk Regional Clinical Hospital in Russia saved the leg of a 62-year-old woman whose blood vessels had been damaged by diabetes. The regional health ministry reported the case on December 17.\n\nThe woman has lived with diabetes for many years. Over time, the disease affected the vessels in her legs, and by the time she reached the hospital the damage was severe. A standard operation would not have been enough, so doctors combined an endovascular procedure with open surgery.\n\nShe also complained of intense back pain. An examination revealed an intervertebral hernia, which was causing the pain. Treatment was carried out in two stages: first, vascular surgeons restored blood flow, and several days later a neurosurgeon removed the hernia.\n\nAccording to the outlet, both operations were successful. The patient thanked the doctors, and she is now preparing to be discharged. The report does not give details of the techniques used, the long-term outlook, or the woman's blood sugar levels.",
-    "kk": "Липецк облыстық клиникалық ауруханасының хирургтары 62 жастағы әйелдің аяғын сақтап қалды; оның қан тамырларын қант диабеті зақымдаған еді. Бұл туралы облыстың денсаулық сақтау министрлігі 17 желтоқсанда хабарлады.\n\nӘйел көп жылдан бері диабетпен ауырады. Уақыт өте келе ауру аяғындағы тамырларға әсер етті, ал ауруханаға түскен кезде зақым ауыр болды. Әдеттегі операция жеткіліксіз болатын, сондықтан дәрігерлер эндоваскулярлық араласуды ашық хирургиямен біріктірді.\n\nСонымен қатар науқас арқасының қатты ауыратынына шағымданды. Тексеру кезінде омыртқааралық грыжа анықталды, ол осы ауырсынуды туғызған. Емдеу екі кезеңде жүргізілді: алдымен тамыр хирургтары қан ағымын қалпына келтірді, ал бірнеше күннен кейін нейрохирург грыжаны алып тастады.\n\nМатериалдың мәліметінше, екі операция да сәтті өтті. Науқас дәрігерлерге алғыс айтты, қазір ол шығарылуға дайындалып жатыр. Хабарламада қолданылған әдістердің толық сипаттамасы, ұзақ мерзімді болжам және әйелдің қан қантының деңгейі туралы айтылмайды.",
-    "de": "Chirurgen des Regionalen Klinischen Krankenhauses in Lipezk in Russland haben das Bein einer 62-jährigen Frau gerettet, deren Blutgefäße durch Diabetes geschädigt waren. Das regionale Gesundheitsministerium meldete den Fall am 17. Dezember.\n\nDie Frau lebt seit vielen Jahren mit Diabetes. Im Laufe der Zeit griff die Krankheit die Gefäße in ihren Beinen an; bei der Aufnahme ins Krankenhaus war die Schädigung schwer. Ein gewöhnlicher Eingriff hätte nicht ausgereicht, daher verbanden die Ärzte einen endovaskulären Eingriff mit einer offenen Operation.\n\nZusätzlich klagte die Patientin über starke Rückenschmerzen. Eine Untersuchung ergab einen Bandscheibenvorfall, der die Beschwerden verursachte. Die Behandlung erfolgte in zwei Etappen: Zuerst stellten Gefäßchirurgen den Blutfluss wieder her, und einige Tage später entfernte ein Neurochirurg den Vorfall.\n\nLaut dem Bericht verliefen beide Operationen erfolgreich. Die Patientin dankte den Ärzten, und nun bereitet sie sich auf die Entlassung vor. Im Beitrag werden die eingesetzten Verfahren, die langfristige Prognose und die Blutzuckerwerte der Frau nicht genauer beschrieben.",
-    "es": "Cirujanos del Hospital Clínico Regional de Lipetsk, en Rusia, salvaron la pierna de una mujer de 62 años cuyos vasos sanguíneos habían sido dañados por la diabetes. El ministerio de salud regional dio a conocer el caso el 17 de diciembre.\n\nLa mujer lleva muchos años con diabetes. Con el tiempo, la enfermedad afectó los vasos de sus piernas y, cuando llegó al hospital, el daño era grave. Una cirugía convencional no habría bastado, así que los médicos combinaron un procedimiento endovascular con una intervención abierta.\n\nAdemás, la paciente se quejaba de dolores intensos en la espalda. Un examen detectó una hernia intervertebral, que era la causa de esas molestias. El tratamiento se hizo en dos etapas: primero, los cirujanos vasculares restablecieron el flujo sanguíneo y, varios días después, un neurocirujano extrajo la hernia.\n\nSegún la información del medio, ambas operaciones tuvieron éxito. La paciente agradeció al equipo médico y ahora se prepara para recibir el alta. El texto no detalla las técnicas utilizadas, el pronóstico a largo plazo ni los niveles de azúcar en sangre de la mujer."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Возраст пациентки",
-      "en": "Patient's age",
-      "kk": "Науқастың жасы",
-      "de": "Alter der Patientin",
-      "es": "Edad de la paciente"
-     },
-     "v": {
-      "ru": "62 года",
-      "en": "62 years",
-      "kk": "62 жас",
-      "de": "62 Jahre",
-      "es": "62 años"
-     }
-    },
-    {
-     "k": {
-      "ru": "Этапы лечения",
-      "en": "Treatment stages",
-      "kk": "Емдеу кезеңдері",
-      "de": "Behandlungsetappen",
-      "es": "Etapas del tratamiento"
-     },
-     "v": {
-      "ru": "2 этапа: сначала сосуды, затем грыжа",
-      "en": "2 stages: vessels first, then hernia",
-      "kk": "2 кезең: алдымен тамырлар, содан кейін грыжа",
-      "de": "2 Etappen: zuerst Gefäße, dann Bandscheibenvorfall",
-      "es": "2 etapas: primero los vasos, luego la hernia"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nUMwP29jPTU",
-   "cat": "access",
-   "date": "2026-12-21",
-   "added": "2026-12-21T09:00:47.494Z",
-   "title": {
-    "ru": "Диабетик на Камчатке безуспешно пытается получить необходимый препарат",
-    "en": "Diabetes patient in Kamchatka struggles to get a needed drug",
-    "kk": "Камчаткадағы диабеттік пациент қажетті дәріні алуға тырысуда, бірақ нәтиже жоқ",
-    "de": "Diabetiker auf Kamtschatka versucht vergeblich, ein wichtiges Medikament zu erhalten",
-    "es": "Un diabético de Kamchatka intenta sin éxito obtener un medicamento importante"
-   },
-   "text": {
-    "ru": "Пациент с диабетом на Камчатке пока не может получить важный препарат.",
-    "en": "A diabetes patient in Kamchatka still cannot obtain an important drug.",
-    "kk": "Камчаткадағы диабеті бар пациент маңызды дәріні әлі ала алмай отыр.",
-    "de": "Ein Diabetespatient auf Kamtschatka kann ein wichtiges Medikament bisher nicht erhalten.",
-    "es": "Un paciente con diabetes en Kamchatka todavía no puede obtener un medicamento importante."
-   },
-   "url": "https://progorod59.ru/ne-u-nas/view/diabetik-na-kamcatke-tsetno-pytaetsa-polucit-vaznyj-preparat",
-   "src": "Про Город Пермь",
-   "photoQuery": "medicine packages pharmacy shelf",
-   "local": true,
-   "photo": {
-    "id": "u_lile4HrTcvQ",
-    "url": "https://images.unsplash.com/photo-1789108978116-2763682414a4?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8bWVkaWNpbmUlMjBwYWNrYWdlcyUyMHBoYXJtYWN5JTIwc2hlbGZ8ZW58MXwwfHx8MTc5Nzg0MzY0N3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Cheung Yin",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/pharmacy-interior-with-stocked-product-shelves-lile4HrTcvQ?utm_source=dia_news&utm_medium=referral",
-    "alt": "A brightly lit pharmacy interior with shelves stocked with various health and beauty products"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Жители Камчатского края пожаловались на перебои с выдачей лекарств по льготным рецептам. Об этом сообщило региональное отделение Народного фронта, а сведения распространило информагентство «Кам 24». Один из случаев касается пациентки с сахарным диабетом второго типа из Петропавловска-Камчатского.\n\nОбращения поступили в ходе подготовки к прямой линии с президентом России. Одна из заявительниц не может получить препарат, который врач назначил для контроля уровня глюкозы в крови.\n\nАктивисты Народного фронта подключились к решению проблемы и по каждому обращению направили запрос в региональное министерство здравоохранения. Их цель — добиться оперативного обеспечения пациентов лекарствами, назначенными лечащими врачами.\n\nОбщественники призвали жителей края сообщать о похожих ситуациях, когда они сами или их родственники не могут получить льготные препараты. По их словам, каждая жалоба будет рассмотрена отдельно. В материале не назван конкретный препарат и не приводится ответ министерства.",
-    "en": "Residents of Kamchatka Krai have complained about interruptions in issuing medicines under state benefit prescriptions. The regional branch of the People's Front reported the problem, and the news agency Kam 24 passed on the information. One case involves a patient with type 2 diabetes from Petropavlovsk-Kamchatsky.\n\nThe complaints arrived while the group was preparing for a live question session with Russia's president. One complainant cannot obtain a medicine that her doctor prescribed to monitor her blood glucose level.\n\nActivists from the People's Front took up the issue and sent an inquiry to the regional health ministry about each complaint. Their goal is to ensure patients quickly receive the drugs their treating doctors have prescribed.\n\nThe group also asked residents to report similar situations in which they or their relatives cannot obtain benefit-covered medicines. According to them, every complaint will be reviewed separately. The article does not name the specific drug and does not include any response from the ministry.",
-    "kk": "Камчатка өлкесінің тұрғындары жеңілдікті рецепт бойынша берілетін дәрі-дәрмектерді беруде үзілістер болып жатқанына шағымданды. Бұл туралы өңірлік Халық майданы бөлімшесі хабарлады, ал мәліметті «Кам 24» ақпарат агенттігі таратты. Оқиғалардың бірі — Петропавловск-Камчатскийден шыққан 2-типті қант диабеті бар науқас.\n\nШағымдар Ресей президентімен тікелей эфирге дайындық кезінде түсті. Шағым берушілердің бірі дәрігер тағайындаған, қандағы глюкоза деңгейін бақылауға арналған препаратты ала алмайды.\n\nХалық майданының белсенділері мәселеге араласып, әр шағым бойынша өңірлік денсаулық сақтау министрлігіне сұраныс жіберді. Олардың мақсаты — науқастарды емдеуші дәрігерлер тағайындаған дәрілермен уақытында қамтамасыз ету.\n\nҚоғам өкілдері тұрғындарды өздері немесе туыстары жеңілдікті дәрілерді ала алмаған жағдайда хабарлауға шақырды. Олардың айтуынша, әр шағым жеке қаралады. Мақалада нақты дәрінің атауы көрсетілмеген және министрліктің жауабы келтірілмеген.",
-    "de": "Einwohner der Region Kamtschatka haben sich über Unterbrechungen bei der Ausgabe von Medikamenten auf Rezepte mit Leistungsanspruch beklagt. Darauf machte der regionale Zweig der Volksfront aufmerksam; die Nachrichtenagentur Kam 24 verbreitete die Angaben. Ein Fall betrifft eine Patientin mit Typ-2-Diabetes aus Petropawlowsk-Kamtschatski.\n\nDie Beschwerden gingen während der Vorbereitung auf eine direkte Fragestunde mit dem russischen Präsidenten ein. Eine Beschwerdeführerin kann ein Präparat nicht erhalten, das ihr Arzt zur Kontrolle des Blutzuckers verordnet hat.\n\nAktivisten der Volksfront nahmen sich des Problems an und schickten zu jeder Eingabe eine Anfrage an das regionale Gesundheitsministerium. Ihr Ziel ist, dass Patienten die von ihren behandelnden Ärzten verschriebenen Arzneimittel rasch erhalten.\n\nDie Initiative bat die Bewohner außerdem, ähnliche Situationen zu melden, in denen sie selbst oder Angehörige leistungsgedeckte Medikamente nicht bekommen. Nach Angaben der Organisatoren wird jede Beschwerde einzeln geprüft. Der Beitrag nennt das konkrete Medikament nicht und enthält keine Antwort des Ministeriums.",
-    "es": "Habitantes de la región de Kamchatka se han quejado de interrupciones en la entrega de medicamentos con recetas de cobertura estatal. La delegación regional del Frente Popular dio a conocer el problema, y la agencia Kam 24 difundió la información. Un caso concierne a una paciente con diabetes tipo 2 de Petropavlovsk-Kamchatski.\n\nLas quejas llegaron mientras se preparaba una línea directa con el presidente de Rusia. Una de las denunciantes no puede obtener un fármaco que su médico le recetó para controlar su nivel de glucosa en sangre.\n\nActivistas del Frente Popular se ocuparon del asunto y enviaron una consulta al ministerio regional de Salud por cada queja. Su objetivo es que los pacientes reciban con rapidez los medicamentos que les prescriben sus médicos.\n\nLos activistas también pidieron a los residentes que comuniquen situaciones similares, en las que ellos o sus familiares no logran conseguir medicamentos con cobertura. Según indicaron, cada queja se revisará por separado. El artículo no identifica el medicamento ni recoge una respuesta del ministerio."
-   }
-  },
-  {
-   "id": "nTkI_b2M9NQ",
-   "cat": "community",
-   "stage": "launch",
-   "date": "2026-12-21",
-   "added": "2026-12-21T09:00:47.494Z",
-   "title": {
-    "ru": "Городская больница Кан Тхо запустила программу контроля артериальной гипертонии и диабета",
-    "en": "Can Tho city hospital launches hypertension and diabetes control program",
-    "kk": "Кантхо қалалық ауруханасы артериялық гипертония мен диабетті бақылау бағдарламасын іске қосты",
-    "de": "Stadtkrankenhaus Can Tho startet Programm zur Kontrolle von Bluthochdruck und Diabetes",
-    "es": "El hospital municipal de Can Tho lanza un programa para controlar la hipertensión y la diabetes"
-   },
-   "text": {
-    "ru": "Больница в городе Кан Тхо (Вьетнам) открыла программу по контролю гипертонии и диабета.",
-    "en": "A hospital in Can Tho (Vietnam) has launched a program to control hypertension and diabetes.",
-    "kk": "Вьетнамның Кантхо қаласындағы аурухана гипертония мен диабетті бақылау бағдарламасын іске қосты.",
-    "de": "Ein Krankenhaus in Can Tho (Vietnam) hat ein Programm zur Kontrolle von Bluthochdruck und Diabetes gestartet.",
-    "es": "Un hospital de Can Tho (Vietnam) ha lanzado un programa para controlar la hipertensión y la diabetes."
-   },
-   "url": "https://www.archyde.com/tho-city-general-hospital-launches-hypertension-diabetes-program/",
-   "src": "Vietnam.vn",
-   "photoQuery": "hospital blood pressure monitor",
-   "local": true,
-   "photo": {
-    "id": "u_FpcSmxE-ug8",
-    "url": "https://images.unsplash.com/photo-1758206523670-67343d3b27eb?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTN8fGhvc3BpdGFsJTIwYmxvb2QlMjBwcmVzc3VyZSUyMG1vbml0b3J8ZW58MXwwfHx8MTc5Nzg0MzY1Mnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Navy Medicine",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/medical-professional-taking-a-sailors-blood-pressure-FpcSmxE-ug8?utm_source=dia_news&utm_medium=referral",
-    "alt": "Medical professional taking a sailor's blood pressure"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "21 декабря 2026 года появилась информация о запуске в Городской больнице Кан Тхо (Вьетнам) программы контроля гипертонии и диабета, основанной на данных. Она охватывает 15 медицинских станций, а цель — достичь 50 процентов и более контроля этих заболеваний к 2030 году. Больница входит в число шести базовых подразделений, отобранных из 48 подведомственных учреждений.\n\nПрограмма включает два направления. Во-первых, клинические данные из управляющей системы больницы и электронных карт будут выгружаться каждые три, шесть и двенадцать месяцев. Отслеживаться будут четыре показателя: частота измерения артериального давления, доля пациентов с давлением ниже 130/80 мм рт. ст., частота анализов HbA1c и доля пациентов с HbA1c ниже 7 процентов. Во-вторых, модель семейной медицины встроят в сеть из 15 станций: создадут двустороннюю систему направлений между станцией коммуны Co Do и станцией участка Thuan Hung, что позволит проводить удаленные консультации и непрерывное ведение пациентов.\n\nПо данным больницы, в среднем она принимает от 1 500 до 2 000 амбулаторных пациентов и лечит от 700 до 800 стационарных в день. С июня по ноябрь 2026 года электронные записи зафиксировали почти 55 000 обращений, связанных с гипертонией, и более 24 000 — с диабетом. Сейчас больница наблюдает более 14 300 пациентов с гипертонией и более 6 400 пациентов с диабетом 2 типа.\n\nНгуен Тхань Лап, руководитель отдела медицинских вопросов Департамента здравоохранения Кан Тхо, назвал программу AS ONE на 2026–2030 годы важной вехой местной стратегии здравоохранения на фоне роста неинфекционных заболеваний. За счет ресурсов программы больница должна помочь городу достичь к 2030 году контроля гипертонии и диабета на уровне 50 процентов и выше. В статье не приводятся результаты, достигнутые пока, и объем финансирования.",
-    "en": "On December 21, 2026, reports emerged that Can Tho City General Hospital in Vietnam has launched a data-driven program to control hypertension and diabetes. It covers 15 health stations, and the goal is to reach 50 percent or more control of these conditions by 2030. The hospital is one of six core units chosen from 48 affiliated facilities.\n\nThe program has two parts. First, clinical data from the hospital's management system and electronic records will be pulled every three, six and twelve months. Four indicators will be tracked: how often blood pressure is measured, the share of patients with blood pressure below 130/80 mmHg, how often HbA1c is tested, and the share of patients with HbA1c under 7 percent. Second, a family medicine model will be built into the network of 15 stations, with a two-way referral link between the Co Do commune station and the Thuan Hung division station. This is meant to enable remote consultations and ongoing personal health management.\n\nAccording to the hospital, it receives an average of 1,500 to 2,000 outpatient visits and treats 700 to 800 inpatients each day. From June to November 2026, electronic records logged nearly 55,000 visits related to hypertension and over 24,000 related to diabetes. The hospital currently manages more than 14,300 patients with hypertension and over 6,400 with type 2 diabetes.\n\nNguyen Thanh Lap, head of the Medical Affairs Department at the Can Tho City Department of Health, described the AS ONE program for 2026–2030 as a milestone in local health strategy, given the shift toward non-communicable diseases. With the program's resources, the hospital is expected to help the city reach 50 percent or more control of high blood pressure and diabetes by 2030. The article does not report results achieved so far or the amount of funding.",
-    "kk": "2026 жылдың 21 желтоқсанында Вьетнамдағы Кан Тхо қалалық ауруханасы деректерге негізделген гипертония мен диабетті бақылау бағдарламасын бастағаны туралы хабар тарады. Бағдарлама 15 медициналық пунктті қамтиды, ал мақсат — 2030 жылға қарай осы аурулардың бақылануын 50 пайыз және одан жоғары деңгейге жеткізу. Аурухана 48 қосымша мекеме арасынан таңдалған алты негізгі бөлімшенің бірі.\n\nБағдарлама екі бағытты қамтиды. Біріншіден, аурухананың басқару жүйесі мен электрондық медициналық карталардан клиникалық деректер әр үш, алты және он екі ай сайын алынады. Төрт көрсеткіш бақыланады: қан қысымын өлшеу жиілігі, қан қысымы 130/80 мм сын. бағ.-дан төмен науқастардың үлесі, HbA1c талдауының жиілігі және HbA1c 7 пайыздан төмен науқастардың үлесі. Екіншіден, отбасылық медицина моделі 15 пунктке енгізіледі: Co Do коммунасының пунктін Thuan Hung бөлімшесінің пунктімен байланыстыратын екі жақты жолдама жүйесі құрылады, бұл қашықтан кеңес беруге және науқастарды үздіксіз жеке бақылауға мүмкіндік береді.\n\nАурухана күнделікті орта есеппен 1 500–2 000 амбулаториялық науқас қабылдап, 700–800 стационарлық науқасты емдейді. 2026 жылдың маусымынан қарашасына дейінгі электрондық жазбалар бойынша гипертониямен байланысты шамамен 55 000, ал диабетпен байланысты 24 000-нан астам жүгіну тіркелді. Қазір аурухана 14 300-ден астам гипертониялық науқасты және 6 400-ден астам 2 типті диабетпен ауыратын науқасты басқарады.\n\nҚалалық денсаулық сақтау департаментінің медициналық мәселелер бөлімінің басшысы Нгуен Тхань Лап 2026–2030 жылдарға арналған AS ONE бағдарламасын жергілікті денсаулық сақтау стратегиясындағы маңызды кезең деп атады, себебі инфекциялық емес аурулар басым бола бастады. Бағдарлама ресурстарының арқасында аурухана қалаға 2030 жылға қарай гипертония мен диабетті бақылаудың 50 пайыз және одан жоғары көрсеткішіне жетуге көмектесуі күтілуде. Мақалада әзірге қол жеткізілген нәтижелер мен қаржыландыру көлемі туралы мәлімет жоқ.",
-    "de": "Am 21. Dezember 2026 wurde berichtet, dass das Stadtkrankenhaus Can Tho in Vietnam ein datengestütztes Programm zur Kontrolle von Bluthochdruck und Diabetes gestartet hat. Es umfasst 15 Gesundheitsstationen, und das Ziel ist, bis 2030 eine Kontrolle dieser Erkrankungen von 50 Prozent oder mehr zu erreichen. Das Krankenhaus ist eine von sechs Kerneinheiten, die aus 48 angeschlossenen Einrichtungen ausgewählt wurden.\n\nDas Programm hat zwei Bausteine. Erstens sollen klinische Daten aus dem Verwaltungssystem des Krankenhauses und aus elektronischen Patientenakten alle drei, sechs und zwölf Monate ausgewertet werden. Vier Kennzahlen werden verfolgt: wie oft der Blutdruck gemessen wird, der Anteil der Patienten mit Blutdruck unter 130/80 mmHg, wie häufig HbA1c getestet wird und der Anteil der Patienten mit HbA1c unter 7 Prozent. Zweitens wird das Modell der Familienmedizin in das Netz der 15 Stationen integriert, mit einer zweiseitigen Überweisungsstruktur zwischen der Gesundheitsstation der Gemeinde Co Do und der Station des Bezirks Thuan Hung. Dies soll Fernkonsultationen und laufende persönliche Betreuung ermöglichen.\n\nNach Angaben des Krankenhauses verzeichnet es im Schnitt 1.500 bis 2.000 ambulante Besuche und behandelt täglich 700 bis 800 stationäre Patienten. Zwischen Juni und November 2026 erfassten die elektronischen Aufzeichnungen fast 55.000 Besuche wegen Bluthochdrucks und über 24.000 wegen Diabetes. Derzeit betreut die Klinik mehr als 14.300 Hypertoniker und über 6.400 Patienten mit Typ-2-Diabetes.\n\nNguyen Thanh Lap, Leiter der Abteilung für medizinische Angelegenheiten der Gesundheitsbehörde der Stadt Can Tho, bezeichnete das AS-ONE-Programm für 2026–2030 als Meilenstein der lokalen Gesundheitsstrategie, angesichts des Trends zu nichtübertragbaren Krankheiten. Mit den Mitteln des Programms soll das Krankenhaus dazu beitragen, dass die Stadt bis 2030 eine Kontrolle von 50 Prozent oder mehr bei Bluthochdruck und Diabetes erreicht. Der Artikel nennt weder bisher erzielte Ergebnisse noch den Finanzierungsumfang.",
-    "es": "El 21 de diciembre de 2026 se informó del lanzamiento, en el Hospital General de la ciudad de Can Tho (Vietnam), de un programa basado en datos para controlar la hipertensión y la diabetes. Abarca 15 estaciones de salud y su meta es lograr un control del 50 % o más de estas enfermedades para 2030. El hospital es una de las seis unidades centrales elegidas entre 48 centros afiliados.\n\nEl programa tiene dos componentes. Primero, los datos clínicos del sistema de gestión del hospital y de los registros electrónicos se extraerán cada tres, seis y doce meses. Se seguirán cuatro indicadores: la frecuencia de medición de la presión arterial, la proporción de pacientes con presión inferior a 130/80 mmHg, la frecuencia de pruebas de HbA1c y la proporción de pacientes con HbA1c por debajo del 7 %. Segundo, el modelo de medicina familiar se integrará en la red de 15 estaciones, con un sistema de derivación bidireccional entre la estación de la comuna de Co Do y la de la división de Thuan Hung, que permitirá consultas a distancia y seguimiento personal continuo.\n\nSegún el hospital, recibe en promedio entre 1.500 y 2.000 consultas ambulatorias al día y atiende a entre 700 y 800 pacientes hospitalizados. Entre junio y noviembre de 2026, los registros electrónicos reflejan casi 55.000 visitas relacionadas con la hipertensión y más de 24.000 con la diabetes. Actualmente, el hospital gestiona más de 14.300 pacientes hipertensos y más de 6.400 con diabetes tipo 2.\n\nNguyen Thanh Lap, jefe del Departamento de Asuntos Médicos del Departamento de Salud de la ciudad de Can Tho, calificó el programa AS ONE 2026–2030 como un hito de la estrategia sanitaria local, dado el cambio de los patrones de enfermedad hacia las no transmisibles. Con los recursos del programa, se espera que el hospital contribuya a que la ciudad alcance el objetivo de 50 % o más de control de la hipertensión y la diabetes para 2030. El artículo no detalla los resultados logrados hasta ahora ni el monto de financiación."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Целевой показатель к 2030 году",
-      "en": "Target by 2030",
-      "kk": "2030 жылға арналған мақсат",
-      "de": "Ziel bis 2030",
-      "es": "Meta para 2030"
-     },
-     "v": {
-      "ru": "50 % и более контроля гипертонии и диабета",
-      "en": "50% or more control of hypertension and diabetes",
-      "kk": "Гипертония мен диабетті бақылаудың 50 пайыз және одан жоғары көрсеткіші",
-      "de": "50 % oder mehr Kontrolle von Hypertonie und Diabetes",
-      "es": "50 % o más de control de la hipertensión y la diabetes"
-     }
-    },
-    {
-     "k": {
-      "ru": "Пациенты под наблюдением больницы",
-      "en": "Patients currently managed by the hospital",
-      "kk": "Аурухана қазір басқаратын науқастар",
-      "de": "Derzeit betreute Patienten",
-      "es": "Pacientes que gestiona actualmente el hospital"
-     },
-     "v": {
-      "ru": "более 14 300 с гипертонией; более 6 400 с диабетом 2 типа",
-      "en": "over 14,300 with hypertension; over 6,400 with type 2 diabetes",
-      "kk": "14 300-ден астам гипертониялық; 6 400-ден астам 2 типті диабет",
-      "de": "über 14.300 Hypertoniker; über 6.400 mit Typ-2-Diabetes",
-      "es": "más de 14.300 con hipertensión; más de 6.400 con diabetes tipo 2"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nJidz9vYz01",
-   "cat": "drugs",
-   "date": "2026-12-20",
-   "added": "2026-12-21T09:00:47.494Z",
-   "title": {
-    "ru": "Экспериментальный препарат для лечения диабета: детали клинических испытаний",
-    "en": "Experimental diabetes drug: details of clinical trials",
-    "kk": "Диабетті емдеуге арналған эксперименттік дәрі: клиникалық сынақтардың мәліметтері",
-    "de": "Experimentelles Diabetesmedikament: Details der klinischen Studien",
-    "es": "Fármaco experimental para la diabetes: detalles de los ensayos clínicos"
-   },
-   "text": {
-    "ru": "Учёные рассказали подробности клинических испытаний экспериментального препарата для лечения диабета.",
-    "en": "Scientists have shared details of clinical trials of an experimental drug for diabetes treatment.",
-    "kk": "Ғалымдар диабетті емдеуге арналған эксперименттік дәрінің клиникалық сынақтары туралы мәліметтер берді.",
-    "de": "Wissenschaftler haben Einzelheiten zu klinischen Studien eines experimentellen Medikaments zur Diabetesbehandlung vorgestellt.",
-    "es": "Los científicos han presentado detalles de los ensayos clínicos de un fármaco experimental para tratar la diabetes."
-   },
-   "url": "https://uralpress.ru/news/v-ssha-zaversheny-dva-etapa-ispytaniy-eksperimentalnogo-preparata-tix100-dlya-lecheniya",
-   "src": "Урал-пресс-информ",
-   "photoQuery": "laboratory test tubes research",
-   "photo": {
-    "id": "u_-lulun7F32c",
-    "url": "https://images.unsplash.com/photo-1694230155228-cdde50083573?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8bGFib3JhdG9yeSUyMHRlc3QlMjB0dWJlcyUyMHJlc2VhcmNofGVufDF8MHx8fDE3OTc4NDM2NTR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Ryan Zazueta",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-bunch-of-test-tubes-filled-with-different-colored-liquids--lulun7F32c?utm_source=dia_news&utm_medium=referral",
-    "alt": "a bunch of test tubes filled with different colored liquids"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Американская компания TIXiMED, связанная с Университетом Алабамы в Бирмингеме, сообщила о завершении двух этапов первой фазы клинических испытаний препарата TIX100. Его создают для людей с диабетом первого типа, при котором иммунная система разрушает клетки поджелудочной, вырабатывающие инсулин. Авторы надеются, что средство поможет контролировать уровень глюкозы и одновременно сохранит оставшиеся бета-клетки.\n\nРазработка опирается на многолетние исследования группы под руководством профессора Анат Шалев. TIX100 подавляет белок TXNIP, чрезмерная активность которого связана с повреждением и гибелью бета-клеток. Принимать его можно внутрь, однако это не аналог инсулина в таблетках: механизм направлен на защиту собственных клеток организма.\n\nУправление США FDA разрешило начать исследования в июле 2024 года. В 2025 году фаза 1a оценила безопасность однократного приёма у 28 добровольцев. В 2026 году в фазе 1b 18 участников четыре недели дважды в сутки получали препарат или плацебо, затем наблюдались ещё семь дней. Серьёзных нежелательных явлений и токсических реакций, ограничивающих изученные дозировки, не зафиксировали.\n\nОба завершённых этапа включали людей без диабета. Следующее исследование должно проверить действие TIX100 у пациентов с диабетом первого типа: сохраняет ли препарат остаточную функцию поджелудочной железы, замедляет ли прогрессирование болезни, как влияет на потребность в инсулине и насколько безопасен при долгосрочном применении. Идеи о применении при диабете второго типа и ожирении пока основаны на доклинических опытах и требуют отдельных испытаний.\n\nTIX100 остаётся экспериментальным и не разрешён для обычного применения; сроки возможной регистрации неизвестны. Врачи напоминают, что инсулин нельзя отменять или менять дозировку самостоятельно.",
-    "en": "The US company TIXiMED, linked to the University of Alabama at Birmingham, has reported completing two stages of the first phase of clinical trials for its experimental drug TIX100. It is intended for people with type 1 diabetes, a condition in which the immune system destroys the insulin-producing cells of the pancreas. The developers hope it will help control blood glucose while also preserving the beta cells that remain.\n\nThe work builds on years of research by a group led by Professor Anat Shalev. TIX100 suppresses the TXNIP protein, whose excessive activity is linked to damage and death of pancreatic beta cells. It can be taken by mouth, but it is not \"insulin in pill form\": its mechanism is aimed at protecting the body's own cells.\n\nThe FDA allowed the studies to begin in July 2024. In 2025, phase 1a tested the safety of a single dose in 28 volunteers. In 2026, phase 1b gave 18 participants either the drug or a placebo twice daily for four weeks, followed by seven more days of observation. No serious adverse events or toxic reactions were recorded that would restrict the doses studied.\n\nBoth completed stages enrolled people without diabetes. The next study must test TIX100 directly in patients with type 1 diabetes, examining whether it preserves residual pancreatic function, slows disease progression, affects insulin needs and remains safe over the long term. Possible use in type 2 diabetes and obesity is based so far on preclinical experiments and would require separate clinical trials.\n\nTIX100 remains experimental and is not approved for routine medical use, and no timeline for possible registration has been announced. Doctors stress that insulin should not be stopped or doses changed on one's own.",
-    "kk": "АҚШ-тың TIXiMED компаниясы, Бирмингемдегі Алабама университетімен байланысты, эксперименттік TIX100 препаратының клиникалық зерттеулерінің бірінші фазасындағы екі кезеңді аяқтағанын хабарлады. Препарат 1-типті қант диабетіне арналған; бұл кезде иммундық жүйе ұйқы безіндегі инсулин өндіретін бета-жасушаларды жояды. Әзірлеушілер препарат глюкоза деңгейін бақылауға көмектесіп, сонымен бірге сақталған бета-жасушаларды қорғайды деп үміттенеді.\n\nӘзірлеме профессор Анат Шалев басқаратын топтың көптеген жылдық зерттеулеріне негізделген. TIX100 TXNIP ақуызын тежейді; оның артық белсенділігі ұйқы безі жасушаларының зақымдалуымен және өлуімен байланысты. Препаратты ішке қабылдауға болады, бірақ бұл таблеткадағы инсулин емес, өйткені әрекет тетігі ағзаның өз жасушаларын қорғауға бағытталған.\n\nАҚШ-тың FDA агенттігі зерттеулерді 2024 жылдың шілдесінде бастауға рұқсат берді. 2025 жылы 1a фазасы 28 ерікті адамда бір реттік қабылдаудың қауіпсіздігін тексерді. 2026 жылы 1b фазасында 18 қатысушы төрт апта бойы күніне екі рет препаратты немесе плацебоны қабылдады, содан кейін тағы жеті күн бақыланды. Зерттелген дозаларды шектейтін ауыр жағымсыз құбылыстар мен уытты реакциялар тіркелмеген.\n\nАяқталған екі кезеңге де диабеті жоқ адамдар қатысқан. Келесі зерттеу TIX100 препаратын тікелей 1-типті қант диабеті бар пациенттерде сынауы тиіс: ол ұйқы безінің қалдық қызметін сақтай ма, аурудың дамуын баяулата ма, инсулин қажеттілігіне әсер ете ме және ұзақ мерзімде қауіпсіз бола ма. 2-типті диабет пен семіздікте қолдану идеялары әзірге клиникаға дейінгі тәжірибелерге негізделген және жеке клиникалық зерттеулерді қажет етеді.\n\nTIX100 әлі эксперименттік болып табылады, жалпы медициналық қолдануға рұқсат етілмеген; тіркеудің мүмкін мерзімі белгісіз. Дәрігерлер инсулин емдеуден өз бетінше бас тартуға немесе дозаны өзгертуге болмайтынын атап өтеді.",
-    "de": "Das US-Unternehmen TIXiMED, das mit der University of Alabama at Birmingham verbunden ist, hat den Abschluss zweier Abschnitte der ersten klinischen Studienphase für den Prüfwirkstoff TIX100 gemeldet. Das Mittel ist für Typ-1-Diabetes gedacht, bei dem das Immunsystem die insulinbildenden Zellen der Bauchspeicheldrüse zerstört. Die Entwickler hoffen, dass es die Blutzuckerkontrolle unterstützt und zugleich die verbliebenen Betazellen schützt.\n\nDie Arbeit baut auf jahrelanger Forschung der Gruppe um Professorin Anat Shalev auf. TIX100 hemmt das Protein TXNIP, dessen übermäßige Aktivität mit der Schädigung und dem Absterben von Betazellen in Verbindung gebracht wird. Das Präparat kann oral eingenommen werden, ist aber kein Insulin in Tablettenform, denn sein Wirkmechanismus richtet sich auf den Schutz der körpereigenen Zellen.\n\nDie US-Zulassungsbehörde FDA erlaubte den Beginn der Studien im Juli 2024. 2025 prüfte Phase 1a die Sicherheit einer einmaligen Gabe bei 28 Freiwilligen. 2026 erhielten in Phase 1b 18 Teilnehmer vier Wochen lang zweimal täglich entweder das Präparat oder ein Placebo; danach wurden sie weitere sieben Tage beobachtet. Schwerwiegende unerwünschte Ereignisse oder toxische Reaktionen, die die geprüften Dosierungen eingeschränkt hätten, wurden nicht registriert.\n\nBeide abgeschlossenen Studien umfassten Menschen ohne Diabetes. Der nächste Schritt soll TIX100 direkt bei Patienten mit Typ-1-Diabetes untersuchen: ob der Wirkstoff die Restfunktion der Bauchspeicheldrüse erhält, den Krankheitsverlauf verlangsamt, den Insulinbedarf beeinflusst und langfristig sicher ist. Überlegungen zum Einsatz bei Typ-2-Diabetes und Adipositas stützen sich bisher auf präklinische Experimente und erfordern eigene klinische Studien.\n\nTIX100 bleibt experimentell und ist für die reguläre Anwendung nicht zugelassen; ein Zeitplan für eine mögliche Zulassung ist nicht bekannt. Ärzte betonen, dass Insulin nicht eigenmächtig abgesetzt und verordnete Dosen nicht selbst verändert werden dürfen.",
-    "es": "La empresa estadounidense TIXiMED, vinculada a la Universidad de Alabama en Birmingham, informó de que ha completado dos etapas de la primera fase de ensayos clínicos del fármaco experimental TIX100. Está pensado para la diabetes tipo 1, una enfermedad en la que el sistema inmunitario destruye las células productoras de insulina del páncreas. Sus desarrolladores esperan que ayude a controlar la glucosa y, a la vez, preserve las células beta que aún quedan.\n\nEl trabajo se apoya en años de investigación del grupo dirigido por la profesora Anat Shalev. TIX100 suprime la proteína TXNIP, cuya actividad excesiva se relaciona con el daño y la muerte de las células beta del páncreas. Puede tomarse por vía oral, pero no es \"insulina en pastillas\", ya que su mecanismo busca proteger las propias células del organismo.\n\nLa FDA permitió iniciar los estudios en julio de 2024. En 2025, la fase 1a evaluó la seguridad de una dosis única en 28 voluntarios. En 2026, la fase 1b administró a 18 participantes el fármaco o un placebo dos veces al día durante cuatro semanas, con siete días más de observación. No se registraron efectos adversos graves ni reacciones tóxicas que limitaran las dosis estudiadas.\n\nAmbas etapas completadas incluyeron a personas sin diabetes. El siguiente estudio debe probar TIX100 directamente en pacientes con diabetes tipo 1, para ver si conserva la función residual del páncreas, si frena la progresión de la enfermedad, cómo afecta a la necesidad de insulina y si es seguro a largo plazo. Su posible uso en diabetes tipo 2 y obesidad se basa, por ahora, en experimentos preclínicos y requeriría ensayos clínicos propios.\n\nTIX100 sigue siendo experimental y no está autorizado para uso habitual; no se ha anunciado un calendario para un posible registro. Los médicos subrayan que no se debe suspender la insulina por cuenta propia ni modificar las dosis prescritas."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участники фазы 1a",
-      "en": "Participants in phase 1a",
-      "kk": "1a фазасының қатысушылары",
-      "de": "Teilnehmer in Phase 1a",
-      "es": "Participantes en la fase 1a"
-     },
-     "v": {
-      "ru": "28 добровольцев (однократный приём, 2025)",
-      "en": "28 volunteers (single dose, 2025)",
-      "kk": "28 ерікті (бір реттік қабылдау, 2025)",
-      "de": "28 Freiwillige (Einzelgabe, 2025)",
-      "es": "28 voluntarios (dosis única, 2025)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Участники фазы 1b",
-      "en": "Participants in phase 1b",
-      "kk": "1b фазасының қатысушылары",
-      "de": "Teilnehmer in Phase 1b",
-      "es": "Participantes en la fase 1b"
-     },
-     "v": {
-      "ru": "18 добровольцев, препарат или плацебо дважды в сутки четыре недели (2026)",
-      "en": "18 volunteers, drug or placebo twice daily for four weeks (2026)",
-      "kk": "18 ерікті, препарат немесе плацебо күніне екі рет төрт апта (2026)",
-      "de": "18 Freiwillige, Präparat oder Placebo zweimal täglich über vier Wochen (2026)",
-      "es": "18 voluntarios, fármaco o placebo dos veces al día durante cuatro semanas (2026)"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nlJuP29jPTU",
-   "cat": "market",
-   "date": "2026-12-20",
-   "added": "2026-12-21T09:00:47.494Z",
-   "title": {
-    "ru": "Teva ужесточает санкции: производство препаратов от диабета приостановлено",
-    "en": "Teva tightens sanctions: production of diabetes drugs suspended",
-    "kk": "Teva санкцияларды күшейтеді: диабетке қарсы дәрілерді өндіру тоқтатылды",
-    "de": "Teva verschärft Sanktionen: Produktion von Diabetesmedikamenten ausgesetzt",
-    "es": "Teva endurece las sanciones: se suspende la producción de medicamentos para la diabetes"
-   },
-   "text": {
-    "ru": "Компания Teva приостановила производство препаратов от диабета, антикоагулянтов и парацетамола.",
-    "en": "Teva has suspended production of diabetes drugs, anticoagulants and paracetamol.",
-    "kk": "Teva диабетке қарсы дәрілерді, антикоагулянттарды және парацетамолды өндіруді тоқтатты.",
-    "de": "Teva hat die Produktion von Diabetesmedikamenten, Antikoagulanzien und Paracetamol ausgesetzt.",
-    "es": "Teva ha suspendido la producción de medicamentos para la diabetes, anticoagulantes y paracetamol."
-   },
-   "url": "https://haipo.co.il/ru/item/669555",
-   "src": "haipo.co.il",
-   "photoQuery": "pharmaceutical factory production line",
-   "photo": {
-    "id": "u_lzxe6x_rZG8",
-    "url": "https://images.unsplash.com/photo-1745420052704-f70b1d30c8b7?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8cGhhcm1hY2V1dGljYWwlMjBmYWN0b3J5JTIwcHJvZHVjdGlvbiUyMGxpbmV8ZW58MXwwfHx8MTc5Nzg0MzY1N3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Mina Rad",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-worker-operates-machinery-in-a-cleanroom-lzxe6x_rZG8?utm_source=dia_news&utm_medium=referral",
-    "alt": "A worker operates machinery in a cleanroom"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "В воскресенье, 20 декабря 2026 года, комитет работников Teva объявил о ужесточении своих действий против плана руководства по сокращению научно-исследовательских и опытно-конструкторских работ в Израиле. По этому плану около 150 сотрудников должны быть уволены.\n\nВ рамках этих мер остановлены производство и упаковка препаратов от диабета, антикоагулянтов и парацетамола. Кроме того, лаборатории и исследовательские подразделения приостановили работу на неопределённый срок.\n\nКомитет также предупредил о дальнейших шагах, однако в доступной части материала текст предупреждения обрывается, поэтому его условия и сроки не установлены.\n\nМатериал опубликован местным хайфским новостным изданием. В доступной версии нет комментария руководства Teva, а сроки возобновления производства в тексте не указаны.",
-    "en": "On Sunday, 20 December 2026, the workers' committee at Teva announced a harder line against management's plan to cut research and development work in Israel, a plan that involves dismissing about 150 employees.\n\nAs part of these measures, production and packaging of medicines for diabetes, anticoagulants and paracetamol have been halted. In addition, laboratories and research units have been suspended indefinitely.\n\nThe committee also warned of further steps, but the warning is cut off in the part of the report we could access, so its conditions and timing are not confirmed.\n\nThe report comes from a local Haifa news outlet. The accessible version contains no comment from Teva management, and the accessible text gives no date for resuming production.",
-    "kk": "2026 жылғы 20 желтоқсан, жексенбі күні Teva компаниясының жұмысшылар комитеті Израильдегі ғылыми-зерттеу және тәжірибелік-конструкторлық жұмыстарды қысқарту жоспарына қарсы ұстанымын қатаңдататынын жариялады. Бұл жоспар шамамен 150 қызметкерді жұмыстан шығаруды көздейді.\n\nОсы шаралар аясында диабетке, антикоагулянттарға және парацетамолға арналған дәрілердің өндірісі мен қаптауы тоқтатылды. Сонымен қатар зертханалар мен зерттеу бөлімшелерінің жұмысы мерзімсіз тоқтатылды.\n\nКомитет одан әрі қадамдар туралы да ескертті, бірақ біз қол жеткізген хабар бөлігінде бұл ескерту үзіліп қалған, сондықтан оның шарттары мен мерзімдері расталмаған.\n\nХабар Хайфадағы жергілікті жаңалықтар басылымына тиесілі. Қолжетімді нұсқада Teva басшылығының пікірі жоқ, ал қолжетімді мәтінде өндірісті қайта бастау мерзімі көрсетілмеген.",
-    "de": "Am Sonntag, dem 20. Dezember 2026, kündigte der Betriebsrat von Teva an, seinen Widerstand gegen den Plan der Geschäftsführung zu verschärfen, Forschung und Entwicklung in Israel zu verkleinern. Dieser Plan sieht die Entlassung von rund 150 Beschäftigten vor.\n\nIm Rahmen dieser Maßnahmen wurden Produktion und Verpackung von Arzneimitteln gegen Diabetes, Antikoagulanzien und Paracetamol gestoppt. Außerdem sind Labore und Forschungseinheiten auf unbestimmte Zeit ausgesetzt.\n\nDer Betriebsrat kündigte zudem weitere Schritte an. Im zugänglichen Teil des Berichts bricht die Warnung jedoch ab, daher sind Bedingungen und Zeitpunkt nicht bestätigt.\n\nDer Bericht stammt von einem lokalen Nachrichtenportal aus Haifa. Die zugängliche Fassung enthält keine Stellungnahme der Teva-Führung, und im zugänglichen Text ist kein Termin für die Wiederaufnahme der Produktion genannt.",
-    "es": "El domingo 20 de diciembre de 2026, el comité de trabajadores de Teva anunció una postura más dura frente al plan de la dirección para reducir las actividades de investigación y desarrollo en Israel, plan que implica el despido de unos 150 empleados.\n\nComo parte de estas medidas, se detuvieron la producción y el envasado de medicamentos para la diabetes, anticoagulantes y paracetamol. Además, los laboratorios y las unidades de investigación quedaron suspendidos por tiempo indefinido.\n\nEl comité también advirtió de nuevos pasos, pero en la parte del texto a la que tuvimos acceso la advertencia se corta, por lo que sus condiciones y plazos no están confirmados.\n\nLa información procede de un medio local de noticias de Haifa. La versión accesible no incluye comentarios de la dirección de Teva, y el texto disponible no indica cuándo se reanudaría la producción."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Количество сотрудников, которых касается план сокращения",
-      "en": "Employees affected by the planned cuts",
-      "kk": "Жоспар қозғайтын қызметкерлер саны",
-      "de": "Von dem Stellenabbau betroffene Beschäftigte",
-      "es": "Empleados afectados por el plan de recortes"
-     },
-     "v": {
-      "ru": "около 150",
-      "en": "about 150",
-      "kk": "шamamen 150",
-      "de": "rund 150",
-      "es": "unos 150"
-     }
-    }
-   ]
-  },
-  {
-   "id": "ncEI_b2M9NQ",
-   "cat": "access",
-   "stage": "policy",
-   "date": "2026-12-20",
-   "added": "2026-12-21T09:00:47.494Z",
-   "title": {
-    "ru": "Мужчину с диабетом и кифосколиозом признали годным к военной службе, но ВВК не доказала законность решения",
-    "en": "Man with diabetes and kyphoscoliosis declared fit for military service, but medical board failed to prove its decision was lawful",
-    "kk": "Диабеті және кифосколиозы бар ер адам әскери қызметке жарамды деп танылды, бірақ ӘКК шешімінің заңдылығын дәлелдей алмады",
-    "de": "Mann mit Diabetes und Kyphoskoliose für Militärdienst tauglich erklärt, doch Militärärztekommission konnte Rechtmäßigkeit nicht belegen",
-    "es": "Un hombre con diabetes y cifoscoliosis fue declarado apto para el servicio militar, pero la junta médica no demostró la legalidad de su decisión"
-   },
-   "text": {
-    "ru": "Речь о мужчине с диабетом, признанном годным к службе, и о законности решения военно-врачебной комиссии.",
-    "en": "The case concerns a man with diabetes declared fit for service and the legality of the military medical commission's decision.",
-    "kk": "Сөз диабеті бар, қызметке жарамды деп танылған ер адам және әскери-дәрігерлік комиссия шешімінің заңдылығы туралы болып отыр.",
-    "de": "Es geht um einen Mann mit Diabetes, der für tauglich erklärt wurde, und die Rechtmäßigkeit der Entscheidung der Militärärztekommission.",
-    "es": "El caso trata de un hombre con diabetes declarado apto para el servicio y de la legalidad de la decisión de la comisión médica militar."
-   },
-   "url": "https://sud.ua/ru/news/sudova-praktyka/380893-cholovika-z-diabetom-ta-kifoskoliozom-vyznaly-prydatnym-do-viiskovoi-sluzhby-ale-vlk-ne-dovela-zakonnist-svoho-rishennia",
-   "src": "Судово-юридична газета",
-   "photoQuery": "military medical examination documents",
-   "local": true,
-   "photo": {
-    "id": "u__S9O2yJ88LM",
-    "url": "https://images.unsplash.com/photo-1767121184611-54feeca19339?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8bWlsaXRhcnklMjBtZWRpY2FsJTIwZXhhbWluYXRpb24lMjBkb2N1bWVudHN8ZW58MXwwfHx8MTc5Nzg0MzY1OXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Navy Medicine",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/two-marines-practice-medical-procedures-with-equipment-_S9O2yJ88LM?utm_source=dia_news&utm_medium=referral",
-    "alt": "Two marines practice medical procedures with equipment"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Черновицкий окружной административный суд рассмотрел иск мужчины с диабетом и кифосколиозом, который оспорил решение военно-врачебной комиссии о своей годности к военной службе.\n\n24 июля 2025 года внештатная постоянно действующая ВВК на базе Черновицкой областной клинической больницы признала его годным, сославшись на статью 13в графы II Расписания болезней.\n\nПо словам суда, справка ВВК содержит только итоговое заключение, диагнозы, ссылку на статью Расписания и постановление о годности. Рассмотрев иск, суд признал решение от 24 июля 2025 года противоправным и отменил его, а в остальной части требований истцу отказал.\n\nЗаголовок подчёркивает главный вывод: комиссия не смогла доказать законность собственного решения.",
-    "en": "The Chernivtsi District Administrative Court heard a lawsuit from a man with diabetes and kyphoscoliosis who challenged a military medical commission's decision that he was fit for military service.\n\nOn 24 July 2025, an extra-staff permanent commission based at the Chernivtsi Regional Clinical Hospital found him fit, citing Article 13v of Group II of the Schedule of Diseases.\n\nAccording to the court, the commission's certificate contains only the final conclusion, the diagnoses, the cited article of the Schedule and the fitness decision. After reviewing the claim, the court declared the 24 July 2025 decision unlawful and cancelled it, but rejected the remaining claims.\n\nThe headline highlights the key finding: the commission failed to prove that its own decision was lawful.",
-    "kk": "Черновицкий округтік әкімшілік соты диабеті және кифосколиозы бар ер адамның шағымын қарады. Ол әскери-дәрігерлік комиссияның әскери қызметке жарамды деген шешімін талап етіп, сотқа жүгінген.\n\n2025 жылғы 24 шілдеде Черновцы облыстық клиникалық ауруханасының жанындағы штаттан тыс тұрақты әскери-дәрігерлік комиссия оны жарамды деп таныды; шешім Аурулар кестесінің II бөлімінің 13в бабына сілтеме жасады.\n\nСоттың айтуынша, ӘДК анықтамасында тек қорытынды қорытынды, диагноздар, кестенің тиісті бабына сілтеме және жарамдылық туралы қаулы бар. Талапты қарап шыққан сот 2025 жылғы 24 шілдедегі шешімді заңсыз деп танып, оны жойды; қалған талаптарды қанағаттандырмады.\n\nТақырып негізгі қорытындыны көрсетеді: комиссия өз шешімінің заңдылығын дәлелдей алмады.",
-    "de": "Das Bezirksverwaltungsgericht Tscherniwzi hat die Klage eines Mannes mit Diabetes und Kyphoskoliose verhandelt, der sich gegen die Entscheidung einer militärärztlichen Kommission gewehrt hat, ihn für den Militärdienst als tauglich einzustufen.\n\nAm 24. Juli 2025 stufte eine außerplanmäßige, ständig tätige Kommission an der Regionalen Klinischen Klinik Tscherniwzi ihn als tauglich ein und stützte sich dabei auf Artikel 13в, Gruppe II des Krankheitenverzeichnisses.\n\nLaut Gericht enthält die Bescheinigung der Kommission lediglich das abschließende Ergebnis, die Diagnosen, den genannten Artikel des Verzeichnisses und die Tauglichkeitsentscheidung. Nach Prüfung der Klage erklärte das Gericht den Beschluss vom 24. Juli 2025 für rechtswidrig und hob ihn auf; die übrigen Ansprüche wies es ab.\n\nDie Überschrift hebt das zentrale Ergebnis hervor: Die Kommission konnte die Rechtmäßigkeit ihrer eigenen Entscheidung nicht belegen.",
-    "es": "El Tribunal Administrativo de Distrito de Chernivtsi examinó la demanda de un hombre con diabetes y cifoescoliosis que impugnó la decisión de una comisión médico-militar que lo declaró apto para el servicio militar.\n\nEl 24 de julio de 2025, una comisión permanente extraordinaria con sede en el Hospital Clínico Regional de Chernivtsi lo declaró apto, basándose en el artículo 13в, grupo II, del Cuadro de Enfermedades.\n\nSegún el tribunal, el certificado de la comisión contiene solo la conclusión final, los diagnósticos, el artículo citado del Cuadro y la decisión de aptitud. Tras revisar la demanda, el tribunal declaró ilegal la decisión del 24 de julio de 2025 y la anuló, pero desestimó el resto de las pretensiones.\n\nEl titular destaca la conclusión clave: la comisión no logró demostrar que su propia decisión era legal."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Дата решения ВВК",
-      "en": "Date of the military medical commission decision",
-      "kk": "ӘДК шешімінің күні",
-      "de": "Datum des Beschlusses der Kommission",
-      "es": "Fecha de la decisión de la comisión"
-     },
-     "v": {
-      "ru": "24 июля 2025 года",
-      "en": "24 July 2025",
-      "kk": "2025 жылғы 24 шілde",
-      "de": "24. Juli 2025",
-      "es": "24 de julio de 2025"
-     }
-    },
-    {
-     "k": {
-      "ru": "Основание признания годности",
-      "en": "Legal basis for the fitness finding",
-      "kk": "Жарамдылықты таныу негізі",
-      "de": "Rechtsgrundlage der Tauglichkeitseinstufung",
-      "es": "Base legal de la declaración de aptitud"
-     },
-     "v": {
-      "ru": "статья 13в графы II Расписания болезней",
-      "en": "Article 13v, Group II of the Schedule of Diseases",
-      "kk": "Аурулар кестесінің II бөлімінің 13в бабы",
-      "de": "Artikel 13в, Gruppe II des Krankheitenverzeichnisses",
-      "es": "Artículo 13в, grupo II del Cuadro de Enfermedades"
-     }
-    }
-   ]
-  },
-  {
-   "id": "n2xuP29jPTU",
-   "cat": "research",
-   "stage": "report",
-   "date": "2026-12-20",
-   "added": "2026-12-21T09:00:47.494Z",
-   "title": {
-    "ru": "В Литве растёт число больных диабетом",
-    "en": "Number of people with diabetes is rising in Lithuania",
-    "kk": "Литвада диабетпен ауыратындар саны артып келеді",
-    "de": "Zahl der Diabetiker in Litauen steigt",
-    "es": "Aumenta el número de personas con diabetes en Lituania"
-   },
-   "text": {
-    "ru": "Число больных диабетом в Литве увеличивается.",
-    "en": "The number of people with diabetes in Lithuania is increasing.",
-    "kk": "Литвада диабетпен ауыратындар саны көбейіп жатыр.",
-    "de": "In Litauen steigt die Zahl der Menschen mit Diabetes.",
-    "es": "En Lituania aumenta el número de personas con diabetes."
-   },
-   "url": "https://obzor.lt/news/n130565.html",
-   "src": "Obzor.lt",
-   "photoQuery": "blood glucose meter testing",
-   "local": true,
-   "photo": {
-    "id": "u_iIDY3j_Gnjc",
-    "url": "https://images.unsplash.com/photo-1682342287771-ba352ea7e315?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8Ymxvb2QlMjBnbHVjb3NlJTIwbWV0ZXIlMjB0ZXN0aW5nfGVufDF8MHx8fDE3OTc4NDM2NjF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sweet Life",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-plate-of-food-and-a-glucometer-on-a-table-iIDY3j_Gnjc?utm_source=dia_news&utm_medium=referral",
-    "alt": "a plate of food and a Glucometer on a table"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Институт гигиены Литвы сообщил, что за 2021–2025 годы число людей с сахарным диабетом в стране выросло на 16,4%. По распространённому сообщению, в прошлом году диабетом страдали 174 240 человек, то есть на 24 513 больше, чем в 2021-м. Большинство случаев приходится на диабет 2-го типа (166 847 человек), диабетом 1-го типа болеют 9630 жителей.\n\nЧаще всего болезнь встречается у людей от 65 лет: в 2025 году в этой группе зарегистрировано более 108 тыс. человек, а в возрасте 45–64 лет – более 55 тыс. В обеих группах преобладает диабет 2-го типа. Наибольшую тревогу вызывает рост среди молодых взрослых: по словам Йоне Яселёнене из Центра медицинской информации института, в возрастной группе 18–44 лет общее число больных увеличилось за пять лет на 19,6%, а случаи 2-го типа – на 26,9%.\n\nСреди мужчин число больных росло быстрее: на 22,4% (с 62,5 до 76,6 тыс.), у женщин – на 12% (с 87 до 97,6 тыс.). Тем не менее заболеваемость среди женщин оставалась выше: в 2025 году она составила 64,5 случая на 1 тыс. женщин против 55,7 на 1 тыс. мужчин (в 2021 году – 58,0 и 47,9).\n\nСмертность от диабета, снижавшаяся в 2022–2024 годах, в 2025 году снова выросла: умерли 693 жителя страны, из них 623 – от диабета 2-го типа и 35 – от 1-го. Мужчины составляли 71,4% умерших от диабета 1-го типа, а среди умерших от 2-го типа женщин было немного больше – 53,1%.\n\nИнститут советует следить за самочувствием и при тревожных признаках или факторах риска обращаться к семейному врачу: раннее выявление позволяет вовремя начать лечение и отсрочить осложнения. В материале не сообщается о дальнейших мерах властей.",
-    "en": "Lithuania's Institute of Hygiene reports that the number of people with diabetes in the country rose by 16.4% over 2021–2025. According to a widely circulated statement, 174,240 people had diabetes last year, 24,513 more than in 2021. Most cases are type 2 (166,847 people), while 9,630 residents have type 1.\n\nThe disease is most common among people aged 65 and over, where more than 108,000 cases were registered in 2025; in the 45–64 group there were more than 55,000. Type 2 predominates in both groups. The greatest concern is the rise among young adults: according to Jonė Jaselėnienė of the institute's Medical Information Centre, the total in the 18–44 age group grew by 19.6% over five years, and type 2 cases by 26.9%.\n\nThe number of men with diabetes grew faster, by 22.4% (from 62.5 to 76.6 thousand), while the number of women rose by 12% (from 87 to 97.6 thousand). Still, the incidence among women remained higher: in 2025 it was 64.5 cases per 1,000 women versus 55.7 per 1,000 men (in 2021, 58.0 and 47.9).\n\nDiabetes mortality, which had fallen in 2022–2024, rose again in 2025, when 693 residents died: 623 of type 2 diabetes and 35 of type 1. Men accounted for 71.4% of deaths from type 1 diabetes, while women were slightly more numerous among type 2 deaths, at 53.1%.\n\nThe institute advises people to monitor their health and, if warning signs or risk factors appear, to consult a family doctor, since early detection allows timely treatment and can help avoid or delay complications. The article does not report any further measures by the authorities.",
-    "kk": "Литваның Гигиена институты елдегі қант диабетімен ауыратындардың саны 2021–2025 жылдар аралығында 16,4%-ға өскенін хабарлады. Тараған мәлімдемеге сәйкес, өткен жылы диабеттен 174 240 адам зардап шеккен, бұл 2021 жылмен салыстырғанда 24 513 адамға көп. Жағдайлардың басым бөлігі 2-типті диабет (166 847 адам), ал 1-типті диабетпен 9630 тұрғын тіркелген.\n\nЕң жиі аурушаңдық 65 жас және одан үлкен адамдар арасында байқалады: 2025 жылы бұл топта 108 мыңнан астам жағдай тіркелген, ал 45–64 жас тобында 55 мыңнан астам адам. Екі топта да 2-типті диабет басым. Ең көп алаңдатып отырған жағдай – жас ересектер арасындағы өсім: институттың Медициналық ақпарат орталығының өкілі Йоне Яселёнене айтуынша, 18–44 жас тобындағы жалпы сан бес жыл ішінде 19,6%-ға, ал 2-типті жағдайлар 26,9%-ға артқан.\n\nЕр адамдар арасында науқастар саны жылдамырақ өсті: 22,4% (62,5 мыңнан 76,6 мыңға дейін), ал әйелдерде 12% (87 мыңнан 97,6 мыңға дейін). Дегенмен әйелдер арасындағы аурушаңдық жоғары қалды: 2025 жылы бұл көрсеткіш 1000 әйелге 64,5 жағдай, ал 1000 ерлерге 55,7 жағдай болған (2021 жылы – 58,0 және 47,9).\n\n2022–2024 жылдары төмендеген диабеттен өлім-жітім 2025 жылы қайта өсті: сол жылы елде 693 тұрғын қайтыс болған, оның 623-і 2-типті, 35-і 1-типті диабетпен байланысты. 1-типті диабеттен қайтыс болғандардың 71,4%-ын ерлер құраған, ал 2-типті диабеттен қайтыс болғандар арасында әйелдер сәл көп болған – 53,1%.\n\nИнститут өз денсаулығын бақылауға, ескерту белгілері немесе қауіп факторлары пайда болса, отбасылық дәрігерге жүгінуге шақырады: ерте анықтау уақытылы емдеуді бастауға және асқынуларды болдырмауға немесе кейінге қалдыруға мүмкіндік береді. Материалда билік тарапынан қосымша шаралар туралы хабарланбаған.",
-    "de": "Das litauische Institut für Hygiene meldet, dass die Zahl der Menschen mit Diabetes im Land im Zeitraum 2021–2025 um 16,4 % gestiegen ist. Laut einer verbreiteten Mitteilung hatten im vergangenen Jahr 174.240 Menschen Diabetes, 24.513 mehr als 2021. Die meisten Fälle entfallen auf Typ-2-Diabetes (166.847 Menschen), 9.630 Einwohner leben mit Typ-1-Diabetes.\n\nAm häufigsten tritt die Erkrankung bei Menschen ab 65 Jahren auf: 2025 wurden in dieser Gruppe mehr als 108.000 Fälle registriert, in der Altersgruppe 45–64 mehr als 55.000. In beiden Gruppen überwiegt Typ 2. Am meisten Sorge bereitet der Anstieg bei jungen Erwachsenen: Laut Jonė Jaselėnienė vom Medizinischen Informationszentrum des Instituts wuchs die Gesamtzahl in der Altersgruppe 18–44 binnen fünf Jahren um 19,6 %, die Typ-2-Fälle um 26,9 %.\n\nBei Männern nahm die Zahl schneller zu, um 22,4 % (von 62,5 auf 76,6 Tausend), bei Frauen um 12 % (von 87 auf 97,6 Tausend). Dennoch lag die Erkrankungshäufigkeit bei Frauen höher: 2025 waren es 64,5 Fälle je 1.000 Frauen gegenüber 55,7 je 1.000 Männer (2021: 58,0 bzw. 47,9).\n\nDie Diabetes-Sterblichkeit, die 2022–2024 gesunken war, stieg 2025 wieder an: Im Land starben 693 Einwohner, 623 an Typ-2- und 35 an Typ-1-Diabetes. Männer machten 71,4 % der Todesfälle durch Typ-1-Diabetes aus, bei Typ 2 waren Frauen mit 53,1 % etwas häufiger vertreten.\n\nDas Institut rät, auf den eigenen Gesundheitszustand zu achten und bei Warnzeichen oder Risikofaktoren den Hausarzt aufzusuchen, denn eine frühe Erkennung ermögliche eine rechtzeitige Behandlung und könne Komplikationen vermeiden oder hinauszögern. Der Artikel nennt keine weiteren Maßnahmen der Behörden.",
-    "es": "Según el Instituto de Higiene de Lituania, el número de personas con diabetes en el país aumentó un 16,4 % entre 2021 y 2025. Según un comunicado difundido ampliamente, el año pasado 174 240 personas tenían diabetes, 24 513 más que en 2021. La mayoría de los casos corresponde a la diabetes tipo 2 (166 847 personas), mientras que 9630 residentes viven con tipo 1.\n\nLa enfermedad es más frecuente en mayores de 65 años: en 2025 se registraron más de 108 000 casos en ese grupo y más de 55 000 en el de 45 a 64 años. En ambos predomina el tipo 2. La mayor preocupación es el aumento entre adultos jóvenes: según Jonė Jaselėnienė, del Centro de Información Médica del instituto, el total en el grupo de 18 a 44 años creció un 19,6 % en cinco años, y los casos de tipo 2, un 26,9 %.\n\nEntre los hombres el número creció más rápido, un 22,4 % (de 62,5 a 76,6 mil), mientras que entre las mujeres aumentó un 12 % (de 87 a 97,6 mil). Aun así, la incidencia femenina se mantuvo más alta: en 2025 fue de 64,5 casos por cada 1000 mujeres frente a 55,7 por cada 1000 hombres (en 2021, 58,0 y 47,9).\n\nLa mortalidad por diabetes, que había disminuido en 2022–2024, volvió a subir en 2025, cuando fallecieron 693 residentes: 623 por diabetes tipo 2 y 35 por tipo 1. Los hombres representaron el 71,4 % de las muertes por tipo 1, mientras que entre las muertes por tipo 2 hubo algo más de mujeres, el 53,1 %.\n\nEl instituto aconseja vigilar el propio estado de salud y, ante señales de alarma o factores de riesgo, consultar al médico de familia, ya que la detección temprana permite iniciar el tratamiento a tiempo y evitar o retrasar complicaciones. El artículo no informa de otras medidas de las autoridades."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Рост числа больных диабетом в Литве, 2021–2025",
-      "en": "Increase in people with diabetes in Lithuania, 2021–2025",
-      "kk": "Литвада 2021–2025 жылдардағы қант диабетімен ауыратындар санының өсуі",
-      "de": "Anstieg der Diabetes-Erkrankten in Litauen, 2021–2025",
-      "es": "Aumento de personas con diabetes en Lituania, 2021–2025"
-     },
-     "v": {
-      "ru": "+16,4% (174 240 человек в 2025 году)",
-      "en": "+16.4% (174,240 people in 2025)",
-      "kk": "+16,4% (2025 жылы 174 240 адам)",
-      "de": "+16,4 % (174.240 Menschen im Jahr 2025)",
-      "es": "+16,4 % (174 240 personas en 2025)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Смертность от диабета в Литве в 2025 году",
-      "en": "Diabetes deaths in Lithuania in 2025",
-      "kk": "2025 жылы Литвада диабеттен өлім-жітім",
-      "de": "Diabetes-Todesfälle in Litauen 2025",
-      "es": "Muertes por diabetes en Lituania en 2025"
-     },
-     "v": {
-      "ru": "693 человека (623 — диабет 2-го типа, 35 — 1-го типа)",
-      "en": "693 people (623 type 2, 35 type 1)",
-      "kk": "693 адам (623 — 2-типті, 35 — 1-типті)",
-      "de": "693 Menschen (623 Typ 2, 35 Typ 1)",
-      "es": "693 personas (623 tipo 2, 35 tipo 1)"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nT0E_b2M9NQ",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-20",
-   "added": "2026-12-20T08:16:23.802Z",
-   "title": {
-    "ru": "30-летнее наблюдение: даже плавный рост глюкозы без диабета связан с риском деменции к 55 годам",
-    "en": "30-year follow-up: even gradual glucose rise without diabetes linked to dementia risk by age 55",
-    "kk": "30 жылдық бақылау: диабетсіз болсa да қан қантының біртіндеп көтерілуі 55 жасқа қарай деменция қаупімен байланысты",
-    "de": "30-Jahre-Studie: Auch ein allmählicher Blutzuckeranstieg ohne Diabetes ist mit Demenzrisiko bis 55 verbunden",
-    "es": "Seguimiento de 30 años: incluso un aumento gradual de glucosa sin diabetes se asocia con riesgo de demencia a los 55 años"
-   },
-   "text": {
-    "ru": "Наблюдение длиной 30 лет показало, что даже постепенный рост уровня глюкозы без диабета может грозить началом деменции к 55 годам.",
-    "en": "A 30-year observation found that even a gradual rise in glucose without diabetes may threaten the onset of dementia by age 55.",
-    "kk": "30 жылдық бақылау көрсеткендей, диабетсіз қан қантының біртіндеп көтерілуі де 55 жасқа қарай деменцияның басталу қаупін туғызуы мүмкін.",
-    "de": "Eine 30-jährige Beobachtung ergab, dass selbst ein allmählicher Glukoseanstieg ohne Diabetes bis zum Alter von 55 Jahren den Beginn einer Demenz begünstigen kann.",
-    "es": "Un seguimiento de 30 años halló que incluso un aumento gradual de glucosa sin diabetes puede suponer el inicio de demencia a los 55 años."
-   },
-   "url": "https://poisknews.ru/kognitivnaya-nauka/30-letnee-nablyudenie/",
-   "src": "новости науки и техники",
-   "photoQuery": "blood glucose test strip",
-   "photo": {
-    "id": "u_SBtNby0IiG0",
-    "url": "https://images.unsplash.com/photo-1683727186226-910f31a9da45?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NHx8Ymxvb2QlMjBnbHVjb3NlJTIwdGVzdCUyMHN0cmlwfGVufDF8MHx8fDE3OTc3NTQ1ODR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sweet Life",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-person-blood-glucose-testing-using-gluco-meter-SBtNby0IiG0?utm_source=dia_news&utm_medium=referral",
-    "alt": "a person blood glucose testing using gluco-meter"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Исследование, опубликованное в Journal of the American Heart Association, изучает, может ли многолетний плавный рост уровня глюкозы, который остается ниже диабетического порога, влиять на мозг. Данные взяты из проекта CARDIA: в 1985–1986 годах в четырех городах США начали наблюдать за взрослыми в возрасте 18–30 лет. Глюкозу натощак измеряли регулярно, а спустя 30 лет, когда участникам было в среднем 55 лет, провели когнитивные тесты и МРТ головного мозга. В анализе участвовали 2808 человек.\n\nСреди тех, кто не заболел диабетом, исследователи выделили три траектории глюкозы. Низкая стабильная группа держалась на уровне около 80–85 мг/дл (4,4–4,7 ммоль/л), умеренная стабильная — около 90–100 мг/дл (5,0–5,5 ммоль/л). Растущая группа в молодости была близка к низкой, но за три десятилетия поднялась до 110–115 мг/дл (6,1–6,4 ммоль/л), не достигнув порога диабета 126 мг/дл (7,0 ммоль/л). Отдельно рассматривали людей с диабетом второго типа.\n\nУчастники с растущей траекторией и с диабетом получили более низкие результаты по памяти, скорости обработки информации, исполнительным функциям и общей когнитивной оценке по сравнению с группой низкой стабильной глюкозы; растущая траектория была связана и с более низким баллом по MoCA. Группа умеренной стабильной глюкозы ни по одному тесту значимо не отличалась от низкой. Изменения на МРТ нашли только у людей с диабетом: у них меньше серого вещества и больше аномалий белого вещества в теменной области.\n\nАвторы объясняют связь двумя возможными механизмами. Сосудистый: хроническое повышение глюкозы может делать стенки мелких сосудов жестче и уже, ухудшая кровоснабжение нейронов. Метаболический: снижение чувствительности к инсулину, необходимому для формирования памяти, может затруднять очищение мозга от белков, связанных с болезнью Альцгеймера. Ведущий автор Регина Парадела из Калифорнийского университета в Сан-Франциско отметила, что обмен глюкозы может влиять на здоровье мозга раньше, чем считалось. Ранее полагали, что когнитивные последствия диабета второго типа проявляются в основном после 65 лет.\n\nРезультаты указывают на связь, а не доказывают причину, и исследование оценивало результаты тестов и снимки мозга, а не диагнозы деменции, поэтому заголовки о «начале деменции к 55 годам» выходят за рамки данных. По словам авторов, практический смысл работы — более ранний мониторинг и изменение образа жизни, а не лекарственное лечение пограничного уровня сахара. Планы дальнейших исследований в статье не описаны.",
-    "en": "A study published in the Journal of the American Heart Association examines whether a long, gradual rise in blood sugar that stays below the diabetes threshold can affect the brain. It draws on the CARDIA project, which began in 1985–1986 and followed adults aged 18–30 in four US cities. Fasting glucose was measured regularly; 30 years later, when participants averaged 55, researchers ran cognitive tests and brain MRI scans. The analysis covered 2,808 people.\n\nAmong people who never developed diabetes, researchers identified three glucose trajectories. The low stable group stayed at about 80–85 mg/dL (4.4–4.7 mmol/L), and the moderate stable group at about 90–100 mg/dL (5.0–5.5 mmol/L). The rising group began near the low group but climbed to 110–115 mg/dL (6.1–6.4 mmol/L) over three decades, without crossing the 126 mg/dL (7.0 mmol/L) diabetes threshold. A separate group had developed type 2 diabetes.\n\nParticipants in the rising group and those with diabetes scored lower than the low stable group on memory, processing speed, executive function and overall cognitive score; the rising group also scored lower on the MoCA. The moderate stable group did not differ significantly from the low group on any test. MRI changes appeared only in people with diabetes, who had less total gray matter and more white matter abnormalities in the parietal region.\n\nThe authors describe two possible explanations. The vascular one: chronically high glucose may stiffen and narrow small vessel walls, reducing blood flow to neurons. The metabolic one: reduced insulin sensitivity, which the brain needs for memory formation, may make it harder for neurons to clear proteins linked to Alzheimer's disease. Lead author Regina Paradela of the University of California, San Francisco, said glucose metabolism may matter for brain health earlier in adulthood than assumed. Previously, cognitive effects of type 2 diabetes were thought to appear mainly after age 65.\n\nThe findings point to an association rather than proven cause, and the study measured test performance and brain scans, not dementia diagnoses, so headlines about dementia starting at 55 go beyond the data. According to the article, the practical implication is earlier monitoring and lifestyle changes rather than medication for borderline blood sugar. The article does not describe plans for further research.",
-    "kk": "Journal of the American Heart Association журналында жарияланған зерттеу қан қантының ұзақ уақыт бойы біртіндеп көтерілуі, бірақ диабет шегінен төмен қалуы миға әсер ете ме, соны қарастырады. Деректер 1985–1986 жылдары басталған CARDIA жобасынан алынған: АҚШ-тың төрт қаласында 18–30 жастағы ересектер бақыланды. Ашқарынға глюкоза үнемі өлшенді. 30 жылдан кейін, қатысушылардың орташа жасы 55 болғанда, когнитивтік тесттер мен миның МРТ суреттері жасалды. Талдауға 2808 адам қатысты.\n\nДиабет дамымаған адамдар арасында зерттеушілер глюкозаның үш траекториясын анықтады. Төмен тұрақты топта қант шамамен 80–85 мг/дл (4,4–4,7 ммоль/л) деңгейінде сақталды, орташа тұрақты топта — шамамен 90–100 мг/дл (5,0–5,5 ммоль/л). Өсетін топ жастық шағында төмен топқа жақын болды, бірақ үш онжылдықта 110–115 мг/дл (6,1–6,4 ммоль/л) деңгейіне көтерілді және 126 мг/дл (7,0 ммоль/л) диабет шегінен аспады. Бөлек топта 2-типті диабет дамыған адамдар қаралды.\n\nӨсетін топтағы және диабеті бар қатысушылар жады, ақпаратты өңдеу жылдамдығы, атқарушы функциялар және жалпы когнитивтік баға бойынша төмен топпен салыстырғанда нашарырақ нәтиже көрсетті; өсетін топ MoCA бойынша да төмен балл алды. Орташа тұрақты топ ешбір тесте төмен топтан айтарлықтай ерекшеленбеді. МРТ өзгерістері тек диабеті бар адамдарда табылды: олардың жалпы сұр зат көлемі азырақ, ал теменгі аймақта ақ зат ауытқулары көбірек болды.\n\nАвторлар байланысты екі мүмкін механизммен түсіндіреді. Қан тамырлық: созылмалы жоғары глюкоза ұсақ тамыр қабырғаларын қатайтып, тарылтуы мүмкін, бұл нейрондарға қан ағысын нашарлатады. Метаболизмдік: жадыны қалыптастыру үшін қажет инсулинге сезімталдықтың төмендеуі миды Альцгеймер ауруымен байланысты ақуыздардан тазарту қиындауы мүмкін. Бірінші автор, Калифорния университетінің (Сан-Франциско) Регина Парадела глюкоза алмасуы ми денсаулығына бұрын ойлағаннан ертерек әсер етуі мүмкін екенін айтты. Бұрын 2-типті диабеттің когнитивтік салдары негізінен 65 жастан кейін байқалады деп саналған.\n\nНәтижелер себепті емес, байланысты көрсетеді; зерттеу тест нәтижелерін және ми суреттерін бағалады, деменция диагноздарын емес, сондықтан «55 жаста деменцияның басталуы» туралы тақырыптар деректерден асып түседі. Мақала бойынша жұмыстың практикалық мәні — шекаралық қант деңгейін дәрімен емдеуден гөрі ертерек бақылау және өмір салтын өзгерту. Әрі қарай зерттеу жоспарлары мақалада сипатталмаған.",
-    "de": "Eine im Journal of the American Heart Association veröffentlichte Studie untersucht, ob ein langsamer, über Jahre anhaltender Anstieg des Blutzuckers, der unter der Diabetesschwelle bleibt, das Gehirn beeinflussen kann. Grundlage sind Daten des CARDIA-Projekts, das 1985–1986 begann und Erwachsene im Alter von 18 bis 30 Jahren in vier US-Städten beobachtete. Der Nüchternblutzucker wurde regelmäßig gemessen; 30 Jahre später, im Durchschnittsalter von 55 Jahren, folgten kognitive Tests und MRT-Hirnaufnahmen. Die Analyse umfasste 2.808 Personen.\n\nBei Menschen, die nie einen Diabetes entwickelten, unterschieden die Forscher drei Glukoseverläufe. Die niedrig-stabile Gruppe lag bei etwa 80–85 mg/dl (4,4–4,7 mmol/l), die mäßig-stabile bei etwa 90–100 mg/dl (5,0–5,5 mmol/l). Die steigende Gruppe begann nahe dem niedrigen Niveau, kletterte aber über drei Jahrzehnte auf 110–115 mg/dl (6,1–6,4 mmol/l), ohne die Diabetesschwelle von 126 mg/dl (7,0 mmol/l) zu überschreiten. Eine eigene Gruppe hatte einen Typ-2-Diabetes entwickelt.\n\nTeilnehmer der steigenden Gruppe und Menschen mit Diabetes erzielten bei Gedächtnis, Verarbeitungsgeschwindigkeit, exekutiven Funktionen und der allgemeinen kognitiven Bewertung schwächere Ergebnisse als die niedrig-stabile Gruppe; die steigende Gruppe lag zudem beim MoCA-Test niedriger. Die mäßig-stabile Gruppe unterschied sich bei keinem Test signifikant von der niedrigen Gruppe. Veränderungen im MRT zeigten sich nur bei Menschen mit Diabetes, die weniger graue Substanz insgesamt und mehr Auffälligkeiten der weißen Substanz im Scheitellappen aufwiesen.\n\nDie Autoren beschreiben zwei mögliche Erklärungen. Die vaskuläre: Dauerhaft erhöhte Glukose könnte die Wände kleiner Gefäße versteifen und verengen, was die Durchblutung der Nervenzellen verschlechtert. Die metabolische: Eine verminderte Insulinempfindlichkeit, die das Gehirn für die Gedächtnisbildung braucht, könnte es erschweren, mit Alzheimer assoziierte Proteine abzubauen. Die Erstautorin Regina Paradela von der University of California, San Francisco, sagte, der Glukosestoffwechsel könne für die Gesundheit des Gehirns früher im Erwachsenenleben eine Rolle spielen als bisher angenommen. Bisher wurden kognitive Folgen von Typ-2-Diabetes vor allem nach dem 65. Lebensjahr erwartet.\n\nDie Befunde zeigen einen Zusammenhang, keinen bewiesenen Auslöser; untersucht wurden Testergebnisse und Hirnaufnahmen, keine Demenzdiagnosen. Schlagzeilen über einen Demenzbeginn mit 55 Jahren gehen daher über die Daten hinaus. Laut dem Artikel liegt der praktische Schluss in früherem Monitoring und Veränderungen des Lebensstils, nicht in medikamentöser Behandlung grenzwertiger Blutzuckerwerte. Pläne für weitere Forschung beschreibt der Artikel nicht.",
-    "es": "Un estudio publicado en el Journal of the American Heart Association analiza si un aumento largo y gradual de la glucosa en sangre que se mantiene por debajo del umbral de diabetes puede afectar al cerebro. Se basa en el proyecto CARDIA, que comenzó en 1985–1986 y observó a adultos de 18 a 30 años en cuatro ciudades de Estados Unidos. La glucosa en ayunas se midió de forma periódica; 30 años después, cuando los participantes tenían de media 55 años, se realizaron pruebas cognitivas y resonancias magnéticas cerebrales. El análisis incluyó a 2.808 personas.\n\nEntre quienes nunca desarrollaron diabetes, los investigadores identificaron tres trayectorias de glucosa. El grupo estable bajo se mantuvo en torno a 80–85 mg/dl (4,4–4,7 mmol/l), y el grupo estable moderado en torno a 90–100 mg/dl (5,0–5,5 mmol/l). El grupo con aumento empezó cerca del nivel bajo, pero a lo largo de tres décadas subió a 110–115 mg/dl (6,1–6,4 mmol/l), sin superar el umbral diabético de 126 mg/dl (7,0 mmol/l). Un grupo aparte había desarrollado diabetes tipo 2.\n\nLos participantes del grupo con aumento y quienes tenían diabetes obtuvieron peores resultados que el grupo estable bajo en memoria, velocidad de procesamiento, funciones ejecutivas y puntuación cognitiva global; el grupo con aumento también puntuó más bajo en la escala MoCA. El grupo estable moderado no difirió de forma significativa del bajo en ninguna prueba. Los cambios en la resonancia solo aparecieron en personas con diabetes, que tenían menos materia gris total y más anomalías de la materia blanca en la región parietal.\n\nLos autores describen dos posibles explicaciones. La vascular: la glucosa alta crónica podría endurecer y estrechar las paredes de los vasos pequeños, reduciendo el flujo sanguíneo a las neuronas. La metabólica: una menor sensibilidad a la insulina, necesaria para formar recuerdos, podría dificultar que el cerebro elimine proteínas asociadas al Alzheimer. La autora principal, Regina Paradela, de la Universidad de California en San Francisco, afirmó que el metabolismo de la glucosa puede importar para la salud cerebral antes en la vida adulta de lo que se pensaba. Hasta ahora se creía que los efectos cognitivos de la diabetes tipo 2 aparecían sobre todo después de los 65 años.\n\nLos resultados señalan una asociación, no una causa demostrada, y el estudio midió el rendimiento en pruebas y imágenes cerebrales, no diagnósticos de demencia; por eso los titulares sobre el inicio de la demencia a los 55 años van más allá de los datos. Según el artículo, la implicación práctica es un seguimiento más temprano y cambios en el estilo de vida, no medicar los niveles límite de azúcar. El artículo no describe planes de investigación futura."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Глюкоза натощак у растущей траектории (без диабета)",
-      "en": "Fasting glucose in the rising trajectory (without diabetes)",
-      "kk": "Өсетін траекториядағы ашқарын глюкоза (диабетсіз)",
-      "de": "Nüchternglukose im steigenden Verlauf (ohne Diabetes)",
-      "es": "Glucosa en ayunas en la trayectoria ascendente (sin diabetes)"
-     },
-     "v": {
-      "ru": "От низких значений до 110–115 мг/дл (6,1–6,4 ммоль/л) за 30 лет, ниже порога диабета 126 мг/дл (7,0 ммоль/л)",
-      "en": "From low values to 110–115 mg/dL (6.1–6.4 mmol/L) over 30 years, below the 126 mg/dL (7.0 mmol/L) diabetes threshold",
-      "kk": "30 жылда төмен мәннен 110–115 мг/дл (6,1–6,4 ммоль/л) дейін, диабет шегі 126 мг/дл (7,0 ммоль/л) төмен",
-      "de": "Von niedrigen Werten auf 110–115 mg/dl (6,1–6,4 mmol/l) in 30 Jahren, unter der Diabetesschwelle von 126 mg/dl (7,0 mmol/l)",
-      "es": "De valores bajos a 110–115 mg/dl (6,1–6,4 mmol/l) en 30 años, por debajo del umbral de diabetes de 126 mg/dl (7,0 mmol/l)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Участники исследования",
-      "en": "Study participants",
-      "kk": "Зерттеу қатысушылары",
-      "de": "Studienteilnehmer",
-      "es": "Participantes del estudio"
-     },
-     "v": {
-      "ru": "2808 человек; наблюдение с 1985–1986 годов, когнитивные тесты и МРТ примерно через 30 лет",
-      "en": "2,808 people; follow-up from 1985–1986, cognitive tests and MRI about 30 years later",
-      "kk": "2808 адам; 1985–1986 жылдардан бақылау, шамамен 30 жылдан кейін когнитивтік тесттер мен МРТ",
-      "de": "2.808 Personen; Beobachtung ab 1985–1986, kognitive Tests und MRT etwa 30 Jahre später",
-      "es": "2.808 personas; seguimiento desde 1985–1986, pruebas cognitivas y RM unos 30 años después"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nWRKP29jPTU",
-   "cat": "drugs",
-   "date": "2026-12-20",
-   "added": "2026-12-20T08:16:23.802Z",
-   "title": {
-    "ru": "Кардиолог рассказал, как препараты от диабета могут защитить сердце после рака",
-    "en": "Cardiologist explains how diabetes drugs may protect the heart after cancer",
-    "kk": "Кардиолог қант диабетіне арналған дәрілер обырдан кейін жүректі қалай қорғауы мүмкін екенін түсіндірді",
-    "de": "Kardiologe erklärt, wie Diabetesmedikamente das Herz nach einer Krebserkrankung schützen können",
-    "es": "Un cardiólogo explica cómo los fármacos para la diabetes pueden proteger el corazón tras un cáncer"
-   },
-   "text": {
-    "ru": "Кардиолог объяснил, как препараты от диабета могут защищать сердце пациентов, перенесших онкологическое заболевание.",
-    "en": "A cardiologist explained how diabetes medicines may protect the heart of patients who have had cancer.",
-    "kk": "Кардиолог қант диабетіне арналған дәрілердің обырдан емделген пациенттердің жүрегін қалай қорғай алатынын түсіндірді.",
-    "de": "Ein Kardiologe erklärte, wie Diabetesmedikamente das Herz von Krebspatienten schützen können.",
-    "es": "Un cardiólogo explicó cómo los medicamentos para la diabetes pueden proteger el corazón de pacientes que han tenido cáncer."
-   },
-   "url": "https://zdorovie.akipress.org/news:2585705/?from=zdorovie&place=list",
-   "src": "АКИpress",
-   "photoQuery": "heart anatomy model",
-   "photo": {
-    "id": "u_mR_Rs9j1mY4",
-    "url": "https://images.unsplash.com/photo-1743767587923-5857b19e60dd?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8N3x8aGVhcnQlMjBhbmF0b215JTIwbW9kZWx8ZW58MXwwfHx8MTc5Nzc1NDU4Nnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Aakash Dhage",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-detailed-anatomical-model-of-the-human-heart-mR_Rs9j1mY4?utm_source=dia_news&utm_medium=referral",
-    "alt": "A detailed anatomical model of the human heart"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Кардиолог Нурлан Райимбек уулу рассказал о результатах американского исследования, опубликованного в журнале The American Journal of Cardiology 11 декабря 2026 года. Учёные проверяли, связаны ли препараты от диабета 2 типа из группы агонистов рецепторов ГПП-1 с меньшим риском сердечной недостаточности и смерти у людей, которые перенесли рак. Такие пациенты и без того чаще сталкиваются с сердечно-сосудистыми осложнениями, а при диабете 2 типа риск сердечной недостаточности ещё выше.\n\nИсследователи сравнили две группы пациентов с диабетом 2 типа и онкологическими болезнями в анамнезе. Одни принимали ГПП-1, другие — ингибиторы ДПП-4. Всего проанализировали данные 25 060 человек, из которых методом сопоставления по вероятности воздействия сформировали 12 530 пар со схожими характеристиками, включая возраст и сопутствующие заболевания. Среднее наблюдение длилось три года.\n\nПо сравнению с ингибиторами ДПП-4 у тех, кто получал ГПП-1, ухудшение уже имеющейся сердечной недостаточности встречалось на 17% реже, а её первичное развитие — на 10% реже. Общая смертность была ниже на 33%. Риск инфаркта оказался на 12% ниже, однако этот результат не достиг статистической значимости, поэтому случайность не исключена. Картина сохранялась при разных видах рака.\n\nИсследование было наблюдательным и ретроспективным: оно выявило связь, но не доказало, что причиной лучших показателей стали именно эти препараты. Пациенты в группах могли отличаться образом жизни, состоянием здоровья и доступом к медицинской помощи, и полностью учесть это невозможно. Для подтверждения нужны рандомизированные клинические исследования.\n\nКардиолог подчеркнул, что эти данные не повод начинать приём ГПП-1 самостоятельно или менять лечение без врача: у препаратов есть противопоказания и побочные эффекты, а назначает их врач. Они также не заменяют базовую терапию сердечной недостаточности. Наблюдение за состоянием сердца должно оставаться частью долгосрочной заботы о пациентах, перенёсших рак.",
-    "en": "Cardiologist Nurlan Raimbek uulu discussed the results of a US study published in The American Journal of Cardiology on December 11, 2026. The researchers asked whether type 2 diabetes drugs from the GLP-1 receptor agonist group are linked to a lower risk of heart failure and death in people who have survived cancer. Such patients already face a higher risk of cardiovascular complications, and having type 2 diabetes raises the danger of heart failure further.\n\nThe team compared two groups of patients with type 2 diabetes and a cancer history: one took GLP-1 drugs, the other DPP-4 inhibitors. Data from 25,060 people were analysed, and a propensity score method was used to build 12,530 pairs with similar characteristics, including age and coexisting conditions. The average follow-up lasted three years.\n\nCompared with DPP-4 inhibitors, patients on GLP-1 drugs had 17% less worsening of existing heart failure and 10% less first-time heart failure. Overall mortality was 33% lower. The heart attack risk was 12% lower, but this difference did not reach statistical significance, so chance cannot be ruled out. The pattern held across different cancer types.\n\nThe study was observational and retrospective, so it identified an association but did not prove that these drugs caused the better outcomes. Patients in the groups may have differed in lifestyle, health status and access to care, and these factors cannot be fully excluded. Randomised clinical trials are needed to confirm the findings.\n\nThe cardiologist stressed that the data do not mean patients should start GLP-1 drugs on their own or change treatment without a doctor. The drugs have contraindications and side effects and must be prescribed by a physician, and they do not replace basic heart failure therapy. Monitoring heart health should remain part of long-term care for people who have had cancer.",
-    "kk": "Кардиолог Нұрлан Райымбек уулы 2026 жылғы 11 желтоқсанда The American Journal of Cardiology журналында жарияланған америкалық зерттеу нәтижелері туралы айтты. Ғалымдар 2 типті қант диабетіне қарсы қолданылатын, ГПП-1 рецепторлары агонистері тобына жататын дәрілердің онкологиялық аурудан айыққан адамдарда жүрек жетімсіздігі мен өлім қаупінің төмендеуімен байланысы бар ма, соны тексерді. Мұндай науқастарда жүрек-қан тамыр асқынулары қаупі бастапқыда жоғары, ал 2 типті диабет болса, жүрек жетімсіздігі қаупі одан әрі артады.\n\nЗерттеушілер 2 типті диабеті және онкологиялық ауру тарихы бар екі топты салыстырды. Біреулері ГПП-1 қабылдады, басқалары ДПП-4 ингибиторларын. Барлығы 25 060 адамның деректері талданды; ықтималдық әсер ету бойынша салыстыру әдісімен жасы мен қосарлас аурулары ұқсас 12 530 жұп құрылды. Орташа бақылау үш жыл созылды.\n\nДПП-4 ингибиторларын алғандармен салыстырғанда, ГПП-1 алғандарда бар жүрек жетімсіздігінің нашарлауы 17%-ға сирек кездесті, алғаш рет дамуы 10%-ға сирек болды. Жалпы өлім деңгейі 33%-ға төмен болды. Инфаркт қаупі 12%-ға төмен болғанымен, бұл нәтиже статистикалық маңыздылыққа жетпеді, сондықтан кездейсоқтық жоққа шығарылмайды. Нәтиже әртүрлі онкологиялық ауруларда сақталды.\n\nЗерттеу бақылаушы және ретроспективті сипатта болды: байланыс анықталды, бірақ жақсы көрсеткіштердің себебі осы дәрілер екені дәлелденбеді. Топтардағы науқастар өмір салты, денсаулық жағдайы және медициналық көмекке қолжетімділігі бойынша ерекшеленуі мүмкін, бұл факторларды толық ескеру мүмкін емес. Нәтижені растау үшін рандомизацияланған клиникалық зерттеулер қажет.\n\nДәрігер мұндай деректер ГПП-1 дәрілерін өз бетінше бастауға немесе дәрігерсіз емді өзгертуге негіз емес екенін атап өтті: дәрілердің қарсы көрсетілімдері мен жанама әсерлері бар, оны дәрігер тағайындайды. Олар жүрек жетімсіздігінің негізгі емін алмастырмайды. Жүрек денсаулығын бақылау онкологиялық аурудан айыққан адамдарға арналған ұзақ мерзімді күтімнің бөлігі болып қала беруі тиіс.",
-    "de": "Der Kardiologe Nurlan Raimbek uulu hat die Ergebnisse einer US-Studie vorgestellt, die am 11. Dezember 2026 im American Journal of Cardiology veröffentlicht wurde. Die Forscher prüften, ob Diabetesmedikamente vom Typ GLP-1-Rezeptoragonisten bei Menschen mit überstandener Krebserkrankung mit einem geringeren Risiko für Herzinsuffizienz und Tod einhergehen. Diese Patienten haben ohnehin häufiger kardiovaskuläre Komplikationen, und bei zusätzlichem Typ-2-Diabetes steigt die Gefahr einer Herzinsuffizienz weiter.\n\nDas Team verglich zwei Gruppen von Patienten mit Typ-2-Diabetes und Krebs in der Vorgeschichte: Die einen nahmen GLP-1-Präparate, die anderen DPP-4-Hemmer. Ausgewertet wurden Daten von 25.060 Menschen; mit dem Propensity-Score-Verfahren wurden 12.530 Paare mit ähnlichen Merkmalen gebildet, etwa Alter und Begleiterkrankungen. Die durchschnittliche Beobachtungszeit betrug drei Jahre.\n\nIm Vergleich zu DPP-4-Hemmern kam es bei Patienten mit GLP-1-Präparaten um 17 % seltener zu einer Verschlechterung einer bestehenden Herzinsuffizienz und um 10 % seltener zu einer erstmaligen Herzinsuffizienz. Die Gesamtsterblichkeit lag um 33 % niedriger. Das Herzinfarktrisiko war um 12 % geringer, dieses Ergebnis erreichte jedoch keine statistische Signifikanz, sodass Zufall nicht ausgeschlossen ist. Das Muster zeigte sich bei verschiedenen Krebsarten.\n\nDie Studie war beobachtend und retrospektiv. Sie zeigte einen Zusammenhang, belegt aber nicht, dass gerade diese Medikamente die besseren Werte verursachten. Die Patienten in den Gruppen können sich in Lebensstil, Gesundheitszustand und Zugang zur Versorgung unterschieden haben, und dieser Einfluss lässt sich nicht vollständig ausschließen. Randomisierte klinische Studien sind nötig, um die Befunde zu bestätigen.\n\nDer Kardiologe betonte, dass die Daten kein Anlass sind, GLP-1-Präparate eigenmächtig zu beginnen oder die Behandlung ohne Arzt zu ändern. Die Mittel haben Kontraindikationen und Nebenwirkungen und müssen von einem Arzt verordnet werden; zudem ersetzen sie nicht die Basistherapie einer Herzinsuffizienz. Die Kontrolle der Herzgesundheit sollte Teil der langfristigen Betreuung von Menschen nach einer Krebserkrankung bleiben.",
-    "es": "El cardiólogo Nurlan Raimbek uulu presentó los resultados de un estudio estadounidense publicado el 11 de diciembre de 2026 en The American Journal of Cardiology. Los investigadores quisieron saber si los fármacos para la diabetes tipo 2 del grupo de agonistas del receptor GLP-1 se relacionan con menor riesgo de insuficiencia cardíaca y muerte en personas que han superado un cáncer. Estos pacientes ya enfrentan más complicaciones cardiovasculares, y la diabetes tipo 2 eleva todavía más el peligro de insuficiencia cardíaca.\n\nEl equipo comparó dos grupos de pacientes con diabetes tipo 2 y antecedentes oncológicos: uno tomaba GLP-1 y el otro, inhibidores de DPP-4. Se analizaron datos de 25.060 personas y, con el método de puntuación de propensión, se formaron 12.530 parejas con características parecidas, como edad y enfermedades concomitantes. El seguimiento medio duró tres años.\n\nFrente a los inhibidores de DPP-4, quienes recibían GLP-1 tuvieron un empeoramiento de una insuficiencia cardíaca ya existente un 17 % menos frecuente y un primer episodio de insuficiencia cardíaca un 10 % menos frecuente. La mortalidad general fue un 33 % menor. El riesgo de infarto resultó un 12 % inferior, pero ese dato no alcanzó significación estadística, por lo que no se descarta que sea casual. El patrón se mantuvo en distintos tipos de cáncer.\n\nEl estudio fue observacional y retrospectivo: detectó una asociación, pero no demostró que estos fármacos causaran los mejores resultados. Los pacientes de cada grupo pudieron diferir en estilo de vida, estado de salud y acceso a la atención, y esos factores no pueden descartarse por completo. Se necesitan ensayos clínicos aleatorizados para confirmar los hallazgos.\n\nEl cardiólogo subrayó que estos datos no son motivo para empezar por cuenta propia con fármacos GLP-1 ni para cambiar el tratamiento sin consultar al médico: tienen contraindicaciones y efectos secundarios, y deben ser prescritos por un profesional. Tampoco sustituyen el tratamiento básico de la insuficiencia cardíaca. El control de la salud cardiaca debe seguir formando parte del cuidado a largo plazo de las personas que han tenido cáncer."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Проанализировано пациентов",
-      "en": "Patients analysed",
-      "kk": "Талданған науқастар",
-      "de": "Analysierte Patienten",
-      "es": "Pacientes analizados"
-     },
-     "v": {
-      "ru": "25 060 человек, сформировано 12 530 пар",
-      "en": "25,060 people; 12,530 matched pairs",
-      "kk": "25 060 адам; 12 530 жұп",
-      "de": "25.060 Personen; 12.530 Paare",
-      "es": "25.060 personas; 12.530 parejas"
-     }
-    },
-    {
-     "k": {
-      "ru": "Общая смертность (ГПП-1 против ингибиторов ДПП-4)",
-      "en": "Overall mortality (GLP-1 vs DPP-4 inhibitors)",
-      "kk": "Жалпы өлім деңгейі (ГПП-1 және ДПП-4 ингибиторлары)",
-      "de": "Gesamtsterblichkeit (GLP-1 vs. DPP-4-Hemmer)",
-      "es": "Mortalidad total (GLP-1 frente a inhibidores de DPP-4)"
-     },
-     "v": {
-      "ru": "на 33% ниже",
-      "en": "33% lower",
-      "kk": "33%-ға төмен",
-      "de": "um 33 % niedriger",
-      "es": "un 33 % menor"
-     }
-    },
-    {
-     "k": {
-      "ru": "Средняя продолжительность наблюдения",
-      "en": "Average follow-up",
-      "kk": "Орташа бақылау ұзақтығы",
-      "de": "Mittlere Beobachtungszeit",
-      "es": "Seguimiento medio"
-     },
-     "v": {
-      "ru": "три года",
-      "en": "three years",
-      "kk": "үш жыл",
-      "de": "drei Jahre",
-      "es": "tres años"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nUVE_b2M9NQ",
-   "cat": "cure",
-   "stage": "phase1",
-   "date": "2026-12-19",
-   "added": "2026-12-21T09:00:47.494Z",
-   "title": {
-    "ru": "Жительница Торонто стала первой пациенткой в испытаниях генной терапии диабета 1 типа",
-    "en": "Toronto woman becomes first patient in type 1 diabetes gene therapy trial",
-    "kk": "Торонтолық әйел 1-тип диабетке арналған гендік терапия сынағында алғашқы пациент болды",
-    "de": "Frau aus Toronto ist erste Patientin in einer Studie zur Gentherapie bei Typ-1-Diabetes",
-    "es": "Una mujer de Toronto se convierte en la primera paciente de un ensayo de terapia génica para la diabetes tipo 1"
-   },
-   "text": {
-    "ru": "Пациентка из Торонто участвует в клинических испытаниях генной терапии, направленной на диабет 1 типа.",
-    "en": "A Toronto patient is taking part in clinical trials of gene therapy aimed at type 1 diabetes.",
-    "kk": "Торонтолық пациент 1-тип диабетке бағытталған гендік терапияның клиникалық сынақтарына қатысып жатыр.",
-    "de": "Eine Patientin aus Toronto nimmt an klinischen Studien zur Gentherapie gegen Typ-1-Diabetes teil.",
-    "es": "Una paciente de Toronto participa en ensayos clínicos de terapia génica dirigida a la diabetes tipo 1."
-   },
-   "url": "https://azat.tv/ru/toronto-woman-receives-first-human-test-gene-therapy-type-1-diabetes/",
-   "src": "azat.tv",
-   "photoQuery": "gene therapy laboratory vials",
-   "local": true,
-   "photo": {
-    "id": "u_mbL91Lg56zc",
-    "url": "https://images.unsplash.com/photo-1631048005681-79a19681e4fd?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8cGFuY3JlYXRpYyUyMGlzbGV0JTIwY2VsbHMlMjBtaWNyb3Njb3BlfGVufDF8MHx8fDE3OTc4NDM2NjN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "National Cancer Institute",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/stained-cells-with-red-inclusions-mbL91Lg56zc?utm_source=dia_news&utm_medium=referral",
-    "alt": "Microscopic view of stained cells with prominent red inclusions in a blue field"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Жительница Торонто стала первым человеком в мире, получившим экспериментальную генную терапию для регуляции уровня сахара при диабете 1-го типа, сообщает Azat TV со ссылкой на другое издание. Врачи ввели в мышцы её бедра вирусные векторы, несущие ДНК фермента глюкокиназы.\n\nБолее века диабет 1-го типа лечили в основном инсулином или пересадкой клеток, а новый подход переносит акцент с поджелудочной железы и иммунной системы на мышечную ткань.\n\nМетодику разработала компания Kriya Therapeutics. Она помещает генетические инструкции в триллионы модифицированных вирусных векторов, которые превращают четырёхглавые мышцы бедра в центры переработки глюкозы. Локальное введение вместо распространения препарата по всему организму может позволить снизить дозу и уменьшить потенциальные риски безопасности. В норме глюкокиназа работает в печени и помогает перерабатывать глюкозу после еды; терапия наделяет мышечную ткань похожей способностью, и она начинает поглощать больше глюкозы по мере роста её уровня в крови.\n\nИнсулин терапия полностью не заменит: исследователи надеются сгладить скачки сахара после еды и снизить общую вариабельность гликемии. Доклиническая работа испанской лаборатории показала, что метод сдерживал высокий сахар у мышей и собак; компания Kriya лицензировала технологию при основании в 2019 году.\n\nТекущее 52-недельное исследование I фазы с эскалацией дозы охватит взрослых с диабетом 1-го типа, у которых A1c выше 7%, и использующих системы автоматической подачи инсулина. Полный эффект ожидается через два–три месяца после одной инъекции. Эксперты осторожно оптимистичны, а глава Kriya признал, что терапия не излечит болезнь и не отменит инъекции инсулина. Долгосрочные иммунные реакции и срок сохранения векторов в организме остаются открытыми вопросами для наблюдения в течение 52 недель.",
-    "en": "A woman in Toronto has become the first person in the world to receive an experimental gene therapy designed to regulate blood sugar in type 1 diabetes, according to a report by Azat TV that cites another outlet. Doctors injected viral vectors carrying the DNA of the enzyme glucokinase into the muscles of her thigh.\n\nFor more than a century, type 1 diabetes has been treated mainly with insulin injections or cell transplants. The new approach shifts the focus from the pancreas and the immune system to muscle tissue.\n\nThe method was developed by Kriya Therapeutics. It places genetic instructions inside trillions of modified viral vectors that turn the quadriceps muscles of the thigh into sites for processing glucose. Injecting the therapy locally, rather than distributing it throughout the body, may allow a lower dose and reduce potential safety risks. Glucokinase normally works in the liver to process glucose after meals; the therapy gives muscle tissue a similar ability, so it takes up more glucose as blood levels rise.\n\nThe treatment is not expected to replace insulin completely. Researchers hope to flatten blood sugar spikes after meals and reduce overall glucose variability. Preclinical work at a laboratory in Spain showed that the method could hold back high blood sugar in mice and dogs; Kriya licensed the technology when it was founded in 2019.\n\nThe ongoing 52-week Phase I dose-escalation study will include adults with type 1 diabetes whose A1c is above 7% and who use automated insulin delivery systems. The full effect is expected two to three months after a single injection. Experts are cautiously optimistic, and Kriya's CEO acknowledged that the therapy will not cure the disease or end insulin injections. Long-term immune responses and how long the vectors persist in the body remain open questions for the 52-week follow-up.",
-    "kk": "Торонтолық бір әйел 1-типті диабетте қант деңгейін реттеуге арналған эксперименттік гендік терапияны алған әлемдегі алғашқы адам болды, бұл туралы Azat TV басқа басылымға сілтеме жасап хабарлайды. Дәрігерлер оның сан бұлшықеттеріне глюкокиназа ферментінің ДНҚ-сын тасымалдайтын вирустық векторларды енгізді.\n\nБір ғасырдан астам уақыт бойы 1-типті диабет негізінен инсулин инъекцияларымен немесе жасушаларды трансплантациялаумен емделіп келеді. Жаңа тәсіл назарды ұйқы безі мен иммундық жүйеден бұлшықет тініне аударады.\n\nӘдісті Kriya Therapeutics компаниясы әзірледі. Ол генетикалық нұсқауларды триллиондаған түрлендірілген вирустық векторлардың ішіне орналастырады, олар санның төрт басты бұлшықетін глюкозаны өңдейтін орталыққа айналдырады. Препаратты бүкіл ағзаға таратудың орнына жергілікті енгізу дозаны азайтуға және қауіпсіздік тәуекелін төмендетуге мүмкіндік беруі мүмкін. Глюкокиназа әдетте бауырда тамақтан кейін глюкозаны өңдейді; терапия бұлшықет тініне осыған ұқсас қабілет береді, сондықтан қандағы қант деңгейі өскен сайын ол глюкозаны көбірек сіңіреді.\n\nЗерттеушілер бұл терапия инсулинді толық алмастырады деп күтпейді. Олардың мақсаты тамақтан кейінгі қант секірістерін тегістеп, жалпы гликемиялық ауытқуды азайту. Испаниядағы зертхананың клиникаға дейінгі жұмысы осы әдістің тышқандар мен иттерде жоғары қантты ұстап тұра алатынын көрсетті; Kriya технологияны 2019 жылы құрылғанда лицензиялаған.\n\nҚазіргі 52 аптаға созылатын I фаза зерттеуі дозаны біртіндеп арттыру арқылы өтеді және A1c деңгейі 7%-дан жоғары, инсулинді автоматты беру жүйелерін қолданатын 1-типті диабеті бар ересектерді қамтиды. Толық әсер бір инъекциядан кейін екі-үш ай ішінде байқалады деп күтіледі. Сарапшылар абайлап оптимистік; Kriya басшысы терапия ауруды емдемейтінін және инсулин инъекцияларын жоймайтынын мойындады. Ұзақ мерзімді иммундық реакциялар мен векторлардың ағзада сақталу мерзімі 52 апталық бақылауда жауап берілуі тиіс ашық сұрақтар болып қалады.",
-    "de": "Eine Frau aus Toronto ist laut einem Bericht von Azat TV, der sich auf ein anderes Medium stützt, weltweit der erste Mensch, der eine experimentelle Gentherapie zur Regulierung des Blutzuckers bei Typ-1-Diabetes erhalten hat. Ärzte injizierten Viren-Vektoren, die die DNA des Enzyms Glukokinase enthalten, in die Muskulatur ihres Oberschenkels.\n\nSeit mehr als einem Jahrhundert wird Typ-1-Diabetes vor allem mit Insulinspritzen oder Zelltransplantationen behandelt. Der neue Ansatz verlagert den Fokus von Bauchspeicheldrüse und Immunsystem auf das Muskelgewebe.\n\nEntwickelt wurde die Methode vom Unternehmen Kriya Therapeutics. Es bringt genetische Anweisungen in Billionen veränderter Viren-Vektoren ein, die die Quadrizepsmuskeln des Oberschenkels in Zentren zur Glukoseverarbeitung verwandeln. Die lokale Injektion statt einer Verteilung im ganzen Körper könnte eine niedrigere Dosis ermöglichen und potenzielle Sicherheitsrisiken verringern. Die Glukokinase arbeitet normalerweise in der Leber und verarbeitet Glukose nach den Mahlzeiten; die Therapie verleiht dem Muskelgewebe eine ähnliche Fähigkeit, sodass es bei steigendem Blutzucker mehr Glukose aufnimmt.\n\nDie Forscher erwarten nicht, dass das Insulin vollständig ersetzt wird. Ziel ist es, die Blutzuckerspitzen nach dem Essen abzuflachen und die allgemeine Glukoseschwankung zu verringern. Vorklinische Arbeiten eines Labors in Spanien zeigten, dass die Methode bei Mäusen und Hunden hohen Blutzucker eindämmen konnte; Kriya lizenzierte die Technologie bei der Gründung im Jahr 2019.\n\nDie laufende 52-wöchige Phase-I-Studie mit Dosiseskalation soll erwachsene Menschen mit Typ-1-Diabetes einschließen, deren A1c über 7 % liegt und die automatische Insulinabgabesysteme nutzen. Die volle Wirkung wird zwei bis drei Monate nach einer einzigen Injektion erwartet. Experten zeigen sich vorsichtig optimistisch; der Kriya-Chef räumte ein, dass die Therapie die Krankheit nicht heilen und Insulinspritzen nicht abschaffen wird. Langfristige Immunreaktionen und die Dauer, in der die Vektoren im Körper verbleiben, sind offene Fragen für die Nachbeobachtung über 52 Wochen.",
-    "es": "Una mujer de Toronto se ha convertido en la primera persona del mundo en recibir una terapia génica experimental para regular el azúcar en sangre en la diabetes tipo 1, según un informe de Azat TV que cita a otro medio. Los médicos inyectaron en los músculos de su muslo vectores virales que transportan el ADN de la enzima glucocinasa.\n\nDurante más de un siglo, la diabetes tipo 1 se ha tratado sobre todo con inyecciones de insulina o trasplantes de células. Este nuevo enfoque desplaza el foco del páncreas y del sistema inmunitario hacia el tejido muscular.\n\nEl método fue desarrollado por Kriya Therapeutics, que introduce instrucciones genéticas en billones de vectores virales modificados que convierten los músculos cuádriceps del muslo en centros de procesamiento de glucosa. Aplicar la terapia de forma local, en lugar de distribuirla por todo el organismo, podría permitir una dosis menor y reducir posibles riesgos de seguridad. La glucocinasa normalmente actúa en el hígado para procesar la glucosa después de las comidas; la terapia dota al tejido muscular de una capacidad similar, de modo que capta más glucosa cuando sube el nivel en sangre.\n\nLos investigadores no esperan que el tratamiento sustituya la insulina por completo. Su objetivo es suavizar los picos de azúcar tras las comidas y reducir la variabilidad glucémica general. Un trabajo preclínico de un laboratorio en España mostró que el método podía contener el azúcar alta en ratones y perros; Kriya licenció la tecnología al fundarse en 2019.\n\nEl estudio de fase I de 52 semanas, en curso y con escalado de dosis, incluirá a adultos con diabetes tipo 1 cuyo A1c supera el 7 % y que usan sistemas automáticos de administración de insulina. Se espera que el efecto completo aparezca entre dos y tres meses después de una única inyección. Los expertos son cautelosamente optimistas; el director de Kriya reconoció que la terapia no curará la enfermedad ni eliminará las inyecciones de insulina. Las respuestas inmunitarias a largo plazo y el tiempo que los vectores permanecen en el organismo siguen siendo preguntas abiertas para el seguimiento de 52 semanas."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Длительность исследования I фазы",
-      "en": "Duration of the Phase I study",
-      "kk": "I фаза зерттеуінің ұзақтығы",
-      "de": "Dauer der Phase-I-Studie",
-      "es": "Duración del estudio de fase I"
-     },
-     "v": {
-      "ru": "52 недели",
-      "en": "52 weeks",
-      "kk": "52 апта",
-      "de": "52 Wochen",
-      "es": "52 semanas"
-     }
-    },
-    {
-     "k": {
-      "ru": "Порог A1c для участников исследования",
-      "en": "A1c threshold for study participants",
-      "kk": "Зерттеу қатысушылары үшін A1c шегі",
-      "de": "A1c-Schwelle für Studienteilnehmer",
-      "es": "Umbral de A1c para los participantes del estudio"
-     },
-     "v": {
-      "ru": "выше 7%",
-      "en": "above 7%",
-      "kk": "7%-дан жоғары",
-      "de": "über 7 %",
-      "es": "superior al 7 %"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nmJ3P29jPTU",
-   "cat": "drugs",
-   "stage": "results",
-   "date": "2026-12-19",
-   "added": "2026-12-20T08:16:23.802Z",
-   "title": {
-    "ru": "Пациенты с диабетом 2 типа на Mounjaro чаще достигали целевых показателей сахара и веса, чем на Ozempic",
-    "en": "Mounjaro users with type 2 diabetes more often reach blood sugar and weight goals than Ozempic users",
-    "kk": "2 түрлі қант диабеті бар Mounjaro қабылдаушылар Ozempic қабылдаушыларына қарағанда қант пен салмақ мақсаттарына жиі жетеді",
-    "de": "Mounjaro-Patienten mit Typ-2-Diabetes erreichen Blutzucker- und Gewichtsziele häufiger als Ozempic-Patienten",
-    "es": "Los pacientes con diabetes tipo 2 que usan Mounjaro alcanzan con más frecuencia los objetivos de glucosa y peso que los que usan Ozempic"
-   },
-   "text": {
-    "ru": "Согласно исследованию, пациенты с диабетом 2 типа, принимавшие Mounjaro, чаще достигали строгих целевых показателей сахара в крови и массы тела, чем принимавшие Ozempic.",
-    "en": "According to a study, people with type 2 diabetes taking Mounjaro reached strict blood sugar and weight targets more often than those taking Ozempic.",
-    "kk": "Зерттеу бойынша, 2 түрлі қант диабеті бар Mounjaro қабылдаған адамдар Ozempic қабылдағандарға қарағанда қан қанты мен дене салмағының қатаң мақсаттарына жиірек жетті.",
-    "de": "Einer Studie zufolge erreichten Menschen mit Typ-2-Diabetes unter Mounjaro strenge Blutzucker- und Gewichtsziele häufiger als unter Ozempic.",
-    "es": "Según un estudio, las personas con diabetes tipo 2 que tomaban Mounjaro alcanzaron con más frecuencia los objetivos estrictos de azúcar en sangre y peso que las que tomaban Ozempic."
-   },
-   "url": "https://www.medicaldaily.com/mounjaro-vs-ozempic-type-2-diabetes-study-482600",
-   "src": "Medical Daily",
-   "photoQuery": "weight loss injection pen",
-   "photo": {
-    "id": "u_TzKc7FGaL7Y",
-    "url": "https://images.unsplash.com/photo-1745939921744-ba8ef27940bf?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8d2VpZ2h0JTIwbG9zcyUyMGluamVjdGlvbiUyMHBlbnxlbnwxfDB8fHwxNzk3NzU0NTg4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Haberdoedas",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-semaglutide-injection-pen-is-shown-TzKc7FGaL7Y?utm_source=dia_news&utm_medium=referral",
-    "alt": "A semaglutide injection pen is shown"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Исследование, опубликованное в октябрьском выпуске Journal of Managed Care & Specialty Pharmacy, сравнило взрослых с диабетом 2 типа, которые начали принимать Mounjaro, с теми, кто начал Ozempic. Пациенты на Mounjaro чаще продолжали лечение и чаще достигали строгих целевых показателей по сахару и снижению веса. Исследование финансировала Eli Lilly, производитель Mounjaro, а несколько авторов работают в этой компании.\n\nИсследователи использовали базу данных, которая объединяет страховые claims и результаты лабораторных анализов. Они наблюдали за взрослыми, начавшими один из препаратов с мая 2022 по май 2023 года, в течение 12 месяцев. После подбора групп по характеристикам в анализ вошли 10 702 пары людей, впервые принимавших препараты класса GLP-1, и 5 577 пар тех, кто уже применял такой препарат раньше.\n\nСреди новичков 60% пациентов на Mounjaro имели препарат под рукой не менее 80% времени против 45% на Ozempic. Также среди новичков 30% принимавших Mounjaro достигли A1C ниже 5,7% против 18% на Ozempic, а 23% потеряли не менее 15% массы тела против 10%. Самые большие различия проявились у тех, кто ранее принимал GLP-1: 17% против 6% достигли целевого A1C, и 17% против 5% — снижения веса на 15%.\n\nИсследование ретроспективное, пациенты не были распределены случайным образом, поэтому различия в том, кто получал каждый препарат, в страховом покрытии или дозировке могут объяснять часть результатов. В статье отмечается, что A1C ниже 5,7% — очень строгая цель, тогда как большинство взрослых с диабетом 2 типа стремятся к 7% или ниже, и что у Ozempic есть одобрения, которых нет у Mounjaro, включая защиту сердца и почек. Примерно половина пользователей Ozempic и около четырех из десяти пользователей Mounjaro не имели препарата в наличии постоянно.\n\nПациентам не следует менять или прекращать приём любого из препаратов без разговора с лечащим врачом. Для проверки того, сохраняются ли различия в разных группах, нужны независимые исследования, особенно рандомизированные.",
-    "en": "A study published in the October issue of the Journal of Managed Care & Specialty Pharmacy compared adults with type 2 diabetes who began Mounjaro with those who began Ozempic. Patients on Mounjaro more often stayed on their treatment and more often reached strict targets for blood sugar and weight loss. Eli Lilly, the maker of Mounjaro, sponsored the research, and several authors work for the company.\n\nThe researchers used a database that combines insurance claims with laboratory results. They followed adults who started either drug between May 2022 and May 2023 for 12 months. After matching the groups on their characteristics, the analysis included 10,702 pairs of people new to GLP-1 drugs and 5,577 pairs who had used one before.\n\nAmong new users, 60% of Mounjaro patients had medicine on hand at least 80% of the time, compared with 45% of Ozempic patients. Also among new users, 30% of Mounjaro users reached an A1C below 5.7%, versus 18% on Ozempic, and 23% lost at least 15% of their body weight, versus 10%. The largest gaps appeared among earlier GLP-1 users: 17% versus 6% reached the A1C target, and 17% versus 5% achieved the 15% weight-loss goal.\n\nThe study is retrospective and did not randomize patients, so differences in who received each drug, insurance coverage or dose may explain some results. The article notes that an A1C below 5.7% is a very strict target, while most adults with type 2 diabetes aim for 7% or less, and that Ozempic carries approvals Mounjaro lacks, including for heart and kidney protection. Roughly half of Ozempic users and about four in ten Mounjaro users did not have their medicine on hand consistently.\n\nPatients should not switch or stop either medicine without talking to their prescriber. Independent studies, especially randomized ones, would be needed to confirm whether the differences hold across populations.",
-    "kk": "Journal of Managed Care & Specialty Pharmacy журналының қазан санында жарияланған зерттеу 2 типті қант диабеті бар ересектердің Mounjaro қабылдауды бастаған топтарын Ozempic бастаған топпен салыстырды. Mounjaro қабылдаушылар емдеуді жиірек жалғастырды және қант деңгейі мен салмақ төмендету бойынша қатаң мақсаттарға жиірек жетті. Зерттеуді Mounjaro өндірушісі Eli Lilly қаржыландырды, ал бірнеше автор осы компанияда жұмыс істейді.\n\nЗерттеушілер сақтандыру талаптарын зертхана нәтижелерімен біріктіретін деректер базасын пайдаланды. Олар мамыр 2022 мен мамыр 2023 аралығында осы препараттардың біреуін бастаған ересектерді 12 ай бойы бақылады. Топтарды сипаттамалары бойынша сәйкестендіргеннен кейін талдауға GLP-1 препараттарына жаңадан келгендердің 10 702 жұбы және бұрын осындай препаратты қолданған 5 577 жұп кірді.\n\nЖаңадан бастаған қабылдаушылар арасында Mounjaro пациенттерінің 60%-ы препаратты уақыттың кемінде 80%-ында қолында ұстады, ал Ozempic пациенттерінде бұл 45% болды. Сол топта Mounjaro қабылдаушыларының 30%-ы A1C 5,7%-дан төмен деңгейге жетті, Ozempic-те — 18%; дене салмағының кемінде 15%-ын 23% адам жоғалтты, 10%-ға қарсы. Ең үлкен айырмашылық бұрын GLP-1 қабылдағандарда байқалды: A1C мақсатына 17% қарсы 6%, ал 15% салмақ төмендету мақсатына 17% қарсы 5% жетті.\n\nЗерттеу ретроспективті, пациенттер кездейсоқ іріктелмеген, сондықтан әр препаратты кімнің алғаны, сақтандыру жабындысы немесе доза айырмашылықтары кейбір нәтижелерді түсіндіруі мүмкін. Мақалада A1C 5,7%-дан төмен мақсатының өте қатаң екені, ал ересектердің көпшілігі 2 типті диабетте 7% немесе одан төмен мақсат қойғаны, сондай-ақ Ozempic-тің жүрек пен бүйректі қорғау сияқты Mounjaro-да жоқ мақұлдаулары бар екені айтылған. Ozempic қабылдаушылардың шамамен жартысы және Mounjaro қабылдаушылардың шамамен он адамның төртеуі препаратты тұрақты түрде қолда ұстамаған.\n\nПациенттер дәрі-дәрмектің бірін де дәрігерімен келіспей ауыстырмауы немесе тоқтатпауы керек. Нәтижелердің әртүрлі топтарда сақталатынын растау үшін, әсіресе рандомизацияланған, тәуелсіз зерттеулер қажет.",
-    "de": "Eine im Oktoberheft des Journal of Managed Care & Specialty Pharmacy veröffentlichte Studie verglich Erwachsene mit Typ-2-Diabetes, die mit Mounjaro begonnen hatten, mit solchen, die Ozempic begonnen hatten. Patienten unter Mounjaro blieben häufiger bei ihrer Behandlung und erreichten öfter strenge Ziele für Blutzucker und Gewichtsabnahme. Die Untersuchung wurde vom Hersteller Eli Lilly finanziert, und mehrere Autoren arbeiten für das Unternehmen.\n\nDie Forschenden nutzten eine Datenbank, die Versicherungsabrechnungen mit Laborergebnissen verbindet. Sie beobachteten Erwachsene, die zwischen Mai 2022 und Mai 2023 eines der beiden Medikamente begonnen hatten, jeweils über 12 Monate. Nach einer Abgleichung der Gruppen anhand ihrer Merkmale umfasste die Analyse 10.702 Paare von Menschen, die neu mit GLP-1-Medikamenten begannen, und 5.577 Paare, die zuvor bereits ein solches Medikament genommen hatten.\n\nUnter den Neueinsteigern hatten 60 % der Mounjaro-Patienten das Medikament mindestens 80 % der Zeit verfügbar, verglichen mit 45 % bei Ozempic. Ebenfalls bei Neueinsteigern erreichten 30 % der Mounjaro-Nutzer einen HbA1c unter 5,7 %, gegenüber 18 % unter Ozempic, und 23 % verloren mindestens 15 % ihres Körpergewichts, gegenüber 10 %. Die größten Unterschiede zeigten sich bei früheren GLP-1-Nutzern: 17 % gegenüber 6 % erreichten das HbA1c-Ziel, und 17 % gegenüber 5 % die Gewichtsabnahme von 15 %.\n\nDie Studie ist retrospektiv, und Patienten wurden nicht randomisiert; daher können Unterschiede darin, wer welches Medikament erhielt, bei Versicherungsschutz oder Dosis einen Teil der Ergebnisse erklären. Der Bericht weist darauf hin, dass ein HbA1c unter 5,7 % ein sehr strenges Ziel ist, während die meisten Erwachsenen mit Typ-2-Diabetes 7 % oder weniger anstreben, und dass Ozempic Zulassungen besitzt, die Mounjaro fehlen, etwa zum Schutz von Herz und Nieren. Rund die Hälfte der Ozempic-Nutzer und etwa vier von zehn Mounjaro-Nutzern hatten ihr Medikament nicht durchgehend verfügbar.\n\nPatienten sollten keines der beiden Medikamente ohne Rücksprache mit ihrer verschreibenden Person wechseln oder absetzen. Um zu bestätigen, ob die Unterschiede über verschiedene Bevölkerungsgruppen hinweg bestehen, wären unabhängige Studien nötig, besonders randomisierte.",
-    "es": "Un estudio publicado en el número de octubre del Journal of Managed Care & Specialty Pharmacy comparó a adultos con diabetes tipo 2 que empezaron Mounjaro con quienes empezaron Ozempic. Los pacientes con Mounjaro siguieron el tratamiento con más frecuencia y alcanzaron con más frecuencia metas estrictas de azúcar en sangre y de pérdida de peso. La investigación fue financiada por Eli Lilly, fabricante de Mounjaro, y varios autores trabajan para la empresa.\n\nLos investigadores usaron una base de datos que combina reclamaciones de seguros con resultados de laboratorio. Siguieron durante 12 meses a adultos que comenzaron uno de los dos fármacos entre mayo de 2022 y mayo de 2023. Tras emparejar los grupos según sus características, el análisis incluyó 10.702 pares de personas nuevas en fármacos GLP-1 y 5.577 pares de quienes ya habían usado uno antes.\n\nEntre los nuevos usuarios, el 60 % de los pacientes de Mounjaro tuvo el medicamento disponible al menos el 80 % del tiempo, frente al 45 % de los de Ozempic. También entre los nuevos usuarios, el 30 % de quienes tomaban Mounjaro alcanzó una HbA1c por debajo del 5,7 %, frente al 18 % con Ozempic, y el 23 % perdió al menos el 15 % de su peso corporal, frente al 10 %. Las diferencias más grandes aparecieron entre quienes ya habían usado GLP-1: el 17 % frente al 6 % alcanzó la meta de HbA1c, y el 17 % frente al 5 % logró la pérdida de peso del 15 %.\n\nEl estudio es retrospectivo y no aleatorizó a los pacientes, por lo que las diferencias en quién recibió cada fármaco, la cobertura del seguro o la dosis pueden explicar parte de los resultados. El artículo señala que una HbA1c por debajo del 5,7 % es una meta muy estricta, mientras que la mayoría de los adultos con diabetes tipo 2 apunta al 7 % o menos, y que Ozempic tiene aprobaciones que Mounjaro no tiene, como la protección del corazón y los riñones. Alrededor de la mitad de los usuarios de Ozempic y cerca de cuatro de cada diez de Mounjaro no tuvieron el medicamento disponible de forma constante.\n\nLos pacientes no deberían cambiar ni dejar ninguno de los dos medicamentos sin hablarlo con su médico. Para confirmar si las diferencias se mantienen en distintas poblaciones, harían falta estudios independientes, sobre todo aleatorizados."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "A1C ниже 5,7% (новые пользователи)",
-      "en": "A1C below 5.7% (new users)",
-      "kk": "A1C 5,7%-дан төмен (жаңа қабылдаушылар)",
-      "de": "HbA1c unter 5,7 % (Neueinsteiger)",
-      "es": "HbA1c por debajo del 5,7 % (nuevos usuarios)"
-     },
-     "v": {
-      "ru": "Mounjaro 30%, Ozempic 18%",
-      "en": "Mounjaro 30%, Ozempic 18%",
-      "kk": "Mounjaro 30%, Ozempic 18%",
-      "de": "Mounjaro 30 %, Ozempic 18 %",
-      "es": "Mounjaro 30 %, Ozempic 18 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Снижение массы тела не менее чем на 15% (новые пользователи)",
-      "en": "Weight loss of at least 15% (new users)",
-      "kk": "Дене салмағының кемінде 15%-ын жоғалту (жаңа қабылдаушылар)",
-      "de": "Gewichtsverlust von mindestens 15 % (Neueinsteiger)",
-      "es": "Pérdida de al menos el 15 % del peso (nuevos usuarios)"
-     },
-     "v": {
-      "ru": "Mounjaro 23%, Ozempic 10%",
-      "en": "Mounjaro 23%, Ozempic 10%",
-      "kk": "Mounjaro 23%, Ozempic 10%",
-      "de": "Mounjaro 23 %, Ozempic 10 %",
-      "es": "Mounjaro 23 %, Ozempic 10 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Препарат под рукой не менее 80% времени (новые пользователи)",
-      "en": "Medicine on hand at least 80% of the time (new users)",
-      "kk": "Препарат уақыттың кемінде 80%-ында қолда болуы (жаңа қабылдаушылар)",
-      "de": "Medikament mindestens 80 % der Zeit verfügbar (Neueinsteiger)",
-      "es": "Medicamento disponible al menos el 80 % del tiempo (nuevos usuarios)"
-     },
-     "v": {
-      "ru": "Mounjaro 60%, Ozempic 45%",
-      "en": "Mounjaro 60%, Ozempic 45%",
-      "kk": "Mounjaro 60%, Ozempic 45%",
-      "de": "Mounjaro 60 %, Ozempic 45 %",
-      "es": "Mounjaro 60 %, Ozempic 45 %"
-     }
-    }
-   ]
-  },
-  {
    "id": "cure-katie-beth-hand",
    "cat": "cure",
    "stage": "results",
@@ -3011,6 +3067,42 @@ const DIA_NEWS={
   }
  ],
  "seen": [
+  "https://theindianpractitioner.com/mediterranean-diet-with-exercise-cuts-type-2-diabetes-risk-by-31-six-year-trial-finds/",
+  "средиземноморская диета с физическими упражнениями снижает риск диабета 2 типа на 31 шестилетнее исследование",
+  "mediterranean diet with exercise cuts type 2 diabetes risk by 31 six year trial finds",
+  "https://infohub.kz/ru/article/rastitelnaia-dieta-snijaet-risk-boleznei-serdsa",
+  "здоровая растительная диета снижает риск болезней сердца и диабета даже при ультрапереработке",
+  "healthy plant based diet lowers heart disease and diabetes risk even with ultra processed foods",
+  "https://www.theweek.in/news/health/2026/12/15/how-hair-follicles-could-prevent-diabetic-amputations.html",
+  "могут ли волосяные фолликулы залечивать диабетические раны и спасать конечности новое испытание проверит это",
+  "can hair follicles heal diabetic wounds and save limbs a new trial will test it",
+  "https://www.2minutemedicine.com/kriya-therapeutics-doses-first-participant-with-kriya-288-in-the-phase-1-2-relieve-trial-for-type-1-diabetes/",
+  "kriya therapeutics ввела первому участнику kriya 288 в испытании фазы 1 2 relieve при диабете 1 типа",
+  "kriya therapeutics doses first participant with kriya 288 in phase 1 2 relieve trial for type 1 diabetes",
+  "https://www.finam.ru/publications/item/promomed-nachinaet-prodazhi-preparata-ekzetta-dlya-terapii-ozhireniya-i-sakharnogo-diabeta-20261223-1643/",
+  "промомед начинает продажи препарата экзетта для терапии ожирения и сахарного диабета",
+  "promomed starts sales of exetta for obesity and diabetes therapy",
+  "https://pharmvestnik.ru/content/news/kurenie-mojet-povysit-risk-razvitiya-saharnogo-diabeta-2-tipa-na-30-40.html",
+  "курение может повысить риск сахарного диабета 2 типа на 30 40",
+  "smoking may raise type 2 diabetes risk by 30 40",
+  "https://www.pharmacytimes.com/view/how-pharmacists-can-support-cgm-use-in-type-2-diabetes",
+  "как фармацевты могут поддерживать использование cgm при диабете 2 типа",
+  "how pharmacists can support cgm use in type 2 diabetes",
+  "https://ufa-town.ru/bash/view/v-baskirii-150-diabetikov-ostalis-bez-lgotnyh-lekarstv-iz-za-vracebnyh-komissij",
+  "в башкирии 150 жителей с диабетом остались без лекарств",
+  "in bashkortostan 150 residents with diabetes left without medicines",
+  "https://newsroom24.ru/moskva/news/zdorove/2026/news_398374/",
+  "в москве девять из десяти пациентов с диабетом регулярно сдают анализы на сахар",
+  "in moscow nine in ten diabetes patients regularly get blood sugar tests",
+  "https://bioengineer.org/seoul-diabetes-study-finds-high-treatment-low-target-attainment/",
+  "исследование в сеуле высокое лечение но низкое достижение целевых показателей",
+  "seoul diabetes study finds high treatment but low target attainment",
+  "https://beyondpesticides.org/dailynewsblog/2026/12/study-reinforces-pesticide-exposure-link-to-diabetes/",
+  "новое исследование подтверждает связь между воздействием пестицидов и диабетом",
+  "study reinforces link between pesticide exposure and diabetes",
+  "https://360.ru/news/zdorove/novoe-lekarstvo-ot-diabeta-i-ozhirenija-pojavitsja-v-rossii-do-kontsa-2026-goda/",
+  "новое лекарство от диабета и ожирения появится в россии до конца 2026 года",
+  "new diabetes and obesity drug to appear in russia by end of 2026",
   "https://www.severinfo.ru/society/93265-svyshe-12-tysjach-grazhdan-proshli-obuchenie-v-shkolah-saharnogo-diabeta-na-vologodchine.html",
   "свыше 12 тысяч жителей вологодчины прошли обучение в школах сахарного диабета",
   "over 12 000 residents of the vologda region trained in diabetes schools",
@@ -3077,6 +3169,24 @@ const DIA_NEWS={
   "https://www.mskagency.ru/materials/3580036",
   "в москве доля пациентов с диабетом регулярно сдающих необходимые анализы выросла до 90",
   "in moscow share of diabetes patients regularly taking required tests rises to 90",
+  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
+  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
+  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
+  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
+  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
+  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
+  "https://investors.vrtx.com/node/35101/pdf",
+  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
+  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
+  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
+  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
+  "islet transplants with tegoprubart all 12 participants are living without insulin",
+  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
+  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
+  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
+  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
+  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
+  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://poisknews.ru/zdorove/lekarstvo-ot-diabeta-okazalos-sposobno-zashhishhat-ot-infarkta-i-insulta/",
   "препарат от диабета может защищать от инфаркта и инсульта",
   "diabetes drug may protect against heart attack and stroke",
@@ -3113,24 +3223,6 @@ const DIA_NEWS={
   "https://www.medicaldaily.com/mounjaro-vs-ozempic-type-2-diabetes-study-482600",
   "пациенты с диабетом 2 типа на mounjaro чаще достигали целевых показателей сахара и веса чем на ozempic",
   "mounjaro users with type 2 diabetes more often reach blood sugar and weight goals than ozempic users",
-  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
-  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
-  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
-  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
-  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
-  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
-  "https://investors.vrtx.com/node/35101/pdf",
-  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
-  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
-  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
-  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
-  "islet transplants with tegoprubart all 12 participants are living without insulin",
-  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
-  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
-  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
-  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
-  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
-  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://www.ntnu.no/ojs/public/journals/4/submission_6778_7097_coverImage_en.html?acv=2GIKGu",
   "средняя потеря веса на тирзепатиде результаты испытаний и их значение для реальной практики",
   "average weight loss with tirzepatide clinical trial results and what they mean in practice",
@@ -4474,43 +4566,7 @@ const DIA_NEWS={
   "https://novozybkov.su/%D1%83-%D0%BF%D1%8F%D1%82%D0%B8%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D0%B8-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%B2-%D0%B1%D1%80%D1%8F%D0%BD%D1%81%D0%BA%D0%BE%D0%B9-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8/",
   "у пятидесяти детей в брянской области впервые диагностирован сахарный диабет",
   "fifty children in bryansk region newly diagnosed with diabetes",
-  "https://k1news.ru/news/society/v-kostrome-sozdayut-sovremennyy-tsentr-dlya-lecheniya-diabeta/",
-  "в костроме создают современный центр для лечения диабета",
-  "a modern diabetes treatment center is being created in kostroma",
-  "https://www.go31.ru/news/zdorove/belgorodskie-mediki-v-liderakh-po-sozdaniyu-bazy-patsientov-s-sakharnym-diabetom/",
-  "белгородские медики в лидерах по созданию базы пациентов с сахарным диабетом",
-  "belgorod medics lead in building a patient database for diabetes",
-  "https://www.irk.ru/news/20261111/diabetes/",
-  "сахарный диабет начал чаще встречаться у молодых людей и детей в иркутской области",
-  "diabetes is increasingly diagnosed in young people and children in irkutsk region",
-  "https://prvadm.ru/novosti/vnov-vyyavili-diabet-u-93-pacientov-pervouralskoj-gorbolnicy/",
-  "вновь выявили диабет у 93 пациентов первоуральской горбольницы",
-  "93 more diabetes cases detected at pervouralsk city hospital",
-  "https://www.baikal-daily.ru/news/16/533864/",
-  "в бурятии патологоанатомы показали последствия диабета",
-  "pathologists in buryatia show the consequences of diabetes",
-  "https://vk.ru/@-170172175-14-noyabrya-vsemirnyi-den-borby-s-saharnym-diabetom-o-tom",
-  "в ярославской области выстроена система помощи пациентам с диабетом",
-  "yaroslavl region has built a system of care and support for diabetes patients",
-  "https://www.wandtv.com/video/2026/11/11/new-study-diabetes-shows-remission-might-be-possible-through-diet-exercise/",
-  "новое исследование ремиссия диабета может быть возможна за счёт диеты и физических нагрузок",
-  "new study suggests diabetes remission may be possible through diet and exercise",
-  "https://bioengineer.org/peanut-consumption-alters-circulating-lipids-linked-to-lower-type-2-diabetes-risk/",
-  "употребление арахиса меняет липиды в крови связанные с меньшим риском диабета 2 типа",
-  "peanut consumption alters blood lipids linked to lower type 2 diabetes risk",
-  "https://bioengineer.org/clinicians-discussed-weight-in-less-than-half-of-routine-diabetes-visits/",
-  "вес обсуждали менее чем на половине плановых визитов к врачу при диабете",
-  "weight was discussed in less than half of routine diabetes visits",
-  "https://www.cureus.com/articles/538838-achievement-of-guideline-targets-for-blood-pressure-lipid-and-glycemic-control-among-individuals-with-type-2-diabetes-a-retrospective-study",
-  "достижение целевых показателей давления липидов и гликемии у людей с диабетом 2 типа ретроспективное исследование",
-  "achievement of guideline targets for blood pressure lipids and glycemia in type 2 diabetes retrospective study",
-  "https://ru.themoscowtimes.com/2026/11/11/vchelyabinske-patsienti-sdiabetom-pozhalovalis-nanehvatku-lgotnih-lekarstv-a210960",
-  "в челябинске пациенты с диабетом пожаловались на нехватку льготных лекарств",
-  "in chelyabinsk diabetes patients complain of shortage of subsidized medicines",
-  "https://minzdrav.gov.ru/regional_news/33339-v-komi-osnaschayut-endokrinologicheskie-tsentry-i-razvivayut-shkoly-dlya-patsientov-s-diabetom",
-  "в коми оснащают эндокринологические центры и развивают школы для пациентов с диабетом",
-  "komi republic is equipping endocrinology centers and developing schools for diabetes patients",
-  "https://riac34.ru/news/230828/"
+  "https://k1news.ru/news/society/v-kostrome-sozdayut-sovremennyy-tsentr-dlya-lecheniya-diabeta/"
  ],
  "stats": {
   "year": "2024–2025",
