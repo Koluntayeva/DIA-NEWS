@@ -7,8 +7,958 @@
    events[]: {name, start, end?, place?, url?}: the conference calendar. Empty hides it. */
 const DIA_NEWS={
  "demo": false,
- "updated": "2026-12-24T08:56:10.948Z",
+ "updated": "2026-12-25T09:05:39.567Z",
  "items": [
+  {
+   "id": "nEZuP29jPTU",
+   "cat": "research",
+   "stage": "report",
+   "date": "2026-12-25",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "Американская диабетическая ассоциация представила обновлённые стандарты помощи при диабете",
+    "en": "American Diabetes Association presents updated diabetes care standards",
+    "kk": "Американдық диабет қауымдастығы диабетке көмектің жаңартылған стандарттарын ұсынды",
+    "de": "Die American Diabetes Association stellt aktualisierte Standards der Diabetesversorgung vor",
+    "es": "La Asociación Americana de Diabetes presenta las normas de atención actualizadas para la diabetes"
+   },
+   "text": {
+    "ru": "Американская диабетическая ассоциация опубликовала обновлённые стандарты медицинской помощи при диабете.",
+    "en": "The American Diabetes Association has published updated standards of medical care for diabetes.",
+    "kk": "Американдық диабет қауымдастығы диабетті емдеудің медициналық көмегінің жаңартылған стандарттарын жариялады.",
+    "de": "Die American Diabetes Association hat aktualisierte Standards für die medizinische Versorgung bei Diabetes veröffentlicht.",
+    "es": "La Asociación Americana de Diabetes ha publicado las normas actualizadas de atención médica para la diabetes."
+   },
+   "url": "https://medvestnik.ru/content/news/amerikanskaya-diabeticheskaya-associaciya-predstavila-obnovlennye-standarty-pomoshi-pri-diabete.html",
+   "src": "Medvestnik",
+   "photoQuery": "medical guidelines document",
+   "photo": {
+    "id": "u_craybH44oWU",
+    "url": "https://images.unsplash.com/photo-1652787544912-137c7f92f99b?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8bWVkaWNhbCUyMGd1aWRlbGluZXMlMjBkb2N1bWVudHxlbnwxfDB8fHwxNzk4MTg5NTQwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Abdulai Sayni",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-medical-book-with-a-stethoscope-on-top-of-it-craybH44oWU?utm_source=dia_news&utm_medium=referral",
+    "alt": "a medical book with a stethoscope on top of it"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Американская диабетическая ассоциация (ADA) выпустила обновлённую версию стандартов помощи при диабете. Текст опубликован в журнале Diabetes Care. Пересмотр затронул питание, контроль массы тела, выявление психосоциальных проблем и профилактику диабетического кетоацидоза.\n\nАвторы считают, что устойчивое снижение массы тела более чем на 10% обычно приносит дополнительную пользу: возможна ремиссия диабета 2 типа, а долгосрочные сердечно-сосудистые показатели могут улучшиться. Пациентам советуют сократить красное мясо, сладкие напитки, кондитерские изделия, рафинированные крупы и переработанные продукты, а сладкие напитки заменять водой или низкокалорийными вариантами. При ожирении стартовая цель — снизить исходную массу на 5–7%, агонисты рецепторов GLP-1 теперь названы предпочтительными препаратами, а добавки для похудения рекомендовать не следует.\n\nРасширилось использование технологий. Непрерывное мониторирование глюкозы рекомендуют начинать с момента диагноза тем, кто получает инсулин, а для взрослых с диабетом 1 типа системы автоматической подачи инсулина названы предпочтительным способом. Давление следует измерять на каждом плановом приёме; порог для быстрого назначения двух гипотензивных средств снижен с 150/90 до 140/90 мм рт. ст. Для беременных с диабетом 1 типа добавлены автоматические системы подачи инсулина, а метформин, принимаемый в начале беременности, рекомендуют отменить до конца первого триместра. Пожилым пациентам суточную норму белка установили в диапазоне 0,8–1,2 г на килограмм массы тела.\n\nВ материале не сказано, когда и как клиники начнут применять эти изменения, и не описаны ограничения новых рекомендаций. Отмечено лишь, что решения должны учитывать индивидуальные потребности и предпочтения пациента.",
+    "en": "The American Diabetes Association (ADA) has released an updated version of its Standards of Care in Diabetes, published in the journal Diabetes Care. The revisions cover nutrition, weight management, screening for psychosocial problems and prevention of diabetic ketoacidosis.\n\nThe authors state that lasting weight loss of more than 10% usually brings added benefits, including possible remission of type 2 diabetes and better long-term cardiovascular outcomes. Patients are advised to cut back on red meat, sweet drinks, sweets, refined grains and processed foods, and to replace sweet drinks with water or low- or no-calorie options. For obesity, the initial goal is a 5–7% reduction from starting weight, GLP-1 receptor agonists are now named the preferred drug option, and weight-loss supplements should not be recommended.\n\nUse of technology has expanded. Continuous glucose monitoring is now recommended from diagnosis for people on insulin, and automated insulin delivery systems are named the preferred method for adults with type 1 diabetes. Blood pressure should be measured at every scheduled visit, and the threshold for quickly starting two antihypertensive drugs was lowered from 150/90 to 140/90 mm Hg. For pregnant women with type 1 diabetes, automated insulin systems were added, and metformin taken early in pregnancy should be stopped by the end of the first trimester. For older adults, the daily protein range is set at 0.8–1.2 g per kilogram of body weight.\n\nThe report does not say when or how clinics will adopt these changes, and it does not describe limitations of the new recommendations. It only notes that decisions should reflect each patient's individual needs and preferences.",
+    "kk": "Америка диабет қауымдастығы (ADA) диабетті емдеу стандарттарының жаңартылған нұсқасын жариялады. Құжат Diabetes Care журналында шыққан. Өзгерістер тамақтануға, салмақты бақылауға, психосоциалдық мәселелерді анықтауға және диабеттік кетоацидозды алдын алуға қатысты.\n\nАвторлардың пікірінше, дене салмағын 10%-дан астам тұрақты азайту әдетте қосымша пайда береді: 2-типті диабеттің ремиссиясы мүмкін, ал ұзақ мерзімді жүрек-қан тамырлары көрсеткіштері жақсаруы ықтимал. Науқастарға қызыл ет, тәтті сусындар, кондитер өнімдері, тазартылған астықтар және өңделген тағамдарды азайту, ал тәтті сусындарды су немесе калориясы төмен нұсқалармен алмастыру ұсынылады. Семіздікте бастапқы мақсат — бастапқы салмақты 5–7%-ға азайту; GLP-1 рецепторының агонистері енді таңдаулы дәрі ретінде аталады, ал салмақ түсіруге арналған қоспаларды ұсынуға болмайды.\n\nТехнологияларды қолдану кеңейді. Инсулин алатын адамдарға диагноз қойылған сәттен бастап үздіксіз глюкозаны бақылау ұсынылады, ал 1-типті диабеті бар ересектер үшін инсулинді автоматты беру жүйелері таңдаулы әдіс ретінде көрсетілген. Қан қысымын әр жоспарлы қабылдауда өлшеу керек; екі антигипертензивті препаратты тез бастау шегі 150/90 мм сын. бағ. мәнінен 140/90 мм сын. бағ. мәніне дейін төмендетілді. 1-типті диабеті бар жүкті әйелдер үшін инсулинді автоматты беру жүйелері қосылды, ал жүктіліктің басында қабылданған метформинді бірінші триместрдің соңына дейін тоқтату керек. Егде жастағы адамдарға тәулігіне белок қабылдау мөлшері 1 кг дене салмағына 0,8–1,2 г деп белгіленген.\n\nМатериалда клиникалардың бұл өзгерістерді қашан және қалай енгізетіні айтылмаған, сондай-ақ жаңа ұсынымдардың шектеулері сипатталмаған. Тек шешімдер әр науқастың жеке қажеттері мен қалауын ескеруі керек екені атап өтілген.",
+    "de": "Die American Diabetes Association (ADA) hat eine aktualisierte Fassung ihrer Standards of Care in Diabetes vorgestellt, veröffentlicht in der Fachzeitschrift Diabetes Care. Die Überarbeitung betrifft Ernährung, Gewichtsmanagement, das Screening auf psychosoziale Probleme und die Vorbeugung einer diabetischen Ketoazidose.\n\nDie Autoren halten fest, dass ein dauerhafter Gewichtsverlust von mehr als 10 % meist zusätzlichen Nutzen bringt, etwa eine mögliche Remission eines Typ-2-Diabetes und bessere langfristige Herz-Kreislauf-Werte. Patienten sollen rotes Fleisch, süße Getränke, Süßwaren, raffinierte Getreideprodukte und verarbeitete Lebensmittel reduzieren; süße Getränke sollen durch Wasser oder kalorienarme bzw. kalorienfreie Alternativen ersetzt werden. Bei Adipositas liegt das erste Ziel in einer Senkung des Ausgangsgewichts um 5–7 %, GLP-1-Rezeptoragonisten gelten nun als bevorzugte Medikamente, und Nahrungsergänzungsmittel zur Gewichtsabnahme sollen nicht empfohlen werden.\n\nDer Einsatz von Technik wurde ausgeweitet. Menschen unter Insulintherapie wird eine kontinuierliche Glukosemessung nun ab der Diagnose empfohlen; bei Erwachsenen mit Typ-1-Diabetes gelten automatisierte Insulinabgabesysteme als bevorzugte Methode. Der Blutdruck soll bei jedem geplanten Termin gemessen werden, und die Schwelle für den raschen Start von zwei blutdrucksenkenden Medikamenten sank von 150/90 auf 140/90 mm Hg. Für Schwangere mit Typ-1-Diabetes wurden automatisierte Insulinsysteme aufgenommen; Metformin, das zu Beginn der Schwangerschaft eingenommen wird, soll bis zum Ende des ersten Trimesters abgesetzt werden. Für ältere Erwachsene wird eine tägliche Eiweißzufuhr von 0,8–1,2 g pro Kilogramm Körpergewicht genannt.\n\nDer Bericht nennt nicht, wann und wie Kliniken die Änderungen umsetzen, und er beschreibt keine Grenzen der neuen Empfehlungen. Er betont lediglich, dass Entscheidungen die individuellen Bedürfnisse und Präferenzen der Patienten berücksichtigen sollen.",
+    "es": "La Asociación Americana de Diabetes (ADA) presentó una versión actualizada de sus Estándares de Atención en Diabetes, publicada en la revista Diabetes Care. La revisión abarca la nutrición, el manejo del peso, la detección de problemas psicosociales y la prevención de la cetoacidosis diabética.\n\nLos autores señalan que una pérdida de peso sostenida superior al 10 % suele aportar beneficios adicionales, como una posible remisión de la diabetes tipo 2 y mejores resultados cardiovasculares a largo plazo. Se aconseja reducir la carne roja, las bebidas azucaradas, los dulces, los cereales refinados y los alimentos procesados, y sustituir las bebidas azucaradas por agua u opciones bajas o sin calorías. En la obesidad, el primer objetivo es reducir entre un 5 y un 7 % el peso inicial; los agonistas del receptor GLP-1 pasan a ser la opción farmacológica preferida, y no deben recomendarse suplementos para adelgazar.\n\nTambién se amplió el uso de tecnología. El monitoreo continuo de glucosa se recomienda ahora desde el diagnóstico en personas que usan insulina, y en adultos con diabetes tipo 1 los sistemas de administración automatizada de insulina figuran como método preferido. La presión arterial debe medirse en cada consulta programada, y el umbral para iniciar rápidamente dos fármacos antihipertensivos bajó de 150/90 a 140/90 mm Hg. En embarazadas con diabetes tipo 1 se incluyeron sistemas automatizados de insulina, y la metformina usada al inicio del embarazo debe suspenderse al final del primer trimestre. Para los adultos mayores, la ingesta diaria de proteínas recomendada se sitúa en 0,8–1,2 g por kilogramo de peso corporal.\n\nEl texto no indica cuándo ni cómo los centros aplicarán estos cambios, ni describe limitaciones de las nuevas recomendaciones. Solo señala que las decisiones deben adaptarse a las necesidades y preferencias individuales de cada paciente."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Порог устойчивого снижения массы тела, связанный с дополнительной пользой",
+      "en": "Sustained weight loss threshold linked to added benefits",
+      "kk": "Қосымша пайда байланысты тұрақты салмақ азаюының шегі",
+      "de": "Schwelle für dauerhaften Gewichtsverlust mit zusätzlichem Nutzen",
+      "es": "Umbral de pérdida de peso sostenida asociado a beneficios adicionales"
+     },
+     "v": {
+      "ru": "более 10% массы тела",
+      "en": "More than 10% of body weight",
+      "kk": "дене салмағының 10%-нан астам бөлігі",
+      "de": "Mehr als 10 % des Körpergewichts",
+      "es": "Más del 10 % del peso corporal"
+     }
+    },
+    {
+     "k": {
+      "ru": "Порог быстрого начала терапии двумя антигипертензивными препаратами",
+      "en": "Threshold for quickly starting two antihypertensive drugs",
+      "kk": "Екі антигипертензивті препаратты тез бастау шегі",
+      "de": "Schwelle für den raschen Start von zwei blutdrucksenkenden Medikamenten",
+      "es": "Umbral para iniciar rápidamente dos fármacos antihipertensivos"
+     },
+     "v": {
+      "ru": "снижен с 150/90 до 140/90 мм рт. ст.",
+      "en": "Lowered from 150/90 to 140/90 mm Hg",
+      "kk": "150/90 мм сын. бағ. мәнінен 140/90 мм сын. бағ. мәніне дейін төмендетілді",
+      "de": "Gesenkt von 150/90 auf 140/90 mm Hg",
+      "es": "Bajó de 150/90 a 140/90 mm Hg"
+     }
+    },
+    {
+     "k": {
+      "ru": "Суточная норма белка для пожилых пациентов",
+      "en": "Daily protein range for older adults",
+      "kk": "Егде жастағылар үшін тәуліктік белок мөлшері",
+      "de": "Tägliche Eiweißzufuhr für ältere Erwachsene",
+      "es": "Ingesta diaria de proteínas para adultos mayores"
+     },
+     "v": {
+      "ru": "0,8–1,2 г на килограмм массы тела",
+      "en": "0.8–1.2 g per kilogram of body weight",
+      "kk": "1 кг дене салмағына 0,8–1,2 г",
+      "de": "0,8–1,2 g pro Kilogramm Körpergewicht",
+      "es": "0,8–1,2 g por kilogramo de peso corporal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nYVE_b2M9NQ",
+   "cat": "community",
+   "stage": "policy",
+   "date": "2026-12-25",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "В воронежских школьных столовых появится отдельное меню для детей с аллергией и сахарным диабетом",
+    "en": "Voronezh school canteens to offer separate menus for children with allergies and diabetes",
+    "kk": "Воронеж мектеп асханаларында аллергиясы және қант диабеті бар балаларға бөлек мәзір енгізіледі",
+    "de": "Schulkantinen in Woronesch bieten getrennte Menüs für Kinder mit Allergien und Diabetes an",
+    "es": "Los comedores escolares de Vorónezh tendrán menús separados para niños con alergias y diabetes"
+   },
+   "text": {
+    "ru": "В школьных столовых Воронежа планируют отдельное меню для детей с аллергией и сахарным диабетом.",
+    "en": "Voronezh school canteens plan a separate menu for children with allergies and diabetes.",
+    "kk": "Воронеж мектеп асханаларында аллергиясы және қант диабеті бар балаларға арналған бөлек мәзір жоспарлануда.",
+    "de": "In den Schulkantinen von Woronesch ist ein eigenes Menü für Kinder mit Allergien und Diabetes geplant.",
+    "es": "Los comedores escolares de Vorónezh planean un menú específico para niños con alergias y diabetes."
+   },
+   "url": "https://vestivrn.ru/news/2026/12/23/v-voronezhskikh-shkolakh-vvedut-individualnoe-menyu/",
+   "src": "Горком36",
+   "photoQuery": "school cafeteria lunch tray",
+   "local": true,
+   "photo": {
+    "id": "u_KSo_p5wavgI",
+    "url": "https://images.unsplash.com/photo-1673334562095-381318c9ed68?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8c2Nob29sJTIwY2FmZXRlcmlhJTIwbHVuY2glMjB0cmF5fGVufDF8MHx8fDE3OTgxODk1NDF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Chelaxy Designs",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-building-with-a-sign-that-says-cafeteria-KSo_p5wavgI?utm_source=dia_news&utm_medium=referral",
+    "alt": "a building with a sign that says cafeteria"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "21 декабря министр образования Воронежской области Наталья Салогубова на пресс-конференции объявила, что в школьных столовых региона планируют ввести индивидуальное меню для детей с диабетом, аллергией и другими диагнозами. Публикации об этом объявлении, вышедшие 22–23 декабря, описывают изменение как адаптацию школьного питания к состоянию здоровья детей.\n\nПо замыслу, блюда будут подбирать по медицинским показаниям, а для обедов станут формировать специальные наборы продуктов. Начнут с младших классов, где адаптированное питание будет бесплатным.\n\nМинистерство готовит изменения в договоры с компаниями, которые поставляют школьные обеды. В них планируют прописать, какие блюда и наборы продуктов нужно готовить для детей с особыми потребностями в питании. Чтобы ребёнку подобрали меню, родителям придётся подать заявление.\n\nДети, которые по состоянию здоровья учатся дома, не получают школьных обедов; вместо них их семьи смогут получать денежную компенсацию, а при необходимости особого рациона сумма выплаты будет больше.\n\nВ доступных материалах не указаны сроки запуска, стоимость программы и число детей, которых она коснётся. Пока речь идёт о планах, а конкретные условия зависят от изменений в договорах, которые сейчас готовит министерство.",
+    "en": "On 21 December, Voronezh Region's education minister Natalia Salogubova announced at a press conference that the region's school canteens plan to introduce individual menus for children with diabetes, allergies and other medical diagnoses. Reports on the announcement, published on 22 and 23 December, present the change as an adjustment of school meals to children's health needs.\n\nUnder the plan, dishes would be selected according to medical indications, and special sets of food products would be assembled for lunches. The approach is to begin with primary school classes, where adapted meals would be provided free of charge.\n\nThe ministry is preparing changes to its contracts with companies that supply school lunches. These changes would define which dishes and product sets must be prepared for children with special dietary needs. To have a menu drawn up for a child, parents would need to submit a written application.\n\nChildren who study at home for health reasons do not receive school lunches. Instead, their families can receive a cash payment, and if the child needs a special diet, the payment can be increased.\n\nThe available reports give no start date, programme cost or number of children who would be covered. These remain plans, and the concrete terms depend on the contract changes the ministry is preparing.",
+    "kk": "21 желтоқсанда Воронеж облысының білім министрі Наталья Салогубова баспасөз конференциясында облыстың мектеп асханаларында диабеті, аллергиясы және басқа диагнозы бар балаларға жеке мәзір енгізу жоспарланғанын мәлімдеді. 22 және 23 желтоқсанда жарияланған хабарламалар бұл өзгерісті мектеп тамағының балалардың денсаулық жағдайына бейімделуі ретінде сипаттайды.\n\nЖоспар бойынша тағамдар медициналық көрсетімдерге сай таңдалады, ал түскі ас үшін арнайы өнім жиынтықтары дайындалады. Іске бастапқы сыныптардан кірісу көзделген, онда бейімделген тамақ тегін беріледі.\n\nМинистрлік мектеп тамағын жеткізетін компаниялармен шарттарға өзгеріс енгізуге дайындалуда. Бұл өзгерістерде арнайы тамақтану қажеттілігі бар балаларға қандай тағам мен өнім жиынтығын дайындау керегі анықталмақ. Баланың мәзірі жасалуы үшін ата-аналар өтініш беруі қажет.\n\nДенсаулық жағдайына байланысты үйде оқитын балаларға мектеп асы берілмейді; оның орнына олардың отбасылары ақшалай өтемақы ала алады, ал баланың арнайы диетасы қажет болса, төлем сомасы артады.\n\nҚолжетімді хабарламаларда іске қосу мерзімі, бағдарламаның құны және оның қанша баланы қамтитыны көрсетілмеген. Бұл әлі жоспар кезеңі, нақты шарттар министрліктің дайындап жатқан шарт өзгерістеріне байланысты.",
+    "de": "Am 21. Dezember kündigte die Bildungsministerin des Gebiets Woronesch, Natalja Salogubowa, auf einer Pressekonferenz an, dass in den Schulkantinen der Region ein individuelles Menü für Kinder mit Diabetes, Allergien und anderen Diagnosen eingeführt werden soll. Berichte über die Ankündigung vom 22. und 23. Dezember beschreiben die Änderung als Anpassung des Schulessens an den Gesundheitszustand der Kinder.\n\nLaut Plan sollen Gerichte nach medizinischen Indikationen ausgewählt und für das Mittagessen spezielle Produktpakete zusammengestellt werden. Der Start ist in den Grundschulklassen vorgesehen, wo das angepasste Essen kostenlos sein wird.\n\nDas Ministerium bereitet Änderungen an den Verträgen mit den Firmen vor, die Schulmittagessen liefern. Diese Änderungen würden festlegen, welche Gerichte und Produktsets für Kinder mit besonderem Ernährungsbedarf zuzubereiten sind. Damit für ein Kind ein Menü erstellt wird, müssten die Eltern einen schriftlichen Antrag einreichen.\n\nKinder, die aus gesundheitlichen Gründen zu Hause lernen, erhalten kein Schulessen. Stattdessen können ihre Familien eine Geldleistung bekommen, und wenn das Kind eine Sonderkost braucht, kann die Zahlung erhöht werden.\n\nDen verfügbaren Berichten zufolge fehlen Angaben zum Starttermin, zu den Programmkosten und zur Zahl der betroffenen Kinder. Es handelt sich bislang um Pläne; die konkreten Bedingungen hängen von den Vertragsänderungen ab, die das Ministerium vorbereitet.",
+    "es": "El 21 de diciembre, la ministra de Educación de la región de Vorónezh, Natalia Salogubova, anunció en una rueda de prensa que los comedores escolares de la región planean introducir menús individuales para niños con diabetes, alergias y otros diagnósticos. Las informaciones sobre el anuncio, publicadas los días 22 y 23 de diciembre, presentan el cambio como un ajuste de la comida escolar al estado de salud de los menores.\n\nSegún el plan, los platos se elegirían según indicaciones médicas y se armarían conjuntos especiales de productos para el almuerzo. La medida empezaría en los primeros cursos de primaria, donde la comida adaptada sería gratuita.\n\nEl ministerio prepara cambios en los contratos con las empresas que suministran almuerzos escolares. Esos cambios definirían qué platos y conjuntos de productos deben prepararse para los niños con necesidades dietéticas especiales. Para que se elabore un menú para un niño, los padres tendrían que presentar una solicitud por escrito.\n\nLos niños que estudian en casa por motivos de salud no reciben almuerzo escolar. En su lugar, sus familias pueden recibir una compensación económica, y si el niño necesita una dieta especial, el pago puede aumentarse.\n\nLos informes disponibles no indican fecha de inicio, coste del programa ni número de niños que abarcaría. Por ahora se trata de planes, y las condiciones concretas dependen de los cambios en los contratos que prepara el ministerio."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Дата объявления",
+      "en": "Announcement date",
+      "kk": "Жариялау күні",
+      "de": "Ankündigungsdatum",
+      "es": "Fecha del anuncio"
+     },
+     "v": {
+      "ru": "21 декабря (понедельник), пресс-конференция министра образования",
+      "en": "21 December (Monday), press conference by the education minister",
+      "kk": "21 желтоқсан (дүйсенбі), білім министрінің баспасөз конференциясы",
+      "de": "21. Dezember (Montag), Pressekonferenz der Bildungsministerin",
+      "es": "21 de diciembre (lunes), rueda de prensa de la ministra de Educación"
+     }
+    },
+    {
+     "k": {
+      "ru": "Бесплатное питание",
+      "en": "Free meals",
+      "kk": "Тегін тамақ",
+      "de": "Kostenloses Essen",
+      "es": "Comida gratuita"
+     },
+     "v": {
+      "ru": "Для учащихся младших классов адаптированные обеды будут бесплатными",
+      "en": "Adapted lunches will be free for primary school pupils",
+      "kk": "Бастауыш сынып оқушылары үшін бейімделген асқа төлем алынбайды",
+      "de": "Angepasste Mittagessen sind für Grundschüler kostenlos",
+      "es": "Los almuerzos adaptados serán gratuitos para los alumnos de primaria"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nZrRT9vYz01",
+   "cat": "research",
+   "stage": "early",
+   "date": "2026-12-24",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "Голодание с перерывами обратило диабет у мышей за 5 недель",
+    "en": "Intermittent fasting reversed diabetes in mice in five weeks",
+    "kk": "Аралық аштық тышқандарда диабетті 5 аптада кері қайтарды",
+    "de": "Intermittierendes Fasten kehrte Diabetes bei Mäusen in nur fünf Wochen um",
+    "es": "El ayuno intermitente revirtió la diabetes en ratones en solo cinco semanas"
+   },
+   "text": {
+    "ru": "Результат получен в экспериментах на мышах.",
+    "en": "The result comes from experiments in mice.",
+    "kk": "Нәтиже тышқандарда жүргізілген тәжірибелерден алынды.",
+    "de": "Das Ergebnis stammt aus Versuchen an Mäusen.",
+    "es": "El resultado procede de experimentos con ratones."
+   },
+   "url": "https://www.sciencealert.com/intermittent-fasting-reversed-diabetes-in-mice-in-just-5-weeks",
+   "src": "ScienceAlert",
+   "photoQuery": "laboratory mouse research",
+   "photo": {
+    "id": "u_JJWBBuiWwZY",
+    "url": "https://images.unsplash.com/photo-1623137548283-825d61083525?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8bGFib3JhdG9yeSUyMG1vdXNlJTIwcmVzZWFyY2h8ZW58MXwwfHx8MTc5ODE4OTU0NHww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Matthew Mejia",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-mouse-sitting-on-top-of-a-wooden-table-JJWBBuiWwZY?utm_source=dia_news&utm_medium=referral",
+    "alt": "a mouse sitting on top of a wooden table"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Исследователи из Мичиганского университета сообщают, что у мышей, которые ели по фиксированному графику через день, признаки диабета отступили в течение нескольких недель. Работа опубликована в журнале Molecular Metabolism. Авторы считают, что она может со временем привести к новым подходам к лечению диабета 2 типа, если такой же эффект подтвердится у людей.\n\nУ мышей была генетическая мутация, из-за которой небольшая часть проинсулина неправильно складывается, что нагружает бета-клетки, вырабатывающие инсулин. После шести недель диеты с высоким содержанием жира у животных развился диабет. Затем их разделили на три группы: одна получала низкожировой рацион с меньшей калорийностью и ела в любое время; вторая получала рацион с высоким содержанием жира и высокой калорийностью, но только через день; небольшая контрольная группа ела рацион с высоким содержанием жира без ограничений.\n\nОбе основные группы сохранили одинаковый вес тела, и обе стали потреблять меньше калорий, чем раньше. Диабет удалось обратить только у мышей на прерывистом голодании, что указывает на важность времени приёма пищи. У этих мышей в бета-клетках также было больше запасённого инсулина. По описанию статьи, дни без еды дают бета-клеткам время восстановиться и накопить инсулин, который будет готов к подъёму сахара в крови после еды.\n\nВопросы остаются. Подход не проверяли на людях, и неясно, вернётся ли диабет, если перестать придерживаться такого режима. Также неизвестно, насколько запущенным может быть диабет, чтобы метод ещё работал: при тяжёлой форме бета-клеток может остаться слишком мало для восстановления. В статье отмечается, что в заголовке указаны пять недель, а в основном тексте говорится о «нескольких неделях».\n\nУчёные говорят, что следующим необходимым шагом являются исследования на людях. Издание рассматривает работу как ещё одно подтверждение того, что контроль диабета может опираться на время приёма пищи, а не только на подсчёт калорий или снижение веса.",
+    "en": "Researchers at the University of Michigan report that mice on a fixed every-other-day eating schedule showed reversed signs of diabetes within several weeks. The study was published in the journal Molecular Metabolism. The authors say it could eventually inform new approaches to managing type 2 diabetes, if the same effects appear in people.\n\nThe mice had been bred with a mutation that causes a small share of their proinsulin to fold incorrectly, stressing the beta cells that make insulin. After six weeks on a high-fat diet, they developed diabetes. They were then assigned to three groups: one with a low-fat, lower-calorie diet and unrestricted eating; one with a high-fat, calorie-dense diet eaten only every other day; and a smaller control group that ate the high-fat diet without limits.\n\nBoth main groups kept the same body weight, and both ate fewer calories than before. Only the intermittent fasting mice reversed diabetes, which suggests the timing of meals matters. Those mice also had more insulin stored in their beta cells. According to the article, the fasting days give beta cells time to recover and store insulin that is ready when blood sugar rises after eating.\n\nSeveral questions remain. The approach has not been tested in humans, and it is unclear whether diabetes would return if people stopped the schedule. It is also unknown how advanced diabetes can be before the approach stops working, since severe disease may leave too few beta cells to restore. The article notes that the headline gives a five-week timeframe, while the body text says several weeks.\n\nScientists say studies in people are the necessary next step. The outlet presents the work as adding to evidence that diabetes management could rely on meal timing, not only on counting calories or losing weight.",
+    "kk": "Мичиган университетінің зерттеушілері тамақ тек әр екінші күні берілетін бекітілген кестемен тамақтанған тышқандарда диабеттің белгілері бірнеше апта ішінде кері қайтқанын хабарлайды. Зерттеу Molecular Metabolism журналында жарияланды. Авторлардың айтуынша, бұл әсер адамдарда да байқалса, диабет 2 типін емдеудің жаңа тәсілдеріне негіз болуы мүмкін.\n\nТышқандарда проинсулиннің кішкене бөлігі дұрыс бүктелмейтін генетикалық мутация болған, ал бұл инсулин өндіретін бета-жасушаларға күш түсіреді. Жоғары майлы диетада алты апта болғаннан кейін олар диабетке шалдықты. Содан кейін оларды үш топқа бөлді: бірінші топ аз майлы, калориясы аз рационды кез келген уақытта жеді; екінші топ жоғары майлы, калориясы мол рационды тек әр екінші күні жеді; шағын бақылау тобы жоғары майлы рационды шектеусіз жеді.\n\nЕкі негізгі топтың да дене салмағы бірдей сақталды, және екеуі де бұрынғыдан аз калория тұтынды. Диабет тек аралық аштық режиміндегі тышқандарда кері қайтты, бұл тамақтану уақытының маңызды екенін көрсетеді. Осы тышқандардың бета-жасушаларында инсулин де көбірек жиналған болатын. Мақаланың айтуынша, тамақсыз күндер бета-жасушаларға қалпына келу уақытын беріп, тамақтанғаннан кейін қант деңгейі көтерілгенде қолдануға дайын инсулин жинауға мүмкіндік береді.\n\nӘлі де сұрақтар бар. Бұл тәсіл адамдарда тексерілмеген, және осы кестені тоқтатқанда диабеттің қайта оралатыны белгісіз. Сондай-ақ диабет қаншалықты күрделі болғанда тәсіл әлі жұмыс істейтіні де беймәлім, өйткені ауыр жағдайда қалпына келтіруге жеткілікті бета-жасушалар қалмауы мүмкін. Мақалада тақырыпта бес апта көрсетілгені, ал негізгі мәтінде «бірнеше апта» деп жазылғаны атап өтілген.\n\nҒалымдар адамдарға жасалатын зерттеулер келесі қажетті қадам екенін айтады. Басылым бұл жұмысты диабетті басқару тек калорияны санауға немесе салмақ тастауға ғана емес, тамақтану уақытына да сүйене алатынын дәлелдейтін деректерге қосылған үлес ретінде көрсетеді.",
+    "de": "Forschende der University of Michigan berichten, dass bei Mäusen, die nach einem festen Plan nur jeden zweiten Tag gefüttert wurden, die Anzeichen von Diabetes innerhalb von mehreren Wochen zurückgingen. Die Studie erschien in der Fachzeitschrift Molecular Metabolism. Die Autorinnen und Autoren halten es für möglich, dass daraus eines Tages neue Ansätze zur Behandlung von Typ-2-Diabetes entstehen, falls derselbe Effekt auch beim Menschen zu beobachten ist.\n\nDie Mäuse trugen eine Genmutation, durch die ein kleiner Teil ihres Proinsulins falsch gefaltet wird, was die insulinproduzierenden Betazellen belastet. Nach sechs Wochen mit fettreicher Ernährung entwickelten die Tiere Diabetes. Anschließend wurden sie in drei Gruppen eingeteilt: Eine erhielt eine fettarme Diät mit geringerer Kaloriendichte und durfte jederzeit fressen; eine zweite bekam eine fettreiche, kalorienreiche Diät, aber nur an jedem zweiten Tag; eine kleinere Kontrollgruppe erhielt die fettreiche Diät ohne Einschränkungen.\n\nBeide Hauptgruppen behielten ihr Körpergewicht, und beide nahmen weniger Kalorien auf als zuvor. Nur bei den Mäusen mit Intervallfasten bildete sich der Diabetes zurück, was darauf hindeutet, dass der Zeitpunkt der Mahlzeiten eine Rolle spielt. Diese Tiere hatten außerdem mehr Insulin in ihren Betazellen gespeichert. Laut Artikel geben die Fastentage den Betazellen Zeit zur Erholung, sodass sie Insulin speichern, das bereitsteht, wenn der Blutzucker nach dem Essen steigt.\n\nOffene Fragen bleiben. Der Ansatz wurde bisher nicht am Menschen getestet, und unklar ist, ob der Diabetes zurückkehren würde, wenn man den Rhythmus wieder aufgibt. Ebenso ist nicht bekannt, wie weit eine Erkrankung fortgeschritten sein darf, damit die Methode noch wirkt, denn bei schweren Fällen könnten zu wenige Betazellen zur Wiederherstellung übrig sein. Der Artikel weist darauf hin, dass die Schlagzeile fünf Wochen nennt, der Haupttext jedoch von „mehreren Wochen“ spricht.\n\nWissenschaftler betonen, dass Studien am Menschen der nächste notwendige Schritt sind. Das Nachrichtenportal ordnet die Arbeit als weiteren Beleg dafür ein, dass sich die Diabetes-Behandlung nicht allein auf Kalorienzählen oder Gewichtsabnahme stützen muss, sondern auch auf den Zeitpunkt der Mahlzeiten.",
+    "es": "Investigadores de la Universidad de Michigan informan de que los ratones que comieron según un horario fijo, con comidas cada dos días, mostraron en varias semanas una reversión de los signos de diabetes. El estudio se publicó en la revista Molecular Metabolism. Los autores creen que podría dar lugar, con el tiempo, a nuevos enfoques para manejar la diabetes tipo 2, si los mismos efectos se observan en personas.\n\nLos ratones tenían una mutación genética que hace que una pequeña parte de su proinsulina se pliegue incorrectamente, lo que estresa a las células beta que producen insulina. Tras seis semanas con una dieta rica en grasa, desarrollaron diabetes. Luego se dividieron en tres grupos: uno recibió una dieta baja en grasa y menos calórica, con comida libre en cualquier momento; otro, una dieta alta en grasa y densa en calorías, pero solo cada dos días; y un grupo de control más pequeño comió la dieta alta en grasa sin restricciones.\n\nAmbos grupos principales mantuvieron el mismo peso corporal y consumieron menos calorías que antes. Solo los ratones con ayuno intermitente revirtieron la diabetes, lo que sugiere que el momento de las comidas importa. Esos animales también tenían más insulina almacenada en sus células beta. Según el artículo, los días sin comer dan a las células beta tiempo para recuperarse y almacenar insulina lista para cuando la glucosa sube tras comer.\n\nQuedan preguntas abiertas. El enfoque no se ha probado en humanos, y no está claro si la diabetes volvería si se abandonara el régimen. Tampoco se sabe hasta qué punto puede estar avanzada la diabetes para que el método siga funcionando, ya que en casos graves podrían quedar muy pocas células beta para restaurar. El artículo señala que el titular habla de cinco semanas, mientras que el texto principal dice \"varias semanas\".\n\nLos científicos afirman que los estudios en personas son el siguiente paso necesario. El medio considera que el trabajo añade evidencia de que el control de la diabetes podría depender del horario de las comidas, y no solo del recuento de calorías o de la pérdida de peso."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Срок высокожировой диеты до развития диабета у мышей",
+      "en": "Time on high-fat diet before mice developed diabetes",
+      "kk": "Тышқандар диабетке шалдыққанға дейін жоғары майлы диетада болған мерзім",
+      "de": "Dauer der fettreichen Diät, bis die Mäuse Diabetes entwickelten",
+      "es": "Tiempo con dieta rica en grasa antes de que los ratones desarrollaran diabetes"
+     },
+     "v": {
+      "ru": "6 недель",
+      "en": "6 weeks",
+      "kk": "6 апта",
+      "de": "6 Wochen",
+      "es": "6 semanas"
+     }
+    },
+    {
+     "k": {
+      "ru": "Режим питания группы, у которой диабет обратился",
+      "en": "Feeding schedule of the group in which diabetes reversed",
+      "kk": "Диабет кері қайтқан топтың тамақтану режимі",
+      "de": "Fütterungsplan der Gruppe, in der sich der Diabetes zurückbildete",
+      "es": "Horario de alimentación del grupo en el que la diabetes revirtió"
+     },
+     "v": {
+      "ru": "через день",
+      "en": "every other day",
+      "kk": "әр екінші күні",
+      "de": "jeden zweiten Tag",
+      "es": "cada dos días"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nWRWP29jPTU",
+   "cat": "devices",
+   "stage": "community",
+   "date": "2026-12-24",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "В Ставрополе детям с диабетом начали устанавливать инсулиновые помпы",
+    "en": "Children with diabetes in Stavropol begin receiving insulin pumps",
+    "kk": "Ставрополь қаласында диабетпен ауыратын балаларға инсулин сораптары орнатыла бастады",
+    "de": "Kinder mit Diabetes in Stawropol erhalten Insulinpumpen",
+    "es": "Los niños con diabetes en Stávropol empiezan a recibir bombas de insulina"
+   },
+   "text": {
+    "ru": "В Ставрополе детям с диабетом начали ставить инсулиновые помпы.",
+    "en": "Children with diabetes in Stavropol have started to be fitted with insulin pumps.",
+    "kk": "Ставропольде диабетпен ауыратын балаларға инсулин сораптары орнатыла бастады.",
+    "de": "In Stawropol werden Kindern mit Diabetes nun Insulinpumpen eingesetzt.",
+    "es": "En Stávropol se han empezado a colocar bombas de insulina a niños con diabetes."
+   },
+   "url": "https://atvmedia.ru/news/health/82543",
+   "src": "АТВ-Ставрополь",
+   "photoQuery": "insulin pump device",
+   "local": true,
+   "photoTried": true,
+   "body": {
+    "ru": "24 декабря 2026 года региональный минздрав Ставропольского края сообщил, что врачи городской детской клинической больницы имени Г.К. Филиппского в Ставрополе начали устанавливать инсулиновые помпы детям с сахарным диабетом первого типа. Информацию распространило ведомство, а материал опубликовал АТВ-Ставрополь.\n\nНебольшой прибор крепится на теле и постоянно подаёт инсулин малыми дозами. По данным публикации, это помогает поддерживать уровень сахара в крови в пределах нормы и снижает риск гипогликемии, то есть опасного падения глюкозы. С такой системой детям проще контролировать болезнь, заниматься спортом и путешествовать без жёстких ограничений.\n\nГлава краевого минздрава Юрий Литвинов сообщил, что закупка лекарств и современных приборов для пациентов стала возможной благодаря региональному проекту «Борьба с сахарным диабетом». Редакция также направляет читателей к своему отдельному материалу о том, как управлять диабетом первого типа у детей.\n\nВ тексте не указано, сколько детей уже получили помпы, сколько планируется обеспечить и в какие сроки. Не поясняются и условия отбора пациентов.",
+    "en": "On 24 December 2026, the regional health ministry of Stavropol Krai reported that doctors at the city children's clinical hospital named after G.K. Filippsky in Stavropol have begun fitting insulin pumps for children with type 1 diabetes. The ministry released the information, and the outlet ATV-Stavropol published the report.\n\nThe small device is worn on the body and continuously delivers insulin in tiny doses. According to the report, this helps keep blood sugar within the normal range and lowers the risk of hypoglycemia, a dangerous drop in blood glucose. With such a system, children can manage the illness more easily, take part in sports and travel without strict limits.\n\nYuri Litvinov, head of the regional health ministry, said that buying medicines and modern devices for patients has been made possible through the regional project \"Fighting Diabetes\" (Borba s sakharnym diabetom). The outlet also directs readers to its separate piece on managing type 1 diabetes in children.\n\nThe report does not say how many children have already received pumps, how many are planned to be covered, or over what period. It also does not explain the criteria for selecting patients.",
+    "kk": "2026 жылғы 24 желтоқсанда Ставрополь өлкесінің денсаулық сақтау министрлігі Ставрополдағы Г.К. Филиппский атындағы қалалық балалар клиникалық ауруханасының дәрігерлері 1-типті қант диабеті бар балаларға инсулин помпаларын орнатуды бастағанын хабарлады. Ақпаратты ведомство таратты, ал материалды АТВ-Ставрополь жариялады.\n\nШағын құрылғы денеге бекітіледі және инсулинді үзбей, аз мөлшерде жеткізеді. Хабарламаға сәйкес, бұл қандағы қант деңгейін қалыпты шекте ұстауға көмектеседі және глюкозаның қауіпті төмендеуі, яғни гипогликемия қаупін азайтады. Осындай жүйемен балалар ауруды бақылауы оңайырақ, спортпен айналысып, қатаң шектеусіз саяхаттай алады.\n\nӨлкелік денсаулық сақтау министрлігінің басшысы Юрий Литвинов науқастарға дәрі-дәрмектер мен заманауи аспаптарды сатып алуды «Қант диабетімен күрес» өңірлік жобасы арқылы жүзеге асырып отырғанын айтты. Редакция оқырмандарды 1-типті диабетті балаларда басқару туралы жеке материалға да бағыттайды.\n\nМатериалда қанша баланың помпа алғаны, енді қанша баланы қамту жоспарланғаны және бұл іс қай мерзімде өтетіні көрсетілмеген. Науқастарды іріктеу шарттары да түсіндірілмеген.",
+    "de": "Am 24. Dezember 2026 teilte das regionale Gesundheitsministerium des Gebiets Stawropol mit, dass Ärzte der städtischen Kinderklinik Filippskij in Stawropol damit begonnen haben, Kindern mit Typ-1-Diabetes Insulinpumpen einzusetzen. Die Meldung stammt vom Ministerium; veröffentlicht hat sie der Sender ATV-Stawropol.\n\nDas kleine Gerät wird am Körper getragen und gibt Insulin fortlaufend in winzigen Mengen ab. Laut Bericht hilft das, den Blutzucker im Normbereich zu halten, und senkt das Risiko einer Hypoglykämie, eines gefährlichen Abfalls des Blutzuckers. Mit dem System fällt es Kindern leichter, die Krankheit zu kontrollieren, Sport zu treiben und ohne starke Einschränkungen zu reisen.\n\nDer Leiter des regionalen Gesundheitsministeriums, Juri Litwinow, erklärte, dass der Kauf von Medikamenten und modernen Geräten für Patienten dank des Regionalprojekts „Kampf gegen Diabetes“ möglich wird. Die Redaktion verweist zudem auf einen eigenen Beitrag darüber, wie Typ-1-Diabetes bei Kindern behandelt werden kann.\n\nDer Beitrag nennt weder die Zahl der Kinder, die bereits Pumpen erhalten haben, noch die Zahl der geplanten Versorgungen oder einen Zeitrahmen. Auch die Kriterien für die Auswahl der Patienten werden nicht erläutert.",
+    "es": "El 24 de diciembre de 2026, el ministerio de salud de la región de Stávropol informó de que los médicos del hospital clínico infantil municipal Filippski, en la ciudad de Stávropol, han empezado a colocar bombas de insulina a niños con diabetes tipo 1. La información procede del ministerio y fue publicada por el canal ATV-Stávropol.\n\nEl dispositivo, pequeño, se sujeta al cuerpo y administra insulina de forma continua en microdosis. Según la información, ayuda a mantener el nivel de azúcar en sangre dentro de lo normal y reduce el riesgo de hipoglucemia, una caída peligrosa de la glucosa. Con este sistema, los niños pueden controlar mejor la enfermedad, practicar deporte y viajar sin restricciones estrictas.\n\nYuri Litvinov, jefe del ministerio de salud regional, señaló que la compra de medicamentos y equipos médicos modernos para los pacientes es posible gracias al proyecto regional «Lucha contra la diabetes». El medio también remite a los lectores a un texto aparte sobre cómo manejar la diabetes tipo 1 en niños.\n\nLa noticia no indica cuántos niños han recibido ya la bomba, cuántos se prevé atender ni en qué plazo. Tampoco explica los criterios para seleccionar a los pacientes."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Тип диабета у детей, которым ставят помпы",
+      "en": "Diabetes type of children receiving pumps",
+      "kk": "Помпа орнатылатын балалардың қант диабетінің түрі",
+      "de": "Diabetestyp der Kinder, die Pumpen erhalten",
+      "es": "Tipo de diabetes de los niños que reciben la bomba"
+     },
+     "v": {
+      "ru": "первый тип",
+      "en": "Type 1",
+      "kk": "1-типті",
+      "de": "Typ 1",
+      "es": "Tipo 1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ndDM_b2M9NQ",
+   "cat": "access",
+   "stage": "policy",
+   "date": "2026-12-24",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "Почему Medicare пока не готов покрывать CGM для всех",
+    "en": "Why Medicare isn't ready to cover CGMs for all",
+    "kk": "Неліктен Medicare әлі барлығына CGM өтеуге дайын емес",
+    "de": "Warum Medicare noch nicht bereit ist, CGM für alle zu übernehmen",
+    "es": "Por qué Medicare aún no está preparado para cubrir los MCG para todos"
+   },
+   "text": {
+    "ru": "Статья разбирает, почему Medicare пока не может оплачивать системы непрерывного мониторинга глюкозы для всех пациентов.",
+    "en": "An article examines why Medicare is not yet ready to cover continuous glucose monitors for all patients.",
+    "kk": "Мақалада Medicare неге әлі барлық пациентке үздіксіз глюкоза мониторингін өтеуге дайын еместігі талқыланады.",
+    "de": "Ein Artikel untersucht, warum Medicare noch nicht bereit ist, kontinuierliche Glukosemesssysteme für alle Patienten zu übernehmen.",
+    "es": "Un artículo analiza por qué Medicare todavía no está preparado para cubrir los sistemas de monitorización continua de glucosa para todos los pacientes."
+   },
+   "url": "https://www.mddionline.com/diabetes/new-medicare-proposal-explains-what-it-will-take-to-win-broader-cgm-coverage",
+   "src": "Medical Device and Diagnostic industry",
+   "photoQuery": "continuous glucose monitor sensor",
+   "photo": {
+    "id": "u_pqtd9ZB_NR8",
+    "url": "https://images.unsplash.com/photo-1683028866998-dd7aed8c4980?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8N3x8Y29udGludW91cyUyMGdsdWNvc2UlMjBtb25pdG9yJTIwc2Vuc29yfGVufDF8MHx8fDE3OTgxODk1NDh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-person-looks-at-high-blood-glucose-results-on-smart-phone-pqtd9ZB_NR8?utm_source=dia_news&utm_medium=referral",
+    "alt": "a person looks at high blood glucose results on smart phone"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "3 декабря частные компании, которые обрабатывают заявки Medicare на медицинское оборудование, предложили начать оплату датчиков непрерывного мониторинга глюкозы (CGM) для части взрослых с диабетом 2 типа, не получающих инсулин. Инвесторы рассчитывали на более широкое покрытие: в тот день акции Dexcom упали более чем на 15%, а акции Abbott — более чем на 3%. С 2024 года такие взрослые могут купить датчик без рецепта.\n\nПо проекту правил пациент должен не менее трёх месяцев принимать сахароснижающие препараты, кроме инсулина, и при этом не достигать одной из двух целей: HbA1c не выше 7% или время в целевом диапазоне не менее 70%. Чтобы подтвердить второе, человек сначала не менее 14 дней подряд носит датчик, выданный клиникой. Комментарии принимаются до 16 января, онлайн-обсуждение запланировано на 6 января.\n\nРекомендации врачей идут в другом направлении: 14 декабря Американская диабетологическая ассоциация расширила свои рекомендации о том, кому следует использовать CGM. Обзор доказательств Medicare охватил пять рандомизированных исследований и ещё одно исследование в этой группе пациентов; уверенность в результатах оценена как очень низкая или низкая для HbA1c и низкая для времени в диапазоне. Рецензенты отметили, что во многих исследованиях участники и врачи знали, кто использует датчик, часть исследований была малой или с пропусками данных, а большинство сообщало итоги лишь через три-четыре месяца; крупнейшее включало 116 пациентов. Вывод: доказательств недостаточно для покрытия всей группы, хотя людям с плохо контролируемым диабетом польза может быть.\n\nАвтор колонки, генеральный директор Ova Solutions Лиза Воронкова, отмечает, что FDA и Medicare задают разные вопросы: FDA проверяет безопасность и соответствие заявленной работе, а Medicare хочет знать, станет ли пациентам лучше, чем при уже оплачиваемом глюкометре с прокалыванием пальца, и насколько можно быть уверенным в выводе. FDA в марте 2024 года одобрило Stelo от Dexcom как первый CGM, продаваемый без рецепта. На окончательное решение Medicare может повлиять исследование CONNECT компании Dexcom.",
+    "en": "On December 3, the private contractors that process Medicare equipment claims proposed that the program begin paying for continuous glucose monitor (CGM) sensors for a subset of adults with type 2 diabetes who do not use insulin. Investors had hoped for broader coverage, and Dexcom shares fell more than 15% that afternoon while Abbott's dropped more than 3%. Since 2024, such adults have been able to buy a sensor without a prescription.\n\nUnder the draft rules, a patient must have taken non-insulin diabetes medicine for at least three months and still miss one of two targets: an HbA1c of 7% or lower, or time in range of 70% or more. To show the second, the patient first wears a clinic-supplied sensor for at least 14 days in a row. Comments are accepted until January 16, and an online public meeting is scheduled for January 6.\n\nClinical guidance is moving the other way. On December 14, the American Diabetes Association widened its advice on who should use a CGM. Medicare's evidence review covered five randomized trials and one other study in this patient group, and rated the certainty of the results as very low to low for HbA1c and low for time in range. Reviewers noted that in most trials everyone knew who wore a sensor, many trials were small or had missing data, and most reported results only after three or four months; the largest included 116 patients. They concluded there is not enough proof to cover the whole group, although people whose diabetes is poorly controlled might benefit.\n\nThe author, Lisa Voronkova, CEO of Ova Solutions, explains that the FDA and Medicare ask different questions. The FDA checks whether a device is safe and works as labeled, while Medicare wants to know whether patients do better than with the finger-stick meter it already pays for, and how confident it can be in that answer. The FDA cleared Dexcom's Stelo in March 2024 as the first CGM sold without a prescription. Dexcom's CONNECT trial may still influence Medicare's final review.",
+    "kk": "3 желтоқсанда Medicare-дің медициналық жабдық шоттарын өңдейтін жекеменшік компаниялар диабеттің 2-түрі бар, инсулин қабылдамайтын ересектердің бір бөлігіне үздіксіз глюкоза мониторингі (CGM) датчиктерін төлеуді бастауды ұсынды. Инвесторлар кеңірек қамту күтті: сол күні Dexcom акциялары 15%-дан астам, Abbott акциялары 3%-дан астам төмендеді. 2024 жылдан бастап мұндай ересектер датчикті рецептсіз сатып ала алады.\n\nЖобалық ережелер бойынша пациент кемінде үш ай инсулиннен басқа қант диабетіне қарсы дәрі қабылдауы және екі мақсаттың біріне жетпеуі керек: HbA1c 7% немесе одан төмен, немесе мақсатты диапазондағы уақыт кемінде 70%. Соңғысын растау үшін адам алдымен клиника берген датчикті қатарынан кемінде 14 күн тағуы тиіс. Пікірлер 16 қаңтарға дейін қабылданады, онлайн қоғамдық талқылау 6 қаңтарға жоспарланған.\n\nДәрігерлердің ұсыныстары басқа бағытта: 14 желтоқсанда Америка диабет қауымдастығы CGM кімге қолдануы керек екенін кеңейтті. Medicare-дің дәлелдемелер шолуы осы топтағы бес рандомизацияланған зерттеуді және тағы бір зерттеуді қамтыды; нәтижелердің сенімділігі HbA1c үшін өте төмен немесе төмен, мақсатты диапазондағы уақыт үшін төмен деп бағаланды. Шолушылар көптеген зерттеуде датчиктің кімде екенін барлығы білгенін, көптеген зерттеу шағын немесе деректері толық емес болғанын, ал көпшілігі нәтижесін тек үш-төрт айдан кейін хабарлағанын атап өтті; ең ірі зерттеуге 116 пациент қатысты. Қорытынды: бүкіл топты қамту үшін дәлел жеткіліксіз, дегенмен қант диабеті бақыланбайтын адамдар пайда көруі мүмкін.\n\nПікір авторы, Ova Solutions компаниясының бас директоры Лиза Воронкова FDA мен Medicare әр түрлі сұрақ қоятынын жазады: FDA құрылғының қауіпсіздігін және белгіленген жұмыс істеу тәсілін тексереді, ал Medicare пациенттердің бұрыннан төленіп келе жатқан саусақ тесетін глюкометрмен салыстырғанда жақсарып жатқанын және бұл қорытындыға қаншалықты сенуге болатынын біледі. FDA 2024 жылдың наурызында Dexcom-ның Stelo құрылғысын рецептсіз сатылатын алғашқы CGM ретінде мақұлдады. Medicare-дің соңғы шолуына Dexcom-ның CONNECT зерттеуі әлі әсер етуі мүмкін.",
+    "de": "Am 3. Dezember schlugen die privaten Unternehmen, die Medicare-Anträge für Medizinprodukte bearbeiten, vor, dass das Programm die Kosten für kontinuierliche Glukosemessgeräte (CGM) für einen Teil der erwachsenen Patienten mit Typ-2-Diabetes übernimmt, die kein Insulin nehmen. Investoren hatten auf eine breitere Erstattung gehofft: An diesem Nachmittag fielen die Dexcom-Aktien um mehr als 15 Prozent, die von Abbott um mehr als 3 Prozent. Seit 2024 können solche Erwachsenen einen Sensor ohne Rezept kaufen.\n\nNach den Entwurfsregeln muss ein Patient mindestens drei Monate ein Diabetesmedikament ohne Insulin genommen haben und trotzdem eines von zwei Zielen verfehlen: einen HbA1c-Wert von höchstens 7 % oder eine Zeit im Zielbereich von mindestens 70 %. Um Letzteres zu belegen, trägt die Person zunächst mindestens 14 Tage am Stück einen von der Klinik bereitgestellten Sensor. Kommentare sind bis zum 16. Januar möglich, eine öffentliche Online-Sitzung ist für den 6. Januar angesetzt.\n\nDie ärztlichen Empfehlungen entwickeln sich in die andere Richtung: Am 14. Dezember erweiterte die American Diabetes Association ihre Empfehlungen, wer ein CGM nutzen sollte. Medicares Evidenzprüfung umfasste fünf randomisierte Studien und eine weitere Untersuchung in dieser Patientengruppe; die Sicherheit der Ergebnisse wurde für HbA1c als sehr gering bis gering und für die Zeit im Zielbereich als gering eingestuft. Die Prüfer bemängelten, dass in den meisten Studien bekannt war, wer den Sensor trug, dass viele Studien klein waren oder Daten fehlten und die meisten Ergebnisse erst nach drei bis vier Monaten meldeten; die größte Studie umfasste 116 Patienten. Ihr Schluss: Für die gesamte Gruppe reichen die Belege nicht aus, auch wenn Menschen mit schlecht eingestelltem Diabetes profitieren könnten.\n\nDie Autorin der Analyse, Lisa Voronkova, Geschäftsführerin von Ova Solutions, weist darauf hin, dass FDA und Medicare unterschiedliche Fragen stellen: Die FDA prüft, ob ein Gerät sicher ist und wie beschrieben funktioniert, während Medicare wissen will, ob Patienten besser dastehen als mit dem Fingerstich-Messgerät, das es bereits bezahlt, und wie sicher sich die Behörde bei dieser Antwort sein kann. Die FDA ließ im März 2024 Dexcoms Stelo als erstes CGM zu, das ohne Rezept verkauft wird. Auf die endgültige Entscheidung von Medicare könnte weiterhin die CONNECT-Studie von Dexcom Einfluss haben.",
+    "es": "El 3 de diciembre, las empresas privadas que procesan las reclamaciones de equipos de Medicare propusieron que el programa empiece a pagar los sensores de monitorización continua de glucosa (CGM) para una parte de los adultos con diabetes tipo 2 que no usan insulina. Los inversores esperaban una cobertura más amplia: ese día las acciones de Dexcom cayeron más de un 15 % y las de Abbott más de un 3 %. Desde 2024, estos adultos pueden comprar un sensor sin receta.\n\nSegún el borrador, el paciente debe haber tomado durante al menos tres meses medicación para la diabetes distinta de la insulina y seguir sin alcanzar uno de dos objetivos: una HbA1c de 7 % o menos, o un tiempo en rango de al menos 70 %. Para demostrar esto último, primero debe llevar un sensor entregado por la clínica durante al menos 14 días seguidos. Los comentarios se aceptan hasta el 16 de enero, y hay una reunión pública en línea prevista para el 6 de enero.\n\nLas recomendaciones médicas van en otra dirección: el 14 de diciembre, la Asociación Americana de Diabetes amplió sus consejos sobre quién debe usar un CGM. La revisión de evidencia de Medicare abarcó cinco ensayos aleatorizados y otro estudio en este grupo de pacientes, y calificó la certeza de los resultados como muy baja a baja para la HbA1c y baja para el tiempo en rango. Los revisores señalaron que en la mayoría de los ensayos se sabía quién llevaba el sensor, que muchos eran pequeños o tenían datos incompletos, y que la mayoría informó resultados solo a los tres o cuatro meses; el más grande incluyó a 116 pacientes. Concluyeron que no hay pruebas suficientes para cubrir a todo el grupo, aunque las personas con diabetes mal controlada podrían beneficiarse.\n\nLa autora de la columna, Lisa Voronkova, directora ejecutiva de Ova Solutions, explica que la FDA y Medicare se plantean preguntas distintas: la FDA verifica si un dispositivo es seguro y funciona según su etiqueta, mientras que Medicare quiere saber si los pacientes mejoran más que con el glucómetro de punción en el dedo que ya paga y qué tan seguro puede estar de ese resultado. La FDA autorizó en marzo de 2024 el Stelo de Dexcom como el primer CGM vendido sin receta. El ensayo CONNECT de Dexcom todavía podría influir en la revisión final de Medicare."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Падение акций Dexcom в день объявления предложения",
+      "en": "Dexcom share drop on the day of the proposal",
+      "kk": "Ұсыныс жарияланған күні Dexcom акцияларының төмендеуі",
+      "de": "Kursrückgang der Dexcom-Aktie am Tag des Vorschlags",
+      "es": "Caída de las acciones de Dexcom el día de la propuesta"
+     },
+     "v": {
+      "ru": "более чем на 15%",
+      "en": "more than 15%",
+      "kk": "15%-дан астам",
+      "de": "mehr als 15 %",
+      "es": "más de un 15 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Целевой уровень HbA1c в проекте правил",
+      "en": "HbA1c target in the draft rules",
+      "kk": "Ереже жобасындағы HbA1c мақсаты",
+      "de": "HbA1c-Zielwert im Regelentwurf",
+      "es": "Objetivo de HbA1c en el borrador"
+     },
+     "v": {
+      "ru": "7% или ниже",
+      "en": "7% or lower",
+      "kk": "7% немесе одан төмен",
+      "de": "7 % oder niedriger",
+      "es": "7 % o menos"
+     }
+    },
+    {
+     "k": {
+      "ru": "Длительность ношения клинического датчика для подтверждения",
+      "en": "Clinic sensor wear period required for confirmation",
+      "kk": "Растау үшін клиникалық датчикті тағу мерзімі",
+      "de": "Erforderliche Tragedauer des Klinik-Sensors zur Bestätigung",
+      "es": "Periodo de uso del sensor de la clínica para confirmarlo"
+     },
+     "v": {
+      "ru": "не менее 14 дней подряд",
+      "en": "at least 14 days in a row",
+      "kk": "қатарынан кемінде 14 күн",
+      "de": "mindestens 14 Tage am Stück",
+      "es": "al menos 14 días seguidos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nVZRP29jPTU",
+   "cat": "access",
+   "stage": "survey",
+   "date": "2026-12-24",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "Более половины владимирских диабетиков покупают инсулин за свой счёт",
+    "en": "More than half of Vladimir diabetes patients buy insulin at their own expense",
+    "kk": "Владимир облысындағы диабетпен ауыратындардың жартысынан көбі инсулинді өз қаражатына сатып алады",
+    "de": "Mehr als die Hälfte der Diabetiker in Wladimir kauft Insulin auf eigene Kosten",
+    "es": "Más de la mitad de los diabéticos de Vladímir compra la insulina por su cuenta"
+   },
+   "text": {
+    "ru": "По данным сообщения, более половины пациентов с диабетом во Владимирской области покупают инсулин за свой счёт.",
+    "en": "According to the report, over half of people with diabetes in the Vladimir region buy insulin themselves.",
+    "kk": "Хабарламаға сәйкес, Владимир облысындағы диабетпен ауыратындардың жартысынан көбі инсулинді өздері сатып алады.",
+    "de": "Laut Bericht kaufen mehr als die Hälfte der Menschen mit Diabetes in der Region Wladimir ihr Insulin selbst.",
+    "es": "Según la información, más de la mitad de las personas con diabetes en la región de Vladímir compran la insulina por su cuenta."
+   },
+   "url": "https://chesnok.media/2026/12/24/bolee-poloviny-vladimirskih-diabetikov-pokupajut-insulin-za-svoj-schet/",
+   "src": "Чеснок",
+   "photoQuery": "insulin pen close-up",
+   "local": true,
+   "photo": {
+    "id": "u_S5y5jdRCCsk",
+    "url": "https://images.unsplash.com/photo-1745939931505-da371555a603?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NHx8aW5zdWxpbiUyMHBlbiUyMGNsb3NlLXVwfGVufDF8MHx8fDE3OTgxODk1NTF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Haberdoedas",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/insulin-pen-and-its-packaging-are-shown-S5y5jdRCCsk?utm_source=dia_news&utm_medium=referral",
+    "alt": "Insulin pen and its packaging are shown"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Во Владимирской области разгорелся спор о том, как пациенты с диабетом получают льготные препараты. Региональное отделение «Российской диабетической ассоциации» опросило 491 пациента и выяснило, что официальные цифры заметно расходятся с тем, что видят сами люди.\n\nПо данным областного минздрава, 92% рецептов на льготные лекарства выкуплены. Однако независимый опрос ассоциации показал: 52% пациентов сами покупают инсулин и расходные материалы, поскольку в аптеках нет нужного препарата или им отказывают. Без проблем лекарства получают лишь 6% участников опроса.\n\nПричину расхождения ассоциация связывает с бумажной системой выписки. Врачи фиксируют в электронном журнале один бренд инсулина, а пациенту выдают рецепт на обезличенное название, которое аптека не может придержать до поставки. В результате людям либо предлагают иной бренд, либо просят оплатить препарат из своего кармана, а официальные отчёты почти не фиксируют отложенные рецепты. Организация также подсчитала, что к середине декабря в регионе осталось лишь 143 упаковки инсулина пролонгированного действия, тогда как нуждаются в нём около 13 тысяч больных. Минздрав 11 декабря называл цифру 4955 упаковок только по Владимиру и утверждал, что запасов хватит всем, кому необходимо.\n\nРуководитель ассоциации Ольга Макарова указывает и на финансовые потери: из-за неверного планирования закупок лекарства на 58,6 млн рублей списали как просроченные, а суды уже взыскали с минздрава более 16 млн рублей компенсаций пациентам. Ещё 12% опрошенных судятся или обращались в прокуратуру за лекарствами и тест-полосками.\n\nВо время заседания координационного совета при губернаторе представители ассоциации выдвинули четыре требования: прописывать лекарства строго по торговым наименованиям, формировать закупки исходя из фактической потребности больных, электронно пересылать рецепты в аптечные сети и больше обучать пациентов самоконтролю при диабете. По словам организации, пока всё остаётся по-старому.",
+    "en": "A dispute has broken out in Vladimir Oblast over how people with diabetes obtain subsidised medicines. A regional branch of the Russian Diabetic Association surveyed 491 patients and found that official figures differ markedly from what patients experience.\n\nAccording to the regional health ministry, 92% of prescriptions for benefit drugs have been filled. The association's independent survey, however, found that 52% of patients buy insulin and supplies themselves, because pharmacies either lack the product or refuse to dispense it. Only 6% of respondents said they receive their medicines without problems.\n\nThe association links the discrepancy to the paper-based prescription system. Doctors record one insulin brand in the electronic chart, but hand the patient a prescription with a generic international name, which a pharmacy cannot hold for later fulfilment. As a result, patients are either offered another brand or asked to pay for the drug out of pocket, and official reports almost never capture deferred prescriptions. The association also calculated that only 143 packs of long-acting insulin remained in regional storage in mid-December, while about 13,000 patients need it. On 11 December the ministry cited 4,955 packs for Vladimir alone and said there was enough for everyone who requires it.\n\nAssociation head Olga Makarova also points to financial losses: medicines worth 58.6 million rubles were written off as expired because procurement was poorly planned, and courts have already recovered more than 16 million rubles in compensation from the ministry for patients. Another 12% of respondents are either in court or have approached the prosecutor's office to obtain medicines and test strips.\n\nAt a coordination council under the governor, association representatives put forward four demands: write prescriptions strictly by trade name, base purchases on actual patient needs, send prescriptions electronically to pharmacies, and expand training for patients in managing diabetes. The organisation says that, for now, everything remains as before.",
+    "kk": "Владимир облысында қант диабеті бар адамдардың жеңілдікпен берілетін дәрілерді қалай алатыны туралы дау туындады. «Ресейлік диабет қауымдастығы» қоғамдық ұйымының өңірлік бөлімі 491 пациентке сауалнама жүргізді және ресми көрсеткіштер пациенттердің өз тәжірибесінен едәуір өзгешелеу екенін анықтады.\n\nӨңірлік денсаулық сақтау министрлігінің мәліметінше, жеңілдік дәрілерге жазылған рецепттердің 92%-ы толтырылған. Алайда қауымдастықтың тәуелсіз сауалнамасы пациенттердің 52%-ы инсулин мен шығын материалдарын өз қаражатына сатып алатынын көрсетті, себебі дәріханаларда керек препарат жоқ немесе оны беруден бас тартады. Сауалнамаға қатысқандардың тек 6%-ы ғана дәрілерін қиындықсыз алатынын айтты.\n\nҚауымдастық айырмашылықты қағаз жүзіндегі рецепт жүйесімен байланыстырады. Дәрігерлер электронды картаға инсулиннің бір брендін жазады, ал пациентке халықаралық бейатаулы атпен рецепт береді; дәріхана мұндай рецептті кейінге қалдырып орындай алмайды. Нәтижесінде пациентке басқа бренд ұсынылады немесе препаратты өз қаражатына сатып алу сұралады, ал ресми есептерде «кейінге қалдырылған» рецепттер дерлік көрсетілмейді. Қауымдастық сонымен қатар желтоқсан ортасына қарай өңірлік қоймаларда ұзақ әсерлі инсулиннің небәрі 143 орамасы қалғанын, ал оған мұқтаж пациенттер шамамен 13 мың адам екенін есептеді. Министрлік 11 желтоқсанда тек Владимир үшін 4955 орама бар екенін айтып, мұқтаж барлығына жеткілікті деп мәлімдеді.\n\nҚауымдастық басшысы Ольга Макарова қаржылық шығындарға да назар аударады: закупты дұрыс жоспарламау салдарынан 58,6 млн рубльдік дәрілер мерзімі өтіп, жарамсыз деп есептен шығарылған, ал соттар министрліктен пациенттерге төленетін 16 млн рубльден астам өтемақыны өндіріп алған. Сауалнамаға қатысқандардың тағы 12%-ы дәрі мен тест-жолақтарды алу үшін сотта жүр немесе прокуратураға жүгінген.\n\nГубернатор жанындағы үйлестіру кеңесінің отырысында қауымдастық өкілдері төрт талап қойды: рецептерді тек сауда атауы бойынша қатаң жазу, сатып алуларды пациенттердің нақты қажетіне сәйкестендіру, рецептерді дәріханаларға электронды түрде жіберу және пациенттерге диабетті басқару бойынша оқытуды кеңейту. Ұйым әзірге бәрі бұрынғыша қалып отырғанын айтады.",
+    "de": "In der Region Wladimir ist ein Streit darüber entbrannt, wie Menschen mit Diabetes vergünstigte Medikamente erhalten. Eine regionale Abteilung der Russischen Diabetes-Vereinigung befragte 491 Patienten und stellte fest, dass die offiziellen Zahlen deutlich von dem abweichen, was die Betroffenen erleben.\n\nLaut dem regionalen Gesundheitsministerium wurden 92 % der Rezepte für Leistungsmedikamente eingelöst. Die unabhängige Umfrage der Vereinigung ergab jedoch, dass 52 % der Patienten Insulin und Verbrauchsmaterial selbst bezahlen, weil Apotheken das Präparat nicht vorrätig haben oder die Abgabe verweigern. Nur 6 % der Befragten gaben an, ihre Medikamente ohne Probleme zu erhalten.\n\nDie Vereinigung führt die Diskrepanz auf das Papierrezept-System zurück. Ärzte tragen in der elektronischen Akte eine bestimmte Insulinmarke ein, stellen den Patienten aber ein Rezept mit einem internationalen Freinamen aus, das eine Apotheke nicht zur späteren Abgabe zurückstellen kann. Die Folge: Patienten bekommen eine andere Marke angeboten oder sollen das Mittel selbst bezahlen, und in den offiziellen Berichten tauchen aufgeschobene Rezepte kaum auf. Die Vereinigung errechnete außerdem, dass Mitte Dezember in den regionalen Lagern nur noch 143 Packungen Insulin mit langer Wirkdauer lagen, während rund 13.000 Patienten es benötigen. Das Ministerium nannte am 11. Dezember allein für Wladimir 4955 Packungen und erklärte, dies reiche für alle, die es brauchen.\n\nDie Leiterin der Vereinigung, Olga Makarowa, verweist zudem auf finanzielle Verluste: Medikamente im Wert von 58,6 Millionen Rubel wurden als abgelaufen abgeschrieben, weil die Beschaffung schlecht geplant war, und Gerichte haben bereits mehr als 16 Millionen Rubel an Entschädigungen für Patienten vom Ministerium eingetrieben. Weitere 12 % der Befragten sind entweder vor Gericht oder haben sich an die Staatsanwaltschaft gewandt, um Medikamente und Teststreifen zu erhalten.\n\nIm Koordinationsrat beim Gouverneur stellten Vertreter der Vereinigung vier Forderungen: Rezepte ausschließlich mit Handelsnamen ausstellen, Einkäufe am tatsächlichen Bedarf der Patienten ausrichten, Rezepte elektronisch an Apotheken übermitteln und die Schulung der Patienten im Umgang mit Diabetes ausweiten. Die Organisation sagt, dass vorerst alles beim Alten bleibt.",
+    "es": "Ha estallado una polémica en la región de Vladímir sobre cómo obtienen los pacientes con diabetes los medicamentos subvencionados. Una delegación regional de la Asociación Diabética Rusa encuestó a 491 pacientes y constató que las cifras oficiales difieren mucho de lo que viven las personas.\n\nSegún el ministerio de Sanidad regional, se han dispensado el 92 % de las recetas de medicamentos con beneficio. Sin embargo, la encuesta independiente de la asociación reveló que el 52 % de los pacientes compra la insulina y el material de consumo por su cuenta, porque las farmacias no tienen el producto o se niegan a entregarlo. Solo el 6 % de los encuestados afirmó recibir sus medicamentos sin problemas.\n\nLa asociación vincula la discrepancia al sistema de recetas en papel. Los médicos registran en la historia electrónica una marca concreta de insulina, pero entregan al paciente una receta con el nombre genérico internacional, que la farmacia no puede reservar para dispensarla más tarde. Como resultado, se ofrece al paciente otra marca o se le pide que pague el fármaco de su bolsillo, y los informes oficiales casi nunca reflejan las recetas diferidas. La asociación calculó además que a mediados de diciembre solo quedaban 143 envases de insulina de acción prolongada en los almacenes regionales, mientras unos 13 000 pacientes la necesitan. El 11 de diciembre el ministerio citó 4955 envases solo para Vladímir y afirmó que bastaban para todos los que la requieren.\n\nLa responsable de la asociación, Olga Makárova, también señala pérdidas económicas: medicamentos por valor de 58,6 millones de rublos se dieron de baja por caducidad debido a una planificación deficiente de las compras, y los tribunales ya han recuperado del ministerio más de 16 millones de rublos en indemnizaciones para pacientes. Otro 12 % de los encuestados está en los tribunales o ha acudido a la fiscalía para conseguir medicamentos y tiras reactivas.\n\nEn el consejo de coordinación bajo la presidencia del gobernador, los representantes de la asociación plantearon cuatro exigencias: recetar estrictamente por nombre comercial, basar las compras en la necesidad real de los pacientes, enviar las recetas por vía electrónica a las farmacias y ampliar la formación de los pacientes en el manejo de la diabetes. La organización sostiene que, por ahora, todo sigue igual."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Доля пациентов, покупающих инсулин и расходники за свой счёт",
+      "en": "Share of patients who buy insulin and supplies themselves",
+      "kk": "Инсулин мен шығын материалдарын өз қаражатына сатып алатын пациенттердің үлесі",
+      "de": "Anteil der Patienten, die Insulin und Zubehör selbst bezahlen",
+      "es": "Proporción de pacientes que pagan la insulina y el material por su cuenta"
+     },
+     "v": {
+      "ru": "52%",
+      "en": "52%",
+      "kk": "52%",
+      "de": "52 %",
+      "es": "52 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Инсулин длительного действия на областных складах (середина декабря)",
+      "en": "Long-acting insulin in regional storage (mid-December)",
+      "kk": "Өңірлік қоймадағы ұзақ әсерлі инсулин (желтоқсан ортасы)",
+      "de": "Langwirksames Insulin in Regionallagern (Mitte Dezember)",
+      "es": "Insulina de acción prolongada en almacenes regionales (mediados de diciembre)"
+     },
+     "v": {
+      "ru": "143 упаковки при 13 тысячах нуждающихся диабетиков",
+      "en": "143 packs for about 13,000 diabetics in need",
+      "kk": "143 орама, шамамен 13 мың мұқтаж диабеттіге",
+      "de": "143 Packungen für rund 13.000 Diabetiker",
+      "es": "143 envases para unos 13 000 diabéticos"
+     }
+    },
+    {
+     "k": {
+      "ru": "Списано просроченных лекарств",
+      "en": "Expired medicines written off",
+      "kk": "Мерзімі өтіп жарамсыз болған дәрілер",
+      "de": "Abgelaufene Medikamente abgeschrieben",
+      "es": "Medicamentos caducados dados de baja"
+     },
+     "v": {
+      "ru": "58,6 млн рублей",
+      "en": "58.6 million rubles",
+      "kk": "58,6 млн рубль",
+      "de": "58,6 Mio. Rubel",
+      "es": "58,6 millones de rublos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nVp3P29jPTU",
+   "cat": "research",
+   "stage": "report",
+   "date": "2026-12-24",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "Исследование в Дунгуане: низкий показатель комплексного контроля у взрослых с диабетом",
+    "en": "Dongguan study finds low combined target control in adults with diabetes",
+    "kk": "Дунгуань зерттеуі: диабеті бар ересектерде кешенді бақылау көрсеткіші төмен",
+    "de": "Studie aus Dongguan: geringe Zielerreichung bei Erwachsenen mit Diabetes",
+    "es": "Estudio de Dongguan: bajo control combinado de objetivos en adultos con diabetes"
+   },
+   "text": {
+    "ru": "Исследование в Дунгуане показало низкий уровень комплексного достижения целевых показателей у взрослых с диабетом.",
+    "en": "A study in Dongguan found low combined target control among adults with diabetes.",
+    "kk": "Дунгуаньдағы зерттеу диабеті бар ересектерде кешенді мақсатты көрсеткіштерге жету деңгейі төмен екенін анықтады.",
+    "de": "Eine Studie aus Dongguan zeigt, dass bei Erwachsenen mit Diabetes die kombinierten Therapieziele selten erreicht werden.",
+    "es": "Un estudio en Dongguan detectó un bajo control combinado de objetivos en adultos con diabetes."
+   },
+   "url": "https://bioengineer.org/dongguan-study-finds-low-combined-target-control-in-adults-with-diabetes/",
+   "src": "Bioengineer.org",
+   "photoQuery": "blood glucose meter",
+   "local": true,
+   "photo": {
+    "id": "u_BlgBBf_b_94",
+    "url": "https://images.unsplash.com/photo-1714642596931-2293df25c4a3?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8Ymxvb2QlMjBnbHVjb3NlJTIwbWV0ZXJ8ZW58MXwwfHx8MTc5ODE4OTU1NHww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Jane Korsak",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/blood-glucose-meter-with-test-strips-BlgBBf_b_94?utm_source=dia_news&utm_medium=referral",
+    "alt": "A blood glucose meter with a lancing device and test strips on white"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Исследователи из китайского города Дунгуань выяснили, что лишь 14,7% взрослых с диабетом 2 типа, которым проводили липидные анализы, одновременно достигли трёх целевых значений: уровня глюкозы в крови, артериального давления и холестерина ЛПНП. Работа представляет собой поперечное исследование. Сообщение о ней появилось на Bioengineer.org 24 декабря 2026 года, а сама статья опубликована в журнале Endocrinology, Diabetes & Metabolism.\n\nКоманда проанализировала записи рутинных медицинских осмотров в общинных центрах для взрослых старше 30 лет с диабетом 2 типа, обследованных с января по декабрь 2024 года. Набор данных включал 178 441 человека из 33 городских районов и поселковых округов. Участников разделили на четыре группы: только диабет, диабет с гипертонией, диабет с дислипидемией и диабет с обоими состояниями. Поскольку у 40 647 человек не было результатов анализа липидов, расчёт совместного контроля охватил 137 794 человека.\n\nСреди обследованных 20 298 человек достигли всех трёх целей. Доля составила 13,8% в группе только с диабетом, 14,8% в группе с гипертонией, 13,8% в группе с дислипидемией и 15,7% в группе с обоими состояниями. Контроль давления в целом составил 72,7%, но в группах с гипертонией был ниже. После поправки на возраст, пол и образование вероятность совместного контроля в группе с обоими состояниями оказалась на 1,39 процентного пункта выше, чем в группе только с диабетом, однако это различие не прошло порог статистической значимости исследования. Приём статинов был связан с меньшими шансами не достичь совместного контроля, но авторы рассматривают такие связи как ассоциации, а не доказанный эффект.\n\nАвторы указывают на ограничения. Данные получены в рамках программы первичной помощи одного города и не являются общенациональными. Записи отражают один период, поэтому они не показывают причины или изменения во времени. Часть сведений о образе жизни была самоотчётной, а причины отсутствия анализов липидов неизвестны. Использованные пороги являются рабочими определениями исследования и, как подчёркивает статья, не являются универсальными целевыми показателями лечения.\n\nИсследователи призывают провести проспективные исследования, которые оценят, как эти сочетания влияют на сосудистые исходы с течением времени.",
+    "en": "Researchers in the Chinese city of Dongguan found that only 14.7% of adults with type 2 diabetes who had lipid tests reached three targets at the same time: blood glucose, blood pressure and LDL cholesterol. The findings come from a cross-sectional study. The summary was posted on Bioengineer.org on December 24, 2026, and the original paper appeared in the journal Endocrinology, Diabetes & Metabolism.\n\nThe team analysed routine records from community health examinations of adults aged 30 or older with type 2 diabetes who were examined between January and December 2024. The dataset covered 178,441 people from 33 town and subdistrict units. Participants were sorted into four groups: diabetes only, diabetes with hypertension, diabetes with dyslipidemia, and diabetes with both conditions. Because 40,647 people lacked lipid results, the combined-control calculation covered 137,794 individuals.\n\nAmong those measured, 20,298 people met all three goals. The rate was 13.8% in the diabetes-only group, 14.8% in the hypertension group, 13.8% in the dyslipidemia group and 15.7% in the group with both conditions. Blood pressure control stood at 72.7% overall but was lower in the groups with hypertension. After adjusting for age, sex and education, the both-conditions group had a probability 1.39 percentage points higher than the diabetes-only group, yet this difference did not pass the study's significance threshold. Statin use was linked to lower odds of failing to reach combined control, though the authors describe such links as associations rather than proof of effect.\n\nThe authors list several limits. The data come from one city's public primary-care program and are not nationally representative. The records capture a single year, so they cannot show causes or changes over time. Some lifestyle information was self-reported, and the reasons for missing lipid tests are unknown. The thresholds used are the study's own working definitions and, the paper stresses, are not universal treatment targets.\n\nThe researchers call for prospective studies to examine how these combinations affect vascular outcomes over time.",
+    "kk": "Дунгуань қаласының зерттеушілері 2 типті қант диабеті бар ересектердің тек 14,7%-ы ғана липид талдауынан өтіп, қан глюкозасы, артериялық қысым және ЛПНП холестерині бойынша үш мақсатты бір мезгілде орындағанын анықтады. Бұл көлденең (кросс-секциялық) зерттеу. Туралы хабар Bioengineer.org сайтында 2026 жылғы 24 желтоқсанда жарияланды, ал түпнұсқа мақала Endocrinology, Diabetes & Metabolism журналында шықты.\n\nТоп 2024 жылдың қаңтарынан желтоқсанына дейін тексерілген, 30 және одан үлкен жастағы 2 типті диабеті бар ересектердің қоғамдық денсаулық сақтау тексеруі жазбаларын талдады. Деректер жиынында 33 қалалық және ауылдық округтің 178 441 адамы болды. Қатысушылар төрт топқа бөлінді: тек диабеті бар, гипертониясы бар диабет, дислипидемиясы бар диабет және екі жағдайы да бар диабет. 40 647 адамда липид нәтижелері болмағандықтан, бірлескен бақылауды есептеу 137 794 адамды қамтыды.\n\nӨлшенгендердің ішінде 20 298 адам үш мақсатқа да жетті. Көрсеткіш тек диабеті бар топта 13,8%, гипертониясы бар топта 14,8%, дислипидемиясы бар топта 13,8%, екі жағдайы да бар топта 15,7% болды. Артериялық қысым бақылауы жалпы 72,7% болды, бірақ гипертониясы бар топтарда төмен болды. Жасы, жынысы және білімі ескерілгеннен кейін екі жағдайы бар топтың ықтималдығы тек диабеті бар топқа қарағанда 1,39 пайыздық пунктке жоғары болды, бірақ бұл айырмашылық зерттеудің статистикалық маңыздылық шегінен өтпеді. Статин қабылдау бірлескен бақылауға жетпеу мүмкіндігінің азаюымен байланысты болды, алайда авторлар мұны әсердің дәлелі емес, байланыс ретінде сипаттайды.\n\nАвторлар шектеулерін атап өтеді. Деректер бір қаланың бастапқы медициналық көмек бағдарламасынан алынған және ұлттық деңгейде өкілдік емес. Жазбалар бір кезеңді қамтиды, сондықтан себептерді немесе уақыт бойынша өзгерістерді көрсете алмайды. Өмір салты туралы кейбір ақпарат өзі хабарлағандай болды, ал липид тесттерінің жетіспеу себептері белгісіз. Пайдаланылған шектер зерттеудің өз жұмыс анықтамалары, және мақалада айтылғандай, олар емнің әмбебап мақсаттары емес.\n\nЗерттеушілер бұл үйлесімдердің уақыт өте келе қан тамырлары салдарына қалай әсер ететінін зерттейтін перспективалық зерттеулерді шақырады.",
+    "de": "Forschende in der chinesischen Stadt Dongguan stellten fest, dass nur 14,7 % der Erwachsenen mit Typ-2-Diabetes, bei denen Lipidwerte gemessen wurden, drei Ziele gleichzeitig erreichten: Blutzucker, Blutdruck und LDL-Cholesterin. Die Ergebnisse stammen aus einer Querschnittsstudie. Die Zusammenfassung erschien am 24. Dezember 2026 auf Bioengineer.org, die Originalarbeit in der Fachzeitschrift Endocrinology, Diabetes & Metabolism.\n\nDas Team wertete Routinedaten aus kommunalen Gesundheitsuntersuchungen aus. Einbezogen wurden Erwachsene ab 30 Jahren mit Typ-2-Diabetes, die zwischen Januar und Dezember 2024 untersucht wurden. Der Datensatz umfasste 178.441 Personen aus 33 Stadt- und Gemeindebezirken. Die Teilnehmenden wurden in vier sich nicht überschneidende Gruppen eingeteilt: nur Diabetes, Diabetes mit Bluthochdruck, Diabetes mit Dyslipidämie sowie Diabetes mit beiden Erkrankungen. Da bei 40.647 Personen keine Lipidwerte vorlagen, umfasste die Berechnung der gemeinsamen Zielerreichung 137.794 Menschen.\n\nVon den Gemessenen erreichten 20.298 Personen alle drei Ziele. Der Anteil lag bei 13,8 % in der Gruppe mit alleinigem Diabetes, 14,8 % bei Diabetes mit Bluthochdruck, 13,8 % bei Diabetes mit Dyslipidämie und 15,7 % in der Gruppe mit beiden Erkrankungen. Die Blutdruckkontrolle lag insgesamt bei 72,7 %, war in den Gruppen mit Bluthochdruck jedoch niedriger. Nach Berücksichtigung von Alter, Geschlecht und Bildung lag die Wahrscheinlichkeit der gemeinsamen Zielerreichung in der Gruppe mit beiden Erkrankungen um 1,39 Prozentpunkte über der Gruppe mit alleinigem Diabetes; dieser Unterschied erreichte jedoch nicht die festgelegte Signifikanzschwelle. Die Einnahme von Statinen war mit geringeren Chancen verbunden, die gemeinsamen Ziele zu verfehlen; die Autorinnen und Autoren sehen darin jedoch einen Zusammenhang und keinen belegten Effekt.\n\nDie Autorinnen und Autoren nennen mehrere Grenzen. Die Daten stammen aus dem Programm der öffentlichen Primärversorgung einer einzelnen Stadt und sind nicht national repräsentativ. Die Aufzeichnungen decken nur einen Zeitraum ab, weshalb sie weder Ursachen noch Veränderungen im Zeitverlauf belegen können. Einige Angaben zum Lebensstil waren selbst berichtet, und die Gründe für fehlende Lipidmessungen sind unbekannt. Die verwendeten Schwellenwerte sind Arbeitsdefinitionen der Studie und, wie die Arbeit betont, keine allgemeingültigen Behandlungsziele.\n\nDie Forschenden fordern prospektive Studien, die untersuchen, wie sich diese Kombinationen über die Zeit auf Gefäßkomplikationen auswirken.",
+    "es": "Investigadores de la ciudad china de Dongguan hallaron que solo el 14,7 % de los adultos con diabetes tipo 2 a quienes se les midieron lípidos alcanzaron a la vez tres objetivos: glucosa en sangre, presión arterial y colesterol LDL. Los resultados proceden de un estudio transversal. El resumen se publicó en Bioengineer.org el 24 de diciembre de 2026, y el artículo original apareció en la revista Endocrinology, Diabetes & Metabolism.\n\nEl equipo analizó registros rutinarios de exámenes de salud comunitarios de adultos de 30 años o más con diabetes tipo 2, examinados entre enero y diciembre de 2024. El conjunto de datos incluyó a 178.441 personas de 33 unidades territoriales de pueblos o subdistritos. Los participantes se dividieron en cuatro grupos excluyentes: solo diabetes, diabetes con hipertensión, diabetes con dislipidemia y diabetes con ambas afecciones. Como 40.647 personas no tenían resultados de lípidos, el cálculo del control combinado abarcó a 137.794 personas.\n\nEntre quienes tenían mediciones, 20.298 cumplieron los tres objetivos. La proporción fue del 13,8 % en el grupo solo con diabetes, 14,8 % con hipertensión, 13,8 % con dislipidemia y 15,7 % con ambas afecciones. El control de la presión arterial fue del 72,7 % en general, pero menor en los grupos con hipertensión. Tras ajustar por edad, sexo y educación, la probabilidad de control combinado en el grupo con ambas afecciones fue 1,39 puntos porcentuales superior a la del grupo solo con diabetes, aunque esa diferencia no superó el umbral de significación del estudio. El uso de estatinas se asoció con menores probabilidades de no alcanzar el control combinado, si bien los autores lo describen como una asociación y no como un efecto demostrado.\n\nLos autores señalan varias limitaciones. Los datos proceden del programa público de atención primaria de una sola ciudad y no son representativos a nivel nacional. Los registros recogen un único periodo, por lo que no pueden establecer causas ni cambios a lo largo del tiempo. Parte de la información sobre estilo de vida fue autoinformada, y se desconocen los motivos por los que faltaron las mediciones de lípidos. Los umbrales empleados son definiciones operativas del estudio y, según subraya el artículo, no son metas universales de tratamiento.\n\nLos investigadores piden estudios prospectivos que evalúen cómo estas combinaciones afectan a los resultados vasculares con el paso del tiempo."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Доля достигших всех трёх целей",
+      "en": "Share meeting all three targets",
+      "kk": "Үш мақсатқа бірден жеткендер үлесі",
+      "de": "Anteil mit allen drei Zielen",
+      "es": "Proporción que cumplió los tres objetivos"
+     },
+     "v": {
+      "ru": "14,7% (20 298 из 137 794 с измеренными липидами)",
+      "en": "14.7% (20,298 of 137,794 with lipid measurements)",
+      "kk": "14,7% (липиді өлшенген 137 794 адамның 20 298-і)",
+      "de": "14,7 % (20.298 von 137.794 mit Lipidmessung)",
+      "es": "14,7 % (20.298 de 137.794 con mediciones de lípidos)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Участники исследования",
+      "en": "Study participants",
+      "kk": "Зерттеу қатысушылары",
+      "de": "Studienteilnehmende",
+      "es": "Participantes del estudio"
+     },
+     "v": {
+      "ru": "178 441 человек с диабетом 2 типа старше 30 лет из 33 местных единиц",
+      "en": "178,441 people with type 2 diabetes aged 30+ from 33 local units",
+      "kk": "33 жергілікті бірліктен 30 жастан асқан 2 типті диабеті бар 178 441 адам",
+      "de": "178.441 Personen mit Typ-2-Diabetes ab 30 Jahren aus 33 lokalen Einheiten",
+      "es": "178.441 personas con diabetes tipo 2 de 30 años o más de 33 unidades locales"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nR00_b2M9NQ",
+   "cat": "market",
+   "stage": "report",
+   "date": "2026-12-24",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "Региональное исследование в Саудовской Аравии: структура государственных поставок лекарств смещается в сторону препаратов от диабета",
+    "en": "Saudi regional study finds public medication supply shifting toward diabetes drugs",
+    "kk": "Сауд Арабиясындағы аймақтық зерттеу: мемлекеттік дәрі-дәрмек жеткізілімі диабет препараттарына қарай ауысып жатыр",
+    "de": "Regionalstudie in Saudi-Arabien: Öffentliche Arzneimittelversorgung verlagert sich zu Diabetesmedikamenten",
+    "es": "Estudio regional en Arabia Saudí: el suministro público de medicamentos se desplaza hacia los fármacos para la diabetes"
+   },
+   "text": {
+    "ru": "Региональное исследование в Саудовской Аравии показало, что государственные поставки лекарств меняются, и ведущую роль в этом играют препараты от диабета.",
+    "en": "A regional study in Saudi Arabia found that public medication supply is shifting, led by diabetes drugs.",
+    "kk": "Сауд Арабиясындағы аймақтық зерттеу мемлекеттік дәрі-дәрмек жеткізілімінің өзгеріп жатқанын көрсетті, оған диабет препараттары басшылық етеді.",
+    "de": "Eine regionale Studie in Saudi-Arabien zeigt, dass sich die öffentliche Arzneimittelversorgung verändert, angeführt von Diabetesmedikamenten.",
+    "es": "Un estudio regional en Arabia Saudí muestra que el suministro público de medicamentos está cambiando, con los fármacos para la diabetes a la cabeza."
+   },
+   "url": "https://bioengineer.org/saudi-regional-study-finds-shifting-public-medication-supply-led-by-diabetes-drugs/",
+   "src": "Bioengineer.org",
+   "photoQuery": "pharmacy shelves",
+   "local": true,
+   "photo": {
+    "id": "u_lile4HrTcvQ",
+    "url": "https://images.unsplash.com/photo-1789108978116-2763682414a4?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTh8fHBoYXJtYWN5JTIwc2hlbHZlc3xlbnwxfDB8fHwxNzk4MTg5NTU1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Cheung Yin",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/pharmacy-interior-with-stocked-product-shelves-lile4HrTcvQ?utm_source=dia_news&utm_medium=referral",
+    "alt": "A brightly lit pharmacy interior with shelves stocked with various health and beauty products"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Ретроспективное исследование, опубликованное в 2026 году в журнале Frontiers in Public Health, рассмотрело поставки лекарств в государственной системе здравоохранения Эль-Кунфуды (Al-Qunfudhah), региона Саудовской Аравии. Исследователи проанализировали данные Министерства здравоохранения о поставках за 2018–2022 годы и выяснили, что препараты для лечения диабета оказались самой крупной терапевтической подгруппой за пять лет.\n\nГодовой объём поставок вырос примерно с 53 млн физических единиц в 2018 году до пика 86,67 млн в 2021-м, а в 2022-м снизился до 44,68 млн. За весь период средства для лечения диабета составили 87,95 млн единиц, или 29,7% общего объёма. Самым поставляемым отдельным препаратом стали таблетки метформина 500 мг — 37,07 млн единиц, далее шли парацетамол 500 мг и ацетилсалициловая кислота 100 мг.\n\nАвторы отмечают ряд ограничений. Количество учитывалось в физических единицах (таблетка или ампула считались одинаково) и не приводилось к стандартным суточным дозам. Данные не показывают, какие пациенты получали лекарства, что было назначено или принято, и каких результатов удалось достичь; цены и затраты в анализе не учитывались. Рост в 2020–2021 годах совпал с периодом COVID-19, однако исследование не может доказать, что пандемия стала его причиной. Кроме того, записи больниц и первичной помощи объединены и относятся к одной региональной государственной системе, поэтому они не отражают всю Саудовскую Аравию или частный сектор.\n\nАвторы считают, что результаты могут помочь в планировании и дальнейших исследованиях поставок в государственном секторе. Для более широких выводов, по их словам, нужны данные о числе пациентов, фактическом потреблении, запасах и расходах.",
+    "en": "A retrospective study published in 2026 in the journal Frontiers in Public Health looked at medication supply in the public healthcare system of Al-Qunfudhah, a region in Saudi Arabia. The researchers analysed Ministry of Health supply records from 2018 to 2022 and found that drugs used in diabetes were the largest therapeutic subgroup over the five years.\n\nAnnual supply rose from about 53 million physical units in 2018 to a peak of 86.67 million in 2021, then fell to 44.68 million in 2022. Across the period, diabetes drugs accounted for 87.95 million units, or 29.7% of the total. The single most supplied product was metformin 500 mg tablets, with 37.07 million units, followed by paracetamol 500 mg and acetylsalicylic acid 100 mg.\n\nThe authors stress several limits. Quantities were counted as individual units, such as a tablet or an ampoule, without standardisation, so each counts equally regardless of strength or use. The records do not show which patients received medicines, what was prescribed or consumed, or what outcomes followed, and they include no prices or costs. The rise in 2020–2021 coincided with the COVID-19 period, but the study cannot show that the pandemic caused the change. The data also pool hospital and primary-care records and cover only one regional public system, so they do not represent all of Saudi Arabia or the private sector.\n\nThe authors say the results may help inform planning and future research on public-sector supply. Broader conclusions would require data on patient numbers, actual use, stock levels and costs.",
+    "kk": "Журналда 2026 жылы жарияланған ретроспективті зерттеу Сауд Арабиясының Әл-Құнфұдха аймағындағы мемлекеттік денсаулық сақтау жүйесіндегі дәрі-дәрмек жеткізілімін қарастырды. Зерттеушілер 2018–2022 жылдардағы Денсаулық сақтау министрлігінің жеткізілім деректерін талдап, бес жыл ішінде қант диабетіне арналған препараттардың ең ірі емдік топшаға айналғанын анықтады.\n\nЖылдық жеткізілім 2018 жылы шамамен 53 млн физикалық бірліктен 2021 жылы 86,67 млн шыңына дейін өсті, ал 2022 жылы 44,68 млн-ға дейін азайды. Осы кезеңде диабетке қолданылатын дәрілер 87,95 млн бірлік немесе жалпы көлемнің 29,7% құрады. Ең көп жеткізілген жеке препарат — метформин 500 мг таблеткалары, 37,07 млн бірлік; одан кейін парацетамол 500 мг және ацетилсалицил қышқылы 100 мг таблеткалары келді.\n\nАвторлар бірқатар шектеулерді атап өтеді. Саны стандартталмаған жеке бірліктермен есептелді (таблетка мен ампула бірдей саналады), оны тәуліктік доза бірлігіне келтірмеген. Деректерде қай пациенттердің дәрі алғаны, не тағайындалғаны немесе қабылданғаны және нәтижелер көрсетілмеген; бағалар мен шығындар да қамтылмаған. 2020–2021 жылдардағы өсім COVID-19 кезеңімен сәйкес келді, бірақ зерттеу пандемияның себебі болғанын дәлелдей алмайды. Сонымен қатар ауруханалар мен бастапқы медициналық көмек деректері біріктірілген және бір аймақтық мемлекеттік жүйені ғана қамтиды, сондықтан олар бүкіл Сауд Арабиясын немесе жеке секторды көрсетпейді.\n\nАвторлар нәтижелер мемлекеттік сектордағы жеткізілімді жоспарлау мен болашақ зерттеулерге көмектесуі мүмкін деп санайды. Кеңірек қорытынды үшін пациенттер саны, нақты пайдалану, қойма қалдықтары және шығындар туралы деректер қажет екенін айтады.",
+    "de": "Eine retrospektive Studie, die 2026 in der Fachzeitschrift Frontiers in Public Health erschien, untersuchte die Arzneimittelversorgung im öffentlichen Gesundheitssystem von Al-Qunfudhah, einer Region in Saudi-Arabien. Die Forschenden werteten Lieferdaten des Gesundheitsministeriums für die Jahre 2018 bis 2022 aus und stellten fest, dass Mittel gegen Diabetes über fünf Jahre die größte therapeutische Untergruppe bildeten.\n\nDie jährliche Menge stieg von rund 53 Millionen physischen Einheiten im Jahr 2018 auf einen Höchstwert von 86,67 Millionen im Jahr 2021 und sank 2022 auf 44,68 Millionen. Im gesamten Zeitraum entfielen 87,95 Millionen Einheiten bzw. 29,7 % der Gesamtmenge auf diabetesbezogene Arzneimittel. Das einzelne meistgelieferte Präparat waren Metformin-500-mg-Tabletten mit 37,07 Millionen Einheiten, gefolgt von Paracetamol 500 mg und Acetylsalicylsäure 100 mg.\n\nDie Autorinnen und Autoren nennen mehrere Einschränkungen. Die Mengen wurden als einzelne Einheiten gezählt, etwa Tablette oder Ampulle, ohne Standardisierung, sodass beide gleich zählen. Die Daten zeigen nicht, welche Patientinnen und Patienten Medikamente erhielten, was verschrieben oder eingenommen wurde oder welche Ergebnisse erzielt wurden; Preise und Kosten sind nicht enthalten. Der Anstieg 2020–2021 fiel in die COVID-19-Zeit, doch die Studie kann nicht belegen, dass die Pandemie ihn verursacht hat. Zudem sind Klinik- und Primärversorgungsdaten zusammengefasst und stammen aus einem einzigen regionalen öffentlichen System, sodass sie weder ganz Saudi-Arabien noch den privaten Sektor abbilden.\n\nDie Autorinnen und Autoren halten die Ergebnisse für hilfreich bei der Planung und weiteren Forschung zur Versorgung im öffentlichen Sektor. Für breitere Schlüsse seien Daten zu Patientenzahlen, tatsächlichem Verbrauch, Lagerbeständen und Kosten nötig.",
+    "es": "Un estudio retrospectivo publicado en 2026 en la revista Frontiers in Public Health analizó el suministro de medicamentos en el sistema sanitario público de Al-Qunfudhah, una región de Arabia Saudí. Los investigadores revisaron registros de suministro del Ministerio de Salud entre 2018 y 2022 y constataron que los fármacos para la diabetes formaron el subgrupo terapéutico más grande a lo largo de cinco años.\n\nEl suministro anual pasó de unos 53 millones de unidades físicas en 2018 a un máximo de 86,67 millones en 2021, y luego bajó a 44,68 millones en 2022. En todo el periodo, los medicamentos usados en diabetes sumaron 87,95 millones de unidades, el 29,7 % del total. El producto individual más suministrado fueron los comprimidos de metformina de 500 mg, con 37,07 millones de unidades, seguidos por paracetamol de 500 mg y ácido acetilsalicílico de 100 mg.\n\nLos autores señalan varias limitaciones. Las cantidades se contaron como unidades individuales, como un comprimido o una ampolla, sin estandarizar, de modo que ambas se contabilizan igual. Los datos no muestran qué pacientes recibieron los medicamentos, qué se prescribió o consumió, ni los resultados clínicos; tampoco incluyen precios ni costes. El aumento de 2020–2021 coincidió con la pandemia de COVID-19, pero el estudio no puede demostrar que esta la causara. Además, los registros hospitalarios y de atención primaria se combinaron y proceden de un único sistema público regional, por lo que no representan todo Arabia Saudí ni el sector privado.\n\nLos autores consideran que los resultados pueden ayudar a planificar el suministro del sector público y a orientar investigaciones futuras. Para extraer conclusiones más amplias, afirman que se necesitan datos sobre número de pacientes, consumo real, existencias y costes."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Пиковый годовой объём поставок (2021)",
+      "en": "Peak annual supply (2021)",
+      "kk": "Жылдық жеткізілімнің шыңы (2021)",
+      "de": "Höchste jährliche Liefermenge (2021)",
+      "es": "Suministro anual máximo (2021)"
+     },
+     "v": {
+      "ru": "86,67 млн физических единиц",
+      "en": "86.67 million physical units",
+      "kk": "86,67 млн физикалық бірлік",
+      "de": "86,67 Millionen physische Einheiten",
+      "es": "86,67 millones de unidades físicas"
+     }
+    },
+    {
+     "k": {
+      "ru": "Доля препаратов для лечения диабета за 2018–2022 годы",
+      "en": "Share of diabetes drugs, 2018–2022",
+      "kk": "Диабет препараттарының үлесі, 2018–2022",
+      "de": "Anteil der Diabetesmittel, 2018–2022",
+      "es": "Proporción de fármacos para la diabetes, 2018–2022"
+     },
+     "v": {
+      "ru": "87,95 млн единиц, 29,7% общего объёма",
+      "en": "87.95 million units, 29.7% of total",
+      "kk": "87,95 млн бірлік, жалпы көлемнің 29,7%",
+      "de": "87,95 Millionen Einheiten, 29,7 % der Gesamtmenge",
+      "es": "87,95 millones de unidades, 29,7 % del total"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nRkU_b2M9NQ",
+   "cat": "research",
+   "stage": "early",
+   "date": "2026-12-24",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "НМИЦ эндокринологии апробирует новый метод лечения диабетической полинейропатии",
+    "en": "Endocrinology research center tests new treatment for diabetic polyneuropathy",
+    "kk": "Эндокринология ҒОО диабеттік полинейропатияны емдеудің жаңа әдісін сынақтан өткізеді",
+    "de": "Endokrinologisches Forschungszentrum erprobt neue Behandlung der diabetischen Polyneuropathie",
+    "es": "El centro de endocrinología prueba un nuevo método de tratamiento para la polineuropatía diabética"
+   },
+   "text": {
+    "ru": "Национальный медицинский исследовательский центр эндокринологии апробирует новый метод лечения диабетической полинейропатии.",
+    "en": "A national endocrinology research center is testing a new method for treating diabetic polyneuropathy.",
+    "kk": "Эндокринология ұлттық медициналық ғылыми орталығы диабеттік полинейропатияны емдеудің жаңа әдісін сынап жатыр.",
+    "de": "Ein nationales endokrinologisches Forschungszentrum erprobt eine neue Methode zur Behandlung der diabetischen Polyneuropathie.",
+    "es": "Un centro nacional de investigación en endocrinología está probando un nuevo método para tratar la polineuropatía diabética."
+   },
+   "url": "https://gxpnews.net/2026/12/nmicz-endokrinologii-aprobiruet-novyj-metod-lecheniya-diabeticheskoj-polinejropatii/",
+   "src": "Новости GxP",
+   "photoQuery": "diabetic foot examination",
+   "photo": {
+    "id": "u_QBzckSn4fpo",
+    "url": "https://images.unsplash.com/photo-1768508236664-3f294aaf7d41?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8ZGlhYmV0aWMlMjBmb290JTIwZXhhbWluYXRpb258ZW58MXwwfHx8MTc5ODE4OTU1OHww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Julius Toltesi",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/close-up-of-a-person-receiving-treatment-on-their-heel-QBzckSn4fpo?utm_source=dia_news&utm_medium=referral",
+    "alt": "Close-up of a person receiving treatment on their heel"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "По сообщению пресс-службы, переданному редакции GxP News, специалисты НМИЦ эндокринологии имени И. И. Дедова Минздрава России исследуют новую методику для пациентов с болевой формой диабетической полинейропатии. Подход объединяет электронейромиостимуляцию и физическую реабилитацию. Работа идёт с 2023 года в отделении диабетической стопы Института диабета и в межинститутском реабилитационном отделении.\n\nВ исследовании участвовали 109 человек с сахарным диабетом в возрасте от 25 до 70 лет. Основу составляют чрескожная электростимуляция, известная как FREMS-терапия, и лечебная физкультура. В программу также входят упражнения на равновесие, проприоцепцию и тренировку стоп.\n\nПо данным центра, после курса у участников выросла силовая выносливость ног, на 28%, а дистанция шестиминутной ходьбы увеличилась на 13%. Показатели устойчивости улучшились на 18–21%, сосудистый возврат — на 9%. Самооценка состояния здоровья по опроснику EQ-5D поднялась на 8%, уровень физической активности — на 2%.\n\nЗаведующий отделением диабетической стопы Института диабета Гагик Галстян считает, что комплексный подход может замедлить прогрессирование полинейропатии. Специалисты также рассчитывают сократить лекарственную нагрузку и снизить риск трофических язв и тяжёлых поражений нижних конечностей. В дальнейшем планируется расширить применение технологии. В материале не описаны дизайн исследования и контрольная группа, а также не указано, публиковались ли результаты в рецензируемом издании.",
+    "en": "According to a press service statement passed to GxP News, specialists at the Dedov National Medical Research Centre of Endocrinology of Russia's Ministry of Health are testing a new approach for the painful form of diabetic polyneuropathy. The method pairs electroneuromyostimulation with physical rehabilitation. The work began in 2023 at the diabetic foot unit of the Institute of Diabetes and an inter-institutional rehabilitation department.\n\nThe study included 109 people with diabetes aged 25 to 70. Its core is percutaneous electrical stimulation, known as FREMS therapy, combined with therapeutic exercise. The rehabilitation programme also includes balance work, proprioception training and foot exercises.\n\nAccording to the centre, participants' leg strength endurance rose by 28% after treatment, and their six-minute walking distance increased by 13%. Stability indicators improved by 18–21% and vascular return by 9%. Self-rated health on the EQ-5D questionnaire climbed 8%, while physical activity rose 2%.\n\nGagik Galstyan, head of the diabetic foot unit at the Institute of Diabetes, said the integrated approach may help slow the progression of neuropathy. Specialists also hope to reduce medication burden and lower the risk of trophic ulcers and severe lower-limb damage. The centre plans to expand use of the technology in the future. The article does not describe the study design or a control group, nor does it say whether the results have been published in a peer-reviewed journal.",
+    "kk": "GxP News редакциясына жіберілген баспасөз қызметінің мәлімдемесіне сәйкес, Дедов атындағы Ресей денсаулық сақтау министрлігінің Эндокринология ҰМОО мамандары диабеттік полиневропатияның ауырсыну түріне арналған жаңа әдісті сынап жатыр. Әдіс электронейромиостимуляция мен физикалық реабилитацияны біріктіреді. Жұмыс 2023 жылы Диабет институтының диабеттік табан бөлімшесінде және институтаралық реабилитация бөлімінде басталған.\n\nЗерттеуге 25-тен 70 жасқа дейінгі қант диабеті бар 109 адам қатысты. Негізгі құрамы — FREMS-терапия деп аталатын перкутандық электростимуляция және емдік дене шынықтыру. Реабилитация бағдарламасына тепе-теңдікке, проприоцепцияға арналған жаттығулар және табанды жаттықтыру да кіреді.\n\nОрталық мәліметінше, емнен кейін аяқтың күш төзімділігі 28%-ға, алты минуттық жүру қашықтығы 13%-ға артқан. Тұрақтылық көрсеткіштері 18–21%-ға, қан тамырлардың қайтымы 9%-ға жақсарған. EQ-5D сауалнамасы бойынша денсаулықты өзіндік бағалау 8%-ға, физикалық белсенділік 2%-ға өскен.\n\nДиабет институтының диабеттік табан бөлімшесінің меңгерушісі Гагик Галстян кешенді тәсіл полиневропатияның дамуын баяулатуға көмектесуі мүмкін деп санайды. Мамандар сондай-ақ дәрілік жүктемені азайтуды және трофикалық жаралар мен төменгі аяқ-қолдың ауыр зақымдану қаупін төмендетуді жоспарлап отыр. Болашақта технологияны кеңінен қолдану жоспарланған. Материалда зерттеу дизайны мен бақылау тобы сипатталмаған, нәтижелердің рецензияланатын басылымда жарияланғаны туралы да айтылмаған.",
+    "de": "Laut einer Mitteilung der Pressestelle, die GxP News vorlag, erprobt das Dedow-Forschungszentrum für Endokrinologie des russischen Gesundheitsministeriums derzeit eine neue Methode für die schmerzhafte Form der diabetischen Polyneuropathie. Das Verfahren kombiniert eine Elektroneuromyostimulation mit physischer Rehabilitation. Die Untersuchung läuft seit 2023 in der Abteilung für diabetisches Fußsyndrom des Instituts für Diabetes und in einer institutsübergreifenden Rehabilitationsabteilung.\n\nAn der Studie nahmen 109 Menschen mit Diabetes im Alter von 25 bis 70 Jahren teil. Im Mittelpunkt steht die perkutane Elektrostimulation, bekannt als FREMS-Therapie, verbunden mit Bewegungstherapie. Das Rehabilitationsprogramm umfasst außerdem Gleichgewichtsübungen, Propriozeptionstraining und Fußtraining.\n\nLaut dem Zentrum stieg die Kraftausdauer der Beine nach der Behandlung um 28 Prozent, die Strecke im Sechs-Minuten-Gehtest um 13 Prozent. Die Stabilitätswerte verbesserten sich um 18 bis 21 Prozent, der Gefäßrückfluss um 9 Prozent. Der mit dem Fragebogen EQ-5D erfasste Gesundheitszustand verbesserte sich um 8 Prozent, die körperliche Aktivität um 2 Prozent.\n\nGagik Galstjan, Leiter der Abteilung für diabetisches Fußsyndrom am Institut für Diabetes, meint, der kombinierte Ansatz könne das Fortschreiten der Neuropathie verlangsamen. Die Fachleute hoffen zudem, die Medikamentenbelastung zu senken und das Risiko trophischer Geschwüre sowie schwerer Schäden an den unteren Extremitäten zu verringern. Künftig soll die Technologie breiter eingesetzt werden. Der Bericht beschreibt weder Studiendesign noch Kontrollgruppe und nennt keine Veröffentlichung in einer begutachteten Fachzeitschrift.",
+    "es": "Según un comunicado de su servicio de prensa, transmitido a GxP News, especialistas del Centro Nacional de Investigación en Endocrinología Dedov, del Ministerio de Salud de Rusia, están probando un nuevo enfoque para la forma dolorosa de la polineuropatía diabética. El método combina electroneuromioestimulación con rehabilitación física. El trabajo comenzó en 2023 en la unidad de pie diabético del Instituto de Diabetes y en un departamento de rehabilitación interinstitucional.\n\nEn el estudio participaron 109 personas con diabetes de entre 25 y 70 años. Su núcleo es la electroestimulación percutánea, conocida como terapia FREMS, junto con ejercicio terapéutico. El programa de rehabilitación incluye además ejercicios de equilibrio, propiocepción y entrenamiento de los pies.\n\nSegún el centro, la resistencia de fuerza de las piernas aumentó un 28 % tras el tratamiento y la distancia recorrida en la prueba de caminata de seis minutos subió un 13 %. Los indicadores de estabilidad mejoraron entre un 18 y un 21 %, y el retorno vascular un 9 %. La autoevaluación de salud con el cuestionario EQ-5D subió un 8 %, y la actividad física un 2 %.\n\nGagik Galstián, jefe de la unidad de pie diabético del Instituto de Diabetes, afirmó que el enfoque integral podría ayudar a frenar la progresión de la neuropatía. Los especialistas también esperan reducir la carga de medicación y disminuir el riesgo de úlceras tróficas y lesiones graves en las extremidades inferiores. Se planea ampliar el uso de la tecnología en el futuro. El texto no describe el diseño del estudio ni un grupo de control, y no indica si los resultados se han publicado en una revista revisada por pares."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники исследования",
+      "en": "Study participants",
+      "kk": "Зерттеу қатысушылары",
+      "de": "Studienteilnehmende",
+      "es": "Participantes del estudio"
+     },
+     "v": {
+      "ru": "109 пациентов с сахарным диабетом в возрасте от 25 до 70 лет",
+      "en": "109 people with diabetes aged 25 to 70",
+      "kk": "25-тен 70 жасқа дейінгі қант диабеті бар 109 адам",
+      "de": "109 Menschen mit Diabetes im Alter von 25 bis 70 Jahren",
+      "es": "109 personas con diabetes de entre 25 y 70 años"
+     }
+    },
+    {
+     "k": {
+      "ru": "Сила выносливости ног после лечения",
+      "en": "Leg strength endurance after treatment",
+      "kk": "Емнен кейінгі аяқтың күш төзімділігі",
+      "de": "Kraftausdauer der Beine nach der Behandlung",
+      "es": "Resistencia de fuerza de las piernas tras el tratamiento"
+     },
+     "v": {
+      "ru": "+28%",
+      "en": "+28%",
+      "kk": "+28%",
+      "de": "+28 %",
+      "es": "+28 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Дистанция шестиминутной ходьбы после лечения",
+      "en": "Six-minute walk distance after treatment",
+      "kk": "Емнен кейінгі алты минуттық жүру қашықтығы",
+      "de": "Strecke im Sechs-Minuten-Gehtest nach der Behandlung",
+      "es": "Distancia en la prueba de caminata de seis minutos tras el tratamiento"
+     },
+     "v": {
+      "ru": "+13%",
+      "en": "+13%",
+      "kk": "+13%",
+      "de": "+13 %",
+      "es": "+13 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ndkdz9vYz01",
+   "cat": "research",
+   "stage": "report",
+   "date": "2026-12-24",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "Орехи и риск диабета: что показал микробиом кишечника",
+    "en": "Nuts and diabetes risk: what the gut microbiome study showed",
+    "kk": "Жаңғақтар және диабет қаупі: ішек микробиомы зерттеуі не көрсетті",
+    "de": "Nüsse und Diabetesrisiko: Was die Studie zum Darmmikrobiom zeigte",
+    "es": "Frutos secos y riesgo de diabetes: lo que mostró el estudio del microbioma intestinal"
+   },
+   "text": {
+    "ru": "Исследование микробиома кишечника рассматривает связь между употреблением орехов и риском диабета.",
+    "en": "A gut microbiome study looks at the link between eating nuts and diabetes risk.",
+    "kk": "Ішек микробиомын зерттеу жаңғақ жеу мен диабет қаупі арасындағы байланысты қарастырады.",
+    "de": "Eine Studie zum Darmmikrobiom untersucht den Zusammenhang zwischen dem Verzehr von Nüssen und dem Diabetesrisiko.",
+    "es": "Un estudio del microbioma intestinal analiza la relación entre el consumo de frutos secos y el riesgo de diabetes."
+   },
+   "url": "https://azat.tv/ru/study-links-tree-nuts-to-reduced-type-2-diabetes-risk/",
+   "src": "azat.tv",
+   "photoQuery": "mixed nuts bowl",
+   "photo": {
+    "id": "u_yUnSTyiGL80",
+    "url": "https://images.unsplash.com/photo-1657986020391-732179775c66?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTF8fG1peGVkJTIwbnV0cyUyMGJvd2x8ZW58MXwwfHx8MTc5ODE4OTU2MXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Charles Chen",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-bowl-of-nuts-yUnSTyiGL80?utm_source=dia_news&utm_medium=referral",
+    "alt": "a bowl of nuts"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "15 декабря 2026 года журнал Gut опубликовал исследование о регулярном употреблении орехов, кишечном микробиоме и метаболическом здоровье; Azat TV написал об этом 24 декабря. В материале Гарвардской школы общественного здравоохранения от 18 декабря говорилось, что у людей, которые чаще ели грецкие и другие древесные орехи, выявили микробные и метаболические показатели, связанные с меньшей прибавкой веса и ниже риском диабета 2-го типа.\n\nИсследователи сначала сопоставили семидневные пищевые дневники с образцами крови и кала почти у 300 мужчин. Затем закономерности проверили на около 7 700 участниках, в основном женщинах и взрослых латиноамериканского и испаноязычного происхождения; долгосрочные данные взяли из нескольких американских когортных исследований. Работа наблюдательная: фиксировались реальные привычки в питании, а участников по диетам не распределяли случайным образом.\n\nВосемь видов кишечных бактерий оказались связаны с привычным употреблением орехов, включая грецкие; с арахисом такой связи не нашли, причины пока предстоит выяснить. Сильнее всего сигнал был у Maccoyibacter intestinihominis. При росте её содержания на одно стандартное отклонение отношение рисков диабета 2-го типа составило 0,66 (95% ДИ: 0,51–0,87) в исследовании микробиома медсестёр, а отношение шансов — 0,71 (0,52–0,97) в исследовании испаноязычного и латиноамериканского населения. Это относительные показатели, связанные с количеством бактерии, а не доказательство того, что орехи снижают индивидуальный риск на 34% или 29%.\n\nМетаболические профили крови, связанные с употреблением орехов и этими микробными особенностями, тоже ассоциировались с меньшим числом последующих случаев диабета в нескольких группах. Однако исследование не показывает, что именно бактерии обусловили лучшие показатели, и не определяет, какой вид или порция орехов наиболее эффективны. Различия в образе жизни и ошибки в дневниках могут искажать результаты; для проверки нужны контролируемые испытания.\n\nРабота не оценивала лечение диабета и не даёт оснований менять назначенные препараты или лечебную диету самостоятельно. Людям с аллергией на орехи не стоит воспринимать её как совет есть орехи.",
+    "en": "On 15 December 2026 the journal Gut published a study on regular nut consumption, gut microbiome and metabolic health; Azat TV covered it on 24 December. A Harvard School of Public Health report from 18 December noted that people who ate walnuts and other tree nuts more often had microbial and metabolic markers tied to less weight gain and lower type 2 diabetes risk.\n\nResearchers first matched seven-day food diaries with blood and stool samples from nearly 300 men. They then tested the patterns in about 7,700 participants, mostly women and adults of Latin American or Hispanic origin, drawing long-term data from several US cohort studies. This was observational: real eating habits were tracked, not assigned by random allocation.\n\nEight gut bacteria species were linked to habitual nut eating, including walnuts; peanuts showed no such link, and the reason is still to be studied. The strongest signal came from Maccoyibacter intestinihominis. Per one standard deviation rise in this bacterium, the risk ratio for type 2 diabetes was 0.66 (95% CI 0.51–0.87) in the nurses' microbiome study, and the odds ratio was 0.71 (0.52–0.97) in the Hispanic/Latino study. These are relative figures tied to bacterial levels, not proof that nuts lower an individual's risk by 34% or 29%.\n\nBlood metabolic profiles linked to nut intake and these microbial traits were also associated with fewer later diabetes cases across several groups. However, the study cannot show that the bacteria caused the better profiles, or which nut type or amount is most effective. Lifestyle differences and diary errors may distort results; controlled trials are needed.\n\nThe work did not assess diabetes treatment and gives no reason to change prescribed medicines or therapeutic diets. People with nut allergies should not read it as advice to eat nuts.",
+    "kk": "2026 жылғы 15 желтоқсанда Gut журналы орехтерді тұрақты тұтыну, ішек микробиомы және метаболикалық денсаулық туралы зерттеу жариялады; Azat TV бұл туралы 24 желтоқсанда жазды. Гарвард қоғamdық денсаулық мектебінің 18 желтоқсандағы материалында грек жаңғағы мен басқа ағаш жаңғақтарын жиі жейтін адамдарда салмақтың аз қосылуымен және 2-типті диабет қаупінің төмендеуімен байланысты микробтық және метаболикалық көрсеткіштер анықталғаны айтылған.\n\nЗерттеушілер алдымен жеті күндік тамақтану күнделіктерін қан және нәжіс үлгілерімен салыстырды — бұл шамамен 300 ер адам болды. Содан кейін байқалған заңдылықтарды шамамен 7 700 қатысушыдан тұратын әртүрлі топта тексерді; олардың көпшілігі әйелдер және латын америкалық немесе испан тектес ересектер болды. Ұзақ мерзімді деректер бірнеше америкалық когорталық зерттеуден алынды. Бұл бақылау зерттеуі: адамдардың нақты тамақтану әдеттері бақыланды, ал диеталар кездейсоқ тағайындалмады.\n\nТұрақты орех жеумен байланысты ішек бактерияларының сегіз түрі анықталды, оның ішінде грек жаңғағы да бар; жержаңғақпен мұндай байланыс табылмады, себебі әлі зерттеледі. Ең күшті сигнал Maccoyibacter intestinihominis бактериясынан шықты. Осы бактерия мөлшері бір стандартты ауытқуға артқанда, медбикелердің микробиом зерттеуінде 2-типті диабет қаупінің қатынасы 0,66 (95% СА: 0,51–0,87) болды, ал испан тектес және латын америкалық популяция зерттеуінде шансы қатынасы 0,71 (0,52–0,97) болды. Бұл бактерия санына байланысты салыстырмалы көрсеткіштер, орех жеу әр адамның қаупін 34% немесе 29%-ға азайтады деген дәлел емес.\n\nОрех тұтынуымен және осы микробтық ерекшеліктермен байланысты қанның метаболикалық профильдері де бірнеше топта кейінгі диабет жағдайларының азырақ болуымен байланысты болды. Алайда зерттеу бактериялардың жақсырақ көрсеткіштерге себеп болғанын көрсетпейді және орехтің қай түрі немесе қандай мөлшері тиімді екенін анықтамайды. Өмір салты айырмашылықтары мен күнделіктердегі қателер нәтижеге әсер етуі мүмкін; бақыланатын сынақтар қажет.\n\nЖұмыс диабетті емдеуді бағаламады және тағайындалған дәрілерді немесе емдік диетаны өз бетінше өзгертуге негіз бермейді. Орех аллергиясы бар адамдар мұны орех жеуге кеңес ретінде қабылдамауы керек.",
+    "de": "Am 15. Dezember 2026 veröffentlichte die Fachzeitschrift Gut eine Studie zum regelmäßigen Verzehr von Nüssen, dem Darmmikrobiom und der Stoffwechselgesundheit; Azat TV berichtete am 24. Dezember darüber. Ein Bericht der Harvard School of Public Health vom 18. Dezember beschrieb, dass Menschen, die häufiger Walnüsse und andere Baumnüsse aßen, mikrobielle und metabolische Marker aufwiesen, die mit geringerer Gewichtszunahme und einem niedrigeren Risiko für Typ-2-Diabetes zusammenhingen.\n\nDie Forschenden verglichen zunächst Sieben-Tage-Ernährungstagebücher mit Blut- und Stuhlproben von fast 300 Männern. Anschließend prüften sie die Zusammenhänge in einer vielfältigeren Gruppe von rund 7.700 Teilnehmenden, überwiegend Frauen und Erwachsene lateinamerikanischer und hispanischer Herkunft; Langzeitdaten stammten aus mehreren US-Kohortenstudien. Es handelte sich um eine Beobachtungsstudie: Ernährungsgewohnheiten wurden erfasst, Teilnehmende aber nicht zufällig auf Diäten verteilt.\n\nAcht Darmbakterienarten hingen mit regelmäßigem Nussverzehr zusammen, darunter Walnüsse; bei Erdnüssen fand sich dieser Zusammenhang nicht, die Gründe sind noch offen. Am stärksten war das Signal bei Maccoyibacter intestinihominis. Je eine Standardabweichung mehr dieses Bakteriums ging in der Mikrobiom-Studie bei Krankenschwestern mit einem Risikoverhältnis für Typ-2-Diabetes von 0,66 (95%-KI: 0,51–0,87) einher, in der Studie zur Gesundheit der hispanischen und lateinamerikanischen Bevölkerung mit einem Odds Ratio von 0,71 (0,52–0,97). Dabei handelt es sich um relative Kennzahlen zur Bakterienmenge, nicht um den Beleg, dass Nüsse das individuelle Risiko um 34 % bzw. 29 % senken.\n\nBlutliche Stoffwechselprofile, die mit dem Nussverzehr und diesen mikrobiellen Merkmalen zusammenhingen, waren in mehreren Populationen ebenfalls mit weniger späteren Diabetesfällen verbunden. Die Studie kann jedoch nicht zeigen, dass die Bakterien die besseren Werte verursacht haben, noch welche Nussart oder Menge am wirksamsten ist. Unterschiede im Lebensstil und Fehler in den Tagebüchern können die Ergebnisse verzerren; kontrollierte Studien sind nötig.\n\nDie Arbeit untersuchte keine Diabetesbehandlung und begründet nicht, verordnete Medikamente oder therapeutische Diäten eigenmächtig zu ändern. Menschen mit Nussallergie sollten sie nicht als Empfehlung verstehen, Nüsse zu essen.",
+    "es": "El 15 de diciembre de 2026 la revista Gut publicó un estudio sobre el consumo habitual de frutos secos, el microbioma intestinal y la salud metabólica; Azat TV lo recogió el 24 de diciembre. Un informe de la Escuela de Salud Pública de Harvard, fechado el 18 de diciembre, señaló que las personas que comían nueces y otros frutos secos de árbol con más frecuencia presentaban marcadores microbianos y metabólicos asociados a menor aumento de peso y menor riesgo de diabetes tipo 2.\n\nLos investigadores compararon primero diarios alimentarios de siete días con muestras de sangre y heces de casi 300 hombres. Después comprobaron esas relaciones en un grupo más diverso de unos 7.700 participantes, en su mayoría mujeres y adultos de origen latinoamericano e hispano; los datos a largo plazo procedían de varios estudios de cohortes estadounidenses. Se trató de un estudio observacional: se registraron los hábitos alimentarios reales, sin asignar aleatoriamente dietas a las personas.\n\nOcho especies de bacterias intestinales se relacionaron con el consumo habitual de frutos secos, entre ellas las nueces; con el cacahuete no se encontró esa relación, y sus razones aún deben investigarse. La señal más fuerte procedió de Maccoyibacter intestinihominis. Por cada desviación estándar adicional de esta bacteria, el cociente de riesgos de diabetes tipo 2 fue de 0,66 (IC del 95 %: 0,51–0,87) en el estudio de microbioma de enfermeras, y la razón de posibilidades fue de 0,71 (0,52–0,97) en el estudio sobre la salud de la población hispana y latinoamericana. Son cifras relativas vinculadas a la cantidad de bacterias, no una prueba de que los frutos secos reduzcan el riesgo individual en un 34 % o un 29 %.\n\nLos perfiles metabólicos sanguíneos vinculados al consumo de frutos secos y a estos rasgos microbianos también se asociaron con menos casos posteriores de diabetes en varios grupos. Sin embargo, el estudio no demuestra que las bacterias causaran los mejores perfiles ni indica qué tipo o cantidad de fruto seco es más eficaz. Las diferencias en el estilo de vida y los errores en los diarios pueden distorsionar los resultados; se necesitan ensayos controlados.\n\nEl trabajo no evaluó el tratamiento de la diabetes y no justifica cambiar por cuenta propia los medicamentos recetados ni la dieta terapéutica. Las personas con alergia a los frutos secos no deben interpretarlo como un consejo para comerlos."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Бактерии кишечника, связанные с употреблением орехов",
+      "en": "Gut bacteria species linked to nut eating",
+      "kk": "Орех тұтынуымен байланысты ішек бактериялары",
+      "de": "Darmbakterienarten, die mit Nussverzehr zusammenhingen",
+      "es": "Especies de bacterias intestinales relacionadas con el consumo de frutos secos"
+     },
+     "v": {
+      "ru": "8 видов",
+      "en": "8 species",
+      "kk": "8 түр",
+      "de": "8 Arten",
+      "es": "8 especies"
+     }
+    },
+    {
+     "k": {
+      "ru": "Отношение рисков диабета 2-го типа при росте Maccoyibacter intestinihominis на одно стандартное отклонение (исследование микробиома медсестёр)",
+      "en": "Risk ratio for type 2 diabetes per one standard deviation rise in Maccoyibacter intestinihominis (nurses' microbiome study)",
+      "kk": "Maccoyibacter intestinihominis мөлшері бір стандартты ауытқуға артқандағы 2-типті диабет қаупінің қатынасы (медбикелердің микробиом зерттеуі)",
+      "de": "Risikoverhältnis für Typ-2-Diabetes je eine Standardabweichung mehr Maccoyibacter intestinihominis (Mikrobiom-Studie bei Krankenschwestern)",
+      "es": "Cociente de riesgos de diabetes tipo 2 por cada desviación estándar adicional de Maccoyibacter intestinihominis (estudio de microbioma de enfermeras)"
+     },
+     "v": {
+      "ru": "0,66 (95% ДИ: 0,51–0,87)",
+      "en": "0.66 (95% CI 0.51–0.87)",
+      "kk": "0,66 (95% СА: 0,51–0,87)",
+      "de": "0,66 (95%-KI: 0,51–0,87)",
+      "es": "0,66 (IC del 95 %: 0,51–0,87)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nRlI_b2M9NQ",
+   "cat": "devices",
+   "stage": "launch",
+   "date": "2026-12-24",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "Врачи Нижневартовска смогут дистанционно контролировать гипертонию и диабет",
+    "en": "Doctors in Nizhnevartovsk can monitor hypertension and diabetes remotely",
+    "kk": "Нижневартовск дәрігерлері гипертония мен диабетті қашықтан бақылай алады",
+    "de": "Ärzte in Nischnewartowsk können Bluthochdruck und Diabetes aus der Ferne überwachen",
+    "es": "Los médicos de Nizhnevartovsk podrán controlar a distancia la hipertensión y la diabetes"
+   },
+   "text": {
+    "ru": "В Нижневартовске врачи смогут дистанционно следить за пациентами с гипертонией и диабетом.",
+    "en": "In Nizhnevartovsk, doctors will be able to monitor patients with hypertension and diabetes remotely.",
+    "kk": "Нижневартовскте дәрігерлер гипертониясы мен диабеті бар пациенттерді қашықтан бақылай алады.",
+    "de": "In Nischnewartowsk können Ärzte Patienten mit Bluthochdruck und Diabetes künftig aus der Ferne betreuen.",
+    "es": "En Nizhnevartovsk, los médicos podrán vigilar a distancia a los pacientes con hipertensión y diabetes."
+   },
+   "url": "https://newsroom24.ru/moskva/news/dengi/2026/news_391564/",
+   "src": "Газета \"Местное время\"",
+   "photoQuery": "blood pressure monitor device",
+   "local": true,
+   "photo": {
+    "id": "u_f0h8EIdTXWo",
+    "url": "https://images.unsplash.com/photo-1700832082152-0416a3ee5e60?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8Ymxvb2QlMjBwcmVzc3VyZSUyMG1vbml0b3IlMjBkZXZpY2V8ZW58MXwwfHx8MTc5ODE4OTU2M3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Immo Wegmann",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-stethoscope-laying-on-top-of-a-bed-next-to-a-medical-bag-f0h8EIdTXWo?utm_source=dia_news&utm_medium=referral",
+    "alt": "a stethoscope laying on top of a bed next to a medical bag"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "13 декабря 2026 года Минздрав представил проект нового порядка оказания терапевтической помощи взрослым. Документ должен заменить действующий приказ № 923н, а по плану правила могут начать действовать с 1 января 2027 года.\n\nСогласно проекту, участковые терапевты смогут дистанционно следить за состоянием людей с давлением и диабетом. Для этого государственные поликлиники начнут закупать тонометры и глюкометры, которые передают данные, и показатели будут автоматически поступать лечащему врачу. Количество приборов будет зависеть от числа пациентов, которым нужен такой контроль.\n\nДокумент также задает правила направления к специалистам. Если после первичного осмотра врач не может точно установить диагноз или подобрать эффективную схему лечения, он обязан направить пациента на консультацию. Дальнейшее наблюдение, в том числе удаленное, может продолжаться с учетом рекомендаций специалиста. Диспансеризация для людей старше 40 лет останется ежегодной, а артериальная гипертензия будет учитываться как фактор риска сердечно-сосудистых заболеваний.\n\nЕсть и ограничения: пенсионерам не стоит ждать автоматической выдачи электронных тонометров, а бесплатное обеспечение всеми лекарствами от давления не предусмотрено.\n\nПока речь идет о проекте, а запуск запланирован на 1 января 2027 года.",
+    "en": "On 13 December 2026, Russia's Ministry of Health presented a draft of a new procedure for therapeutic care for adults. It is meant to replace the current order No. 923n, and under the plan the rules could take effect on 1 January 2027.\n\nUnder the draft, district therapists would be able to monitor the condition of people with high blood pressure and diabetes remotely. To do this, state polyclinics would start buying tonometers and glucometers that transmit data, and the readings would reach the treating doctor automatically. The number of devices would depend on how many patients need such monitoring.\n\nThe draft also sets referral rules. If, after the first examination, a doctor cannot establish a precise diagnosis or choose an effective treatment scheme, the doctor must refer the patient for a consultation. Follow-up care, including remote follow-up, could then continue in line with the specialist's recommendations. Annual check-ups for people over 40 would remain, and arterial hypertension would still be counted as a risk factor for cardiovascular disease.\n\nThere are also limits. Pensioners should not expect electronic tonometers to be handed out automatically, and free provision of all blood pressure medicines is not planned.\n\nFor now this is a draft, and the planned start date is 1 January 2027.",
+    "kk": "2026 жылдың 13 желтоқсанында Денсаулық сақтау министрлігі ересектерге терапевтік көмек көрсетудің жаңа тәртібінің жобасын ұсынды. Құжат қолданыстағы № 923н бұйрықты ауыстыруға арналған, ал жоспар бойынша ережелер 2027 жылдың 1 қаңтарынан күшіне енуі мүмкін.\n\nЖобаға сәйкес, учаскелік терапевттер қан қысымы жоғары және қант диабеті бар адамдардың жағдайын қашықтан бақылай алады. Ол үшін мемлекеттік емханалар деректерді беретін тонометрлер мен глюкометрлер сатып ала бастайды, ал көрсеткіштер емдеуші дәрігерге автоматты түрде жетеді. Құрылғылар саны осындай бақылауды қажет ететін пациенттер санына байланысты болады.\n\nҚұжатта мамандарға жіберу ережелері де бар. Алғашқы тексерістен кейін дәрігер нақты диагноз қоя алмаса немесе тиімді емдеу схемасын таңдай алмаса, пациентті консультацияға жіберуге міндетті. Одан кейінгі бақылау, соның ішінде қашықтан, маман ұсынымдарын ескере отырып жалғасуы мүмкін. 40 жастан асқан адамдарға арналған жыл сайынғы диспансерлеу сақталады, ал артериялық гипертензия жүрек-қан тамырлары ауруларының қауіп факторы ретінде ескеріледі.\n\nШектеулер де бар: зейнеткерлер электронды тонометрлерді автоматты түрде беріледі деп күтпегені жөн, ал қан қысымына арналған барлық дәрілермен тегін қамтамасыз ету жоспарланбаған.\n\nӘзірге бұл жоба, ал іске қосу 2027 жылдың 1 қаңтарына жоспарланған.",
+    "de": "Am 13. Dezember 2026 stellte das russische Gesundheitsministerium einen Entwurf für ein neues Verfahren der therapeutischen Versorgung Erwachsener vor. Er soll die bisherige Anordnung Nr. 923n ersetzen; laut Plan könnten die Regeln ab dem 1. Januar 2027 gelten.\n\nDem Entwurf zufolge sollen Bezirkstherapeuten den Zustand von Menschen mit Bluthochdruck und Diabetes aus der Ferne überwachen können. Dafür sollen staatliche Polikliniken Tonometer und Glukometer anschaffen, die Messwerte übertragen; die Werte gelangen automatisch zum behandelnden Arzt. Wie viele Geräte nötig sind, hängt von der Zahl der Patienten ab, die eine solche Kontrolle brauchen.\n\nDer Entwurf regelt außerdem Überweisungen. Kann ein Arzt nach der ersten Untersuchung weder eine genaue Diagnose stellen noch ein wirksames Behandlungsschema wählen, muss er den Patienten zur Konsultation schicken. Die weitere Betreuung, auch aus der Ferne, kann sich anschließend an den Empfehlungen des Facharztes orientieren. Die jährliche Vorsorgeuntersuchung für Menschen über 40 bleibt bestehen, und arterielle Hypertonie gilt weiterhin als Risikofaktor für Herz-Kreislauf-Erkrankungen.\n\nEs gibt auch Einschränkungen: Rentner sollten nicht damit rechnen, dass elektronische Tonometer automatisch ausgegeben werden, und eine kostenlose Versorgung mit allen Blutdruckmedikamenten ist nicht vorgesehen.\n\nBislang handelt es sich um einen Entwurf; der Start ist für den 1. Januar 2027 geplant.",
+    "es": "El 13 de diciembre de 2026, el Ministerio de Salud de Rusia presentó un borrador de un nuevo procedimiento para la atención terapéutica de adultos. Debe reemplazar la orden n.º 923n y, según el plan, las normas podrían entrar en vigor el 1 de enero de 2027.\n\nSegún el proyecto, los terapeutas de distrito podrían vigilar a distancia el estado de las personas con presión alta y diabetes. Para ello, las policlínicas estatales empezarían a comprar tensiómetros y glucómetros que transmiten datos, y las lecturas llegarían automáticamente al médico que atiende al paciente. La cantidad de aparatos dependería del número de pacientes que necesiten ese seguimiento.\n\nEl borrador también fija reglas para las derivaciones. Si tras la primera consulta el médico no puede establecer un diagnóstico preciso ni elegir un esquema de tratamiento eficaz, debe remitir al paciente a una consulta. Después, el seguimiento, incluido el remoto, podría continuar según las recomendaciones del especialista. Los chequeos anuales para mayores de 40 años se mantendrían, y la hipertensión arterial seguiría considerándose un factor de riesgo cardiovascular.\n\nTambién hay límites: los jubilados no deben esperar que se les entreguen tensiómetros electrónicos de forma automática, y no está previsto el suministro gratuito de todos los medicamentos para la presión arterial.\n\nPor ahora se trata de un proyecto; el inicio está previsto para el 1 de enero de 2027."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Планируемая дата начала действия",
+      "en": "Planned start date",
+      "kk": "Іске қосудың жоспарланған күні",
+      "de": "Geplanter Starttermin",
+      "es": "Fecha prevista de inicio"
+     },
+     "v": {
+      "ru": "1 января 2027 года",
+      "en": "1 January 2027",
+      "kk": "2027 жылдың 1 қаңтары",
+      "de": "1. Januar 2027",
+      "es": "1 de enero de 2027"
+     }
+    },
+    {
+     "k": {
+      "ru": "Диспансеризация для людей старше 40 лет",
+      "en": "Check-ups for people over 40",
+      "kk": "40 жастан асқандарға арналған диспансерлеу",
+      "de": "Vorsorgeuntersuchungen für Menschen über 40",
+      "es": "Chequeos para mayores de 40 años"
+     },
+     "v": {
+      "ru": "Остается ежегодной",
+      "en": "Remains annual",
+      "kk": "Жыл сайын сақталады",
+      "de": "Bleibt jährlich",
+      "es": "Se mantiene anual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nZEE_b2M9NQ",
+   "cat": "research",
+   "stage": "survey",
+   "date": "2026-12-24",
+   "added": "2026-12-25T09:05:39.567Z",
+   "title": {
+    "ru": "Показатели «выгорания от диабета» растут на всех стадиях CKM у взрослых с диабетом 2 типа",
+    "en": "Diabetes burnout scores rise across CKM stages in adults with type 2 diabetes",
+    "kk": "2 типті диабеті бар ересектерде диабеттік «күйіп кету» көрсеткіші CKM барлық кезеңдерінде өседі",
+    "de": "Diabetes-Burnout nimmt in allen CKM-Stadien bei Erwachsenen mit Typ-2-Diabetes zu",
+    "es": "Las puntuaciones de agotamiento por diabetes aumentan en todas las etapas CKM en adultos con diabetes tipo 2"
+   },
+   "text": {
+    "ru": "Исследование показало рост показателей эмоционального выгорания от диабета на разных стадиях CKM у взрослых с диабетом 2 типа.",
+    "en": "A study found rising diabetes burnout scores across CKM stages in adults with type 2 diabetes.",
+    "kk": "Зерттеу 2 типті диабеті бар ересектерде CKM кезеңдері бойынша диабеттік күйіп кету көрсеткішінің өсетінін анықтады.",
+    "de": "Eine Studie zeigt steigende Werte für diabetesbedingte Erschöpfung in verschiedenen CKM-Stadien bei Erwachsenen mit Typ-2-Diabetes.",
+    "es": "Un estudio encontró puntuaciones de agotamiento por diabetes en aumento en las distintas etapas CKM de adultos con diabetes tipo 2."
+   },
+   "url": "https://bioengineer.org/diabetes-burnout-scores-rise-across-ckm-stages-in-adults-with-type-2-diabetes/",
+   "src": "Bioengineer.org",
+   "photoQuery": "diabetes medical supplies",
+   "photo": {
+    "id": "u_bPRZiasA8SM",
+    "url": "https://images.unsplash.com/photo-1684157127180-f7ffd7b67db9?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTN8fGRpYWJldGVzJTIwbWVkaWNhbCUyMHN1cHBsaWVzfGVufDF8MHx8fDE3OTgxODk1NjZ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-person-testing-blood-sugar-bPRZiasA8SM?utm_source=dia_news&utm_medium=referral",
+    "alt": "a person testing blood sugar"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Исследование с участием 303 взрослых с диабетом 2 типа, проведённое в одной стамбульской больнице, сообщило о связи между баллами «выгорания от диабета» и стадией сердечно-почечно-метаболических (CKM) нарушений. Сообщение о нём появилось 24 декабря 2026 года. Чем выше балл, тем чаще участники находились на более поздней стадии. Средние значения росли от стадии 2 к стадиям 3 и 4, а средний уровень HbA1c между этими группами существенно не отличался.\n\nИсследователи хотели понять, связано ли выгорание с тяжестью CKM-нарушений сверх того, что показывают измерения гликемии. Классификация CKM объединяет метаболический риск, заболевания почек и сердечно-сосудистые состояния. Все участники имели диабет 2 типа, поэтому никто не относился к стадиям 0 или 1. В выборке было 246 человек на стадии 2, 38 на стадии 3 и 19 на стадии 4.\n\nВыгорание оценивали по 26-пунктовой шкале Diabetes Burnout Scale for Type 2 Diabetes (DBS-T2D), которая охватывает психологический стресс, эмоциональное истощение, физическую усталость и отстранённость от контроля диабета. Средние баллы составили 55,83 на стадии 2, 78,00 на стадии 3 и 98,47 на стадии 4. Средний HbA1c равнялся 7,81%, 7,91% и 7,89% соответственно (p = 0,879). После поправки на возраст, пол, длительность диабета и HbA1c каждый дополнительный балл был связан с в 1,063 раза большими шансами оказаться на более продвинутой стадии. Предварительным порогом выбран балл выше 71.\n\nОграничения: исследование поперечное, поэтому оно не показывает, предшествует ли выгорание прогрессированию болезни, следует ли за ним или есть общие причины. Группа стадии 4 была малочисленной, порог не проверялся на независимых выборках, депрессия и диабетический дистресс не оценивались. Валидация турецкой версии шкалы проводилась на той же выборке, а данные получены в одном центре.\n\nАвторы призывают к продольным исследованиям, многоцентровым работам с независимыми выборками и дальнейшей психометрической валидации. Работа опубликована в журнале Frontiers in Endocrinology.",
+    "en": "A study of 303 adults with type 2 diabetes, carried out at a single hospital in Istanbul, links higher diabetes burnout scores to more advanced stages of cardiovascular–kidney–metabolic (CKM) disease. Coverage of the findings appeared on December 24, 2026. Participants with higher scores were more often at later stages. Average scores increased from stage 2 to stages 3 and 4, while average HbA1c levels did not differ significantly between those groups.\n\nThe researchers wanted to know whether burnout tracked disease burden beyond what blood-sugar measures show. CKM staging combines metabolic risk, kidney disease and cardiovascular conditions. Because every participant had type 2 diabetes, none were in stage 0 or 1. The sample included 246 people in stage 2, 38 in stage 3 and 19 in stage 4.\n\nBurnout was measured with the 26-item Diabetes Burnout Scale for Type 2 Diabetes (DBS-T2D), which covers psychological stress, emotional exhaustion, physical fatigue and withdrawal from diabetes management. Mean scores were 55.83 in stage 2, 78.00 in stage 3 and 98.47 in stage 4. Mean HbA1c was 7.81%, 7.91% and 7.89%, respectively (p = 0.879). After adjustment for age, sex, diabetes duration and HbA1c, each one-point increase in burnout score was linked to 1.063 times the odds of being in a more advanced stage. A score above 71 was chosen as an exploratory cutoff.\n\nLimitations: the study is cross-sectional, so it cannot show whether burnout comes before disease progression, follows it, or shares common causes. The stage 4 group was small, the cutoff was not tested in independent samples, and depression and diabetes distress were not assessed. Validation of the Turkish scale used the same sample, and the data come from one center.\n\nThe authors call for longitudinal studies, multicenter research with independent samples and further psychometric validation. The work was published in Frontiers in Endocrinology.",
+    "kk": "Диабеттің 2 түрі бар 303 ересек адамға Стамбұлдағы бір ауруханада жүргізілген зерттеу «диабеттен күйзелу» балдары мен жүрек-бүйрек-метаболикалық (CKM) аурулардың күрделену сатысы арасындағы байланысты көрсетті. Бұл нәтижелер туралы хабар 2026 жылғы 24 желтоқсанда шықты. Балы жоғары қатысушылар жиірек кейінгі сатыда болды. Орташа балдар 2-сатыдан 3- және 4-сатыға дейін өсті, ал осы топтар арасында орташа HbA1c деңгейі айтарлықтай ерекшеленбеді.\n\nЗерттеушілер күйзелу қант деңгейін өлшеу көрсеткендерінен тыс, аурудың ауырлығымен байланысты ма, соны білгісі келді. CKM сатыға бөлу метаболикалық қауіпті, бүйрек ауруын және жүрек-қан тамыр жағдайларын біріктіреді. Барлық қатысушыларда диабеттің 2 түрі болғандықтан, ешкім 0 немесе 1-сатыда болмады. Іріктемеге 2-сатыдағы 246 адам, 3-сатыдағы 38 адам және 4-сатыдағы 19 адам кірді.\n\nКүйзелу 26 тармақтан тұратын Diabetes Burnout Scale for Type 2 Diabetes (DBS-T2D) шкаласымен өлшенді. Ол психологиялық стресті, эмоционалдық сарқылуды, физикалық шаршауды және диабетті басқарудан алыстауды қамтиды. Орташа балдар 2-сатыда 55,83, 3-сатыда 78,00, 4-сатыда 98,47 болды. Орташа HbA1c сәйкесінше 7,81%, 7,91% және 7,89% болды (p = 0,879). Жасы, жынысы, диабет ұзақтығы және HbA1c бойынша түзетулерден кейін күйзеліс балының әрбір бір бірлікке өсуі неғұрлым күрделі сатыда болу ықтималдығының 1,063 есе артуымен байланысты болды. Барлау шегі ретінде 71-ден жоғары балл таңдалды.\n\nШектеулер: зерттеу көлденең сипатта, сондықтан күйзелу аурудың дамуынан бұрын ба, соның салдары ма, әлде ортақ себептер бар ма, мұны анықтай алмайды. 4-сатыдағы топ шағын болды, шек мән тәуелсіз іріктемелерде тексерілмеді, депрессия мен диабеттік дистресс бағаланбады. Түрік шкаласының валидациясы сол іріктемеде жүргізілді, ал деректер бір орталықтан алынған.\n\nАвторлар бойлық зерттеулерге, тәуелсіз іріктемелері бар көпорталықты жұмыстарға және психометриялық валидацияны жалғастыруға шақырады. Жұмыс Frontiers in Endocrinology журналында жарияланған.",
+    "de": "Eine Querschnittsstudie mit 303 Erwachsenen mit Typ-2-Diabetes, die an einem einzigen Krankenhaus in Istanbul durchgeführt wurde, verknüpft höhere Burnout-Werte bei Diabetes mit fortgeschritteneren Stadien kardiovaskulär-renal-metabolischer (CKM) Erkrankungen. Über die Ergebnisse wurde am 24. Dezember 2026 berichtet. Teilnehmende mit höheren Werten befanden sich häufiger in späteren Stadien. Die Durchschnittswerte stiegen von Stadium 2 zu den Stadien 3 und 4, während sich der mittlere HbA1c-Wert zwischen diesen Gruppen nicht signifikant unterschied.\n\nDie Forschenden wollten wissen, ob Burnout die Krankheitslast über das hinaus widerspiegelt, was Blutzuckermessungen zeigen. Das CKM-Staging verbindet metabolisches Risiko, Nierenerkrankungen und kardiovaskuläre Erkrankungen. Da alle Teilnehmenden Typ-2-Diabetes hatten, befand sich keiner in Stadium 0 oder 1. Die Stichprobe umfasste 246 Personen in Stadium 2, 38 in Stadium 3 und 19 in Stadium 4.\n\nBurnout wurde mit der 26 Items umfassenden Diabetes Burnout Scale for Type 2 Diabetes (DBS-T2D) erfasst, die psychischen Stress, emotionale Erschöpfung, körperliche Müdigkeit und Rückzug vom Diabetesmanagement abdeckt. Die Mittelwerte betrugen 55,83 in Stadium 2, 78,00 in Stadium 3 und 98,47 in Stadium 4. Das mittlere HbA1c lag bei 7,81 %, 7,91 % bzw. 7,89 % (p = 0,879). Nach Anpassung an Alter, Geschlecht, Diabetesdauer und HbA1c ging jeder zusätzliche Burnout-Punkt mit dem 1,063-fachen Odds einher, sich in einem fortgeschritteneren Stadium zu befinden. Als explorativer Schwellenwert wurde ein Wert über 71 gewählt.\n\nEinschränkungen: Die Studie ist querschnittlich angelegt und kann daher nicht zeigen, ob Burnout dem Fortschreiten vorausgeht, ihm folgt oder gemeinsame Ursachen hat. Die Gruppe in Stadium 4 war klein, der Schwellenwert wurde nicht in unabhängigen Stichproben geprüft, und Depression sowie diabetesbezogene Belastung wurden nicht erfasst. Die Validierung der türkischen Skala stützte sich auf dieselbe Stichprobe, und die Daten stammen aus einem Zentrum.\n\nDie Autorinnen und Autoren fordern Längsschnittstudien, multizentrische Untersuchungen mit unabhängigen Stichproben und weitere psychometrische Validierung. Die Arbeit wurde in Frontiers in Endocrinology veröffentlicht.",
+    "es": "Un estudio con 303 adultos con diabetes tipo 2, realizado en un único hospital de Estambul, relaciona puntuaciones más altas de agotamiento por diabetes con etapas más avanzadas de la enfermedad cardiovascular, renal y metabólica (CKM). La información sobre los resultados apareció el 24 de diciembre de 2026. Los participantes con puntuaciones más altas se encontraban con más frecuencia en etapas posteriores. Las puntuaciones medias subieron desde la etapa 2 hasta las etapas 3 y 4, mientras que la HbA1c media no difirió de forma significativa entre esos grupos.\n\nLos investigadores querían saber si el agotamiento reflejaba la carga de enfermedad más allá de lo que muestran las mediciones de glucosa. La clasificación CKM combina el riesgo metabólico, la enfermedad renal y las afecciones cardiovasculares. Como todos los participantes tenían diabetes tipo 2, ninguno estaba en la etapa 0 o 1. La muestra incluyó a 246 personas en la etapa 2, 38 en la etapa 3 y 19 en la etapa 4.\n\nEl agotamiento se midió con la Diabetes Burnout Scale for Type 2 Diabetes (DBS-T2D), de 26 ítems, que abarca el estrés psicológico, el agotamiento emocional, la fatiga física y el distanciamiento del manejo de la diabetes. Las medias fueron 55,83 en la etapa 2, 78,00 en la etapa 3 y 98,47 en la etapa 4. La HbA1c media fue de 7,81 %, 7,91 % y 7,89 %, respectivamente (p = 0,879). Tras ajustar por edad, sexo, duración de la diabetes y HbA1c, cada punto adicional en la puntuación de agotamiento se asoció con 1,063 veces las probabilidades de estar en una etapa más avanzada. Como umbral exploratorio se eligió una puntuación superior a 71.\n\nLimitaciones: al ser transversal, el estudio no puede determinar si el agotamiento precede a la progresión, la sigue o si existen causas comunes. El grupo de la etapa 4 era pequeño, el umbral no se probó en muestras independientes y no se evaluaron la depresión ni el malestar relacionado con la diabetes. La validación de la versión turca usó la misma muestra, y los datos proceden de un solo centro.\n\nLos autores piden estudios longitudinales, trabajos multicéntricos con muestras independientes y más validación psicométrica. El trabajo se publicó en Frontiers in Endocrinology."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники исследования",
+      "en": "Study participants",
+      "kk": "Зерттеу қатысушылары",
+      "de": "Studienteilnehmende",
+      "es": "Participantes del estudio"
+     },
+     "v": {
+      "ru": "303 взрослых с диабетом 2 типа",
+      "en": "303 adults with type 2 diabetes",
+      "kk": "Диабеттің 2 түрі бар 303 ересек",
+      "de": "303 Erwachsene mit Typ-2-Diabetes",
+      "es": "303 adultos con diabetes tipo 2"
+     }
+    },
+    {
+     "k": {
+      "ru": "Средний балл выгорания: стадия 2 → стадия 4",
+      "en": "Mean burnout score: stage 2 → stage 4",
+      "kk": "Орташа күйзеліс балы: 2-саты → 4-саты",
+      "de": "Mittlerer Burnout-Wert: Stadium 2 → Stadium 4",
+      "es": "Puntuación media de agotamiento: etapa 2 → etapa 4"
+     },
+     "v": {
+      "ru": "55,83 → 98,47",
+      "en": "55.83 → 98.47",
+      "kk": "55,83 → 98,47",
+      "de": "55,83 → 98,47",
+      "es": "55,83 → 98,47"
+     }
+    },
+    {
+     "k": {
+      "ru": "Средний HbA1c: стадия 2 / 3 / 4",
+      "en": "Mean HbA1c: stage 2 / 3 / 4",
+      "kk": "Орташа HbA1c: 2 / 3 / 4-саты",
+      "de": "Mittleres HbA1c: Stadium 2 / 3 / 4",
+      "es": "HbA1c media: etapa 2 / 3 / 4"
+     },
+     "v": {
+      "ru": "7,81% / 7,91% / 7,89% (p = 0,879)",
+      "en": "7.81% / 7.91% / 7.89% (p = 0.879)",
+      "kk": "7,81% / 7,91% / 7,89% (p = 0,879)",
+      "de": "7,81 % / 7,91 % / 7,89 % (p = 0,879)",
+      "es": "7,81 % / 7,91 % / 7,89 % (p = 0,879)"
+     }
+    }
+   ]
+  },
   {
    "id": "ntXQT9vYz01",
    "cat": "research",
@@ -1292,7 +2242,7 @@ const DIA_NEWS={
     "alt": "a person holding an insulin injection"
    },
    "photoV": 2,
-   "bodyTries": 2
+   "bodyTries": 3
   },
   {
    "id": "nZGUj9vYz01",
@@ -1314,12 +2264,52 @@ const DIA_NEWS={
     "de": "Erwachsene Patienten mit Typ-1-Diabetes in Lettland werden zu 75 % für die Kosten von Glukosesensoren entschädigt.",
     "es": "Los pacientes adultos con diabetes tipo 1 en Letonia recibirán una compensación del 75 % del coste de los sensores de glucosa."
    },
-   "url": "https://rus.lsm.lv/statja/novosti/obschestvo/22.12.2026-vzroslym-pacientam-s-diabetom-1-go-tipa-budut-kompensirovat-75-stoimosti-datcikovov-gliukozy.a677289/",
+   "url": "https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-pieaugusajiem-ar-1-tipa-diabetu-kompenses-75-no-glikozes-sensoru-summas.a677276/",
    "src": "LSM",
    "photoQuery": "glucose sensor device",
    "local": true,
    "photoTried": true,
-   "bodyTries": 2
+   "body": {
+    "ru": "С 1 января 2027 года государство будет возмещать 75% стоимости систем непрерывного мониторинга глюкозы — датчиков глюкозы — для пациентов с диабетом 1-го типа от 18 лет, которые такой компенсации раньше не получали. Об этом 22 декабря 2026 года сообщил LSM.\n\nДо сих пор датчики оплачивались для людей младше 18 лет и для отдельных групп: беременных, женщин в послеродовом периоде, пациентов после трансплантации органов и после резекции поджелудочной железы. Группы, которые уже получают 100% компенсацию, сохранят её без изменений; это касается беременных с диабетом, получающих инсулин, и периода до 70 дней после родов.\n\nРасширение компенсации предусмотрено в объёме 3,23 млн евро в год, или 9,69 млн евро за три года. В Латвии около 7100 пациентов с диабетом 1-го типа. Уровень 75% выбран с учётом возможностей государственного бюджета.\n\nКомпенсация инсулиновых помп и их принадлежностей будет рассматриваться отдельно в 2027 году, поэтому в эти изменения она не входит.",
+    "en": "From 1 January 2027, the Latvian state will pay 75% of the cost of continuous glucose monitoring systems, known as glucose sensors, for adults aged 18 and over who have type 1 diabetes and have not received this compensation before. LSM reported this on 22 December 2026.\n\nUntil now, the sensors have been funded for people under 18 and for specific groups, such as pregnant women, women in the postpartum period, and patients after organ transplants or pancreatic resection. Groups that already receive 100% compensation will keep it unchanged; this covers pregnant women with diabetes who take insulin, up to 70 days after delivery.\n\nThe expansion is planned at 3.23 million euros per year, or 9.69 million euros over three years. Latvia has about 7,100 people with type 1 diabetes. The 75% level was chosen with the limits of the state budget in mind.\n\nReimbursement for insulin pumps and their accessories will be considered separately in 2027, so it is not part of these changes.",
+    "kk": "2027 жылдың 1 қаңтарынан бастап мемлекет 18 жастан асқан, 1-типті қант диабеті бар және бұған дейін мұндай өтемақы алмаған пациенттер үшін үздіксіз глюкоза мониторингі жүйелерінің (глюкоза сенсорларының) құнының 75%-ын өтейтін болады. Бұл туралы LSM 2026 жылдың 22 желтоқсанында хабарлады.\n\nБұған дейін сенсорлар 18 жасқа дейінгі адамдар мен жекелеген топтар үшін төленіп келген, мысалы, жүкті әйелдер, босанудан кейінгі кезеңдегі әйелдер, ағзаны ауыстырып салу немесе ұйқы безін резекциялаудан кейінгі пациенттер. Қазірдің өзінде 100% өтемақы алатын топтар оны өзгеріссіз сақтайды; бұған инсулин қабылдайтын, қант диабеті бар жүкті әйелдер және босанғаннан кейінгі 70 күнге дейінгі кезең кіреді.\n\nӨтемақыны кеңейту жылына 3,23 млн еуро, ал үш жылда барлығы 9,69 млн еуро көлемінде көзделген. Латвияда 1-типті қант диабеті бар шамамен 7100 пациент бар. 75% деңгейі мемлекеттік бюджеттің мүмкіндіктері ескеріліп таңдалған.\n\nИнсулин сорғылары мен олардың қосалқы бөлшектеріне өтемақы 2027 жылы бөлек қаралады, сондықтан бұл өзгерістерге кірмейді.",
+    "de": "Ab dem 1. Januar 2027 übernimmt der lettische Staat 75 % der Kosten für kontinuierliche Glukosemonitoring-Systeme, also Glukosesensoren, für Erwachsene ab 18 Jahren mit Typ-1-Diabetes, die bisher keine solche Erstattung erhalten haben. LSM berichtete darüber am 22. Dezember 2026.\n\nBisher wurden die Sensoren für Menschen unter 18 Jahren und für bestimmte Gruppen bezahlt, etwa Schwangere, Frauen in der Zeit nach der Geburt sowie Patienten nach einer Organtransplantation oder einer Resektion der Bauchspeicheldrüse. Gruppen, die bereits eine Erstattung von 100 % erhalten, behalten diese unverändert; dazu gehören schwangere Frauen mit Diabetes, die Insulin erhalten, bis 70 Tage nach der Geburt.\n\nDie Ausweitung ist mit 3,23 Millionen Euro pro Jahr veranschlagt, insgesamt 9,69 Millionen Euro über drei Jahre. In Lettland leben rund 7.100 Menschen mit Typ-1-Diabetes. Der Satz von 75 % wurde mit Blick auf die Möglichkeiten des Staatshaushalts gewählt.\n\nDie Erstattung für Insulinpumpen und deren Zubehör wird 2027 separat behandelt und ist nicht Teil dieser Änderungen.",
+    "es": "A partir del 1 de enero de 2027, el Estado letón cubrirá el 75 % del coste de los sistemas de monitorización continua de glucosa, conocidos como sensores de glucosa, para adultos de 18 años o más con diabetes tipo 1 que no hayan recibido antes esta compensación. Lo informó LSM el 22 de diciembre de 2026.\n\nHasta ahora, los sensores se financiaban para menores de 18 años y para grupos concretos, como las embarazadas, las mujeres en el periodo posparto y los pacientes con trasplante de órganos o resección pancreática. Los grupos que ya reciben una compensación del 100 % la conservarán sin cambios; esto incluye a las embarazadas con diabetes que usan insulina, hasta 70 días después del parto.\n\nLa ampliación está prevista en 3,23 millones de euros al año, o 9,69 millones en tres años. En Letonia hay unos 7.100 pacientes con diabetes tipo 1. El nivel del 75 % se eligió teniendo en cuenta las posibilidades del presupuesto estatal.\n\nLa compensación de las bombas de insulina y sus accesorios se tratará por separado en 2027 y no forma parte de este cambio."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Расходы на расширение компенсации",
+      "en": "Cost of expanding the compensation",
+      "kk": "Өтемақыны кеңейту шығыны",
+      "de": "Kosten der Ausweitung",
+      "es": "Coste de la ampliación"
+     },
+     "v": {
+      "ru": "3,23 млн евро в год (9,69 млн евро за три года)",
+      "en": "3.23 million euros per year (9.69 million over three years)",
+      "kk": "жылына 3,23 млн еуро (үш жылда 9,69 млн еуро)",
+      "de": "3,23 Mio. Euro pro Jahr (9,69 Mio. Euro über drei Jahre)",
+      "es": "3,23 millones de euros al año (9,69 millones en tres años)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Пациенты с диабетом 1-го типа в Латвии",
+      "en": "People with type 1 diabetes in Latvia",
+      "kk": "Латвиядағы 1-типті қант диабеті бар пациенттер",
+      "de": "Menschen mit Typ-1-Diabetes in Lettland",
+      "es": "Pacientes con diabetes tipo 1 en Letonia"
+     },
+     "v": {
+      "ru": "около 7100",
+      "en": "about 7,100",
+      "kk": "шамамен 7100",
+      "de": "rund 7.100",
+      "es": "unos 7.100"
+     }
+    }
+   ]
   },
   {
    "id": "nnRCP29jPTU",
@@ -1623,961 +2613,6 @@ const DIA_NEWS={
       "kk": "дене салмағының 5–7%",
       "de": "5–7 % des Körpergewichts",
       "es": "5–7 % del peso corporal"
-     }
-    }
-   ]
-  },
-  {
-   "id": "n15MD9vYz01",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-22",
-   "added": "2026-12-23T08:52:05.512Z",
-   "title": {
-    "ru": "Аптеки в обществе могут играть ключевую роль в помощи при диабете, показало исследование",
-    "en": "Community Pharmacies Can Play Key Role in Diabetes Care, Study Shows",
-    "kk": "Зерттеу көрсеткендей, қоғамдық дәріханалар қант диабетін емдеуде маңызды рөл атқара алады",
-    "de": "Öffentliche Apotheken können in der Diabetesversorgung eine Schlüsselrolle spielen, zeigt eine Studie",
-    "es": "Las farmacias comunitarias pueden desempeñar un papel clave en la atención a la diabetes, según un estudio"
-   },
-   "text": {
-    "ru": "Исследование показывает, что аптеки могут играть важную роль в уходе за пациентами с диабетом.",
-    "en": "A study shows that pharmacies can play an important role in caring for people with diabetes.",
-    "kk": "Зерттеу дәріханалардың қант диабеті бар адамдарға көмек көрсетудегі маңызды рөлін көрсетеді.",
-    "de": "Eine Studie zeigt, dass Apotheken eine wichtige Rolle bei der Betreuung von Menschen mit Diabetes spielen können.",
-    "es": "Un estudio muestra que las farmacias pueden desempeñar un papel importante en la atención de personas con diabetes."
-   },
-   "url": "https://medicalxpress.com/news/2026-12-community-pharmacies-play-key-role.html",
-   "src": "Medical Xpress",
-   "photoQuery": "community pharmacy shelves",
-   "photo": {
-    "id": "u_FOSgYGDktlE",
-    "url": "https://images.unsplash.com/photo-1765031092161-a9ebe556117e?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8Y29tbXVuaXR5JTIwcGhhcm1hY3klMjBzaGVsdmVzfGVufDF8MHx8fDE3OTgwMTU5NTN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Bernd 📷 Dittrich",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/people-inside-a-well-stocked-pharmacy-with-glass-doors-FOSgYGDktlE?utm_source=dia_news&utm_medium=referral",
-    "alt": "People inside a well-stocked pharmacy with glass doors"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Оценка, опубликованная в 2026 году в журнале Preventing Chronic Disease, показывает, что аптеки в обществе могут играть более значимую роль в помощи людям с диабетом. Исследователи Университета Баффало совместно с Министерством здравоохранения штата Нью-Йорк изучили программу, в рамках которой фармацевты проводили обучение по самоконтролю диабета. У взрослых с диабетом 2 типа на фоне программы отмечались лучший контроль уровня глюкозы в крови и качество жизни.\n\nВ инициативе участвовали 44 независимые аптеки, шесть из них находятся в Западном Нью-Йорке. Участники получили 10 часов аккредитованного обучения по диабету и индивидуальные встречи с фармацевтом. Более 90% участвующих аптек работают в районах с умеренной или высокой социальной уязвимостью, то есть с более низкими доходами, более низким образовательным уровнем или большими потребностями в медицинской помощи.\n\nПо словам организаторов, проект сработал благодаря сотрудничеству аптек и департамента здравоохранения штата. Ключевым стало решение проблем с кадрами и возмещением затрат, которые часто мешают небольшим аптекам предлагать такие услуги; сокращение бумажной работы освободило время фармацевтов для ухода за пациентами.\n\nКристофер Дейли, клинический доцент практики фармации Университета Баффало, считает фармацевтов недостаточно используемым ресурсом и надеется, что результаты помогут сделать аптеки более известными местами постоянной помощи при диабете. В доступных материалах не приводятся размеры изменений уровня сахара в крови, поэтому связь описана как ассоциация, а не доказанный эффект.",
-    "en": "A statewide evaluation published in 2026 in Preventing Chronic Disease suggests that community pharmacies can take a larger part in caring for people with diabetes. Researchers from the University at Buffalo, working with the New York State Department of Health, studied a program in which pharmacists delivered education on managing diabetes at home. Adults with type 2 diabetes who took part were linked to better blood glucose control and improved quality of life.\n\nThe initiative involved 44 independent pharmacies, six of them in Western New York. Participants received 10 hours of accredited diabetes education and one-on-one meetings with a pharmacist. More than 90% of the participating pharmacies serve communities with moderate to high social vulnerability, meaning lower incomes, lower educational attainment or greater health care needs.\n\nProject organizers said it worked because of cooperation between pharmacies and the state health department. A key step was tackling staffing and reimbursement problems that often stop smaller pharmacies from offering such services; less paperwork gave pharmacists more time for patient care.\n\nChristopher Daly, a clinical associate professor of pharmacy practice at UB, considers pharmacists an underused resource and hopes the findings will help make pharmacies better known as places for ongoing diabetes care. The available materials do not give the size of the blood sugar changes, so the link is described as an association rather than a proven effect.",
-    "kk": "2026 жылы Preventing Chronic Disease журналында жарияланған бағалау қоғамдағы дәріханалардың қант диабеті бар адамдарға көмек көрсетуде үлкенірек рөл атқара алатынын көрсетеді. Баффало университетінің зерттеушілері Нью-Йорк штатының денсаулық сақтау департаментімен бірлесіп, фармацевттер диабетті өздігінен бақылау бойынша оқыту өткізген бағдарламаны зерттеді. 2-типті қант диабеті бар ересектерде қандағы глюкоза деңгейінің бақылауы мен өмір сапасының жақсаруы байқалған.\n\nБастамаға 44 тәуелсіз дәріхана қатысты, олардың алтауы Батыс Нью-Йоркте орналасқан. Қатысушылар 10 сағат акредиттелген диабет бойынша оқыту алып, фармацевтпен жеке кездесулерге қатысты. Қатысқан дәріханалардың 90%-дан астамы әлеуметтік осалдығы орташадан жоғарыға дейін болатын аймақтарда жұмыс істейді, яғни табысы төмен, білім деңгейі төмен немесе денсаулық сақтауға қажеттілігі жоғары халқы бар аудандарда.\n\nҰйымдастырушылардың айтуынша, жоба дәріханалар мен штаттың денсаулық сақтау департаменті арасындағы ынтымақтастық арқасында сәтті болған. Шешуші қадам — кіші дәріханалардың мұндай қызметтерді ұсынуына кедергі болатын кадр және өтемақы мәселелерін шешу; қағаз жұмысының азаюы фармацевттерге пациенттерге көбірек уақыт беруге мүмкіндік берді.\n\nБаффало университетінің фармация практикасының клиникалық доценті Кристофер Дейли фармацевттерді пайдаланылмай жатқан ресурс деп санайды және нәтижелер дәріханаларды диабетті үнемі бақылау орны ретінде кеңінен танытуға көмектеседі деп үміттенеді. Қолжетімді материалдарда қандағы қант деңгейіндегі өзгерістердің көлемі көрсетілмеген, сондықтан байланыс дәлелденген әсер емес, ассоциация ретінде сипатталған.",
-    "de": "Eine landesweite Auswertung, die 2026 in Preventing Chronic Disease veröffentlicht wurde, legt nahe, dass Apotheken vor Ort eine größere Rolle in der Betreuung von Menschen mit Diabetes übernehmen können. Forschende der University at Buffalo untersuchten gemeinsam mit dem Gesundheitsministerium des Bundesstaates New York ein Programm, bei dem Apothekerinnen und Apotheker Schulungen zur Selbstkontrolle des Diabetes anboten. Bei Erwachsenen mit Typ-2-Diabetes ging dies mit einer besseren Blutzuckerkontrolle und einer höheren Lebensqualität einher.\n\nAn der Initiative beteiligten sich 44 unabhängige Apotheken, sechs davon im Westen von New York. Die Teilnehmenden erhielten 10 Stunden akkreditierte Diabetesschulung sowie Einzelgespräche mit einer Apothekerin oder einem Apotheker. Mehr als 90 % der teilnehmenden Apotheken liegen in Gemeinden mit mittlerer bis hoher sozialer Verwundbarkeit, also mit niedrigeren Einkommen, geringerem Bildungsniveau oder höherem Gesundheitsbedarf.\n\nLaut den Projektbeteiligten funktionierte das Vorhaben dank der Zusammenarbeit zwischen den Apotheken und dem Gesundheitsministerium des Staates. Entscheidend war, Personal- und Vergütungsprobleme anzugehen, die kleinere Apotheken oft davon abhalten, solche Angebote zu machen; weniger Verwaltungsaufwand verschaffte den Apothekerinnen und Apothekern mehr Zeit für die Patientenbetreuung.\n\nChristopher Daly, klinischer außerordentlicher Professor für Pharmaziepraxis an der UB, bezeichnet Apotheker als untergenutzte Ressource und hofft, dass die Ergebnisse Apotheken als feste Anlaufstellen für die laufende Diabetesbetreuung bekannter machen. Die verfügbaren Berichte nennen keine Größenordnung der Blutzuckerveränderungen, weshalb der Zusammenhang als Assoziation und nicht als nachgewiesene Wirkung beschrieben wird.",
-    "es": "Una evaluación estatal publicada en 2026 en Preventing Chronic Disease sugiere que las farmacias comunitarias pueden asumir un papel más importante en la atención a personas con diabetes. Investigadores de la Universidad de Búfalo, junto con el Departamento de Salud del estado de Nueva York, analizaron un programa en el que farmacéuticos impartían educación para el autocontrol de la diabetes. En adultos con diabetes tipo 2, la participación se asoció con un mejor control de la glucosa en sangre y una mejor calidad de vida.\n\nLa iniciativa incluyó 44 farmacias independientes, seis de ellas en el oeste de Nueva York. Los participantes recibieron 10 horas de educación acreditada sobre diabetes y reuniones individuales con un farmacéutico. Más del 90 % de las farmacias participantes se ubican en comunidades con vulnerabilidad social moderada a alta, es decir, con ingresos más bajos, menor nivel educativo o mayores necesidades de atención sanitaria.\n\nSegún los responsables del proyecto, este funcionó gracias a la colaboración entre las farmacias y el Departamento de Salud estatal. Un elemento clave fue resolver los problemas de personal y de reembolso que suelen impedir que las farmacias pequeñas ofrezcan estos programas; la reducción del papeleo liberó a los farmacéuticos para dedicar más tiempo al cuidado del paciente.\n\nChristopher Daly, profesor clínico asociado de práctica farmacéutica en la UB, considera que los farmacéuticos son un recurso poco aprovechado frente a la epidemia de diabetes y espera que los hallazgos ayuden a que las farmacias sean reconocidas como lugares de atención continua. Los materiales disponibles no detallan la magnitud de los cambios en la glucosa en sangre, por lo que la relación se describe como asociación y no como un efecto demostrado."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Часы аккредитованного обучения",
-      "en": "Hours of accredited education",
-      "kk": "Акредиттелген оқыту сағаттары",
-      "de": "Stunden akkreditierter Schulung",
-      "es": "Horas de educación acreditada"
-     },
-     "v": {
-      "ru": "10 часов",
-      "en": "10 hours",
-      "kk": "10 сағат",
-      "de": "10 Stunden",
-      "es": "10 horas"
-     }
-    },
-    {
-     "k": {
-      "ru": "Независимые аптеки, участвовавшие в программе",
-      "en": "Independent pharmacies in the program",
-      "kk": "Бағдарламаға қатысқан тәуелсіз дәріханалар",
-      "de": "Unabhängige Apotheken im Programm",
-      "es": "Farmacias independientes en el programa"
-     },
-     "v": {
-      "ru": "44",
-      "en": "44",
-      "kk": "44",
-      "de": "44",
-      "es": "44"
-     }
-    },
-    {
-     "k": {
-      "ru": "Доля аптек в районах с умеренной и высокой социальной уязвимостью",
-      "en": "Share of pharmacies in areas with moderate to high social vulnerability",
-      "kk": "Орташадан жоғары әлеуметтік осалдығы бар аудандардағы дәріханалар үлесі",
-      "de": "Anteil der Apotheken in Gebieten mit mittlerer bis hoher sozialer Verwundbarkeit",
-      "es": "Proporción de farmacias en zonas con vulnerabilidad social moderada a alta"
-     },
-     "v": {
-      "ru": "более 90%",
-      "en": "more than 90%",
-      "kk": "90%-дан астам",
-      "de": "mehr als 90 %",
-      "es": "más del 90 %"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVkdz9vYz01",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-22",
-   "added": "2026-12-23T08:52:05.512Z",
-   "title": {
-    "ru": "Поддержка физической активности повышает активность участниц исследования гестационного диабета",
-    "en": "Exercise Support Increases Activity in Gestational Diabetes Trial",
-    "kk": "Жаттығу бойынша қолдау гестациялық қант диабеті зерттеуінде белсенділікті арттырды",
-    "de": "Unterstützung bei Bewegung steigert Aktivität in Studie zu Schwangerschaftsdiabetes",
-    "es": "El apoyo al ejercicio aumenta la actividad en un ensayo sobre diabetes gestacional"
-   },
-   "text": {
-    "ru": "В исследовании при гестационном диабете поддержка физической активности повысила уровень активности участниц.",
-    "en": "In a gestational diabetes trial, exercise support increased participants' activity levels.",
-    "kk": "Гестациялық қант диабетіне арналған зерттеуде жаттығуға қолдау қатысушылардың белсенділігін арттырды.",
-    "de": "In einer Studie zu Schwangerschaftsdiabetes steigerte die Unterstützung bei Bewegung das Aktivitätsniveau der Teilnehmerinnen.",
-    "es": "En un ensayo sobre diabetes gestacional, el apoyo al ejercicio aumentó el nivel de actividad de las participantes."
-   },
-   "url": "https://www.emjreviews.com/general-healthcare/news/exercise-support-lifts-activity-in-gestational-diabetes-trial/",
-   "src": "EMJ",
-   "photoQuery": "pregnant woman exercise",
-   "photo": {
-    "id": "u_gJVtewEfyOg",
-    "url": "https://images.unsplash.com/photo-1758599878949-4c612c619219?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8cHJlZ25hbnQlMjB3b21hbiUyMGV4ZXJjaXNlfGVufDF8MHx8fDE3OTgwMTU5NTR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Vitaly Gariev",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/woman-practicing-yoga-on-a-mat-in-a-living-room-gJVtewEfyOg?utm_source=dia_news&utm_medium=referral",
-    "alt": "Woman practicing yoga on a mat in a living room"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Рандомизированное клиническое исследование показало, что структурированная программа поддержки физической активности повышает активность беременных с гестационным диабетом. Врачи рекомендуют таким пациенткам двигаться, однако многие не достигают рекомендуемого уровня нагрузки. Авторы проверили, поможет ли программа, основанная на модели изменения поведения HAPA, сократить этот разрыв.\n\nИсследование проводилось в одном центре, в третичном стационаре города Фучжоу (Китай), с июля по декабрь 2024 года. Беременным, у которых гестационный диабет был диагностирован на сроке 24–26 недель, предлагали либо обычное амбулаторное наблюдение, либо то же наблюдение плюс 10-недельную программу. Дополнительная программа включала ходьбу и силовые упражнения, поведенческую поддержку с учётом этапа, на котором находилась участница, ношение носимых датчиков и домашнее наблюдение.\n\nВ исследование включили 86 участниц (средний возраст 32,1 года), 82 из них предоставили данные на 10-й неделе. Общая физическая активность, измеренная опросником по MET-часам в неделю, составила 183,8 в группе вмешательства и 156,7 в контрольной группе; скорректированная разница равнялась 29,0 MET-ч/нед (p<0,001). Уровень глюкозы натощак и через 2 часа также был ниже в группе вмешательства: скорректированные разницы составили −6,49 мг/дл и −16,76 мг/дл. Кесарево сечение было проведено у 32,6% участниц группы вмешательства и у 54,8% контрольной группы (относительный риск 0,59). Серьёзных нежелательных явлений, связанных с физическими нагрузками, не отмечено.\n\nАвторы указывают на ограничения: выборка была небольшой, исследование проводилось в одном центре, а физическую активность оценивали с помощью опросника, что может ограничивать применимость результатов. Исследователи призвали провести многоцентровые исследования с наблюдением в послеродовом периоде.",
-    "en": "A randomized clinical trial found that a structured exercise support program increased physical activity in pregnant women with gestational diabetes. Guidelines advise these patients to be active, yet many fall short of the recommended level. The authors tested whether a program built on the health action process approach (HAPA), a behavior change model, could narrow that gap.\n\nThe single-center study ran from July to December 2024 at a tertiary hospital in Fuzhou, China. Women diagnosed with gestational diabetes at 24 to 26 weeks of pregnancy were assigned either to usual outpatient care or to that care plus a 10-week program. The add-on combined walking and resistance exercise, behavioral support adapted to each participant's stage, wearable monitoring and home follow-up.\n\nOf 86 randomized participants (mean age 32.1 years), 82 provided data at week 10. Total activity, measured with a questionnaire in MET-hours per week, averaged 183.8 in the intervention group versus 156.7 in the control group; the adjusted difference was 29.0 MET-h/week (p<0.001). Fasting and 2-hour glucose were also lower in the intervention group, by adjusted differences of −6.49 mg/dL and −16.76 mg/dL. Cesarean delivery occurred in 32.6% of the intervention group and 54.8% of controls (risk ratio 0.59), and no exercise-related serious adverse events were observed.\n\nThe authors acknowledge limitations: the trial was small, involved one center and measured activity with a questionnaire, which may restrict how widely the findings apply. They called for multicenter studies with postpartum follow-up.",
-    "kk": "Рандомизацияланған клиникалық зерттеу құрылымдалған дене белсенділігін қолдау бағдарламасы гестациялық қантты диабеті бар жүкті әйелдердің белсенділігін арттырғанын анықтады. Нұсқаулар бұл пациенттерге белсенді болуды ұсынады, алайда көпшілігі ұсынылған деңгейге жете алмайды. Авторлар мінез-құлықты өзгерту моделі болып табылатын HAPA негізіндегі бағдарлама осы алшақтықты азайта ала ма, соны тексерді.\n\nБір орталықта жүргізілген зерттеу 2024 жылдың шілдесінен желтоқсанына дейін Қытайдың Фучжоу қаласындағы үшінші деңгейлі ауруханада өтті. Жүктіліктің 24–26 аптасында гестациялық қантты диабет анықталған әйелдер кәдімгі амбулаторлық бақылауға немесе сол бақылау плюс 10 аптalық бағдарламаға бөлінді. Қосымша бағдарлама серуендеуді және күш жаттығуларын, әрбір қатысушының кезеңіне бейімделген мінез-құлықтық қолдауды, киілетін датчиктермен бақылауды және үйде бақылауды біріктірді.\n\nРандомизацияланған 86 қатысушының (орташа жасы 32,1 жас) 82-сі 10-аптада деректер берді. Сауалнамамен өлшенген жалпы белсенділік апталық MET-сағатпен алғанда, араласу тобында орта есеппен 183,8, бақылау тобында 156,7 болды; түзетілген айырмашылық 29,0 MET-са/апта (p<0,001) болды. Араласу тобында ашқарын және 2 сағаттық глюкоза да төмен болды: түзетілген айырмашылықтар −6,49 мг/дл және −16,76 мг/дл. Араласу тобының 32,6%-ында және бақылау тобының 54,8%-ында кесарь тілігімен босану болды (қатер қатынасы 0,59). Жаттығуға байланысты ауыр жағымсыз оқиғалар байқалмады.\n\nАвторлар шектеулерді атап өтті: зерттеу шағын болды, бір орталықта жүргізілді және белсенділік сауалнамамен өлшенді, бұл нәтижелердің қолданылу аясын шектеуі мүмкін. Олар туғаннан кейінгі бақылаумен көпорталықты зерттеулерге шақырды.",
-    "de": "Eine randomisierte klinische Studie ergab, dass ein strukturiertes Bewegungsprogramm mit Unterstützung die körperliche Aktivität von Schwangeren mit Gestationsdiabetes erhöhte. Leitlinien empfehlen diesen Patientinnen, aktiv zu sein, doch viele erreichen das empfohlene Niveau nicht. Die Autorinnen und Autoren prüften, ob ein Programm auf Basis des Health Action Process Approach (HAPA), eines Verhaltensänderungsmodells, diese Lücke verkleinern kann.\n\nDie Studie an einem einzigen Zentrum lief von Juli bis Dezember 2024 in einem Krankenhaus der Maximalversorgung in Fuzhou, China. Frauen mit einer Gestationsdiabetes-Diagnose in der 24. bis 26. Schwangerschaftswoche wurden entweder der üblichen ambulanten Betreuung oder dieser Betreuung plus einem 10-wöchigen Programm zugeteilt. Der Zusatz kombinierte Gehen und Krafttraining, auf die jeweilige Phase der Teilnehmerin abgestimmte Verhaltensunterstützung, tragbare Messgeräte und Nachsorge zu Hause.\n\nVon 86 randomisierten Teilnehmerinnen (mittleres Alter 32,1 Jahre) lieferten 82 in Woche 10 Daten. Die gesamte körperliche Aktivität, mit einem Fragebogen in MET-Stunden pro Woche erfasst, lag in der Interventionsgruppe im Mittel bei 183,8 und in der Kontrollgruppe bei 156,7; die adjustierte Differenz betrug 29,0 MET-h/Woche (p<0,001). Auch die Nüchtern- und 2-Stunden-Glukose waren in der Interventionsgruppe niedriger, mit adjustierten Differenzen von −6,49 mg/dl bzw. −16,76 mg/dl. Ein Kaiserschnitt erfolgte bei 32,6 % der Interventionsgruppe und bei 54,8 % der Kontrollgruppe (Risikoverhältnis 0,59). Bewegungsbedingte schwerwiegende unerwünschte Ereignisse wurden nicht beobachtet.\n\nDie Autorinnen und Autoren nennen Einschränkungen: Die Studie war klein, fand an einem einzigen Zentrum statt und maß die Aktivität mithilfe eines Fragebogens, was die Übertragbarkeit der Ergebnisse begrenzen kann. Sie forderten multizentrische Studien mit Nachbeobachtung nach der Geburt.",
-    "es": "Un ensayo clínico aleatorizado halló que un programa estructurado de apoyo al ejercicio aumentó la actividad física de embarazadas con diabetes gestacional. Las guías recomiendan que estas pacientes se mantengan activas, pero muchas no alcanzan el nivel recomendado. Los autores comprobaron si un programa basado en el enfoque de proceso de acción en salud (HAPA), un modelo de cambio de conducta, podía reducir esa brecha.\n\nEl estudio, realizado en un solo centro, se desarrolló de julio a diciembre de 2024 en un hospital de tercer nivel en Fuzhou, China. Las mujeres diagnosticadas de diabetes gestacional entre las semanas 24 y 26 del embarazo fueron asignadas a la atención ambulatoria habitual o a esa misma atención más un programa de 10 semanas. El complemento combinaba caminar y ejercicio de resistencia, apoyo conductual adaptado a la etapa de cada participante, monitorización con dispositivos portátiles y seguimiento en el domicilio.\n\nDe las 86 participantes aleatorizadas (edad media de 32,1 años), 82 aportaron datos en la semana 10. La actividad física total, medida con un cuestionario en MET-horas por semana, fue en promedio de 183,8 en el grupo de intervención frente a 156,7 en el grupo control; la diferencia ajustada fue de 29,0 MET-h/semana (p<0,001). La glucemia en ayunas y la glucemia a las 2 horas también fueron menores en el grupo de intervención, con diferencias ajustadas de −6,49 mg/dl y −16,76 mg/dl. La cesárea se produjo en el 32,6 % del grupo de intervención y en el 54,8 % del grupo control (riesgo relativo 0,59), y no se observaron eventos adversos graves relacionados con el ejercicio.\n\nLos autores reconocen limitaciones: el ensayo fue pequeño, se realizó en un solo centro y midió la actividad con un cuestionario, lo que puede restringir la generalización de los resultados. Pidieron estudios multicéntricos con seguimiento posparto."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Разница общей физической активности (скорректированная)",
-      "en": "Adjusted difference in total physical activity",
-      "kk": "Жалпы дене белсенділігінің түзетілген айырмашылығы",
-      "de": "Adjustierte Differenz der körperlichen Gesamtaktivität",
-      "es": "Diferencia ajustada en la actividad física total"
-     },
-     "v": {
-      "ru": "29,0 MET-ч/нед (p<0,001)",
-      "en": "29.0 MET-h/week (p<0.001)",
-      "kk": "29,0 MET-са/апта (p<0,001)",
-      "de": "29,0 MET-h/Woche (p<0,001)",
-      "es": "29,0 MET-h/semana (p<0,001)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Разница глюкозы натощак (скорректированная)",
-      "en": "Adjusted difference in fasting glucose",
-      "kk": "Ашқарын глюкозасының түзетілген айырмашылығы",
-      "de": "Adjustierte Differenz der Nüchternglukose",
-      "es": "Diferencia ajustada en la glucemia en ayunas"
-     },
-     "v": {
-      "ru": "−6,49 мг/дл",
-      "en": "−6.49 mg/dL",
-      "kk": "−6,49 мг/дл",
-      "de": "−6,49 mg/dl",
-      "es": "−6,49 mg/dl"
-     }
-    },
-    {
-     "k": {
-      "ru": "Участницы, родившие кесаревым сечением (вмешательство / контроль)",
-      "en": "Cesarean delivery (intervention / control)",
-      "kk": "Кесарь тілігімен босанғандар (араласу / бақылау)",
-      "de": "Kaiserschnitt (Intervention / Kontrolle)",
-      "es": "Cesárea (intervención / control)"
-     },
-     "v": {
-      "ru": "32,6% / 54,8%",
-      "en": "32.6% / 54.8%",
-      "kk": "32,6% / 54,8%",
-      "de": "32,6 % / 54,8 %",
-      "es": "32,6 % / 54,8 %"
-     }
-    }
-   ]
-  },
-  {
-   "id": "njFWP29jPTU",
-   "cat": "cure",
-   "stage": "early",
-   "date": "2026-12-22",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "Sana привлекла 100 млн долларов и получила одобрение FDA на испытания однократной терапии диабета 1 типа",
-    "en": "Sana raises $100M and gets FDA go-ahead to test one-time type 1 diabetes treatment",
-    "kk": "Sana 100 млн доллар тартты және 1 типтi диабетке бiр рет қолданылатын емнiң сынақтарын өткiзуге FDA рұқсат бердi",
-    "de": "Sana sammelt 100 Mio. US-Dollar ein und erhält FDA-Freigabe für Test einer Einmaltherapie bei Typ-1-Diabetes",
-    "es": "Sana recauda 100 millones de dólares y obtiene luz verde de la FDA para probar un tratamiento único contra la diabetes tipo 1"
-   },
-   "text": {
-    "ru": "Сиэтлская биотехнологическая компания Sana получила от FDA разрешение на испытания однократной терапии для людей с диабетом 1 типа и привлекла 100 млн долларов.",
-    "en": "Seattle biotech Sana has received FDA clearance to test a one-time therapy for people with type 1 diabetes and raised $100 million.",
-    "kk": "Сиэтлдегi Sana биотехнология компаниясы 1 типтi диабетi бар адамдарға арналған бiр рет қолданылатын емдi сынауға FDA-дан рұқсат алды және 100 млн доллар тартты.",
-    "de": "Das Biotech-Unternehmen Sana aus Seattle hat die FDA-Freigabe für Tests einer Einmaltherapie bei Typ-1-Diabetes erhalten und 100 Mio. US-Dollar eingesammelt.",
-    "es": "La biotecnológica Sana, de Seattle, ha obtenido la autorización de la FDA para probar una terapia de una sola administración para personas con diabetes tipo 1 y ha recaudado 100 millones de dólares."
-   },
-   "url": "https://www.geekwire.com/2026/seattle-biotech-sana-raises-100m-gets-fda-go-ahead-to-test-one-time-treatment-for-type-1-diabetes/",
-   "src": "GeekWire",
-   "photoQuery": "stem cell laboratory research",
-   "photo": {
-    "id": "u_RlOAwXt2fEA",
-    "url": "https://images.unsplash.com/photo-1614935151651-0bea6508db6b?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8c3RlbSUyMGNlbGwlMjBsYWJvcmF0b3J5JTIwcmVzZWFyY2h8ZW58MXwwfHx8MTc5NzkzMDAxMXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Julia Koblitz",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/scientist-using-pipette-with-test-tubes-in-lab-RlOAwXt2fEA?utm_source=dia_news&utm_medium=referral",
-    "alt": "scientist using pipette with test tubes in lab"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Сиэтлская биотехнологическая компания Sana Biotechnology сообщила в понедельник, 21 декабря, что Управление по контролю за продуктами и лекарствами США (FDA) разрешило начать испытание SC451 — однократной клеточной терапии диабета 1 типа. Одновременно компания привлекает 100 миллионов долларов через продажу акций; сделка должна завершиться во вторник.\n\nМетод направлен на замену клеток, вырабатывающих инсулин, которые при диабете 1 типа разрушаются иммунной системой. Sana выращивает эти клетки из стволовых, редактирует их гены, чтобы иммунная система их не атаковала, и вводит однократно в мышцу пациента. В исследование планируется включить около 12 человек в возрасте от 18 до 65 лет. Первая американская площадка уже открыта, в ближайшие месяцы компания намерена добавить другие. Ранние результаты ожидаются в 2027 году.\n\nГлавная задача первого этапа — оценить безопасность и то, работают ли пересаженные клетки; это измеряется по веществу, которое организм выделяет при собственной выработке инсулина. Снижение потребности в инсулине отслеживается, но не является основной целью. По словам компании, признаки собственной выработки инсулина могут появиться в течение месяца, а отказ от инъекций — через три–шесть месяцев. До сих пор подход проверяли только на одном пациенте — мужчине из Швеции, которому в декабре 2024 года ввели родственный препарат из клеток умершего донора. Он получил лишь малую часть полной дозы, и через 14 месяцев клетки всё ещё вырабатывали инсулин, хотя он продолжал колоть инсулин. Новое испытание будет использовать дозу, рассчитанную на терапевтический эффект.\n\nФинансовое положение компании было напряжённым: в ноябре она предупредила о существенных сомнениях в своей способности работать без нового финансирования, а теперь ожидает, что денег хватит до 2028 года. Инвестиционные фонды RA Capital Management и Sirenia Capital Management вкладывают примерно по 50 миллионов долларов каждый по цене 2,26 доллара за акцию. В понедельник акции подорожали на 32% и закрылись на отметке 2,98 доллара. На конец сентября у Sana было 121,7 миллиона долларов наличными и инвестициями, а с момента основания накоплено 1,9 миллиарда долларов убытков. Численность сотрудников сократилась до 142 человек на конец 2025 года с 328 двумя годами ранее, а планы строительства производства в Боттелле отменены в пользу контрактных производителей.",
-    "en": "Seattle-based Sana Biotechnology said on Monday, December 21, that the US Food and Drug Administration has cleared it to start a trial of SC451, a one-time cell therapy for type 1 diabetes. At the same time, the company is raising $100 million through a stock sale that is set to close on Tuesday.\n\nThe approach aims to replace the insulin-producing cells that the immune system destroys in type 1 diabetes. Sana grows these cells from stem cells, edits their genes so the immune system does not attack them, and injects them once into a patient's muscle. The study is expected to enroll about 12 people aged 18 to 65. The first US site is open, and more are planned over the coming months. Early results are hoped for in 2027.\n\nThe first study's main aims are safety and whether the transplanted cells function, measured through a substance the body releases when it makes its own insulin. Reduced insulin use is tracked too, but it is not the main goal. The company says signs of patients' own insulin production could appear within a month, and some might go without injections within three to six months. So far the approach has been tested in one person, a man in Sweden who in December 2024 received a related product made from a deceased donor's cells. He got only a small fraction of a full dose, and at 14 months his cells were still producing insulin, though he still took insulin. The new trial will use a dose intended to work as a treatment.\n\nFinancially, the company had warned in November about serious doubts over its ability to keep operating without new funding; it now expects its cash to last into 2028. Investment firms RA Capital Management and Sirenia Capital Management are each putting in about $50 million at $2.26 per share. The stock rose 32% on Monday to close at $2.98. At the end of September, Sana had $121.7 million in cash and investments and has accumulated $1.9 billion in losses since its founding. Headcount fell to 142 at the end of 2025 from 328 two years earlier, and plans for a manufacturing facility in Bothell were dropped in favor of contract manufacturers.",
-    "kk": "Сиэтлдегі биотехнологиялық компания Sana Biotechnology дүйсенбіде, 21 желтоқсанда, АҚШ-тың Дәрі-дәрмектер және медициналық бұйымдар басқармасы (FDA) 1 типті диабетке арналған бір реттік терапия SC451-дің сынағын бастауға рұқсат бергенін хабарлады. Сонымен қатар компания акцияларды сату арқылы 100 миллион доллар тартып жатыр; мәміле сейсенбіде аяқталуы тиіс.\n\nБұл тәсіл 1 типті диабетте иммундық жүйе жойған, инсулин өндіретін жасушаларды ауыстыруға бағытталған. Sana бұл жасушаларды бағаналық жасушалардан өсіреді, иммундық жүйе шабуыл жасамауы үшін олардың гендерін өңдейді және пациенттің бұлшық етіне бір рет енгізеді. Зерттеуге 18-ден 65 жасқа дейінгі шамамен 12 адам қатысады деп жоспарланған. АҚШ-тағы алғашқы алаң ашық, келесі айлар ішінде басқалары қосылмақ. Алғашқы нәтижелер 2027 жылы күтіледі.\n\nБірінші зерттеудің басты мақсаты — қауіпсіздікті және ауыстырылған жасушалардың жұмыс істеуін бағалау; бұл организм өзі инсулин шығарған кезде бөлетін заттың деңгейімен өлшенеді. Инсулин қажеттілігінің азаюы да бақыланады, бірақ ол негізгі мақсат емес. Компанияның айтуынша, өз инсулинін өндіру белгілері бір ай ішінде байқалуы мүмкін, ал инъекциядан бас тарту үш-алты айда мүмкін. Осы уақытқа дейін тәсіл тек бір адамда сыналды — 2024 жылдың желтоқсанында Швецияда, қайтыс болған донордың жасушаларынан жасалған туыстас препаратпен емделген ер адамда. Ол толық дозаның аз ғана бөлігін алды; 14 айдан кейін оның жасушалары әлі инсулин өндіріп тұрды, бірақ ол инсулин уколдарын жалғастырды. Жаңа зерттеу емдік әсерге арналған дозаны қолданады.\n\nҚаржылық жағдай қиын: қарашада компания жаңа қаржыландыруға мұқтаж екенін және қызметін жалғастыру мүмкіндігіне күмән бар екенін ескерткен, енді ақша 2028 жылға дейін жетеді деп күтеді. RA Capital Management және Sirenia Capital Management инвестициялық компаниялары әрқайсысы шамамен 50 миллион доллар салып, акцияға 2,26 доллардан төлейді. Дүйсенбіде акциялар 32%-ға өсіп, 2,98 долларда жабылды. Қыркүйек соңында компанияның қолында 121,7 миллион доллар ақша және инвестициялар болған, құрылғаннан бері 1,9 миллиард доллар шығын жинаған. 2025 жыл соңында қызметкерлер саны 328-ден 142-ге дейін азайған, Боттелдегі өндіріс зауыты жоспарынан бас тартылып, келісімшарт өндірушілерге көшілген.",
-    "de": "Das Seattler Biotech-Unternehmen Sana Biotechnology teilte am Montag, dem 21. Dezember, mit, dass die US-Arzneimittelbehörde FDA den Start einer Studie mit SC451 freigegeben hat, einer einmaligen Zelltherapie gegen Typ-1-Diabetes. Parallel sammelt das Unternehmen 100 Millionen US-Dollar über einen Aktienverkauf ein, der am Dienstag abgeschlossen werden soll.\n\nDer Ansatz soll die insulinbildenden Zellen ersetzen, die bei Typ-1-Diabetes vom Immunsystem zerstört werden. Sana züchtet diese Zellen aus Stammzellen, verändert ihre Gene, damit das Immunsystem sie nicht angreift, und injiziert sie einmalig in einen Muskel des Patienten. Die Studie soll etwa 12 Personen im Alter von 18 bis 65 Jahren einschließen. Der erste US-Standort ist eröffnet; in den nächsten Monaten sollen weitere folgen. Erste Ergebnisse werden für 2027 erhofft.\n\nIm Vordergrund der ersten Studie stehen Sicherheit und die Frage, ob die übertragenen Zellen arbeiten; gemessen wird dies anhand einer Substanz, die der Körper bei eigener Insulinproduktion freisetzt. Ob Patienten auf Insulin verzichten können, wird ebenfalls verfolgt, ist aber nicht das Hauptziel dieser ersten Studie. Laut Unternehmen könnten sich erste Anzeichen eigener Insulinproduktion innerhalb eines Monats zeigen, und Spritzen könnten in drei bis sechs Monaten entfallen. Bisher wurde der Ansatz nur bei einem Menschen erprobt, einem Mann in Schweden, der im Dezember 2024 mit einem verwandten Präparat aus Zellen eines verstorbenen Spenders behandelt wurde. Er erhielt nur einen kleinen Bruchteil einer vollen Dosis; nach 14 Monaten produzierten seine Zellen noch Insulin, er spritzte aber weiterhin Insulin. Die neue Studie verwendet eine Dosis, die als Behandlung gedacht ist.\n\nFinanziell hatte das Unternehmen im November vor erheblichen Zweifeln an seiner Fortführung ohne neue Mittel gewarnt; nun erwartet es, dass die Mittel bis 2028 reichen. Die Investmentgesellschaften RA Capital Management und Sirenia Capital Management steigen mit jeweils rund 50 Millionen Dollar zu je 2,26 Dollar pro Aktie ein. Am Montag stieg der Aktienkurs um 32 % auf 2,98 Dollar. Ende September verfügte Sana über 121,7 Millionen Dollar an Barmitteln und Anlagen und hat seit der Gründung 1,9 Milliarden Dollar Verluste angehäuft. Die Belegschaft sank bis Ende 2025 auf 142 Beschäftigte, nach 328 zwei Jahre zuvor; die Pläne für eine Fertigung in Bothell wurden zugunsten von Auftragsherstellern aufgegeben.",
-    "es": "La biotecnológica de Seattle Sana Biotechnology anunció el lunes 21 de diciembre que la FDA estadounidense le ha autorizado a iniciar un ensayo de SC451, una terapia celular de una sola administración para la diabetes tipo 1. Al mismo tiempo, la empresa capta 100 millones de dólares mediante una venta de acciones que debe cerrarse el martes.\n\nEl enfoque busca reemplazar las células productoras de insulina que el sistema inmunitario destruye en la diabetes tipo 1. Sana cultiva estas células a partir de células madre, edita sus genes para que el sistema inmunitario no las ataque y las inyecta una sola vez en el músculo del paciente. El estudio prevé incluir a unas 12 personas de entre 18 y 65 años. El primer centro en EE. UU. ya está abierto y se añadirán otros en los próximos meses. Se esperan resultados tempranos en 2027.\n\nLa prioridad del primer estudio es la seguridad y si las células trasplantadas funcionan, medido a través de una sustancia que el organismo libera cuando produce su propia insulina. También se vigilará si los pacientes pueden dejar de usar insulina, aunque no es el objetivo principal de este primer estudio. La compañía afirma que podrían observarse señales de producción propia de insulina en un mes y que algunos pacientes podrían prescindir de inyecciones en tres a seis meses. Hasta ahora el enfoque se ha probado en un solo paciente, un hombre de Suecia tratado en diciembre de 2024 con un producto relacionado, elaborado con células de un donante fallecido. Recibió solo una pequeña fracción de la dosis completa; a los 14 meses sus células seguían produciendo insulina, aunque él seguía usando insulina. El nuevo ensayo usará una dosis pensada para funcionar como tratamiento.\n\nEn noviembre, la empresa había advertido de dudas considerables sobre su capacidad para seguir operando sin nueva financiación; ahora prevé que su efectivo dure hasta 2028. Las gestoras RA Capital Management y Sirenia Capital Management invierten unos 50 millones de dólares cada una, a 2,26 dólares por acción. El lunes, la acción subió un 32 % y cerró en 2,98 dólares. A finales de septiembre, Sana tenía 121,7 millones de dólares en efectivo e inversiones y acumula 1.900 millones de dólares en pérdidas desde su fundación. La plantilla bajó a 142 empleados a finales de 2025, frente a 328 dos años antes, y se abandonaron los planes de una planta de fabricación en Bothell a favor de fabricantes por contrato."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участники испытания",
-      "en": "Trial participants",
-      "kk": "Зерттеуге қатысушылар",
-      "de": "Studienteilnehmer",
-      "es": "Participantes del ensayo"
-     },
-     "v": {
-      "ru": "около 12 человек в возрасте от 18 до 65 лет",
-      "en": "about 12 people aged 18 to 65",
-      "kk": "18-den 65 жасқа дейінгі шамамен 12 адам",
-      "de": "etwa 12 Personen im Alter von 18 bis 65 Jahren",
-      "es": "unas 12 personas de entre 18 y 65 años"
-     }
-    },
-    {
-     "k": {
-      "ru": "Объём привлечения капитала",
-      "en": "Capital raised",
-      "kk": "Тартылған қаражат көлемі",
-      "de": "Eingeworbenes Kapital",
-      "es": "Capital captado"
-     },
-     "v": {
-      "ru": "100 миллионов долларов через продажу акций",
-      "en": "$100 million through a stock sale",
-      "kk": "акцияларды сату арқылы 100 миллион доллар",
-      "de": "100 Millionen US-Dollar über einen Aktienverkauf",
-      "es": "100 millones de dólares mediante una venta de acciones"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nldBP29jPTU",
-   "cat": "devices",
-   "stage": "policy",
-   "date": "2026-12-22",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "В Кировской области все дети и беременные с диабетом 1 типа обеспечены системами непрерывного мониторинга глюкозы",
-    "en": "All children and pregnant women with type 1 diabetes in Kirov region provided with continuous glucose monitoring systems",
-    "kk": "Киров облысында 1 типтi диабетi бар барлық балалар мен жүкті әйелдер үздiксiз глюкоза мониторингi жүйелерiмен қамтылды",
-    "de": "Alle Kinder und Schwangeren mit Typ-1-Diabetes in der Region Kirow erhalten Systeme zur kontinuierlichen Glukosemessung",
-    "es": "Todos los niños y embarazadas con diabetes tipo 1 de la región de Kírov cuentan con sistemas de monitorización continua de glucosa"
-   },
-   "text": {
-    "ru": "Региональный минздрав сообщил, что в 2026 году все дети и беременные женщины с диабетом 1 типа получили системы непрерывного мониторинга глюкозы.",
-    "en": "The regional health ministry reports that in 2026 all children and pregnant women with type 1 diabetes received continuous glucose monitoring systems.",
-    "kk": "Аймақтық денсаулық сақтау министрлiгi 2026 жылы 1 типтi диабетi бар барлық балалар мен жүкті әйелдер үздiксiз глюкоза мониторингi жүйелерiн алғанын хабарлады.",
-    "de": "Das regionale Gesundheitsministerium meldet, dass 2026 alle Kinder und Schwangeren mit Typ-1-Diabetes Systeme zur kontinuierlichen Glukosemessung erhalten haben.",
-    "es": "El ministerio de salud regional informa de que en 2026 todos los niños y embarazadas con diabetes tipo 1 recibieron sistemas de monitorización continua de glucosa."
-   },
-   "url": "https://www.medkirov.ru/news/docid/5B80B9-2026.html",
-   "src": "Министерство здравоохранения Кировской области",
-   "photoQuery": "continuous glucose monitor sensor",
-   "local": true,
-   "photoTried": true,
-   "body": {
-    "ru": "На еженедельном оперативном совещании у губернатора Кировской области Александра Соколова подвели итоги выполнения его поручений на 2026 год. Председатель правительства области Михаил Сандалов доложил, что в рамках федерального проекта «Борьба с сахарным диабетом» все дети и беременные женщины с диабетом 1 типа в регионе получили системы непрерывного мониторинга глюкозы.\n\nПриборы получили 691 ребенок при плане 490 и 1781 беременная женщина при плане 711. Работа идет в составе национального проекта «Продолжительная и активная жизнь».\n\nМедицинские организации также начали применять приборы для дистанционного контроля состояния пациентов. Тонометры и глюкометры с передачей данных выдаются на приеме у врача. В приложении на смартфоне пациент получает напоминания о следующем измерении, а результаты поступают в медицинскую информационную систему, где врач может отслеживать динамику и быстро реагировать. В этом году такими исследованиями охвачены 26 123 человека.\n\nВ сообщении также говорится о бесплатных лекарствах для более чем 9,5 тысяч пациентов после острых сердечно-сосудистых катастроф и операций на сердце, что выше плана на год, а также о расширении телемедицинских консультаций и самозаписи к узким специалистам на пять месяцев вперед.\n\nОграничения: в сообщении не указано, сколько из 26 123 человек составляют дети и беременные, не приведены результаты мониторинга и стоимость программы. Министерство заявляет, что ежедневно контролирует доступность записи, а лекарственное обеспечение продолжается; новых сроков не названо.",
-    "en": "At a weekly operational meeting with Kirov Region Governor Aleksandr Sokolov, officials reviewed progress on the governor's 2026 instructions. Regional government chairman Mikhail Sandalov reported that, under the federal project \"Fighting Diabetes,\" every child and pregnant woman with type 1 diabetes in the region now has a continuous glucose monitoring system.\n\nDevices went to 691 children against a plan of 490, and to 1,781 pregnant women against a plan of 711. The work is part of the national project \"Long and Active Life.\"\n\nMedical organizations have also begun using devices for remote health monitoring. Blood pressure monitors and glucometers that transmit data are handed out during doctor appointments. Patients receive daily app reminders to take readings, and results sent wirelessly to a smartphone flow into the medical information system, where physicians can track trends and act quickly. So far this year, 26,123 people have been covered by these studies.\n\nThe ministry also reports free medicines for more than 9,500 people after acute cardiovascular events and heart surgery, above the annual plan, plus expanded telemedicine consultations and self-booking with narrow specialists up to five months ahead.\n\nCaveats: the announcement does not say how many of the 26,123 people are children or pregnant women, and it gives no monitoring outcomes or program costs. The ministry says it checks appointment availability every day, and medicine supply is described as ongoing; no new timeline is given.",
-    "kk": "Кировск облысының губернаторы Александр Соколовтың апталық жедел кеңесінде губернатордың 2026 жылға арналған тапсырмаларының орындалу барысы қаралды. Облыс үкіметінің төрағасы Михаил Сандалов «Қант диабетімен күрес» федералдық жобасы аясында облыста 1-типті қант диабеті бар барлық балалар мен жүкті әйелдер глюкозаны үздіксіз бақылау жүйелерімен қамтылғанын хабарлады.\n\nҚұрылғыларды 691 бала (жоспар бойынша 490) және 1781 жүкті әйел (жоспар бойынша 711) алды. Жұмыс «Ұзақ және белсенді өмір» ұлттық жобасының құрамында жүргізіліп жатыр.\n\nМедициналық ұйымдар да пациенттің денсаулық жағдайын қашықтан бақылайтын құрылғыларды қолдана бастады. Қан қысымын өлшейтін құрылғылар мен деректерді беретін глюкометрлер дәрігер қабылдауында беріледі. Пациент смартфон қосымшасынан күн сайын өлшеу туралы ескерту алады, ал нәтижелер медициналық ақпараттық жүйеге түседі, онда дәрігер динамиканы қадағалап, тез шара қабылдай алады. Биыл осындай зерттеулермен 26 123 адам қамтылды.\n\nХабарламада жедел жүрек-қан тамыр апаттарынан және жүрек операцияларынан кейін 9,5 мыңнан астам адамға тегін дәрілік препараттар берілгені, бұл жылдық жоспардан асып түскені айтылған. Сонымен қатар телемедицина кеңестерінің кеңейгені және тар мамандармен 5 айға дейін алдын ала өз бетінше жазылу мүмкіндігі көрсетілген.\n\nШектеулер: хабарламада 26 123 адамның қанша бөлігі балалар мен жүкті әйелдер екені көрсетілмеген, бақылаудың нәтижелері мен бағдарламаның құны берілмеген. Министрлік қабылдауға жазылу мүмкіндігін күн сайын тексеріп отырғанын айтады; дәрілік қамтамасыз ету жалғасып жатыр, жаңа мерзім аталмаған.",
-    "de": "Auf einer wöchentlichen Arbeitssitzung beim Gouverneur des Gebiets Kirow, Aleksandr Sokolow, wurde die Umsetzung der Aufträge des Gouverneurs für 2026 geprüft. Der Vorsitzende der Regionalregierung, Michail Sandalow, berichtete, dass im Rahmen des föderalen Projekts „Kampf gegen Diabetes“ inzwischen alle Kinder und Schwangeren mit Typ-1-Diabetes in der Region mit Systemen zur kontinuierlichen Glukosemessung versorgt sind.\n\nDie Geräte erhielten 691 Kinder (Plan: 490) und 1.781 Schwangere (Plan: 711). Die Maßnahme ist Teil des nationalen Projekts „Langes und aktives Leben“.\n\nAuch medizinische Einrichtungen setzen nun Geräte zur Fernüberwachung des Gesundheitszustands ein. Blutdruckmessgeräte und Glukometer mit Datenübertragung werden beim Arztbesuch ausgegeben. Patienten erhalten täglich Erinnerungen per App, und die Messwerte gelangen drahtlos auf das Smartphone und von dort in das medizinische Informationssystem, wo Ärzte den Verlauf verfolgen können. In diesem Jahr wurden 26.123 Menschen in solche Untersuchungen einbezogen.\n\nDie Mitteilung nennt außerdem kostenlose Arzneimittel für mehr als 9.500 Menschen nach akuten Herz-Kreislauf-Ereignissen und Herzoperationen, was über dem Jahresplan liegt, sowie ausgebaute Telemedizin-Beratungen und eine Terminbuchung bei Fachärzten bis zu fünf Monate im Voraus.\n\nEinschränkungen: Aus der Mitteilung geht nicht hervor, wie viele der 26.123 Personen Kinder oder Schwangere sind; Ergebnisse der Überwachung und Programmkosten werden nicht genannt. Das Ministerium prüft nach eigenen Angaben täglich die Terminverfügbarkeit; die Arzneimittelversorgung laufe weiter, ein neuer Zeitplan wird nicht genannt.",
-    "es": "En una reunión operativa semanal con el gobernador de la región de Kírov, Aleksandr Sokolov, se revisó el cumplimiento de sus instrucciones para 2026. El presidente del gobierno regional, Mijaíl Sandálov, informó de que, en el marco del proyecto federal «Lucha contra la diabetes», todos los niños y las mujeres embarazadas con diabetes tipo 1 de la región ya cuentan con sistemas de monitorización continua de glucosa.\n\nSe entregaron dispositivos a 691 niños (plan: 490) y a 1.781 embarazadas (plan: 711). El trabajo forma parte del proyecto nacional «Vida larga y activa».\n\nLas organizaciones sanitarias también han empezado a usar equipos de seguimiento remoto del estado de salud. Tensiómetros y glucómetros con transmisión de datos se entregan durante la consulta médica. Los pacientes reciben recordatorios diarios en una aplicación del móvil, y los resultados llegan de forma inalámbrica a la historia clínica electrónica, donde el médico puede seguir la evolución y actuar con rapidez. Este año, 26.123 personas han sido incluidas en estos estudios.\n\nEl comunicado también señala medicamentos gratuitos para más de 9.500 personas tras episodios cardiovasculares agudos y cirugías cardíacas, por encima del plan anual, además de consultas de telemedicina ampliadas y cita previa con especialistas con hasta cinco meses de antelación.\n\nLimitaciones: el anuncio no indica cuántas de las 26.123 personas son niños o embarazadas, ni ofrece resultados del seguimiento ni costes del programa. El ministerio afirma que revisa a diario la disponibilidad de citas; el suministro de medicamentos continúa, sin un nuevo calendario."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Дети с диабетом 1 типа, получившие системы непрерывного мониторинга глюкозы (план 490)",
-      "en": "Children with type 1 diabetes who received continuous glucose monitoring systems (plan: 490)",
-      "kk": "Глюкозаны үздіксіз бақылау жүйесін алған 1-типті қант диабеті бар балалар (жоспар: 490)",
-      "de": "Kinder mit Typ-1-Diabetes, die kontinuierliche Glukosemesssysteme erhielten (Plan: 490)",
-      "es": "Niños con diabetes tipo 1 que recibieron sistemas de monitorización continua de glucosa (plan: 490)"
-     },
-     "v": {
-      "ru": "691",
-      "en": "691",
-      "kk": "691",
-      "de": "691",
-      "es": "691"
-     }
-    },
-    {
-     "k": {
-      "ru": "Беременные с диабетом 1 типа, получившие системы непрерывного мониторинга глюкозы (план 711)",
-      "en": "Pregnant women with type 1 diabetes who received continuous glucose monitoring systems (plan: 711)",
-      "kk": "Глюкозаны үздіксіз бақылау жүйесін алған 1-типті қант диабеті бар жүкті әйелдер (жоспар: 711)",
-      "de": "Schwangere mit Typ-1-Diabetes, die kontinuierliche Glukosemesssysteme erhielten (Plan: 711)",
-      "es": "Embarazadas con diabetes tipo 1 que recibieron sistemas de monitorización continua de glucosa (plan: 711)"
-     },
-     "v": {
-      "ru": "1781",
-      "en": "1,781",
-      "kk": "1781",
-      "de": "1.781",
-      "es": "1.781"
-     }
-    }
-   ]
-  },
-  {
-   "id": "n9kdz9vYz01",
-   "cat": "drugs",
-   "stage": "early",
-   "date": "2026-12-22",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "Препарат UBT48128 от United Laboratories получил в Китае подразумеваемое одобрение на клиническое испытание",
-    "en": "United Laboratories' UBT48128 tablets granted implied approval for clinical trial in China",
-    "kk": "United Laboratories компаниясының UBT48128 таблеткаларына Қытайда клиникалық сынаққа жасырын мақұлдау берiлдi",
-    "de": "UBT48128-Tabletten von United Laboratories erhalten in China stillschweigende Genehmigung für eine klinische Studie",
-    "es": "Las tabletas UBT48128 de United Laboratories obtienen la aprobación tácita para un ensayo clínico en China"
-   },
-   "text": {
-    "ru": "Китайская компания United Laboratories сообщила, что таблетки UBT48128 для лечения диабета получили подразумеваемое одобрение на новое клиническое испытание в Китае.",
-    "en": "Chinese firm United Laboratories reports that its UBT48128 diabetes tablets have received implied approval for a new clinical trial in China.",
-    "kk": "Қытайлық United Laboratories компаниясы диабетке арналған UBT48128 таблеткаларына Қытайда жаңа клиникалық сынаққа жасырын мақұлдау берiлгенiн хабарлады.",
-    "de": "Das chinesische Unternehmen United Laboratories meldet, dass seine Diabetes-Tabletten UBT48128 in China eine stillschweigende Genehmigung für eine neue klinische Studie erhalten haben.",
-    "es": "La empresa china United Laboratories informa de que sus tabletas UBT48128 para la diabetes han recibido la aprobación tácita para un nuevo ensayo clínico en China."
-   },
-   "url": "https://www.aastocks.com/en/mobile/news.aspx?newsid=NOW.1560667&newssource=AAFN",
-   "src": "AASTOCKS.com",
-   "photoQuery": "pharmacy tablet pills",
-   "photo": {
-    "id": "u_jwWtZrm67VI",
-    "url": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NXx8cGhhcm1hY3klMjB0YWJsZXQlMjBwaWxsc3xlbnwxfDB8fHwxNzk3OTMwMDE2fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Christine Sandu",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/white-and-blue-medication-pill-blister-pack-jwWtZrm67VI?utm_source=dia_news&utm_medium=referral",
-    "alt": "white and blue medication pill blister pack"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Компания UNITED LAB (03933.HK) сообщила, что таблетки UBT48128, разрабатываемые для показания «сахарный диабет», получили от Национального управления Китая по медицинским продуктам (NMPA) подразумеваемое одобрение на проведение клинического испытания нового лекарства. Новость опубликовал сайт AASTOCKS.com 22 декабря 2026 года.\n\nПрепарат относится к инновационным лекарствам класса 1. Его самостоятельно разработала дочерняя компания United Biotechnology (Zhuhai Hengqin) Co., Ltd., полностью принадлежащая UNITED LAB. По заявкам присвоены номера принятия CXHL2601255, CXHL2601256 и CXHL2601257.\n\nПо сообщению, таблетки UBT48128 ранее получили от того же регулятора подразумеваемое одобрение на испытания нового лекарства при показании «избыточная масса тела или ожирение». Теперь одобрение касается и диабета.\n\nЗаметка короткая и многое не раскрывает. В ней не указаны фаза испытания, дизайн исследования, число участников, сроки, а также данные об эффективности и безопасности. Не сказано и о том, когда начнётся испытание. Эта новость не означает, что таблетки уже доступны пациентам.",
-    "en": "UNITED LAB (03933.HK) has announced that its UBT48128 tablets, being developed for diabetes, have received implied approval from China's National Medical Products Administration (NMPA) to start a new drug clinical trial. AASTOCKS.com published the news on December 22, 2026.\n\nThe drug is a Class 1 innovative medicine developed independently by United Biotechnology (Zhuhai Hengqin) Co., Ltd., a wholly-owned subsidiary of the company. The applications were assigned acceptance numbers CXHL2601255, CXHL2601256 and CXHL2601257.\n\nAccording to the report, the same regulator had earlier given UBT48128 tablets implied approval for new drug clinical trials in the overweight or obesity indication. The diabetes approval now covers a second indication for the product.\n\nThe report is brief and leaves several points open. It does not give the trial phase, study design, number of participants, timelines, or any efficacy and safety data. It also does not say when the study will begin. The announcement does not mean the tablets are yet available to patients.",
-    "kk": "UNITED LAB (03933.HK) компаниясы UBT48128 таблеткаларының диабет көрсеткіші бойынша жаңа дәрі клиникалық зерттеуін бастауға Қытайдың Ұлттық медициналық өнім басқармасынан (NMPA) жанама мақұлдау алғанын хабарлады. Бұл жаңалықты AASTOCKS.com 2026 жылғы 22 желтоқсанда жариялады.\n\nПрепарат — 1-класты инновациялық дәрі. Оны компанияның толық иелігіндегі еншілес ұйымы United Biotechnology (Zhuhai Hengqin) Co., Ltd. дербес әзірледі. Өтініштерге CXHL2601255, CXHL2601256 және CXHL2601257 қабылдау нөмірлері берілді.\n\nХабарламаға сәйкес, UBT48128 таблеткалары бұдан бұрын дәл осы реттеушіден артық салмақ немесе семіздік көрсеткіші бойынша жаңа дәрі клиникалық зерттеулеріне жанама мақұлдау алған. Енді мақұлдау диабетті де қамтиды, яғни препарат екінші көрсеткішке бағытталды.\n\nХабарлама қысқа және бірқатар мәселені ашық қалдырады. Онда зерттеу фазасы, дизайны, қатысушылар саны, мерзімдері, тиімділік пен қауіпсіздік деректері көрсетілмеген. Зерттеудің қашан басталатыны да айтылмаған. Бұл жаңалық таблеткалардың пациенттерге қазірдің өзінде қолжетімді екенін білдірмейді.",
-    "de": "Das Unternehmen UNITED LAB (03933.HK) hat mitgeteilt, dass seine Tabletten UBT48128, die für Diabetes entwickelt werden, von der nationalen Arzneimittelbehörde Chinas (NMPA) eine implizite Genehmigung für den Start einer klinischen Studie zu einem neuen Arzneimittel erhalten haben. AASTOCKS.com veröffentlichte die Meldung am 22. Dezember 2026.\n\nBei dem Präparat handelt es sich um ein innovatives Arzneimittel der Klasse 1, das die Tochtergesellschaft United Biotechnology (Zhuhai Hengqin) Co., Ltd., an der das Unternehmen vollständig beteiligt ist, eigenständig entwickelt hat. Den Anträgen wurden die Annahmenummern CXHL2601255, CXHL2601256 und CXHL2601257 zugeteilt.\n\nLaut Bericht hatte dieselbe Behörde den UBT48128-Tabletten zuvor eine implizite Genehmigung für neue klinische Studien zur Indikation Übergewicht oder Adipositas erteilt. Die aktuelle Genehmigung für Diabetes erweitert die Entwicklung des Präparats damit auf eine zweite Indikation.\n\nDie Meldung ist knapp und lässt mehrere Punkte offen. Sie nennt weder die Studienphase noch das Studiendesign, die Zahl der Teilnehmenden, Zeitpläne oder Daten zu Wirksamkeit und Sicherheit. Auch zum Beginn der Studie fehlen Angaben. Die Ankündigung bedeutet nicht, dass die Tabletten bereits für Patientinnen und Patienten verfügbar sind.",
-    "es": "UNITED LAB (03933.HK) ha anunciado que sus tabletas UBT48128, en desarrollo para la diabetes, han recibido de la Administración Nacional de Productos Médicos de China (NMPA) una aprobación implícita para iniciar un ensayo clínico de un nuevo medicamento. AASTOCKS.com publicó la noticia el 22 de diciembre de 2026.\n\nEl fármaco es un medicamento innovador de clase 1 desarrollado de forma independiente por United Biotechnology (Zhuhai Hengqin) Co., Ltd., filial de propiedad total de la compañía. Las solicitudes recibieron los números de aceptación CXHL2601255, CXHL2601256 y CXHL2601257.\n\nSegún el informe, el mismo regulador había concedido antes a las tabletas UBT48128 una aprobación implícita para ensayos clínicos de nuevos medicamentos en la indicación de sobrepeso u obesidad. La aprobación para diabetes amplía así el desarrollo del producto a una segunda indicación.\n\nLa información es breve y deja varios puntos abiertos. No indica la fase del ensayo, su diseño, el número de participantes, los plazos ni datos de eficacia o seguridad. Tampoco señala cuándo comenzará el estudio. El anuncio no significa que las tabletas estén disponibles para los pacientes."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Регулятор",
-      "en": "Regulator",
-      "kk": "Реттеуші",
-      "de": "Regulierungsbehörde",
-      "es": "Regulador"
-     },
-     "v": {
-      "ru": "Национальное управление Китая по медицинским продуктам (NMPA)",
-      "en": "China's National Medical Products Administration (NMPA)",
-      "kk": "Қытайдың Ұлттық медициналық өнім басқармасы (NMPA)",
-      "de": "Nationale Arzneimittelbehörde Chinas (NMPA)",
-      "es": "Administración Nacional de Productos Médicos de China (NMPA)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Номера принятия заявок",
-      "en": "Acceptance numbers",
-      "kk": "Өтініштерді қабылдау нөмірлері",
-      "de": "Annahmenummern",
-      "es": "Números de aceptación"
-     },
-     "v": {
-      "ru": "CXHL2601255, CXHL2601256, CXHL2601257",
-      "en": "CXHL2601255, CXHL2601256, CXHL2601257",
-      "kk": "CXHL2601255, CXHL2601256, CXHL2601257",
-      "de": "CXHL2601255, CXHL2601256, CXHL2601257",
-      "es": "CXHL2601255, CXHL2601256, CXHL2601257"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVVVP29jPTU",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-22",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "Агонисты GLP-1 улучшают вес и контроль сахара у молодых людей с диабетом 2 типа: исследование",
-    "en": "GLP-1 drugs improve weight and blood sugar control in young people with type 2 diabetes: study",
-    "kk": "GLP-1 препараттары жас адамдарда 2 типтi диабетте салмақты және қант деңгейiн бақылауды жақсартады: зерттеу",
-    "de": "GLP-1-Medikamente verbessern Gewicht und Blutzuckerkontrolle bei jungen Menschen mit Typ-2-Diabetes: Studie",
-    "es": "Los fármacos GLP-1 mejoran el peso y el control de la glucemia en jóvenes con diabetes tipo 2: estudio"
-   },
-   "text": {
-    "ru": "Новое исследование показало, что препараты GLP-1 помогают молодым людям с диабетом 2 типа снизить вес и улучшить контроль уровня сахара в крови.",
-    "en": "A new study shows GLP-1 drugs help young people with type 2 diabetes lose weight and improve blood sugar control.",
-    "kk": "Жаңа зерттеу GLP-1 препараттарының 2 типтi диабетi бар жастарға салмақ түсiруге және қан қантын бақылауды жақсартуға көмектесетiнiн көрсеттi.",
-    "de": "Eine neue Studie zeigt, dass GLP-1-Medikamente jungen Menschen mit Typ-2-Diabetes beim Abnehmen und bei der Blutzuckerkontrolle helfen.",
-    "es": "Un nuevo estudio muestra que los fármacos GLP-1 ayudan a los jóvenes con diabetes tipo 2 a perder peso y mejorar el control de la glucemia."
-   },
-   "url": "https://www.epocrates.com/online/article/glp-1-use-linked-to-better-diabetes-control-in-children-and-young-adults",
-   "src": "Medical Dialogues",
-   "photoQuery": "injectable medication pen",
-   "photo": {
-    "id": "u_aLCcungJbrc",
-    "url": "https://images.unsplash.com/photo-1745940369366-330f0159720d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTR8fGluamVjdGFibGUlMjBtZWRpY2F0aW9uJTIwcGVufGVufDF8MHx8fDE3OTc5MzAwMTh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Haberdoedas",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/medicine-box-and-injection-pens-for-medical-use-aLCcungJbrc?utm_source=dia_news&utm_medium=referral",
-    "alt": "Medicine box and injection pens for medical use"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Исследование реальной практики, представленное на ежегодном конгрессе Европейской ассоциации по изучению диабета (EASD) в Милане (с 28 сентября по 2 октября), указывает на то, что препараты-агонисты GLP-1 могут помогать детям, подросткам и молодым взрослым с диабетом 2 типа. Работу под руководством доктора Мари Озанно из Университета Ульма провели на основе данных регистра DPV по пациентам в возрасте от 6 до 24 лет в Германии, Австрии и Люксембурге.\n\nВ анализ вошли 1 878 пациентов. Доля тех, кто получал препараты на основе GLP-1, выросла с 6,3% в 2019 году до 27,2% в 2025-м. Чаще всего применялся лираглутид; также назначали дулаглутид, семаглутид и тирзепатид. Оценку результатов провели у 240 пациентов, у которых лечение было задокументировано при двух и более визитах.\n\nВ этой группе средний уровень HbA1c снизился с 7,88% до 7,06%, а стандартизированный ИМТ и систолическое давление улучшились незначительно. Доля молодых людей с повышенным давлением снизилась с 60% до 52%. На старте лечения 19% были с избыточным весом, 44% — с ожирением и 32% — с крайне выраженным ожирением. Медиана продолжительности приема составила 11 месяцев.\n\nАвторы заявляют, что результаты подтверждают реальную пользу препаратов: многие участники годами набирали вес, несмотря на изменения образа жизни. По словам доктора Озанно, лучший контроль глюкозы может снизить риск болезней сердца и поражения глаз, почек и нервов, а агонисты GLP-1, вероятно, всё ещё недостаточно используются в этой возрастной группе.\n\nВажно учитывать ограничения: это анализ данных регистра, а не рандомизированное испытание, и данные об исходах есть лишь у части пациентов. Результаты представлены в виде конференционного доклада; дальнейших шагов в источниках не описано.",
-    "en": "A real-world study presented at the annual meeting of the European Association for the Study of Diabetes (EASD) in Milan (28 September to 2 October) suggests that GLP-1 receptor agonist drugs can help children, adolescents and young adults with type 2 diabetes. The work, led by Dr Marie Auzanneau of Ulm University, drew on DPV registry data for patients aged 6 to 24 in Germany, Austria and Luxembourg.\n\nThe analysis included 1,878 patients. The share receiving GLP-1-based medicines rose from 6.3% in 2019 to 27.2% in 2025. Liraglutide was the most commonly used drug; dulaglutide, semaglutide and tirzepatide were also prescribed. Outcomes were assessed in 240 patients whose treatment was recorded at two or more visits.\n\nIn this group, mean HbA1c fell from 7.88% to 7.06%, while standardised BMI and systolic blood pressure improved modestly. The share of young people with high blood pressure dropped from 60% to 52%. At the start of treatment, 19% were overweight, 44% had obesity and 32% had extreme obesity. The median duration of treatment was 11 months.\n\nThe authors say the results confirm real benefits: many participants had gained weight for years despite lifestyle changes. Dr Auzanneau said better glucose control could lower the risk of heart disease and damage to the eyes, kidneys and nerves, and that GLP-1 receptor agonists are probably still underused in this age group.\n\nThe limitations matter: this is an analysis of registry data rather than a randomised trial, and outcome data were available for only some patients. The findings were presented at a conference; the sources do not describe next steps.",
-    "kk": "Миландағы (28 қыркүйек — 2 қазан) Еуропалық диабетті зерттеу қауымдастығының (EASD) жылдық жиналысында ұсынылған нақты өмірдегі зерттеу GLP-1 рецепторлық агонистерінің 2 типті қант диабеті бар балалар, жасөспірімдер мен жас ересектерге көмектесе алатынын көрсетеді. Ульм университетінің доктор Мари Озанноның жетекшілігімен жүргізілген жұмыс Германия, Австрия және Люксембургтегі 6-дан 24 жасқа дейінгі пациенттердің DPV тізілім деректеріне негізделген.\n\nТалдауға 1 878 пациент қатысты. GLP-1 негізіндегі препараттарды қабылдаушылардың үлесі 2019 жылы 6,3%-дан 2025 жылы 27,2%-ға дейін өсті. Ең көп қолданылғаны — лираглутид; дулаглутид, семаглутид және тирзепатид та тағайындалды. Нәтижелер екі және одан көп визитте емдеуі құжатталған 240 пациентте бағаланды.\n\nОсы топта HbA1c орташа деңгейі 7,88%-дан 7,06%-ға төмендеді, ал стандартталған ДКИ мен систолалық қан қысымы аз ғана жақсарды. Жоғары қан қысымы бар жастардың үлесі 60%-дан 52%-ға азайды. Емдеу басталғанда 19% артық салмақпен, 44% семіздікпен, 32% аса ауыр семіздікпен өмір сүрді. Препаратты қабылдаудың медиана ұзақтығы — 11 ай.\n\nАвторлар нәтижелер GLP-1 препараттарының нақты пайдасын растайды деп санайды: көптеген қатысушылар өмір салтын өзгерткеніне қарамастан бірнеше жыл бойы салмақ қосқан. Доктор Озанноның айтуынша, глюкозаны жақсы бақылау жүрек ауруы және көз, бүйрек, жүйке зақымдану қаупін азайтуы мүмкін, ал GLP-1 рецепторлық агонистері бұл жас тобында әлі де жеткіліксіз қолданылады.\n\nШектеулері бар: бұл рандомизацияланған сынақ емес, тізілім деректерінің талдауы, ал нәтиже деректері пациенттердің тек бір бөлігінде бар. Нәтижелер конференцияда баяндалды; дереккөздерде одан әрі не істеу жоспарланғаны сипатталмаған.",
-    "de": "Eine Studie zur Anwendung im Alltag, die auf der Jahrestagung der Europäischen Gesellschaft für Diabetesforschung (EASD) in Mailand (28. September bis 2. Oktober) vorgestellt wurde, deutet darauf hin, dass GLP-1-Rezeptoragonisten Kindern, Jugendlichen und jungen Erwachsenen mit Typ-2-Diabetes helfen können. Die Arbeit unter Leitung von Dr. Marie Auzanneau von der Universität Ulm stützte sich auf Daten des DPV-Registers zu Patienten im Alter von 6 bis 24 Jahren in Deutschland, Österreich und Luxemburg.\n\nIn die Analyse flossen 1.878 Patienten ein. Der Anteil der Personen, die GLP-1-basierte Medikamente erhielten, stieg von 6,3 % im Jahr 2019 auf 27,2 % im Jahr 2025. Am häufigsten kam Liraglutid zum Einsatz; außerdem wurden Dulaglutid, Semaglutid und Tirzepatid verschrieben. Ausgewertet wurden die Ergebnisse bei 240 Patienten, deren Behandlung bei zwei oder mehr Terminen dokumentiert war.\n\nIn dieser Gruppe sank der mittlere HbA1c-Wert von 7,88 % auf 7,06 %; auch der standardisierte BMI und der systolische Blutdruck verbesserten sich leicht. Der Anteil junger Menschen mit Bluthochdruck ging von 60 % auf 52 % zurück. Zu Beginn der Therapie waren 19 % übergewichtig, 44 % adipös und 32 % extrem adipös. Die mediane Behandlungsdauer betrug 11 Monate.\n\nDie Autorinnen und Autoren sehen die Ergebnisse als Beleg für einen echten Nutzen: Viele Teilnehmende hatten trotz Lebensstiländerungen jahrelang an Gewicht zugelegt. Laut Dr. Auzanneau könnte eine bessere Blutzuckereinstellung das Risiko für Herzerkrankungen sowie Schäden an Augen, Nieren und Nerven senken. GLP-1-Rezeptoragonisten seien in dieser Altersgruppe vermutlich noch zu selten eingesetzt.\n\nEinschränkend ist zu beachten, dass es sich um eine Registeranalyse und keine randomisierte Studie handelt und Ergebnisdaten nur für einen Teil der Patienten vorliegen. Die Befunde wurden auf einer Konferenz präsentiert; die Quellen beschreiben keine weiteren Schritte.",
-    "es": "Un estudio de práctica real presentado en la reunión anual de la Asociación Europea para el Estudio de la Diabetes (EASD) en Milán (del 28 de septiembre al 2 de octubre) sugiere que los agonistas del receptor GLP-1 pueden ayudar a niños, adolescentes y adultos jóvenes con diabetes tipo 2. El trabajo, dirigido por la doctora Marie Auzanneau de la Universidad de Ulm, se basó en datos del registro DPV de pacientes de 6 a 24 años en Alemania, Austria y Luxemburgo.\n\nEl análisis incluyó a 1.878 pacientes. La proporción que recibía medicamentos basados en GLP-1 aumentó del 6,3 % en 2019 al 27,2 % en 2025. El más utilizado fue la liraglutida; también se prescribieron dulaglutida, semaglutida y tirzepatida. Los resultados se evaluaron en 240 pacientes con tratamiento registrado en dos o más visitas.\n\nEn este grupo, la HbA1c media bajó del 7,88 % al 7,06 %, y el IMC estandarizado y la presión arterial sistólica mejoraron ligeramente. La proporción de jóvenes con hipertensión bajó del 60 % al 52 %. Al inicio del tratamiento, el 19 % tenía sobrepeso, el 44 % obesidad y el 32 % obesidad extrema. La mediana de duración del tratamiento fue de 11 meses.\n\nLos autores afirman que los resultados confirman beneficios reales: muchos participantes habían ganado peso durante años pese a los cambios de estilo de vida. Según la doctora Auzanneau, un mejor control glucémico podría reducir el riesgo de enfermedad cardiaca y de daños en ojos, riñones y nervios, y los agonistas de GLP-1 probablemente siguen infrautilizados en este grupo de edad.\n\nEntre las limitaciones, se trata de un análisis de registro y no de un ensayo aleatorizado, y solo una parte de los pacientes tenía datos de resultados. Los hallazgos se presentaron en un congreso; las fuentes no describen próximos pasos."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Средний HbA1c у пациентов, получавших GLP-1 (наблюдение)",
-      "en": "Mean HbA1c in patients treated with GLP-1 drugs (follow-up)",
-      "kk": "GLP-1 препараттарын қабылдаған пациенттердегі орташа HbA1c (бақылау)",
-      "de": "Mittlerer HbA1c-Wert bei Patienten unter GLP-1-Medikamenten (Verlauf)",
-      "es": "HbA1c media en pacientes tratados con GLP-1 (seguimiento)"
-     },
-     "v": {
-      "ru": "с 7,88% до 7,06%",
-      "en": "from 7.88% to 7.06%",
-      "kk": "7,88%-дан 7,06%-ға дейін",
-      "de": "von 7,88 % auf 7,06 %",
-      "es": "del 7,88 % al 7,06 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Доля молодых пациентов, получавших GLP-1 препараты, 2019–2025",
-      "en": "Share of young patients receiving GLP-1-based drugs, 2019–2025",
-      "kk": "GLP-1 препараттарын алған жас пациенттердің үлесі, 2019–2025",
-      "de": "Anteil junger Patienten mit GLP-1-Medikation, 2019–2025",
-      "es": "Proporción de jóvenes pacientes con fármacos GLP-1, 2019–2025"
-     },
-     "v": {
-      "ru": "с 6,3% (2019) до 27,2% (2025)",
-      "en": "from 6.3% (2019) to 27.2% (2025)",
-      "kk": "6,3% (2019) → 27,2% (2025)",
-      "de": "von 6,3 % (2019) auf 27,2 % (2025)",
-      "es": "del 6,3 % (2019) al 27,2 % (2025)"
-     }
-    }
-   ]
-  },
-  {
-   "id": "n0ZLP29jPTU",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-22",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "Небольшое исследование связало метформин с меньшим числом диагнозов многоводия при диабетической беременности",
-    "en": "Small trial links metformin to fewer polyhydramnios diagnoses in diabetic pregnancy",
-    "kk": "Шағын зерттеу метформинмен диабеттi жүктiлiкте полигидрамнион диагнозының азаюын байланыстырды",
-    "de": "Kleine Studie verbindet Metformin mit weniger Polyhydramnion-Diagnosen bei Diabetes in der Schwangerschaft",
-    "es": "Un pequeño ensayo relaciona la metformina con menos diagnósticos de polihidramnios en embarazos con diabetes"
-   },
-   "text": {
-    "ru": "Небольшое исследование показало, что приём метформина во время беременности при диабете связан с меньшим числом диагнозов многоводия.",
-    "en": "A small study found that metformin use during diabetic pregnancy is associated with fewer diagnoses of polyhydramnios.",
-    "kk": "Шағын зерттеу диабеттi жүктiлiк кезiнде метформин қабылдау полигидрамнион диагнозының аз болуымен байланысты екенiн анықтады.",
-    "de": "Eine kleine Studie ergab, dass die Einnahme von Metformin in der diabetischen Schwangerschaft mit weniger Polyhydramnion-Diagnosen einhergeht.",
-    "es": "Un pequeño estudio encontró que tomar metformina durante un embarazo con diabetes se asocia con menos diagnósticos de polihidramnios."
-   },
-   "url": "https://bioengineer.org/small-trial-links-metformin-to-fewer-polyhydramnios-diagnoses-in-diabetes-pregnancy/",
-   "src": "Bioengineer.org",
-   "photoQuery": "metformin tablets pills",
-   "photo": {
-    "id": "u_nhG5gix93es",
-    "url": "https://images.unsplash.com/photo-1573883429746-084be9b5cfca?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NXx8bWV0Zm9ybWluJTIwdGFibGV0cyUyMHBpbGxzfGVufDF8MHx8fDE3OTc5MzAwMjF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Hal Gatewood",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/medication-pills-nhG5gix93es?utm_source=dia_news&utm_medium=referral",
-    "alt": "medication pills"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Небольшое рандомизированное исследование, проведённое в одной больнице в Бразилии, показало, что у беременных, получавших метформин, реже диагностировали многоводие (избыток околоплодных вод) по УЗИ, чем у получавших инсулин. В исследовании MeVIP участвовали женщины с гестационным диабетом или диабетом 2 типа, у которых уровень глюкозы оставался выше целевого после изменения образа жизни. Многоводие зафиксировали у 3 участниц группы метформина и у 10 — группы инсулина; авторы сочли это различие статистически значимым.\n\nИсследование опубликовано в журнале BMC Pregnancy and Childbirth. Между августом 2023 и апрелем 2025 года рандомизировали 92 участницы, по 46 в каждую группу. По пять человек в каждой группе выбыли из наблюдения, и в итоговый анализ вошли 82 (по 41). Беременность была одноплодной, срок до 34 недель и шести дней. Метформин начинали с 500–1000 миллиграммов в сутки, максимум 3 грамма; инсулин NPH начинали с 10 единиц. Поскольку схемы допускали добавление второго препарата, 14 участницам из группы метформина позже потребовался инсулин.\n\nДругие исходы существенно не различались. Средняя прибавка массы тела во время беременности составила 6,6 кг при метформине и 6,9 кг при инсулине (p = 0,8787). Масса при рождении, преждевременные роды, гипогликемия у новорождённых, госпитализация в отделение интенсивной терапии, гипертензия и преэклампсия не отличались между группами. Авторы сообщили, что серьёзных побочных эффектов не зафиксировано.\n\nИсследование имеет ограничения: оно небольшое, проведено в одном центре и открытое, то есть участницы и врачи знали, какой препарат назначен. Записи уровня глюкозы основывались на заметках участниц, так как данные непрерывного мониторинга были недоступны. Исследование не задумывалось для доказательства эквивалентности препаратов, а результат по многоводию сам по себе не объясняет причин различий между группами.",
-    "en": "A small randomized trial at one hospital in Brazil found fewer ultrasound diagnoses of polyhydramnios, a condition with excess amniotic fluid, among pregnant women treated with metformin than among those treated with insulin. The study, called MeVIP, enrolled women with gestational or type 2 diabetes whose blood glucose stayed above target after lifestyle measures. Polyhydramnios was recorded in 3 participants in the metformin group and 10 in the insulin group, a difference the authors reported as statistically significant.\n\nThe trial was published in BMC Pregnancy and Childbirth. Between August 2023 and April 2025, 92 participants were randomized, 46 to each group. Five people in each arm were lost to follow-up, so 82 were analyzed, 41 per group. Pregnancies were singleton and up to 34 weeks and six days. Metformin began at 500 to 1,000 milligrams per day, with a ceiling of 3 grams; insulin users started with 10 units of NPH. Because the treatment plans allowed a second drug, 14 metformin participants later needed insulin.\n\nOther outcomes showed no clear differences. Average gestational weight gain was 6.6 kilograms with metformin and 6.9 with insulin (p = 0.8787). Birthweight, preterm birth, newborn hypoglycemia, neonatal intensive care admission, gestational hypertension and preeclampsia did not differ between groups. The authors reported no adverse events.\n\nThe researchers note several limitations. The study was small, came from a single center and was open-label, so participants and clinicians knew which drug was given. Glucose records relied on participant notes because continuous glucose-monitoring data were unavailable. The trial was not designed to prove that the drugs are equivalent, and the polyhydramnios result alone does not explain why the groups differed.",
-    "kk": "Бразилиядағы бір ауруханада жүргізілген шағын рандомизацияланған зерттеу метформин алған жүкті әйелдерде инсулин алғандарға қарағанда УДЗ-да многоводие (амний сұйықтығының артық болуы) анықталуы аз болғанын көрсетті. MeVIP зерттеуіне гестациялық диабеті немесе 2-тип қант диабеті бар, өмір салтын өзгерткеннен кейін де глюкоза деңгейі мақсаттан жоғары қалған әйелдер қатысты. Метформин тобында 3 қатысушыда, инсулин тобында 10 қатысушыда многоводие тіркелді; авторлар бұл айырмашылықты статистикалық маңызды деп бағалады.\n\nЗерттеу BMC Pregnancy and Childbirth журналында жарияланды. 2023 жылдың тамыз бен 2025 жылдың сәуірі аралығында 92 қатысушы рандомизацияланды, әр топқа 46-дан. Әр топтан бес адам бақылаудан шықты, соңғы талдауға 82 адам (әр топта 41-ден) кірді. Жүктілік бір жемісті, мерзімі 34 апта 6 күнге дейін болды. Метформин күніне 500–1000 миллиграммнан басталып, күнделікті ең жоғары доза 3 грамм болды; NPH инсулині 10 бірліктен басталды. Схемалар екінші препаратты қосуға мүмкіндік бергендіктен, метформин тобындағы 14 қатысушыға кейін инсулин қажет болды.\n\nБасқа нәтижелер айтарлықтай ерекшеленбеді. Жүктілік кезіндегі орташа салмақ өсімі метформинде 6,6 кг, инсулинде 6,9 кг болды (p = 0,8787). Туылған кездегі салмақ, мерзімінен бұрын туу, жаңа туған нәрестедегі гипогликемия, қарқынды терапия бөліміне жатқызу, гипертензия және преэклампсия топтар арасында айырмашылық көрсетпеді. Авторлар елеулі жағымсыз әсерлер тіркелмегенін хабарлады.\n\nЗерттеудің шектеулері бар: ол шағын, бір орталықта жүргізілген және ашық, яғни қатысушылар мен дәрігерлер қандай препарат берілгенін білген. Глюкоза жазбалары үздіксіз мониторинг деректері болмағандықтан, қатысушылардың белгілеріне сүйенген. Зерттеу препараттардың эквиваленттілігін дәлелдеуге жоспарланбаған, ал многоводие бойынша нәтиже өзі топтар арасындағы айырмашылықтың себебін түсіндірмейді.",
-    "de": "Eine kleine randomisierte Studie an einem einzigen Krankenhaus in Brasilien hat ergeben, dass bei Schwangeren unter Metformin seltener per Ultraschall ein Polyhydramnion (zu viel Fruchtwasser) diagnostiziert wurde als unter Insulin. An der Studie namens MeVIP nahmen Frauen mit Gestationsdiabetes oder Typ-2-Diabetes teil, deren Blutzucker nach Lebensstilmaßnahmen über dem Zielwert blieb. Ein Polyhydramnion wurde bei 3 Teilnehmerinnen der Metformin-Gruppe und bei 10 der Insulin-Gruppe festgestellt; die Autoren bewerteten den Unterschied als statistisch signifikant.\n\nDie Studie wurde in BMC Pregnancy and Childbirth veröffentlicht. Zwischen August 2023 und April 2025 wurden 92 Teilnehmerinnen randomisiert, 46 pro Gruppe. Je fünf Frauen pro Arm gingen verloren, sodass 82 (je 41) ausgewertet wurden. Die Schwangerschaften waren Einlingsschwangerschaften bis zur Vollendung von 34 Wochen und sechs Tagen. Metformin begann mit 500 bis 1.000 Milligramm täglich, die Höchstdosis lag bei 3 Gramm; NPH-Insulin startete mit 10 Einheiten. Da die Behandlungspläne ein zweites Medikament erlaubten, benötigten 14 Teilnehmerinnen der Metformin-Gruppe später Insulin.\n\nAndere Ergebnisse unterschieden sich kaum. Die durchschnittliche Gewichtszunahme in der Schwangerschaft betrug 6,6 kg mit Metformin und 6,9 kg mit Insulin (p = 0,8787). Geburtsgewicht, Frühgeburten, Neugeborenenhypoglykämie, Aufnahmen auf die neonatale Intensivstation, Schwangerschaftshypertonie und Präeklampsie unterschieden sich zwischen den Gruppen nicht. Die Autoren berichteten, dass keine unerwünschten Ereignisse erfasst wurden.\n\nDie Grenzen sind deutlich: Die Studie ist klein, stammt aus einem einzigen Zentrum und ist offen angelegt, sodass Teilnehmerinnen und Ärzte wussten, welches Medikament gegeben wurde. Die Glukosedaten stützten sich auf Aufzeichnungen der Teilnehmerinnen, da keine kontinuierlichen Messdaten vorlagen. Die Studie war nicht darauf ausgelegt, die Gleichwertigkeit der Medikamente zu belegen, und das Ergebnis zum Polyhydramnion erklärt allein nicht, warum sich die Gruppen unterschieden.",
-    "es": "Un pequeño ensayo aleatorizado realizado en un solo hospital de Brasil encontró menos diagnósticos por ecografía de polihidramnios (exceso de líquido amniótico) entre embarazadas asignadas a metformina que entre las asignadas a insulina. El estudio, llamado MeVIP, incluyó a mujeres con diabetes gestacional o diabetes tipo 2 cuya glucemia seguía por encima del objetivo tras medidas de estilo de vida. El polihidramnios se registró en 3 participantes del grupo de metformina y en 10 del grupo de insulina; los autores informaron de que la diferencia era estadísticamente significativa.\n\nEl estudio se publicó en BMC Pregnancy and Childbirth. Entre agosto de 2023 y abril de 2025 se aleatorizaron 92 participantes, 46 por grupo. Cinco personas de cada brazo se perdieron en el seguimiento, por lo que se analizaron 82 (41 por grupo). Los embarazos eran únicos y de hasta 34 semanas y seis días. La metformina se inició con 500 a 1.000 miligramos al día, con un máximo de 3 gramos; la insulina NPH comenzó con 10 unidades. Como los planes permitían añadir un segundo medicamento, 14 participantes del grupo de metformina acabaron necesitando insulina.\n\nOtros resultados no mostraron diferencias claras. La ganancia media de peso durante el embarazo fue de 6,6 kg con metformina y 6,9 kg con insulina (p = 0,8787). El peso al nacer, los partos prematuros, la hipoglucemia neonatal, el ingreso en cuidados intensivos neonatales y la hipertensión gestacional o preeclampsia no difirieron entre grupos. Los autores indicaron que no se registraron eventos adversos.\n\nEl estudio tiene limitaciones: es pequeño, se realizó en un único centro y fue abierto, de modo que participantes y clínicos sabían qué fármaco se asignó. Los registros de glucosa dependieron de las anotaciones de las participantes, al no disponer de datos de monitorización continua. El ensayo no fue diseñado para demostrar la equivalencia de los tratamientos, y el resultado sobre polihidramnios no explica por sí solo por qué difirieron los grupos."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Диагнозы многоводия по УЗИ (метформин / инсулин)",
-      "en": "Polyhydramnios diagnoses on ultrasound (metformin / insulin)",
-      "kk": "УДЗ бойынша многоводие диагноздары (метформин / инсулин)",
-      "de": "Polyhydramnion-Diagnosen im Ultraschall (Metformin / Insulin)",
-      "es": "Diagnósticos de polihidramnios por ecografía (metformina / insulina)"
-     },
-     "v": {
-      "ru": "3 / 10",
-      "en": "3 / 10",
-      "kk": "3 / 10",
-      "de": "3 / 10",
-      "es": "3 / 10"
-     }
-    },
-    {
-     "k": {
-      "ru": "Участницы рандомизированы / проанализированы",
-      "en": "Participants randomized / analyzed",
-      "kk": "Рандомизацияланған / талданған қатысушылар",
-      "de": "Randomisierte / ausgewertete Teilnehmerinnen",
-      "es": "Participantes aleatorizadas / analizadas"
-     },
-     "v": {
-      "ru": "92 / 82",
-      "en": "92 / 82",
-      "kk": "92 / 82",
-      "de": "92 / 82",
-      "es": "92 / 82"
-     }
-    },
-    {
-     "k": {
-      "ru": "Средняя прибавка массы тела в беременности (метформин / инсулин)",
-      "en": "Average gestational weight gain (metformin / insulin)",
-      "kk": "Жүктілік кезіндегі орташа салмақ өсімі (метформин / инсулин)",
-      "de": "Durchschnittliche Gewichtszunahme in der Schwangerschaft (Metformin / Insulin)",
-      "es": "Ganancia media de peso en el embarazo (metformina / insulina)"
-     },
-     "v": {
-      "ru": "6,6 кг / 6,9 кг",
-      "en": "6.6 kg / 6.9 kg",
-      "kk": "6,6 кг / 6,9 кг",
-      "de": "6,6 kg / 6,9 kg",
-      "es": "6,6 kg / 6,9 kg"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nTluP29jPTU",
-   "cat": "research",
-   "stage": "report",
-   "date": "2026-12-22",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "Риск диабета выше у женщин 18–30 лет, чем у мужчин того же возраста: исследование",
-    "en": "Diabetes risk higher in women aged 18–30 than men of same age: study",
-    "kk": "18–30 жастағы әйелдерде диабет қаупi сол жастағы ерлерге қарағанда жоғары: зерттеу",
-    "de": "Diabetesrisiko bei Frauen von 18–30 Jahren höher als bei gleichaltrigen Männern: Studie",
-    "es": "Riesgo de diabetes más alto en mujeres de 18–30 años que en hombres de la misma edad: estudio"
-   },
-   "text": {
-    "ru": "Исследование показало, что риск диабета у женщин в возрасте 18–30 лет выше, чем у мужчин того же возраста.",
-    "en": "A study finds that women aged 18–30 have a higher diabetes risk than men of the same age.",
-    "kk": "Зерттеу 18–30 жастағы әйелдерде диабет қаупi сол жастағы ерлерге қарағанда жоғары екенiн анықтады.",
-    "de": "Eine Studie ergibt, dass Frauen im Alter von 18–30 Jahren ein höheres Diabetesrisiko haben als gleichaltrige Männer.",
-    "es": "Un estudio concluye que las mujeres de 18–30 años tienen un riesgo de diabetes más alto que los hombres de la misma edad."
-   },
-   "url": "https://www.business-standard.com/india-news/one-in-five-young-women-in-corporate-india-at-diabetes-risk-report-126122100536_1.html",
-   "src": "India Today",
-   "photoQuery": "blood glucose meter testing",
-   "photo": {
-    "id": "u_uaN7SjUfWv0",
-    "url": "https://images.unsplash.com/photo-1683123657967-d05ea4980c95?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTV8fGJsb29kJTIwZ2x1Y29zZSUyMG1ldGVyJTIwdGVzdGluZ3xlbnwxfDB8fHwxNzk3OTMwMDI0fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sweet Life",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-person-doing-a-finger-prick-test-for-blood-glucose-uaN7SjUfWv0?utm_source=dia_news&utm_medium=referral",
-    "alt": "a person doing a finger prick test for blood glucose"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Платформа цифрового здравоохранения MediBuddy 22 декабря 2026 года опубликовала отчёт «The Silent Climb» о риске диабета у работников корпоративного сектора Индии. По его данным, у 22% женщин в возрасте 18–30 лет риск оценён как умеренный или высокий, тогда как среди мужчин того же возраста — 18%.\n\nАнализ основан примерно на 238 450 ежегодных медосмотрах сотрудников разных отраслей Индии, в том числе примерно 76 300 женщин. Оценка учитывала глюкозу в крови натощак, HbA1c и индекс массы тела, а также другие показатели.\n\nУ женщин доля с повышенным риском держится в узком диапазоне 22–25% от 18 до 50 лет: 25% в возрасте 31–40 лет и 23% в 41–50. У мужчин показатель растёт с 18% (18–30 лет) до 30% (41–50), 37% (51–60) и 40% (старше 60). У женщин он достигает 29% в 51–60 лет и 41% старше 60. Среди женщин 18–30 лет риск сердечно-сосудистых нарушений оценён в 62%, почечный — в 38%, связанный с кровью — в 25%.\n\nМедицинский директор MediBuddy д-р Гоури Кулкарни подчеркнула, что высокий индекс риска — не официальный диагноз, а сигнал для ранней корректировки образа жизни, и что один показатель не отражает обмен веществ целиком. В отчёте гормональные изменения и гестационный диабет в анамнезе названы факторами риска; работодателям рекомендовано выходить за рамки программ по беременности и родам: раннее обследование обмена веществ, программы питания и повторные тесты для женщин с гестационным диабетом. Данные получены из корпоративных осмотров, поэтому они описывают работающих людей, прошедших проверку, а не всё население, а отметки риска не являются диагнозами.",
-    "en": "The digital health platform MediBuddy released a report titled \"The Silent Climb\" on December 22, 2026, examining diabetes risk among employees in Indian companies. According to it, 22% of women aged 18 to 30 were rated at moderate or high risk, compared with 18% of men in the same age group.\n\nThe analysis draws on about 238,450 annual health checks of employees from various Indian industries, including roughly 76,300 women. The assessment considered fasting blood glucose, HbA1c and body mass index, among other indicators.\n\nAmong women, the share stays in a narrow band of 22–25% between ages 18 and 50: 25% for those aged 31–40 and 23% for those aged 41–50. For men, the figure climbs from 18% (ages 18–30) to 30% (41–50), 37% (51–60) and 40% (over 60). Among women it reaches 29% at 51–60 and 41% over 60. Among women aged 18–30, cardiac risk was put at 62%, renal risk at 38% and blood-related risk at 25%.\n\nThe MediBuddy medical director, Dr Gowri Kulkarni, stressed that a high-risk index is not a formal diagnosis but a warning for early lifestyle changes, and that a single indicator cannot fully reflect metabolic health. The report names hormonal shifts and a history of gestational diabetes as contributing factors and urges employers to extend preventive care beyond maternity benefits, with early metabolic screening, nutrition programmes and follow-up testing for women with prior gestational diabetes. Because the data come from workplace checks, they describe screened employees rather than the whole population, and the risk flags are not diagnoses.",
-    "kk": "MediBuddy цифрлық денсаулық платформасы 2026 жылғы 22 желтоқсанда Үндістанның корпоративтік сектор қызметкерлерінің қант диабеті қаупін зерттейтін «The Silent Climb» атты есепті жариялады. Есепке сәйкес, 18–30 жас аралығындағы әйелдердің 22%-ы орташа немесе жоғары қауіп деңгейінде бағаланған, ал осы жастағы ер адамдарда бұл көрсеткіш — 18%.\n\nТалдау Үндістанның әртүрлі салаларындағы қызметкерлердің жыл сайынғы шамамен 238 450 медициналық тексеруіне негізделген, оның ішінде шамамен 76 300 әйел бар. Бағалауда ашқарынға қан глюкозасы, HbA1c және дене салмағы индексі сияқты басқа да көрсеткіштер ескерілген.\n\nӘйелдерде қауіп белгісімен ерекшеленетіндер үлесі 18–50 жас аралығында 22–25% шегінде тұрақты: 31–40 жаста — 25%, 41–50 жаста — 23%. Ер адамдарда көрсеткіш 18–30 жаста 18%-дан 41–50 жаста 30%-ға, 51–60 жаста 37%-ға, 60-тан асқанда 40%-ға дейін өседі. Әйелдерде ол 51–60 жаста 29%, 60-тан асқанда 41%-ға жетеді. 18–30 жастағы әйелдерде жүрек-қан тамыр қаупі 62%, бүйрек қаупі 38%, қанмен байланысты қауіп 25% деп бағаланған.\n\nMediBuddy медициналық директоры д-р Гоури Кулкарни жоғары қауіп индексі ресми диагноз емес, өмір салтын ерте өзгертуге арналған ескерту екенін, ал бір көрсеткіш алмасу жағдайын толық көрсете алмайтынын атап өтті. Есепте гормоналдық өзгерістер мен бұрынғы жүктілік кезіндегі қант диабеті қауіп факторлары ретінде аталған; жұмыс берушілерге жүктілік пен босануға арналған жәрдемақылардан тыс, алмасуды ерте тексеру, тамақтану бағдарламалары және бұрын гестациялық диабеті болған әйелдерге қайта тексеру ұсынылады. Деректер жұмыс орнындағы тексерулерден алынған, сондықтан олар тексерілген қызметкерлерді сипаттайды, бүкіл халықты емес; қауіп белгілері диагноз емес.",
-    "de": "Die digitale Gesundheitsplattform MediBuddy hat am 22. Dezember 2026 den Bericht „The Silent Climb“ veröffentlicht, der das Diabetesrisiko von Beschäftigten in indischen Unternehmen untersucht. Demnach wurden 22 % der Frauen im Alter von 18 bis 30 Jahren als mittleres bis hohes Risiko eingestuft, bei Männern derselben Altersgruppe waren es 18 %.\n\nDie Auswertung stützt sich auf rund 238.450 jährliche Gesundheitschecks von Beschäftigten verschiedener Branchen in Indien, darunter etwa 76.300 Frauen. Berücksichtigt wurden unter anderem der Nüchternblutzucker, HbA1c und der Body-Mass-Index.\n\nBei Frauen bewegt sich der Anteil zwischen 18 und 50 Jahren in einer engen Spanne von 22–25 %: 25 % bei den 31- bis 40-Jährigen und 23 % bei den 41- bis 50-Jährigen. Bei Männern steigt der Wert von 18 % (18–30 Jahre) auf 30 % (41–50), 37 % (51–60) und 40 % (über 60). Bei Frauen erreicht er 29 % im Alter von 51–60 und 41 % über 60. Unter Frauen von 18 bis 30 lagen die Werte für kardiales Risiko bei 62 %, für renales bei 38 % und für blutbezogenes bei 25 %.\n\nDie medizinische Leiterin von MediBuddy, Dr. Gowri Kulkarni, betonte, ein hoher Risikoindex sei keine formale Diagnose, sondern ein Warnsignal für frühe Lebensstiländerungen, und ein einzelner Wert bilde den Stoffwechsel nicht vollständig ab. Der Bericht nennt hormonelle Veränderungen und eine Vorgeschichte mit Schwangerschaftsdiabetes als Einflussfaktoren und empfiehlt Arbeitgebern, die Vorsorge über Mutterschaftsleistungen hinaus auszuweiten: frühe Stoffwechseluntersuchungen, Ernährungsprogramme und Nachtests für Frauen mit früherem Schwangerschaftsdiabetes. Da die Daten aus betrieblichen Checks stammen, beschreiben sie untersuchte Beschäftigte und nicht die Gesamtbevölkerung; die Risikomarkierungen sind keine Diagnosen.",
-    "es": "La plataforma de salud digital MediBuddy publicó el 22 de diciembre de 2026 el informe «The Silent Climb», que analiza el riesgo de diabetes entre empleados de empresas en India. Según el estudio, el 22 % de las mujeres de 18 a 30 años fue clasificado con riesgo moderado o alto, frente al 18 % de los hombres de esa misma edad.\n\nEl análisis se basa en unos 238.450 chequeos de salud anuales de empleados de distintos sectores de India, entre ellos unas 76.300 mujeres. La evaluación tuvo en cuenta la glucosa en sangre en ayunas, la HbA1c y el índice de masa corporal, entre otros indicadores.\n\nEn las mujeres, la proporción se mantiene en un rango estrecho de 22–25 % entre los 18 y los 50 años: 25 % en el grupo de 31–40 y 23 % en el de 41–50. En los hombres, la cifra sube del 18 % (18–30 años) al 30 % (41–50), el 37 % (51–60) y el 40 % (más de 60). En las mujeres llega al 29 % entre 51 y 60 años y al 41 % por encima de los 60. Entre las mujeres de 18 a 30, el riesgo cardíaco fue del 62 %, el renal del 38 % y el relacionado con la sangre del 25 %.\n\nLa directora médica de MediBuddy, la doctora Gowri Kulkarni, subrayó que un índice de riesgo elevado no es un diagnóstico formal, sino una señal de alerta para ajustar el estilo de vida, y que ningún indicador por sí solo refleja la salud metabólica completa. El informe menciona los cambios hormonales y los antecedentes de diabetes gestacional como factores, y recomienda a los empleadores ampliar la prevención más allá de las prestaciones por maternidad: cribado metabólico temprano, programas de nutrición y pruebas de seguimiento para mujeres con diabetes gestacional previa. Como los datos proceden de chequeos laborales, describen a empleados evaluados, no a toda la población, y las marcas de riesgo no son diagnósticos."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Женщины 18–30 лет с умеренным или высоким риском диабета",
-      "en": "Women aged 18–30 flagged at moderate or high diabetes risk",
-      "kk": "Умеренді немесе жоғары қауіп белгісі бар 18–30 жастағы әйелдер",
-      "de": "Frauen von 18 bis 30 Jahren mit mittlerem oder hohem Diabetesrisiko",
-      "es": "Mujeres de 18 a 30 años con riesgo moderado o alto de diabetes"
-     },
-     "v": {
-      "ru": "22% (у мужчин того же возраста — 18%)",
-      "en": "22% (men of the same age: 18%)",
-      "kk": "22% (дәл осы жастағы ер адамдарда — 18%)",
-      "de": "22 % (Männer gleichen Alters: 18 %)",
-      "es": "22 % (hombres de la misma edad: 18 %)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Проанализированные медицинские осмотры сотрудников",
-      "en": "Employee health checks analysed",
-      "kk": "Талданған қызметкерлердің медициналық тексерулері",
-      "de": "Analysierte Gesundheitschecks von Beschäftigten",
-      "es": "Chequeos de salud de empleados analizados"
-     },
-     "v": {
-      "ru": "около 238 450 (из них около 76 300 женщин)",
-      "en": "about 238,450 (roughly 76,300 women)",
-      "kk": "шамамен 238 450 (соның ішінде шамамен 76 300 әйел)",
-      "de": "rund 238.450 (davon etwa 76.300 Frauen)",
-      "es": "unos 238.450 (unas 76.300 mujeres)"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nVVE_b2M9NQ",
-   "cat": "community",
-   "stage": "campaign",
-   "date": "2026-12-22",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "В Лао-Кае усиливают профилактику и контроль диабета на низовом уровне",
-    "en": "Lao Cai steps up diabetes prevention and control at grassroots level",
-    "kk": "Лао Кайда диабеттi алдын алу және бақылау төменгi деңгейде күшейтiлуде",
-    "de": "Lao Cai verstärkt Diabetesprävention und -kontrolle auf kommunaler Ebene",
-    "es": "Lao Cai intensifica la prevención y el control de la diabetes a nivel comunitario"
-   },
-   "text": {
-    "ru": "Власти провинции Лао Кай усиливают усилия по профилактике и контролю диабета, начиная с низового уровня.",
-    "en": "Authorities in Lao Cai province are stepping up diabetes prevention and control efforts starting at the grassroots level.",
-    "kk": "Лао Кай провинциясының билiктерi диабеттi алдын алу және бақылау бойынша күш-жiгердi төменгi деңгейден бастап күшейтуде.",
-    "de": "Die Behörden der Provinz Lao Cai verstärken die Bemühungen zur Diabetesprävention und -kontrolle von der kommunalen Ebene aus.",
-    "es": "Las autoridades de la provincia de Lao Cai intensifican los esfuerzos de prevención y control de la diabetes desde el nivel comunitario."
-   },
-   "url": "https://baolaocai.vn/lao-cai-day-manh-phong-chong-benh-dai-thao-duong-tu-y-te-co-so-post918109.html",
-   "src": "Vietnam.vn",
-   "photoQuery": "community health clinic building",
-   "local": true,
-   "photo": {
-    "id": "u_BlgBBf_b_94",
-    "url": "https://images.unsplash.com/photo-1714642596931-2293df25c4a3?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NXx8Z2x1Y29zZSUyMG1ldGVyJTIwdGVzdCUyMHN0cmlwc3xlbnwxfDB8fHwxNzk3OTMwMDI5fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Jane Korsak",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/blood-glucose-meter-with-test-strips-BlgBBf_b_94?utm_source=dia_news&utm_medium=referral",
-    "alt": "A blood glucose meter with a lancing device and test strips on white"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "22 декабря 2026 года медицинский сектор провинции Лаокай подвёл промежуточные итоги работы по профилактике диабета, раннему выявлению, наблюдению и лечению в 2026 году. Многие плановые показатели выполнены или перевыполнены. Материал опубликовала провинциальная газета «Báo Lào Cai điện tử». Цель этих усилий — лучше контролировать неинфекционные заболевания, предупреждать осложнения и улучшать качество жизни пациентов.\n\nВсе 99 медицинских пунктов на уровне коммун ведут профилактику, наблюдение и лечение части неинфекционных болезней; это 104,2% от плана. Доля пациентов, выявленных и взятых под наблюдение в соответствии с профессиональными рекомендациями, составила 88,8%, то есть 21 880 из 24 633 человек, или 161,5% плана. Все региональные медицинские центры выполнили задания по ведению пациентов.\n\nСреди тех, кто уже находится под наблюдением, 11 576 пациентов достигли целевых показателей лечения — это 82% получающих терапию. Число пациентов, получающих лекарства, достигло 164,1% плана. Сапа сообщила о 100% выполнении, Ванбан — о 96%, Чанъен — о 95%, Ванъен — о 94,8%.\n\nСкрининг диабета в общинах расширяется, особое внимание уделяется людям от 40 лет. Всего обследовано 631 445 человек: по данным отчёта, это 99,3% и 141,8% от плана. Высокие показатели отмечены в Чамтау (195,1%), Чанъен (162,6%), Муканьчай (168,4%), Йенбинь (139,1%) и Бакха (111,2%). Взрослым от 40 лет рекомендуется проверять уровень сахара в крови раз в год, чтобы вовремя выявить диабет.\n\nПо мнению авторов, эти результаты отражают активную позицию местных медицинских учреждений. В материале сказано, что дальнейшее укрепление профилактики и качества наблюдения на уровне коммун поможет долгосрочно контролировать болезнь, снижать число осложнений и бремя заболеваемости. В тексте не описаны новые меры или объёмы финансирования, а также не раскрыты детали плановых показателей.",
-    "en": "On 22 December 2026, the health sector of Lao Cai province published interim results for its 2026 diabetes work, covering prevention, early detection, follow-up and treatment, with many planned targets met or exceeded. The report comes from the provincial newspaper Báo Lào Cai điện tử. The stated aim is to improve control of noncommunicable diseases, prevent complications and improve patients' quality of life.\n\nAll 99 commune-level health stations now run prevention, follow-up and treatment for some noncommunicable diseases, which the report puts at 104.2% of the assigned plan. The share of patients detected and placed under management according to professional guidance is 88.8%, meaning 21,880 of 24,633 people, or 161.5% of plan. All regional medical centres met their patient-management targets.\n\nAmong people already in care, 11,576 patients reached treatment goals, which is 82% of those being treated. The number of patients collecting medicine reached 164.1% of plan. Sa Pa reported 100% achievement, Văn Bàn 96%, Trấn Yên 95% and Văn Yên 94.8%.\n\nCommunity screening has been expanded, with attention to people aged 40 and older. In total, 631,445 people have been screened, reported as 99.3% of the target and 141.8% of the assigned plan. Units with high rates include Trạm Tấu (195.1%), Trấn Yên (162.6%), Mù Cang Chải (168.4%), Yên Bình (139.1%) and Bắc Hà (111.2%). Adults aged 40 and over are advised to have a blood sugar test once a year to detect diabetes early.\n\nThe authors present the results as evidence of proactive work by local health units. They say that further strengthening prevention and the quality of commune-level management will help control the disease over the long term, limit complications and reduce the disease burden. The text does not describe new measures or funding, and it does not explain how the planned targets were set.",
-    "kk": "2026 жылғы 22 желтоқсанда Лаокай провинциясының денсаулық сақтау саласы 2026 жылғы қант диабетімен жұмыс бойынша аралық қорытындыны жариялады. Онда алдын алу, ерте анықтау, бақылау және емдеу бағыттары қамтылған, көптеген жоспарлы көрсеткіштерге қол жеткізілді немесе асып орындалды. Материалды облыстық «Báo Lào Cai điện tử» газеті жариялады. Мақсат — жұқпалы емес аурулардың бақылануын жақсарту, асқынуларды алдын алу және науқастардың өмір сапасын арттыру.\n\nПровинциядағы 99 коммуналдық денсаулық сақтау пункттің барлығы жұқпалы емес аурулардың бір бөлігін алдын алу, бақылау және емдеу жұмысын жүргізеді; бұл жоспардың 104,2% құрайды. Кәсіби ұсынымдарға сәйкес анықталып, бақылауға алынған науқастардың үлесі 88,8%, яғни 24 633 адамның 21 880-і, немесе жоспардың 161,5%. Барлық аймақтық медициналық орталықтар науқастарды басқару бойынша міндеттерін орындады.\n\nБақылауда тұрған адамдардың арасында 11 576 науқас емдеу мақсатына жетті, бұл емделіп жатқандардың 82%. Дәрі алуға келген науқастардың саны жоспардың 164,1% жетті. Са Па 100%, Ван Бан 96%, Чан Йен 95%, Ван Йен 94,8% орындағанын хабарлады.\n\nҚауымдастықтағы скрининг кеңейтілуде, басты назар 40 жас және одан үлкен адамдарға аударылған. Барлығы 631 445 адам тексерілді; хабарламада бұл нысаналы көрсеткіштің 99,3% және жоспардың 141,8% деп көрсетілген. Жоғары көрсеткіштер Чам Тау (195,1%), Чан Йен (162,6%), Му Кан Чай (168,4%), Йен Бинь (139,1%) және Ба Ха (111,2%) аудандарында тіркелген. 40 жас және одан үлкен ересектерге диабетті уақытылы анықтау үшін жылына бір рет қан қантын тексеруге кеңес беріледі.\n\nАвторлар нәтижелерді жергілікті денсаулық сақтау бөлімдерінің белсенді жұмысының дәлелі ретінде көрсетеді. Мәтінде коммуналдық деңгейдегі алдын алуды және бақылау сапасын одан әрі күшейту ауруды ұзақ мерзімде бақылауға, асқынуларды азайтуға және аурудың ауыртпалығын төмендетуге көмектесетіні айтылады. Мәтінде жаңа шаралар немесе қаржыландыру туралы айтылмайды, жоспарлы көрсеткіштердің қалай белгіленгені де түсіндірілмеген.",
-    "de": "Am 22. Dezember 2026 veröffentlichte der Gesundheitssektor der Provinz Lao Cai Zwischenergebnisse seiner Diabetesarbeit für 2026, die Vorsorge, Früherkennung, Nachsorge und Behandlung umfasst. Viele geplante Ziele wurden erreicht oder übertroffen. Den Bericht hat die Provinzzeitung Báo Lào Cai điện tử veröffentlicht. Ziel ist es, die Kontrolle nichtübertragbarer Krankheiten zu verbessern, Komplikationen vorzubeugen und die Lebensqualität der Patientinnen und Patienten zu erhöhen.\n\nAlle 99 Gesundheitsstationen auf Gemeindeebene führen inzwischen Vorsorge, Nachsorge und Behandlung für einen Teil der nichtübertragbaren Krankheiten durch; laut Bericht entspricht das 104,2 % des zugewiesenen Plans. Der Anteil der Patientinnen und Patienten, die nach fachlichen Vorgaben erfasst und betreut wurden, liegt bei 88,8 %, also 21.880 von 24.633 Personen oder 161,5 % des Plans. Alle regionalen Medizinzentren erreichten ihre Betreuungsziele.\n\nUnter den bereits Betreuten erreichten 11.576 Patientinnen und Patienten die Behandlungsziele, was 82 % der Behandelten entspricht. Die Zahl der Personen, die Medikamente abholten, erreichte 164,1 % des Plans. Sa Pa meldete 100 % Erfüllung, Văn Bàn 96 %, Trấn Yên 95 % und Văn Yên 94,8 %.\n\nDas Screening in den Gemeinden wurde ausgeweitet, mit Schwerpunkt auf Menschen ab 40 Jahren. Insgesamt wurden 631.445 Menschen untersucht; laut Bericht entspricht das 99,3 % des Ziels und 141,8 % des zugewiesenen Plans. Hohe Werte meldeten unter anderem Trạm Tấu (195,1 %), Trấn Yên (162,6 %), Mù Cang Chải (168,4 %), Yên Bình (139,1 %) und Bắc Hà (111,2 %). Erwachsenen ab 40 Jahren wird empfohlen, einmal im Jahr den Blutzucker prüfen zu lassen, um Diabetes früh zu erkennen.\n\nDie Autoren sehen die Ergebnisse als Beleg für das proaktive Vorgehen der lokalen Gesundheitseinrichtungen. Ein weiterer Ausbau von Vorsorge und Betreuungsqualität auf Gemeindeebene soll die Krankheit langfristig besser kontrollierbar machen, Komplikationen begrenzen und die Krankheitslast senken. Der Text beschreibt keine neuen Maßnahmen oder Finanzierung und erläutert nicht, wie die geplanten Ziele festgelegt wurden.",
-    "es": "El 22 de diciembre de 2026, el sector sanitario de la provincia de Lao Cai publicó resultados provisionales de su labor contra la diabetes en 2026, que abarca prevención, detección temprana, seguimiento y tratamiento, con numerosas metas planificadas cumplidas o superadas. El informe procede del diario provincial Báo Lào Cai điện tử. El objetivo declarado es mejorar el control de las enfermedades no transmisibles, prevenir complicaciones y elevar la calidad de vida de los pacientes.\n\nLas 99 estaciones sanitarias de nivel comunal realizan ya prevención, seguimiento y tratamiento de parte de las enfermedades no transmisibles, lo que el informe sitúa en el 104,2 % del plan asignado. La proporción de pacientes detectados y atendidos según la orientación profesional es del 88,8 %, es decir, 21 880 de 24 633 personas, o el 161,5 % del plan. Todos los centros médicos regionales cumplieron sus metas de gestión de pacientes.\n\nEntre quienes ya están en seguimiento, 11 576 pacientes alcanzaron los objetivos de tratamiento, el 82 % de los que reciben terapia. El número de pacientes que recogieron medicamentos llegó al 164,1 % del plan. Sa Pa informó un 100 % de cumplimiento, Văn Bàn un 96 %, Trấn Yên un 95 % y Văn Yên un 94,8 %.\n\nEl cribado comunitario se ha ampliado, con atención a las personas de 40 años o más. En total se han examinado 631 445 personas, cifra que el informe presenta como el 99,3 % de la meta y el 141,8 % del plan asignado. Entre las unidades con cifras altas figuran Trạm Tấu (195,1 %), Trấn Yên (162,6 %), Mù Cang Chải (168,4 %), Yên Bình (139,1 %) y Bắc Hà (111,2 %). Se recomienda a los adultos de 40 años o más que se midan la glucosa en sangre una vez al año para detectar la diabetes a tiempo.\n\nLos autores presentan los resultados como prueba de una labor proactiva de las unidades sanitarias locales. Afirman que seguir reforzando la prevención y la calidad de la atención en el nivel comunal ayudará a controlar la enfermedad a largo plazo, limitar complicaciones y reducir la carga de la enfermedad. El texto no describe nuevas medidas ni financiación y no explica cómo se fijaron las metas previstas."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Охват скрининга диабета",
-      "en": "Diabetes screening coverage",
-      "kk": "Диабетке скрининг қамту",
-      "de": "Diabetes-Screening-Abdeckung",
-      "es": "Cobertura del cribado de diabetes"
-     },
-     "v": {
-      "ru": "631 445 человек обследовано; 141,8% от плана",
-      "en": "631,445 people screened; 141.8% of plan",
-      "kk": "631 445 адам тексерілді; жоспардың 141,8%",
-      "de": "631.445 Menschen untersucht; 141,8 % des Plans",
-      "es": "631 445 personas examinadas; 141,8 % del plan"
-     }
-    },
-    {
-     "k": {
-      "ru": "Пациенты, достигшие целевого уровня лечения",
-      "en": "Patients reaching treatment goals",
-      "kk": "Емдеу мақсатына жеткен науқастар",
-      "de": "Patienten mit erreichten Behandlungszielen",
-      "es": "Pacientes que alcanzan los objetivos de tratamiento"
-     },
-     "v": {
-      "ru": "11 576 пациентов; 82% получающих лечение",
-      "en": "11,576 patients; 82% of those treated",
-      "kk": "11 576 науқас; емделушілердің 82%",
-      "de": "11.576 Patienten; 82 % der Behandelten",
-      "es": "11 576 pacientes; 82 % de los tratados"
-     }
-    },
-    {
-     "k": {
-      "ru": "Пункты здравоохранения на уровне коммун",
-      "en": "Commune-level health stations",
-      "kk": "Коммуналдық денсаулық сақтау пункттері",
-      "de": "Gesundheitsstationen auf Gemeindeebene",
-      "es": "Estaciones sanitarias a nivel comunal"
-     },
-     "v": {
-      "ru": "99 из 99 ведут профилактику и лечение части НИЗ; 104,2% плана",
-      "en": "99 of 99 run prevention and treatment for some NCDs; 104.2% of plan",
-      "kk": "99-ның 99-ы жұқпалы емес аурулардың бір бөлігін емдейді; жоспардың 104,2%",
-      "de": "99 von 99 führen Vorsorge und Behandlung durch; 104,2 % des Plans",
-      "es": "99 de 99 realizan prevención y tratamiento; 104,2 % del plan"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nhkQj9vYz01",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-21",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "Учёные выявили генетическую причину диабета у 19 детей",
-    "en": "Scientists identify genetic cause of diabetes in 19 children",
-    "kk": "Ғалымдар 19 балада диабеттiң генетикалық себебiн анықтады",
-    "de": "Forscher finden genetische Ursache des Diabetes bei 19 Kindern",
-    "es": "Científicos identifican la causa genética de la diabetes en 19 niños"
-   },
-   "text": {
-    "ru": "Исследователи обнаружили генетическую причину диабета у 19 детей.",
-    "en": "Researchers have identified a genetic cause of diabetes in 19 children.",
-    "kk": "Зерттеушiлер 19 баланың диабетiнiң генетикалық себебiн тауып.",
-    "de": "Forscher haben bei 19 Kindern eine genetische Ursache des Diabetes identifiziert.",
-    "es": "Los investigadores han identificado una causa genética de la diabetes en 19 niños."
-   },
-   "url": "https://ua.news/ru/dovkolo-svitu/naukovtsi-viiavili-genetichnu-prichinu-diabetu-u-19-ditei-sciencedaily",
-   "src": "UA.NEWS",
-   "photoQuery": "DNA genetic research laboratory",
-   "photo": {
-    "id": "u_bD-L7NdGQJo",
-    "url": "https://images.unsplash.com/photo-1707944746508-f2dd7b88ac1b?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTl8fGxhYm9yYXRvcnklMjBtaWNyb3Njb3BlfGVufDF8MHx8fDE3OTc5MzAwMzB8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "National Institute of Allergy and Infectious Diseases",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-man-in-white-lab-coat-looking-through-a-microscope-bD-L7NdGQJo?utm_source=dia_news&utm_medium=referral",
-    "alt": "a man in white lab coat looking through a microscope"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Исследователи Эксетерского университета и их зарубежные коллеги обнаружили изменения в двух некодирующих генах, которые стали причиной аутоиммунного неонатального диабета у 19 детей. Для анализа полные последовательности ДНК пациентов изучили с помощью геномного секвенирования, ссылаясь на ScienceDaily. Руководитель работы, доцент Медицинской школы Эксетера Элиса Де Франко, отметила, что впервые показано: изменения в ДНК генов, не кодирующих белки, способны вызывать неонатальный диабет. По её словам, изучение некодирующей ДНК может помочь семьям, столкнувшимся с редкими болезнями, получить ответы.\n\nЗатронутые гены — RNU4ATAC и RNU6ATAC; они вырабатывают функциональные молекулы РНК, а не белки. РНК участвует в регуляции активности генов и в том, как считывается наследственная информация.\n\nАнализ образцов показал, что мутации в этих генах нарушили работу около 800 других генов, многие из которых связаны с иммунной системой. При аутоиммунном диабете иммунитет ошибочно поражает клетки, вырабатывающие инсулин и поддерживающие нормальный уровень сахара в крови.\n\nНеонатальный диабет — редкое состояние, обусловленное генетическими изменениями, которое проявляется в первые полгода жизни. Авторы считают, что работа может пролить свет на биологические процессы, связанные с диабетом 1 типа. Результаты опубликованы в журнале American Journal of Human Genetics. В сообщении не говорится о возможных методах лечения.",
-    "en": "Researchers from the University of Exeter and international partners have found genetic changes in two non-coding genes that caused autoimmune neonatal diabetes in 19 children. The team examined the complete DNA sequences of the patients using genome sequencing, according to a ScienceDaily report. The lead researcher, Elisa De Franco, an associate professor at the Exeter Medical School, said it is the first time DNA changes in genes that do not code for proteins have been shown to cause neonatal diabetes. She added that studying non-coding DNA could help families affected by rare diseases find answers.\n\nThe changes involve two genes, RNU4ATAC and RNU6ATAC, which produce functional RNA molecules rather than proteins. RNA helps regulate how active genes are and how genetic information is read.\n\nAnalysis of the children's samples showed that mutations in these two genes disturbed the normal work of about 800 other genes, many of them linked to the immune system. In autoimmune diabetes, the immune system mistakenly attacks the cells that produce insulin and help keep blood sugar at healthy levels.\n\nNeonatal diabetes is a rare condition caused by genetic changes and appears within the first six months of life. The authors said the work could shed new light on biological processes related to type 1 diabetes. The results were published in the American Journal of Human Genetics. The report does not describe possible treatments.",
-    "kk": "Эксетер университетінің зерттеушілері және олардың халықаралық әріптестері ақуыз кодтамайтын екі гендегі өзгерістерді анықтады, бұл өзгерістер 19 балада аутоиммунды неонаталдық диабетті туғызған. Науқастардың ДНҚ-сының толық тізбегі геномдық секвенирлеу арқылы зерттелген, бұл туралы ScienceDaily хабарлайды. Зерттеу жетекшісі, Эксетер медицина мектебінің доценті Элиса Де Франко ақуыз кодтамайтын гендердегі ДНҚ өзгерістерінің неонаталдық диабетті туғызатынын алғаш рет көрсеткенін айтты. Оның сөзінше, кодтамайтын ДНҚ-ны зерттеу сирек аурулармен бетпе-бет келген отбасыларға жауап табуға көмектесуі мүмкін.\n\nӨзгерістер RNU4ATAC және RNU6ATAC гендеріне қатысты; олар ақуыз емес, қызметтік РНҚ молекулаларын өндіреді. РНҚ гендердің белсенділігін реттеуге және генетикалық ақпараттың оқылу тәсіліне қатысады.\n\nҮлгілерді талдау көрсеткендей, осы екі геннің мутациясы шамамен 800 басқа гендің қалыпты жұмысын бұзған, олардың көбі иммундық жүйемен байланысты. Аутоиммунды диабетте иммундық жүйе инсулин өндіретін жасушаларға қате шабуыл жасайды, ал бұл жасушалар қан қантының қалыпты деңгейін сақтауға көмектеседі.\n\nНеонаталдық диабет — генетикалық өзгерістерден туындайтын сирек жағдай, ол өмірдің алғашқы алты айында пайда болады. Авторлардың айтуынша, жұмыс 1 типті диабетпен байланысты биологиялық процестерге жаңа мәлімет беруі мүмкін. Нәтижелер American Journal of Human Genetics журналында жарияланған. Хабарламада емдеу мүмкіндіктері туралы айтылмайды.",
-    "de": "Forschende der Universität Exeter und internationale Kollegen haben Veränderungen in zwei nicht kodierenden Genen entdeckt, die bei 19 Kindern einen autoimmunen neonatalen Diabetes ausgelöst haben. Die vollständigen DNA-Sequenzen der Patienten wurden per Genomsequenzierung untersucht, wie ScienceDaily berichtet. Die leitende Wissenschaftlerin Elisa De Franco, Dozentin an der Medizinischen Fakultät Exeter, sagte, dass DNA-Veränderungen in nicht proteinkodierenden Genen erstmals als Ursache eines neonatalen Diabetes nachgewiesen wurden. Sie fügte hinzu, dass die Untersuchung nicht kodierender DNA Familien mit seltenen Erkrankungen Antworten liefern könnte.\n\nBetroffen sind die Gene RNU4ATAC und RNU6ATAC, die funktionelle RNA-Moleküle statt Proteinen herstellen. RNA beeinflusst, wie stark Gene aktiv sind und wie genetische Informationen abgelesen werden.\n\nDie Analyse der Proben ergab, dass die Mutationen in diesen beiden Genen die normale Funktion von rund 800 weiteren Genen stören, viele davon mit dem Immunsystem verbunden. Bei autoimmunem Diabetes greift das Immunsystem irrtümlich die Zellen an, die Insulin bilden und den Blutzucker im gesunden Bereich halten.\n\nNeonataler Diabetes ist eine seltene, genetisch bedingte Erkrankung, die in den ersten sechs Lebensmonaten auftritt. Die Autoren betonen, dass die Arbeit neue Erkenntnisse über biologische Prozesse liefern kann, die mit Typ-1-Diabetes zusammenhängen. Die Studie erschien im American Journal of Human Genetics. Der Bericht geht nicht auf mögliche Behandlungen ein.",
-    "es": "Investigadores de la Universidad de Exeter y colegas internacionales hallaron cambios en dos genes no codificantes que causaron diabetes neonatal autoinmune en 19 niños. Analizaron la secuencia completa del ADN de los pacientes mediante secuenciación del genoma, según informa ScienceDaily. La responsable del estudio, Elisa De Franco, profesora asociada de la Facultad de Medicina de Exeter, afirmó que es la primera vez que se demuestra que cambios en el ADN de genes que no codifican proteínas pueden provocar diabetes neonatal. Añadió que estudiar el ADN no codificante podría ayudar a las familias con enfermedades raras a encontrar respuestas.\n\nLos genes implicados son RNU4ATAC y RNU6ATAC, que producen moléculas funcionales de ARN en lugar de proteínas. El ARN ayuda a regular la actividad de los genes y la forma en que se interpreta la información genética.\n\nEl análisis de las muestras reveló que las mutaciones en esos dos genes alteraron el funcionamiento normal de unos 800 genes más, muchos relacionados con el sistema inmunitario. En la diabetes autoinmune, el sistema inmunitario ataca por error las células que producen insulina y ayudan a mantener la glucosa en sangre en niveles saludables.\n\nLa diabetes neonatal es una afección rara causada por cambios genéticos que aparece durante los primeros seis meses de vida. Los autores señalaron que el trabajo podría aportar nuevos datos sobre procesos biológicos vinculados a la diabetes tipo 1. El estudio se publicó en American Journal of Human Genetics. El informe no describe posibles tratamientos."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Число детей с генетической причиной диабета",
-      "en": "Children with the identified genetic cause of diabetes",
-      "kk": "Диабеттің анықталған генетикалық себебі бар балалар саны",
-      "de": "Kinder mit der identifizierten genetischen Ursache des Diabetes",
-      "es": "Niños con la causa genética identificada de la diabetes"
-     },
-     "v": {
-      "ru": "19",
-      "en": "19",
-      "kk": "19",
-      "de": "19",
-      "es": "19"
-     }
-    },
-    {
-     "k": {
-      "ru": "Другие гены, работа которых нарушена мутациями в двух некодирующих генах",
-      "en": "Other genes whose function is disrupted by mutations in the two non-coding genes",
-      "kk": "Екі ақуыз кодтамайтын гендегі мутациялар бұзған басқа гендер саны",
-      "de": "Weitere Gene, deren Funktion durch Mutationen in den zwei nicht kodierenden Genen gestört ist",
-      "es": "Otros genes cuyo funcionamiento se altera por las mutaciones en los dos genes no codificantes"
-     },
-     "v": {
-      "ru": "около 800",
-      "en": "about 800",
-      "kk": "шамамен 800",
-      "de": "rund 800",
-      "es": "unos 800"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nm1rP29jPTU",
-   "cat": "research",
-   "stage": "report",
-   "date": "2026-12-21",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "В Западной Европе растёт бремя инвалидности от диабета при низкой физической активности",
-    "en": "Disability burden from diabetes rising in Western Europe with low physical activity",
-    "kk": "Батыс Еуропада диабеттен мүгедектiк жүгi төмен физикалық белсендiлiкпен бiрге өсуде",
-    "de": "Behinderungslast durch Diabetes steigt in Westeuropa bei geringer körperlicher Aktivität",
-    "es": "La carga de discapacidad por diabetes aumenta en Europa occidental con baja actividad física"
-   },
-   "text": {
-    "ru": "Данные показывают рост бремени инвалидности от диабета в Западной Европе на фоне низкой физической активности.",
-    "en": "Data show a growing disability burden from diabetes in Western Europe alongside low physical activity.",
-    "kk": "Деректер Батыс Еуропада диабеттен мүгедектiк жүгiнiң төмен физикалық белсендiлiкпен бiрге өсiп жатқанын көрсетедi.",
-    "de": "Daten zeigen eine wachsende Behinderungslast durch Diabetes in Westeuropa bei geringer körperlicher Aktivität.",
-    "es": "Los datos muestran una carga de discapacidad por diabetes creciente en Europa occidental junto con baja actividad física."
-   },
-   "url": "https://ua.news/ru/dovkolo-svitu/u-zakhidnii-evropi-zris-tiagar-invalidnosti-vid-diabetu-za-nizkoyi-aktivnosti-news-medical",
-   "src": "UA.NEWS",
-   "photoQuery": "blood glucose meter testing",
-   "photoTried": true,
-   "body": {
-    "ru": "Ученые из Италии изучили данные по 24 странам Западной Европы. Они выяснили, что с 1990 по 2023 год число лет жизни с инвалидностью, вызванной диабетом 2 типа на фоне низкой физической активности, увеличилось на 63,5%. За тот же период количество лет жизни, потерянных из-за преждевременной смерти, сократилось на 14,9%.\n\nСовокупный показатель DALY, то есть одного потерянного здорового года, который учитывает и раннюю смерть, и инвалидность, вырос на 18,6%: с 73,1 до 86,6 на 100 тысяч человек. В 2023 году инвалидность давала 59% всех потерянных здоровых лет против 43% в 1990-м. С поправкой на возраст показатель лет с инвалидностью прибавил 21,9%. У мужчин общий показатель вырос на 55,9% и достиг 78,7 на 100 тысяч. Самый высокий общий показатель в 2023 году зафиксирован в Португалии: 138 на 100 тысяч.\n\nРасчёты основаны на оценках Global Burden of Disease Study 2023, которые вели отдельно для мужчин и женщин. Старение населения объясняет лишь часть роста. Авторы предупредили, что снижение преждевременной смертности не обязательно говорит о росте активности: возможно, лучшее лечение диабета продлевает жизнь. Долгая жизнь с диабетом может означать больше лет с осложнениями и большую потребность в реабилитации.\n\nВ 2023 году около 8% потерь здоровья у мужчин и 13% у женщин, связанных с диабетом 2 типа, были связаны с низкой физической активностью. Авторы советуют при планировании профилактики учитывать местные потребности и различия между полами.",
-    "en": "Researchers from Italy analysed data from 24 Western European countries. They found that between 1990 and 2023, years lived with disability caused by type 2 diabetes linked to low physical activity rose by 63.5%. Over the same period, years of life lost to premature death fell by 14.9%.\n\nThe combined measure, DALYs (one lost healthy year, counting both premature death and disability), rose 18.6%, from 73.1 to 86.6 per 100,000 people. Disability accounted for 59% of all lost healthy years in 2023, up from 43% in 1990. Adjusted for age, the disability-years rate grew 21.9%. Among men, the total rate climbed 55.9% to 78.7 per 100,000. Portugal recorded the highest overall rate in 2023, at 138 per 100,000.\n\nThe analysis relied on Global Burden of Disease Study 2023 estimates, calculated separately for men and women. Population ageing explains only part of the increase. The authors cautioned that falling premature mortality does not necessarily mean people are more active; better diabetes treatment may be prolonging lives. A longer life with diabetes can also mean more years with complications and a greater need for rehabilitation.\n\nIn 2023, about 8% of health loss from type 2 diabetes among men and 13% among women was attributed to low physical activity. The authors suggested that prevention planning take local needs and differences between the sexes into account.",
-    "kk": "Италиялық зерттеушілер Батыс Еуропаның 24 елінің деректерін талдады. Олар 1990–2023 жылдар аралығында физикалық белсенділігі төмен 2 типті қант диабетіне байланысты мүгедектікпен өмір сүрген жылдардың саны 63,5%-ға өскенін анықтады. Сол кезеңде мерзімінен бұрын өлімнен жоғалған өмір жылдарының саны 14,9%-ға азайған.\n\nDALY көрсеткіші — ерте өлім мен мүгедектікті қоса санайтын бір жоғалған сау жыл — 18,6%-ға өсті: 100 мың адамға шаққанда 73,1-ден 86,6-ға дейін. 2023 жылы мүгедектік барлық жоғалған сау жылдың 59%-ын құрады, ал 1990 жылы бұл 43% еді. Жасқа түзету жасалғанда мүгедектікпен өмір сүру жылдарының көрсеткіші 21,9%-ға артты. Ерлерде жалпы көрсеткіш 55,9%-ға өсіп, 100 мың адамға 78,7-ге жетті. 2023 жылы ең жоғары жалпы көрсеткіш Португалияда тіркелді: 100 мың адамға 138.\n\nЗерттеу Global Burden of Disease Study 2023 бағалауларына сүйенді, оны ерлер мен әйелдер үшін бөлек есептеген. Халық қартаюы өсудің тек бір бөлігін түсіндіреді. Авторлар мерзімінен бұрынғы өлім төмендеуі міндетті түрде белсенділіктің артқанын білдірмейтінін ескертті: диабетті емдеудің жақсаруы өмірді ұзартуы мүмкін. Диабетпен ұзақ өмір сүру асқынулармен өтетін жылдардың көбейуін және реабилитацияға деген қажеттілікті арттыруы мүмкін.\n\n2023 жылы 2 типті диабетпен байланысты денсаулық шығынының шамамен 8%-ы ерлерде, 13%-ы әйелдерде төмен физикалық белсенділікпен байланыстырылды. Авторлар профилактиканы жоспарлағанда жергілікті қажеттіліктер мен жыныстар арасындағы айырмашылықтарды ескеруді ұсынды.",
-    "de": "Italienische Forschende haben Daten aus 24 Ländern Westeuropas ausgewertet. Zwischen 1990 und 2023 stieg die Zahl der Lebensjahre mit Behinderung infolge von Typ-2-Diabetes, der mit geringer körperlicher Aktivität zusammenhängt, um 63,5 %. Im selben Zeitraum sank die Zahl der durch vorzeitigen Tod verlorenen Lebensjahre um 14,9 %.\n\nDie Gesamtkennzahl DALY, also ein verlorenes gesundes Lebensjahr, das vorzeitige Todesfälle und Behinderung zusammenfasst, nahm um 18,6 % zu: von 73,1 auf 86,6 pro 100.000 Einwohner. Im Jahr 2023 machte Behinderung 59 % aller verlorenen gesunden Lebensjahre aus, 1990 waren es 43 %. Nach Altersbereinigung stieg die Kennzahl für Lebensjahre mit Behinderung um 21,9 %. Bei Männern kletterte die Gesamtkennzahl um 55,9 % auf 78,7 pro 100.000. Den höchsten Gesamtwert im Jahr 2023 verzeichnete Portugal mit 138 pro 100.000.\n\nDie Studie stützte sich auf Schätzungen der Global Burden of Disease Study 2023, die getrennt für Männer und Frauen berechnet wurden. Die Alterung der Bevölkerung erklärt nur einen Teil des Anstiegs. Die Autoren warnten, dass sinkende vorzeitige Sterblichkeit nicht zwingend auf mehr Bewegung hindeutet; eine bessere Diabetesbehandlung könnte das Leben verlängern. Ein längeres Leben mit Diabetes kann allerdings auch mehr Jahre mit Komplikationen und einen größeren Rehabilitationsbedarf bedeuten.\n\nIm Jahr 2023 wurden rund 8 % der gesundheitlichen Verluste durch Typ-2-Diabetes bei Männern und 13 % bei Frauen auf geringe körperliche Aktivität zurückgeführt. Die Autoren empfahlen, bei der Planung der Prävention lokale Bedürfnisse und Unterschiede zwischen den Geschlechtern zu berücksichtigen.",
-    "es": "Investigadores de Italia analizaron datos de 24 países de Europa Occidental. Entre 1990 y 2023, los años de vida con discapacidad causados por la diabetes tipo 2 asociada a la baja actividad física aumentaron un 63,5 %. En el mismo periodo, los años de vida perdidos por muerte prematura disminuyeron un 14,9 %.\n\nEl indicador combinado DALY, que equivale a un año saludable perdido y suma la muerte prematura y la discapacidad, subió un 18,6 %: de 73,1 a 86,6 por cada 100 000 habitantes. En 2023, la discapacidad representó el 59 % de todos los años saludables perdidos, frente al 43 % en 1990. Ajustado por edad, el indicador de años con discapacidad creció un 21,9 %. Entre los hombres, la cifra total aumentó un 55,9 %, hasta 78,7 por cada 100 000. Portugal registró el valor total más alto en 2023, con 138 por cada 100 000.\n\nEl estudio utilizó estimaciones del Global Burden of Disease Study 2023, calculadas por separado para hombres y mujeres. El envejecimiento de la población explica solo una parte del aumento. Los autores advirtieron de que una menor mortalidad prematura no implica necesariamente que la gente esté más activa, ya que una mejor atención a la diabetes podría estar prolongando la vida. Vivir más tiempo con diabetes puede significar, a su vez, más años con complicaciones y mayor necesidad de rehabilitación.\n\nEn 2023, alrededor del 8 % de la pérdida de salud por diabetes tipo 2 en hombres y del 13 % en mujeres se relacionó con la baja actividad física. Los autores recomendaron que la planificación de la prevención tenga en cuenta las necesidades locales y las diferencias entre sexos."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Рост лет жизни с инвалидностью от диабета 2 типа при низкой активности (1990–2023)",
-      "en": "Growth in years lived with disability from type 2 diabetes linked to low activity (1990–2023)",
-      "kk": "Төмен белсенділікпен байланысты 2 типті диабеттен мүгедектікпен өмір сүрген жылдардың өсуі (1990–2023)",
-      "de": "Zunahme der Lebensjahre mit Behinderung durch Typ-2-Diabetes bei geringer Aktivität (1990–2023)",
-      "es": "Aumento de los años de vida con discapacidad por diabetes tipo 2 asociada a la baja actividad (1990–2023)"
-     },
-     "v": {
-      "ru": "+63,5%",
-      "en": "+63.5%",
-      "kk": "+63,5%",
-      "de": "+63,5 %",
-      "es": "+63,5 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Снижение лет жизни, потерянных из-за преждевременной смерти (1990–2023)",
-      "en": "Decline in years of life lost to premature death (1990–2023)",
-      "kk": "Мерзімінен бұрынғы өлімнен жоғалған өмір жылдарының азаюы (1990–2023)",
-      "de": "Rückgang der durch vorzeitigen Tod verlorenen Lebensjahre (1990–2023)",
-      "es": "Descenso de los años de vida perdidos por muerte prematura (1990–2023)"
-     },
-     "v": {
-      "ru": "−14,9%",
-      "en": "−14.9%",
-      "kk": "−14,9%",
-      "de": "−14,9 %",
-      "es": "−14,9 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Доля инвалидности в общих потерянных здоровых годах (2023)",
-      "en": "Share of disability in total lost healthy years (2023)",
-      "kk": "Мүгедектіктің жалпы жоғалған сау жылдардағы үлесі (2023)",
-      "de": "Anteil der Behinderung an allen verlorenen gesunden Lebensjahren (2023)",
-      "es": "Peso de la discapacidad en el total de años saludables perdidos (2023)"
-     },
-     "v": {
-      "ru": "59% (в 1990 — 43%)",
-      "en": "59% (43% in 1990)",
-      "kk": "59% (1990 жылы — 43%)",
-      "de": "59 % (1990: 43 %)",
-      "es": "59 % (43 % en 1990)"
-     }
-    }
-   ]
-  },
-  {
-   "id": "naE4_b2M9NQ",
-   "cat": "access",
-   "stage": "report",
-   "date": "2026-12-21",
-   "added": "2026-12-22T09:00:10.803Z",
-   "title": {
-    "ru": "В Москве доля пациентов с диабетом, регулярно сдающих необходимые анализы, выросла до 90%",
-    "en": "In Moscow, share of diabetes patients regularly taking required tests rises to 90%",
-    "kk": "Мәскеуде диабетi бар науқастардың қажеттi талдауларды үнемi тапсыратын үлесi 90%-ға дейiн өстi",
-    "de": "In Moskau steigt der Anteil der Diabetiker, die regelmäßig notwendige Untersuchungen machen, auf 90 %",
-    "es": "En Moscú, la proporción de pacientes con diabetes que se hacen regularmente los análisis necesarios sube al 90 %"
-   },
-   "text": {
-    "ru": "Департамент здравоохранения Москвы сообщил, что доля пациентов с сахарным диабетом, регулярно сдающих необходимые анализы, достигла 90%.",
-    "en": "Moscow's health department reports that the share of diabetes patients who regularly take required tests has reached 90%.",
-    "kk": "Мәскеу денсаулық сақтау департаментi қант диабетi бар науқастардың қажеттi талдауларды үнемi тапсыратын үлесi 90%-ға жеткенiн хабарлады.",
-    "de": "Die Gesundheitsbehörde Moskaus meldet, dass der Anteil der Diabetiker, die notwendige Analysen regelmäßig durchführen lassen, 90 % erreicht hat.",
-    "es": "El departamento de salud de Moscú informa de que la proporción de pacientes con diabetes que se realizan regularmente los análisis necesarios ha alcanzado el 90 %."
-   },
-   "url": "https://www.mskagency.ru/materials/3580036",
-   "src": "Департамент здравоохранения Москвы",
-   "photoQuery": "blood test tubes laboratory",
-   "local": true,
-   "photo": {
-    "id": "u_egT3xtDu9DQ",
-    "url": "https://images.unsplash.com/photo-1579154341184-22069e4614d2?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NXx8Ymxvb2QlMjB0ZXN0JTIwdHViZXMlMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTc5MzAwMzd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "National Cancer Institute",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/clear-glass-test-tubes-egT3xtDu9DQ?utm_source=dia_news&utm_medium=referral",
-    "alt": "clear glass test tubes"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "В Москве за год число вызовов скорой помощи и госпитализаций, связанных с декомпенсацией сахарного диабета, уменьшилось на 10%. Эту цифру назвала заместитель мэра по социальному развитию Анастасия Ракова в итоговом интервью телеканалу «Москва 24».\n\nПо словам Раковой, этому помогло более внимательное проактивное наблюдение за людьми с хроническими заболеваниями. Теперь 90% пациентов с диабетом регулярно, на протяжении года, сдают необходимые анализы, тогда как раньше таких было менее 50%.\n\nЧиновница также назвала группы, которые раньше оставались вне поля зрения врачей: около 40 тысяч человек с сахарным диабетом не находились на диспансерном наблюдении, а 15 тысяч не получали никакой терапии. За тот же период приверженность непрерывному лечению, по её данным, выросла вдвое.\n\nЦифры прозвучали в интервью, а не в опубликованном исследовании, а связь с наблюдением является оценкой самой Раковой. В фрагменте материала, который удалось прочитать, не описаны дальнейшие шаги.",
-    "en": "Moscow recorded a 10% drop this year in ambulance calls and hospitalizations linked to decompensation of diabetes, according to Deputy Mayor for Social Development Anastasia Rakova. She shared the figure in a closing interview with the Moscow 24 television channel.\n\nRakova credited more attentive proactive monitoring of people with chronic diseases. She said 90% of patients with diabetes now regularly take the tests they need over the course of a year, compared with fewer than 50% previously.\n\nShe also described groups that had previously gone unmonitored: about 40,000 people with diabetes were not under dispensary follow-up, and 15,000 were not receiving any therapy. Over the same period, adherence to continuous treatment doubled, according to her figures.\n\nThe numbers were given in an interview rather than in a published study, and the link to monitoring is Rakova's own assessment. The part of the report I could read does not describe any next steps.",
-    "kk": "Мәскеуде биыл қант диабетінің декомпенсациясына байланысты жедел жәрдем шақыруы мен ауруханаға жатқызу саны 10%-ға азайған. Бұл деректі Әлеуметтік даму жөніндегі мэр орынбасары Анастасия Ракова «Москва 24» телеарнасына берген қорытынды сұхбатында айтты.\n\nРакованың айтуынша, бұған хроникалық аурулары бар адамдарды белсенді түрде көбірек бақылауға алу себеп болған. Қант диабеті бар пациенттердің 90%-ы қажетті талдауларды жыл бойы үнемі тапсырады, ал бұрын мұндай адамдар жартысынан азы болған.\n\nОл бұрын дәрігерлердің назарынан тыс қалған топтарды да атаған: қант диабеті бар шамамен 40 мың адам диспансерлік бақылауда болмаған, ал 15 мың адам ешқандай емдеу алмаған. Оның мәліметінше, осы кезеңде үздіксіз емдеуді сақтау дәрежесі екі есеге өскен.\n\nБұл көрсеткіштер ғылыми жарияланымнан емес, шенеунік сұхбатынан алынған, ал бақылаумен байланысты деген пікір — Ракованың өз бағасы. Оқуға болатын материал бөлігінде әрі қарайғы қадамдар сипатталмаған.",
-    "de": "In Moskau ist die Zahl der Krankenwagen-Einsätze und Klinikeinweisungen wegen einer Dekompensation des Diabetes in diesem Jahr um 10 Prozent gesunken. Diese Angabe machte die stellvertretende Bürgermeisterin für soziale Entwicklung, Anastasia Rakova, in einem Jahresabschlussinterview mit dem Fernsehsender „Moskwa 24“.\n\nRakova führt dies auf eine aufmerksamere, vorausschauende Betreuung von Menschen mit chronischen Erkrankungen zurück. Inzwischen lassen 90 Prozent der Patienten mit Diabetes die nötigen Analysen im Laufe eines Jahres regelmäßig machen; früher waren es weniger als 50 Prozent.\n\nSie nannte außerdem Gruppen, die bisher kaum erfasst wurden: Rund 40.000 Menschen mit Diabetes standen nicht unter ärztlicher Dauerbeobachtung, 15.000 erhielten keinerlei Therapie. Im gleichen Zeitraum habe sich die Treue zur kontinuierlichen Behandlung verdoppelt, so ihre Angaben.\n\nDie Zahlen stammen aus einem Interview und nicht aus einer veröffentlichten Studie; den Zusammenhang mit der Betreuung bewertet Rakova selbst. Im lesbaren Teil des Berichts werden keine weiteren Schritte beschrieben.",
-    "es": "En Moscú, el número de llamadas a ambulancias y de hospitalizaciones por descompensación de la diabetes bajó un 10% en el último año. La cifra la dio la vicealcaldesa de Desarrollo Social, Anastasia Rakova, en una entrevista de balance para el canal de televisión «Moskva 24».\n\nSegún Rakova, este descenso se debe a una vigilancia proactiva más atenta de las personas con enfermedades crónicas. Ahora, el 90% de los pacientes con diabetes se hace regularmente los análisis necesarios a lo largo del año, frente a menos del 50% antes.\n\nRakova también señaló a grupos que antes quedaban fuera del seguimiento: unas 40 000 personas con diabetes no estaban en seguimiento clínico de dispensario y 15 000 no recibían ningún tratamiento. Según sus datos, en el mismo periodo la adherencia al tratamiento continuo se duplicó.\n\nLas cifras proceden de una entrevista, no de un estudio publicado, y la relación con la vigilancia es una valoración de la propia Rakova. En la parte del informe que pudo leerse no se describen próximos pasos."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Доля пациентов с диабетом, регулярно сдающих необходимые анализы",
-      "en": "Share of diabetes patients who regularly take the required tests",
-      "kk": "Қажетті талдауларды үнемі тапсыратын қант диабеті бар пациенттердің үлесі",
-      "de": "Anteil der Diabetes-Patienten, die regelmäßig die nötigen Analysen machen",
-      "es": "Proporción de pacientes con diabetes que se hacen regularmente los análisis necesarios"
-     },
-     "v": {
-      "ru": "90% (раньше — менее 50%)",
-      "en": "90% (previously fewer than 50%)",
-      "kk": "90% (бұрын жартысынан азы)",
-      "de": "90 % (früher weniger als 50 %)",
-      "es": "90% (antes menos del 50%)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Вызовы скорой помощи и госпитализации из-за декомпенсации диабета",
-      "en": "Ambulance calls and hospitalizations for diabetes decompensation",
-      "kk": "Қант диабетінің декомпенсациясына байланысты жедел жәрдем шақырулары мен ауруханаға жатқызулар",
-      "de": "Krankenwagen-Einsätze und Klinikeinweisungen wegen Diabetes-Dekompensation",
-      "es": "Llamadas a ambulancias y hospitalizaciones por descompensación de la diabetes"
-     },
-     "v": {
-      "ru": "снижение на 10% за год",
-      "en": "10% decrease over the year",
-      "kk": "жыл ішінде 10%-ға азайған",
-      "de": "Rückgang um 10 % im Jahresvergleich",
-      "es": "descenso del 10% en el último año"
      }
     }
    ]
@@ -3067,6 +3102,42 @@ const DIA_NEWS={
   }
  ],
  "seen": [
+  "https://medvestnik.ru/content/news/amerikanskaya-diabeticheskaya-associaciya-predstavila-obnovlennye-standarty-pomoshi-pri-diabete.html",
+  "американская диабетическая ассоциация представила обновлённые стандарты помощи при диабете",
+  "american diabetes association presents updated diabetes care standards",
+  "https://vestivrn.ru/news/2026/12/23/v-voronezhskikh-shkolakh-vvedut-individualnoe-menyu/",
+  "в воронежских школьных столовых появится отдельное меню для детей с аллергией и сахарным диабетом",
+  "voronezh school canteens to offer separate menus for children with allergies and diabetes",
+  "https://www.sciencealert.com/intermittent-fasting-reversed-diabetes-in-mice-in-just-5-weeks",
+  "голодание с перерывами обратило диабет у мышей за 5 недель",
+  "intermittent fasting reversed diabetes in mice in five weeks",
+  "https://atvmedia.ru/news/health/82543",
+  "в ставрополе детям с диабетом начали устанавливать инсулиновые помпы",
+  "children with diabetes in stavropol begin receiving insulin pumps",
+  "https://www.mddionline.com/diabetes/new-medicare-proposal-explains-what-it-will-take-to-win-broader-cgm-coverage",
+  "почему medicare пока не готов покрывать cgm для всех",
+  "why medicare isn t ready to cover cgms for all",
+  "https://chesnok.media/2026/12/24/bolee-poloviny-vladimirskih-diabetikov-pokupajut-insulin-za-svoj-schet/",
+  "более половины владимирских диабетиков покупают инсулин за свой счёт",
+  "more than half of vladimir diabetes patients buy insulin at their own expense",
+  "https://bioengineer.org/dongguan-study-finds-low-combined-target-control-in-adults-with-diabetes/",
+  "исследование в дунгуане низкий показатель комплексного контроля у взрослых с диабетом",
+  "dongguan study finds low combined target control in adults with diabetes",
+  "https://bioengineer.org/saudi-regional-study-finds-shifting-public-medication-supply-led-by-diabetes-drugs/",
+  "региональное исследование в саудовской аравии структура государственных поставок лекарств смещается в сторону препаратов от диабета",
+  "saudi regional study finds public medication supply shifting toward diabetes drugs",
+  "https://gxpnews.net/2026/12/nmicz-endokrinologii-aprobiruet-novyj-metod-lecheniya-diabeticheskoj-polinejropatii/",
+  "нмиц эндокринологии апробирует новый метод лечения диабетической полинейропатии",
+  "endocrinology research center tests new treatment for diabetic polyneuropathy",
+  "https://azat.tv/ru/study-links-tree-nuts-to-reduced-type-2-diabetes-risk/",
+  "орехи и риск диабета что показал микробиом кишечника",
+  "nuts and diabetes risk what the gut microbiome study showed",
+  "https://newsroom24.ru/moskva/news/dengi/2026/news_391564/",
+  "врачи нижневартовска смогут дистанционно контролировать гипертонию и диабет",
+  "doctors in nizhnevartovsk can monitor hypertension and diabetes remotely",
+  "https://bioengineer.org/diabetes-burnout-scores-rise-across-ckm-stages-in-adults-with-type-2-diabetes/",
+  "показатели выгорания от диабета растут на всех стадиях ckm у взрослых с диабетом 2 типа",
+  "diabetes burnout scores rise across ckm stages in adults with type 2 diabetes",
   "https://theindianpractitioner.com/mediterranean-diet-with-exercise-cuts-type-2-diabetes-risk-by-31-six-year-trial-finds/",
   "средиземноморская диета с физическими упражнениями снижает риск диабета 2 типа на 31 шестилетнее исследование",
   "mediterranean diet with exercise cuts type 2 diabetes risk by 31 six year trial finds",
@@ -3118,7 +3189,7 @@ const DIA_NEWS={
   "https://www.breakthrought1d.org/news-and-updates/protect-insulin-you-make-after-diagnosis/",
   "можно ли защитить инсулин который организм ещё вырабатывает после диагноза диабета 1 типа",
   "can we protect the insulin you still make after a t1d diagnosis",
-  "https://rus.lsm.lv/statja/novosti/obschestvo/22.12.2026-vzroslym-pacientam-s-diabetom-1-go-tipa-budut-kompensirovat-75-stoimosti-datcikovov-gliukozy.a677289/",
+  "https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-pieaugusajiem-ar-1-tipa-diabetu-kompenses-75-no-glikozes-sensoru-summas.a677276/",
   "взрослым пациентам с диабетом 1 типа в латвии будут компенсировать 75 стоимости датчиков глюкозы",
   "adults with type 1 diabetes in latvia to get 75 of glucose sensor costs reimbursed",
   "http://ldpr.ru/event/darya-golubeva-detyam-s-diabetom-dolzhny-razreshit-sdavat-ekzameny-s-sensorami-monitoringa-glyukozy/",
@@ -3133,6 +3204,25 @@ const DIA_NEWS={
   "https://www.sciencealert.com/us-doctors-issue-new-guidelines-for-how-to-manage-diabetes-with-a-major-change-on-weight-loss-drugs",
   "в сша метформин перевели на третью линию лечения диабета 2 типа",
   "us moves metformin to third line treatment for type 2 diabetes",
+  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
+  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
+  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
+  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
+  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
+  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
+  "https://investors.vrtx.com/node/35101/pdf",
+  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
+  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
+  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
+  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
+  "islet transplants with tegoprubart all 12 participants are living without insulin",
+  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
+  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
+  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
+  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
+  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
+  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
+  "https://rus.lsm.lv/statja/novosti/obschestvo/22.12.2026-vzroslym-pacientam-s-diabetom-1-go-tipa-budut-kompensirovat-75-stoimosti-datcikovov-gliukozy.a677289/",
   "https://medicalxpress.com/news/2026-12-community-pharmacies-play-key-role.html",
   "аптеки в обществе могут играть ключевую роль в помощи при диабете показало исследование",
   "community pharmacies can play key role in diabetes care study shows",
@@ -3169,24 +3259,6 @@ const DIA_NEWS={
   "https://www.mskagency.ru/materials/3580036",
   "в москве доля пациентов с диабетом регулярно сдающих необходимые анализы выросла до 90",
   "in moscow share of diabetes patients regularly taking required tests rises to 90",
-  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
-  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
-  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
-  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
-  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
-  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
-  "https://investors.vrtx.com/node/35101/pdf",
-  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
-  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
-  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
-  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
-  "islet transplants with tegoprubart all 12 participants are living without insulin",
-  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
-  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
-  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
-  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
-  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
-  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://poisknews.ru/zdorove/lekarstvo-ot-diabeta-okazalos-sposobno-zashhishhat-ot-infarkta-i-insulta/",
   "препарат от диабета может защищать от инфаркта и инсульта",
   "diabetes drug may protect against heart attack and stroke",
@@ -4529,44 +4601,7 @@ const DIA_NEWS={
   "fatty liver and incident diabetes share metabolic profile in lean adults",
   "https://www.dtnext.in/news/tamilnadu/workplace-screening-detects-nearly-half-of-diabetes-hypertension-cases-in-tn-study-2",
   "скрининг на рабочих местах выявил почти половину случаев диабета и гипертонии в теннесси",
-  "workplace screening detects nearly half of diabetes and hypertension cases in tennessee",
-  "https://www.lada.kz/aktau_news/society/160713-diabet-v-mangistau-komu-dostupny-besplatnye-lekarstva-i-obsledovaniia.html",
-  "диабет в мангистау кому доступны бесплатные лекарства и обследования",
-  "diabetes in mangistau who can access free medicines and tests",
-  "https://www.vietnam.vn/ru/nhieu-hoat-dong-huong-ung-ngay-dai-thao-duong-the-gioi-14-11",
-  "во вьетнаме провели многочисленные мероприятия ко всемирному дню борьбы с диабетом",
-  "numerous events held in vietnam for world diabetes day",
-  "https://murmantv.ru/news-n-50781--akciya-diabet-%E2%80%94-ne-sahar-projdet-v-murmanske-13-noyabrya",
-  "акция диабет не сахар пройдет в мурманске 13 ноября",
-  "diabetes is not sugar campaign to be held in murmansk on november 13",
-  "https://ulanmedia.ru/news/2680374/",
-  "в бурятии фиксируют рост случаев детского диабета",
-  "rise in childhood diabetes cases recorded in buryatia",
-  "https://belta.by/special/society/view/ozhirenie-v-pubertatnyj-period-povyshaet-verojatnost-razvitija-saharnogo-diabeta-vtorogo-tipa-professor-810665-2026/",
-  "ожирение в пубертатном периоде повышает вероятность диабета второго типа отмечает профессор",
-  "obesity in puberty raises risk of type 2 diabetes professor says",
-  "https://www.nsk.om1.ru/news/zdorove/440744-bolee_14_tysjach_sluchaev_diabeta_vyjavili_v_novosibirskojj_oblasti/",
-  "в новосибирской области выявили более 14 тысяч случаев диабета",
-  "more than 14 000 diabetes cases identified in novosibirsk region",
-  "https://vsluh.ru/novosti/obshchestvo/tyumentsy-smogut-proveritsya-na-sakharnyy-diabet-v-torgovom-tsentre_431771/",
-  "тюменцы смогут провериться на сахарный диабет в торговом центре",
-  "residents of tyumen can get tested for diabetes at a shopping mall",
-  "https://bioengineer.org/ethiopian-hospital-study-evaluates-in-hospital-mortality-risk-in-diabetic-covid-19-patients/",
-  "исследование в эфиопской больнице оценило риск смертности в стационаре у пациентов с диабетом и covid 19",
-  "ethiopian hospital study assesses in hospital mortality risk in diabetic covid 19 patients",
-  "https://www.who.int/news-room/fact-sheets/detail/diabetes",
-  "всемирная организация здравоохранения диабет",
-  "world health organization diabetes",
-  "https://riabir.ru/493584/",
-  "6 миллионов человек в россии больны сахарным диабетом",
-  "6 million people in russia live with diabetes",
-  "https://kbrria.ru/obshchestvo/Bolee430deteysdiabetomob15espechilisistemamikontrolyaglyukozyv2026godu",
-  "более 430 детей с диабетом обеспечили системами контроля глюкозы в 2026 году",
-  "over 430 children with diabetes provided with glucose monitoring systems in 2026",
-  "https://novozybkov.su/%D1%83-%D0%BF%D1%8F%D1%82%D0%B8%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D0%B8-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%B2-%D0%B1%D1%80%D1%8F%D0%BD%D1%81%D0%BA%D0%BE%D0%B9-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8/",
-  "у пятидесяти детей в брянской области впервые диагностирован сахарный диабет",
-  "fifty children in bryansk region newly diagnosed with diabetes",
-  "https://k1news.ru/news/society/v-kostrome-sozdayut-sovremennyy-tsentr-dlya-lecheniya-diabeta/"
+  "workplace screening detects nearly half of diabetes and hypertension cases in tennessee"
  ],
  "stats": {
   "year": "2024–2025",
