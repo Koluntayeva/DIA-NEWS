@@ -7,8 +7,330 @@
    events[]: {name, start, end?, place?, url?}: the conference calendar. Empty hides it. */
 const DIA_NEWS={
  "demo": false,
- "updated": "2026-12-26T08:44:10.557Z",
+ "updated": "2026-12-27T08:55:02.208Z",
  "items": [
+  {
+   "id": "nUZSP29jPTU",
+   "cat": "cure",
+   "stage": "report",
+   "date": "2026-12-27",
+   "added": "2026-12-27T08:55:02.208Z",
+   "title": {
+    "ru": "«Это изменило мою жизнь»: пересадка клеток, которая «излечивает» диабет 1 типа",
+    "en": "'It's changed my life': the cell transplant that 'cures' type 1 diabetes",
+    "kk": "«Бұл менің өмірімді өзгертті»: 1-типті диабетті «емдейтін» жасуша трансплантациясы",
+    "de": "„Es hat mein Leben verändert“: Die Zelltransplantation, die Typ-1-Diabetes „heilt“",
+    "es": "«Ha cambiado mi vida»: el trasplante celular que «cura» la diabetes tipo 1"
+   },
+   "text": {
+    "ru": "Материал о пациентах, которым пересадили клетки для восстановления контроля над сахаром при диабете 1 типа. Подробности в исходном тексте ограничены.",
+    "en": "A report on patients who received cell transplants to restore control of blood sugar in type 1 diabetes. Details in the source are limited.",
+    "kk": "1-типті диабеті бар науқастерге қан қантын бақылауды қалпына келтіру үшін жасуша трансплантациясы жасалған туралы материал. Дереккөздегі мәліметтер шектеулі.",
+    "de": "Bericht über Patienten, denen Zellen transplantiert wurden, um die Blutzuckerkontrolle bei Typ-1-Diabetes wiederherzustellen. Details in der Quelle sind begrenzt.",
+    "es": "Informe sobre pacientes que recibieron trasplantes celulares para recuperar el control de la glucosa en la diabetes tipo 1. Los detalles de la fuente son limitados."
+   },
+   "url": "https://inews.co.uk/inews-lifestyle/changed-life-cell-transplant-cures-type-1-diabetes-4969008",
+   "src": "The i Paper",
+   "photoQuery": "pancreatic islets laboratory microscope",
+   "photo": {
+    "id": "u_JqfxntbYPms",
+    "url": "https://images.unsplash.com/photo-1758206523826-a65d4cf070aa?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTh8fHBhbmNyZWF0aWMlMjBpc2xldHMlMjBsYWJvcmF0b3J5JTIwbWljcm9zY29wZXxlbnwxfDB8fHwxNzk4MzYxNzAyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Navy Medicine",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/scientist-looks-through-a-microscope-in-a-laboratory-JqfxntbYPms?utm_source=dia_news&utm_medium=referral",
+    "alt": "Scientist looks through a microscope in a laboratory"
+   },
+   "photoV": 2,
+   "bodyTries": 1
+  },
+  {
+   "id": "nA1Mz9vYz01",
+   "cat": "research",
+   "stage": "early",
+   "date": "2026-12-26",
+   "added": "2026-12-27T08:55:02.208Z",
+   "title": {
+    "ru": "Имплант выводит лишний сахар из крови без инсулина: пока испытан только на мышах",
+    "en": "Implant removes excess sugar from blood without insulin; so far tested only in mice",
+    "kk": "Инсулинсіз қанның артық қантын шығаратын имплант: әзірге тек тышқандарда сыналған",
+    "de": "Implantat entfernt überschüssigen Zucker aus dem Blut ohne Insulin – bisher nur an Mäusen getestet",
+    "es": "Un implante elimina el exceso de azúcar de la sangre sin insulina; por ahora solo probado en ratones"
+   },
+   "text": {
+    "ru": "Исследователи разработали имплант, который способен снижать уровень глюкозы в крови без введения инсулина. Испытания пока проводились только на мышах.",
+    "en": "Researchers have developed an implant that can lower blood glucose without insulin injections. Testing so far has been limited to mice.",
+    "kk": "Зерттеушілер инсулин енгізусіз қан глюкозасын төмендете алатын импланттар жасады. Сынақтар әзірге тек тышқандарда жүргізілді.",
+    "de": "Forscher haben ein Implantat entwickelt, das den Blutzucker ohne Insulininjektionen senken kann. Bisher wurden Tests nur an Mäusen durchgeführt.",
+    "es": "Investigadores han desarrollado un implante capaz de reducir la glucosa en sangre sin inyecciones de insulina. Hasta ahora las pruebas se han realizado solo en ratones."
+   },
+   "url": "https://sm1.kz/ii-i-tehnologii/implant-ubiraet-lishnij-sahar-iz-krovi-bez-insulina-poka-ego-ispytali-tolko-na-myshah/",
+   "src": "SM1.KZ",
+   "photoQuery": "implantable medical device laboratory",
+   "photoTried": true,
+   "body": {
+    "ru": "Швейцарские исследователи создали электронный имплант, который снижает уровень сахара в крови без инсулина и других лекарств. Как сообщила Высшая техническая школа Цюриха 22 октября, работу опубликовали в журнале Science. Пока устройство проверяли только на мышах с диабетом 2 типа и ожирением: у них сахар вернулся к норме, а вес снизился.\n\nИмплант вводят под кожу. Внутри находится катализатор из пористого графита с мельчайшими частицами золота и платины: при слабом токе он превращает глюкозу в глюконат, который выводят почки. Обычный датчик глюкозы передаёт данные на смартфон; устройство включается при высоком сахаре и выключается, когда уровень приходит в норму. Батареи нет, энергия поступает по беспроводной связи. По размеру прибор сравнивают с небольшой флешкой.\n\nВ опытах на мышах повышенный сахар возвращался к норме примерно за час. Устройство включали ежедневно на 60 минут в течение шести недель, опасного падения сахара не заметили. Мыши теряли до 10% веса, хотя ели столько же. Полностью автоматический режим с датчиком и смартфоном проверяли 12 дней. Эндокринолог Дэвид Клонофф, не участвовавший в исследовании, отметил, что человек съедает около 250 граммов углеводов в день, а мышь около двух, поэтому человеку может понадобиться гораздо более крупный имплант или несколько. Главный вопрос — почки: примерно у каждого третьего взрослого с диабетом есть хроническая болезнь почек, и как имплант повлияет на них, неизвестно.\n\nСроков испытаний на людях разработчики не назвали; сначала устройство должны проверить на более крупных животных. Имплант создают для диабета 2 типа, и пока он не заменяет лечение: любые изменения в терапии нужно обсуждать с врачом.",
+    "en": "Swiss researchers have built an electronic implant that lowers blood sugar without insulin or other drugs. According to an October 22 announcement from ETH Zurich, the work was published in the journal Science. So far the device has only been tested in mice with type 2 diabetes and obesity, where blood sugar returned to normal and body weight fell.\n\nThe implant is placed under the skin. Inside is a catalyst made of porous graphite with tiny gold and platinum particles; under a weak current it converts glucose into gluconate, which the kidneys excrete. A standard glucose sensor sends readings to a smartphone; the device switches on when sugar is high and off once the level normalises. It has no battery and receives power wirelessly. It is compared in size to a small USB flash drive.\n\nIn the mouse experiments, elevated blood sugar returned to normal in about an hour. The device was switched on for 60 minutes daily over six weeks, and no dangerous drop in sugar was noticed. The mice lost up to 10% of their weight, even though they ate the same amount. A fully automatic mode, with a sensor and smartphone, was tested for 12 days. Endocrinologist David Clonoff, who did not take part in the study, pointed out that a person eats about 250 grams of carbohydrates a day, while a mouse eats about two, so a human may need a much larger implant or several. The main question is the kidneys: roughly one in three adults with diabetes has chronic kidney disease, and how the implant would affect them is unknown.\n\nThe developers have not named a timeline for human trials; the device must first be tested in larger animals. The implant is being developed for type 2 diabetes and does not replace treatment for now; any change in therapy should be discussed with a doctor.",
+    "kk": "Швейцарияда инсулинсіз және басқа дәрілерсіз қандағы қант деңгейін төмендететін электронды имплант жасалған. Цюрих жоғары техникалық мектебінің 22 қазандағы хабарламасына сәйкес, жұмыс Science журналында жарияланған. Әзірге құрылғы тек 2 типті диабеті және семіздігі бар тышқандарда сыналды: олардың қант деңгейі қалыпқа келіп, салмағы азайған.\n\nИмплант теріні астына енгізіледі. Ішінде кеуекті графит пен ұсақ алтын және платина бөлшектерінен тұратын катализатор бар; әлсіз токта ол глюкозаны глюконатқа айналдырады, оны бүйрек шығарады. Қарапайым глюкоза датчигі көрсеткіштерді смартфонға жібереді; қант жоғары болғанда құрылғы қосылып, деңгей қалыпқа келгенде өшеді. Батареясы жоқ, қуат сымсыз жолмен беріледі. Өлшемі шағын флешкаға ұқсас.\n\nТышқандарда жоғары қант шамамен бір сағатта қалыпқа оралған. Құрылғы алты апта бойы күн сайын 60 минут қосылып тұрды, қауіпті қант түсуі байқалмаған. Тышқандар бірдей мөлшерде жесе де, салмағының 10%-ға дейінін жоғалтқан. Датчигі мен смартфоны бар толық автоматты режим 12 күн сыналған. Зерттеуге қатыспаған эндокринолог Дэвид Клонофф адам күніне шамамен 250 грамм көмірсу жейтінін, ал тышқан шамамен екі жейтінін атап өтті, сондықтан адамға әлдеқайда үлкен имплант немесе бірнеше имплант қажет болуы мүмкін. Басты сұрақ — бүйрек: диабеті бар ересектердің шамамен үштен бірінде созылмалы бүйрек ауруы бар, ал имплантың олардың бүйрегіне қалай әсер ететіні белгісіз.\n\nӘзірлеушілер адамдарда сынақ мерзімін атамаған; алдымен құрылғыны ірі жануарларда тексеру керек. Имплант 2 типті диабетке арналып жасалып жатыр және әзірге емді алмастырмайды: емге қатысты кез келген өзгеріс дәрігермен талқылануы тиіс.",
+    "de": "Schweizer Forschende haben ein elektronisches Implantat entwickelt, das den Blutzucker ohne Insulin oder andere Medikamente senkt. Laut einer Mitteilung der ETH Zürich vom 22. Oktober wurde die Arbeit in der Zeitschrift Science veröffentlicht. Bisher wurde das Gerät nur an Mäusen mit Typ-2-Diabetes und Fettleibigkeit getestet; dort kehrte der Blutzucker zur Norm zurück und das Körpergewicht sank.\n\nDas Implantat wird unter die Haut gesetzt. Im Inneren befindet sich ein Katalysator aus porösem Graphit mit winzigen Gold- und Platinpartikeln; bei schwachem Strom wandelt er Glukose in Gluconat um, das die Nieren ausscheiden. Ein üblicher Glukosesensor übermittelt die Werte an ein Smartphone; das Gerät schaltet sich ein, wenn der Zucker zu hoch ist, und aus, sobald der Wert wieder normal ist. Eine Batterie gibt es nicht, die Energie kommt drahtlos. Die Größe wird mit einem kleinen USB-Stick verglichen.\n\nBei den Mäusen kehrte erhöhter Blutzucker innerhalb von etwa einer Stunde zur Norm zurück. Das Gerät wurde sechs Wochen lang täglich 60 Minuten eingeschaltet; gefährliche Zuckerabfälle wurden nicht bemerkt. Die Mäuse verloren bis zu 10 % ihres Gewichts, obwohl sie gleich viel fraßen. Ein vollautomatischer Modus mit Sensor und Smartphone wurde 12 Tage lang geprüft. Der Endokrinologe David Clonoff, der nicht an der Studie beteiligt war, weist darauf hin, dass ein Mensch täglich etwa 250 Gramm Kohlenhydrate isst, eine Maus etwa zwei; ein Mensch könnte deshalb ein deutlich größeres Implantat oder mehrere brauchen. Die Nieren sind eine zentrale offene Frage: Etwa jeder dritte Erwachsene mit Diabetes hat eine chronische Nierenerkrankung, wie sich das Implantat bei ihnen auswirkt, ist unbekannt.\n\nEinen Zeitplan für Tests am Menschen haben die Entwickler nicht genannt; zunächst soll das Gerät an größeren Tieren geprüft werden. Das Implantat ist für Typ-2-Diabetes gedacht und ersetzt die Behandlung derzeit nicht; Änderungen an der Therapie sollten mit einer Ärztin oder einem Arzt besprochen werden.",
+    "es": "Investigadores suizos han desarrollado un implante electrónico que reduce el azúcar en sangre sin insulina ni otros fármacos. Según un anuncio de la ETH de Zúrich del 22 de octubre, el trabajo se publicó en la revista Science. Hasta ahora el dispositivo solo se ha probado en ratones con diabetes tipo 2 y obesidad, en los que el azúcar volvió a niveles normales y bajó el peso corporal.\n\nEl implante se coloca bajo la piel. En su interior hay un catalizador de grafito poroso con diminutas partículas de oro y platino; con una corriente débil convierte la glucosa en gluconato, que los riñones eliminan. Un sensor de glucosa habitual envía los datos a un teléfono inteligente; el dispositivo se enciende cuando el azúcar está alta y se apaga cuando el nivel vuelve a la normalidad. No tiene batería y recibe energía de forma inalámbrica. Su tamaño se compara con el de una pequeña memoria USB.\n\nEn los ratones, el azúcar elevado volvió a la normalidad en unos sesenta minutos... en aproximadamente una hora. Se encendió 60 minutos al día durante seis semanas, sin caídas peligrosas de azúcar. Los ratones perdieron hasta un 10 % de su peso aunque comieron lo mismo. Un modo totalmente automático, con sensor y smartphone, se probó durante 12 días. El endocrinólogo David Clonoff, que no participó en el estudio, señala que una persona consume unos 250 gramos de carbohidratos al día frente a unos dos de un ratón, por lo que podría necesitar un implante mucho más grande o varios. Los riñones son una incógnita clave: aproximadamente uno de cada tres adultos con diabetes tiene enfermedad renal crónica, y se desconoce cómo afectaría el implante a estos pacientes.\n\nLos desarrolladores no han fijado plazos para ensayos en personas; antes debe probarse en animales más grandes. El implante está pensado para la diabetes tipo 2 y, por ahora, no sustituye al tratamiento: cualquier cambio en la terapia debe consultarse con un médico."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Срок возврата сахара к норме у мышей",
+      "en": "Time for mouse blood sugar to return to normal",
+      "kk": "Тышқандарда қант қалыпқа оралатын уақыт",
+      "de": "Zeit, bis der Blutzucker der Mäuse normal war",
+      "es": "Tiempo para que el azúcar de los ratones volviera a la normalidad"
+     },
+     "v": {
+      "ru": "примерно за час",
+      "en": "about one hour",
+      "kk": "шамамен бір сағат",
+      "de": "etwa eine Stunde",
+      "es": "aproximadamente una hora"
+     }
+    },
+    {
+     "k": {
+      "ru": "Максимальная потеря веса у мышей",
+      "en": "Maximum weight loss in mice",
+      "kk": "Тышқандардағы ең көп салмақ жоғалту",
+      "de": "Maximaler Gewichtsverlust der Mäuse",
+      "es": "Pérdida máxima de peso en ratones"
+     },
+     "v": {
+      "ru": "до 10%",
+      "en": "up to 10%",
+      "kk": "10%-ға дейін",
+      "de": "bis zu 10 %",
+      "es": "hasta un 10 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nTkE_b2M9NQ",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-26",
+   "added": "2026-12-27T08:55:02.208Z",
+   "title": {
+    "ru": "Ограничение времени приёма пищи может умеренно улучшить контроль глюкозы при диабете 2 типа: исследование",
+    "en": "Time-restricted eating may modestly improve glycemic control in type 2 diabetes: study",
+    "kk": "Тамақ ішу уақытын шектеу 2-типті диабетте қант деңгейін аз ғана жақсартуы мүмкін: зерттеу",
+    "de": "Zeitlich begrenztes Essen kann die Blutzuckerkontrolle bei Typ-2-Diabetes leicht verbessern: Studie",
+    "es": "La alimentación con horario restringido podría mejorar modestamente el control glucémico en la diabetes tipo 2: estudio"
+   },
+   "text": {
+    "ru": "Новое исследование указывает на умеренное улучшение гликемического контроля у людей с диабетом 2 типа при питании в ограниченном временном окне.",
+    "en": "A new study indicates a modest improvement in glycemic control in people with type 2 diabetes who eat within a restricted time window.",
+    "kk": "Жаңа зерттеу 2-типті диабеті бар адамдар тамақты белгілі бір уақыт аралығында ішкенде гликемиялық бақылаудың аз ғана жақсаратынын көрсетеді.",
+    "de": "Eine neue Studie zeigt eine moderate Verbesserung der glykämischen Kontrolle bei Menschen mit Typ-2-Diabetes, die innerhalb eines begrenzten Zeitfensters essen.",
+    "es": "Un nuevo estudio indica una mejora moderada del control glucémico en personas con diabetes tipo 2 que comen dentro de una ventana horaria restringida."
+   },
+   "url": "https://medicaldialogues.in/diabetes-endocrinology/news/time-restricted-eating-may-modestly-improve-glycemic-control-in-type-2-diabetes-study-184790",
+   "src": "Medical Dialogues",
+   "photoQuery": "clock and healthy meal plate",
+   "photo": {
+    "id": "u_laZqmDV5UJE",
+    "url": "https://images.unsplash.com/photo-1631709497515-8c71f07630e9?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8Y2xvY2slMjBhbmQlMjBoZWFsdGh5JTIwbWVhbCUyMHBsYXRlfGVufDF8MHx8fDE3OTgzNjE3MDh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Kirill Tonkikh",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-clock-surrounded-by-vegetables-and-a-knife-laZqmDV5UJE?utm_source=dia_news&utm_medium=referral",
+    "alt": "a clock surrounded by vegetables and a knife"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Новый метаанализ, опубликованный в журнале Frontiers in Nutrition, показывает, что ограничение времени приёма пищи (TRE), при котором ежедневное питание укладывается в определённый промежуток времени, может принести умеренную пользу людям с диабетом 2 типа. О работе 26 декабря 2026 года сообщило издание Medical Dialogues. Авторы исследования — Ли, Сюэ, Вонг и Ху.\n\nИсследователи объединили данные работ, найденных в PubMed, Embase, Web of Science и Cochrane Library, с начала работы каждой базы до мая 2026 года. Совокупный анализ связал TRE со снижением HbA1c на −0,46% (95% ДИ от −0,91 до −0,00; p = 0,048). Окружность талии, показатель центрального ожирения, также уменьшилась: стандартизованная разница средних составила −0,55 (95% ДИ от −1,09 до −0,02; p = 0,042).\n\nАнализ также оценивал показатели липидов, другие антропометрические и метаболические параметры, а также результаты, связанные со сном.\n\nАвторы указывают на ограничения. Результаты отличаются очень высокой статистической гетерогенностью, в исследованиях мало участников, объединённые оценки неустойчивы, а уровень достоверности по GRADE низкий или умеренный. Поэтому, по их словам, имеющихся данных недостаточно для однозначной клинической рекомендации.\n\nАвторы называют TRE простым диетическим подходом, который может помочь улучшить HbA1c и показатели окружности талии, однако выводы остаются предварительными, и для их подтверждения нужны дополнительные исследования.",
+    "en": "A new meta-analysis published in the journal Frontiers in Nutrition suggests that time-restricted eating (TRE), which confines daily food intake to a set time window, may bring modest benefits for people with type 2 diabetes. Medical Dialogues reported on the study on 26 December 2026. The paper is authored by Li, Xue, Wong and Hou.\n\nThe researchers pooled data from studies found in PubMed, Embase, Web of Science and the Cochrane Library, searching from the start of each database until May 2026. Their combined analysis linked TRE to a reduction in HbA1c of −0.46% (95% CI −0.91 to −0.00; p = 0.048). Waist circumference, a marker of central fat, also decreased, with a standardized mean difference of −0.55 (95% CI −1.09 to −0.02; p = 0.042).\n\nThe analysis also examined blood lipids, other body measurements, metabolic indicators and sleep-related outcomes.\n\nThe authors note several limitations. The results show very high statistical heterogeneity, small sample sizes, fragile pooled estimates and low-to-moderate GRADE certainty. For this reason, they say the current evidence does not support a definitive clinical recommendation.\n\nThe authors describe TRE as a simple dietary approach that could help improve HbA1c and waist measures, but the findings remain preliminary, and further research is needed to confirm them.",
+    "kk": "Frontiers in Nutrition журналында жарияланған жаңа метаталдау талдауы уақыт шегіндегі тамақтану (TRE) — күнделікті тамақты белгілі бір уақыт аралығына шоғырландыру — 2-типті қант диабеті бар адамдарға шамалы пайда әкелуі мүмкін екенін көрсетеді. Бұл зерттеу туралы Medical Dialogues басылымы 2026 жылдың 26 желтоқсанында хабарлады. Мақаланың авторлары — Ли, Сюэ, Вонг және Ху.\n\nЗерттеушілер PubMed, Embase, Web of Science және Cochrane Library деректер қорларындағы жұмыстардың деректерін біріктірді; іздеу әр базаның басынан 2026 жылдың мамырына дейін жүргізілді. Жиынтық талдау TRE-ні HbA1c деңгейінің −0,46% төмендеуімен байланыстырды (95% СI −0,91-ден −0,00-ге дейін; p = 0,048). Орталық майдың көрсеткіші саналатын бел айналымы да азайды: стандартталған орташа айырма −0,55 (95% СI −1,09-дан −0,02-ге дейін; p = 0,042).\n\nТалдауда липидтер деңгейі, басқа дене өлшемдері, метаболикалық көрсеткіштер және ұйқыға байланысты нәтижелер де қаралды.\n\nАвторлар бірнеше шектеуді атап өтеді. Нәтижелердің статистикалық гетерогенділігі өте жоғары, зерттеулердегі қатысушылар саны аз, біріктірілген бағалаулар тұрақсыз, ал GRADE сенімділігі төмен немесе орташа. Сондықтан олар қазіргі дәлелдердің нақты клиникалық ұсынысқа жеткіліксіз екенін айтады.\n\nАвторлар TRE-ні HbA1c мен бел өлшемдерін жақсартуға көмектесуі мүмкін қарапайым тамақтану тәсілі деп сипаттайды, бірақ қорытындылар әлі алдын ала және оларды растау үшін қосымша зерттеулер қажет.",
+    "de": "Eine neue Metaanalyse im Fachjournal Frontiers in Nutrition legt nahe, dass zeitlich begrenztes Essen (Time-Restricted Eating, TRE), bei dem die tägliche Nahrungsaufnahme auf ein festes Zeitfenster beschränkt wird, bei Menschen mit Typ-2-Diabetes moderate Vorteile bringen kann. Medical Dialogues berichtete am 26. Dezember 2026 darüber. Die Autoren sind Li, Xue, Wong und Hou.\n\nDie Forschenden fassten Daten aus Studien zusammen, die in PubMed, Embase, Web of Science und der Cochrane Library gefunden wurden; die Suche reichte vom Beginn der jeweiligen Datenbank bis Mai 2026. Die gepoolte Analyse verband TRE mit einer Senkung des HbA1c-Werts um −0,46 % (95-%-KI −0,91 bis −0,00; p = 0,048). Auch der Taillenumfang, ein Maß für Bauchfett, nahm ab: standardisierte Mittelwertdifferenz −0,55 (95-%-KI −1,09 bis −0,02; p = 0,042).\n\nDie Analyse betrachtete außerdem Blutfette, weitere Körpermaße, metabolische Indikatoren und schlafbezogene Ergebnisse.\n\nDie Autoren nennen Einschränkungen: Die Ergebnisse zeigen eine sehr hohe statistische Heterogenität, die Studien sind klein, die gepoolten Schätzwerte sind wenig stabil und die GRADE-Sicherheit ist niedrig bis moderat. Deshalb stütze die aktuelle Evidenz keine eindeutige klinische Empfehlung.\n\nDie Autoren beschreiben TRE als einfachen Ernährungsansatz, der HbA1c und Taillenmaße verbessern könnte. Die Befunde bleiben jedoch vorläufig; weitere Forschung ist nötig, um sie zu bestätigen.",
+    "es": "Un nuevo metaanálisis publicado en la revista Frontiers in Nutrition sugiere que la alimentación con restricción horaria (TRE, por sus siglas en inglés), que limita la ingesta diaria a una franja de tiempo determinada, podría aportar mejoras modestas a personas con diabetes tipo 2. Medical Dialogues informó sobre el estudio el 26 de diciembre de 2026. Los autores son Li, Xue, Wong y Hou.\n\nLos investigadores reunieron datos de estudios localizados en PubMed, Embase, Web of Science y la Cochrane Library, con búsquedas desde el inicio de cada base hasta mayo de 2026. El análisis combinado asoció la TRE con una reducción de la HbA1c de −0,46 % (IC del 95 %: −0,91 a −0,00; p = 0,048). La circunferencia de la cintura, indicador de grasa abdominal, también disminuyó: diferencia de medias estandarizada de −0,55 (IC del 95 %: −1,09 a −0,02; p = 0,042).\n\nEl análisis también examinó los lípidos en sangre, otras medidas corporales, indicadores metabólicos y resultados relacionados con el sueño.\n\nLos autores señalan limitaciones: la heterogeneidad estadística es muy alta, los tamaños muestrales son pequeños, las estimaciones combinadas son frágiles y la certeza según GRADE es baja o moderada. Por ello, afirman que la evidencia actual no respalda una recomendación clínica definitiva.\n\nLos autores describen la TRE como un enfoque dietético sencillo que podría ayudar a mejorar la HbA1c y las medidas de cintura, pero los hallazgos siguen siendo preliminares y se necesita más investigación para confirmarlos."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Снижение HbA1c (объединённая оценка)",
+      "en": "HbA1c reduction (pooled estimate)",
+      "kk": "HbA1c төмендеуі (біріктірілген бағалау)",
+      "de": "HbA1c-Senkung (gepoolte Schätzung)",
+      "es": "Reducción de HbA1c (estimación combinada)"
+     },
+     "v": {
+      "ru": "−0,46% (95% ДИ от −0,91 до −0,00; p = 0,048)",
+      "en": "−0.46% (95% CI −0.91 to −0.00; p = 0.048)",
+      "kk": "−0,46% (95% СI −0,91-ден −0,00-ге дейін; p = 0,048)",
+      "de": "−0,46 % (95-%-KI −0,91 bis −0,00; p = 0,048)",
+      "es": "−0,46 % (IC del 95 %: −0,91 a −0,00; p = 0,048)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Окружность талии (стандартизованная разница средних)",
+      "en": "Waist circumference (standardized mean difference)",
+      "kk": "Бел айналымы (стандартталған орташа айырма)",
+      "de": "Taillenumfang (standardisierte Mittelwertdifferenz)",
+      "es": "Circunferencia de la cintura (diferencia de medias estandarizada)"
+     },
+     "v": {
+      "ru": "−0,55 (95% ДИ от −1,09 до −0,02; p = 0,042)",
+      "en": "−0.55 (95% CI −1.09 to −0.02; p = 0.042)",
+      "kk": "−0,55 (95% СI −1,09-дан −0,02-ге дейін; p = 0,042)",
+      "de": "−0,55 (95-%-KI −1,09 bis −0,02; p = 0,042)",
+      "es": "−0,55 (IC del 95 %: −1,09 a −0,02; p = 0,042)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nb3c_b2M9NQ",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-26",
+   "added": "2026-12-27T08:55:02.208Z",
+   "title": {
+    "ru": "Помощь навигатора по диабету из числа непрофессионалов не повышает использование современных технологий лечения",
+    "en": "Use of a lay diabetes navigator does not improve use of advanced diabetes technologies",
+    "kk": "Мамандығы жоқ диабет навигаторының көмегі заманауи технологияларды қолдануды арттырмайды",
+    "de": "Der Einsatz eines Laien-Diabetes-Navigators verbessert die Nutzung moderner Diabetestechnologien nicht",
+    "es": "El uso de un navegador laico para la diabetes no mejora el uso de tecnologías avanzadas para la diabetes"
+   },
+   "text": {
+    "ru": "Исследование показало, что участие лайк-навигатора без медицинского образования не увеличивает применение продвинутых диабетических технологий, например систем непрерывного мониторинга глюкозы.",
+    "en": "A study found that a lay navigator without medical training does not increase use of advanced diabetes technologies such as continuous glucose monitoring.",
+    "kk": "Зерттеу медициналық білімі жоқ навигатордың көмегі непрерывті глюкозаны мониторингтеу сияқты заманауи диабет технологияларын қолдануды арттырмайтынын көрсетті.",
+    "de": "Eine Studie ergab, dass ein Laien-Navigator ohne medizinische Ausbildung die Nutzung fortgeschrittener Diabetestechnologien wie der kontinuierlichen Glukosemessung nicht erhöht.",
+    "es": "Un estudio encontró que un navegador laico sin formación médica no aumenta el uso de tecnologías avanzadas para la diabetes, como la monitorización continua de glucosa."
+   },
+   "url": "https://www.2minutemedicine.com/use-of-a-lay-diabetes-navigator-does-not-improve-use-of-advanced-diabetes-technologies/",
+   "src": "2 Minute Medicine",
+   "photoQuery": "continuous glucose monitor sensor",
+   "photo": {
+    "id": "u_j5GW3hDAKPI",
+    "url": "https://images.unsplash.com/photo-1683639803797-caff1854d50d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OHx8Y29udGludW91cyUyMGdsdWNvc2UlMjBtb25pdG9yJTIwc2Vuc29yfGVufDF8MHx8fDE3OTgzNjE3MTF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-person-looking-at-blood-glucose-results-j5GW3hDAKPI?utm_source=dia_news&utm_medium=referral",
+    "alt": "a person looking at blood glucose results"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "В рандомизированном клиническом исследовании IMPACT, опубликованном в JAMA Network Open 1 декабря 2026 года, проверяли, может ли навигатор без медицинского образования помочь людям с диабетом 1 типа начать пользоваться современными технологиями лечения. Краткое изложение исследования 26 декабря 2026 года опубликовал сайт 2 Minute Medicine.\n\nВ исследование вошли 74 ребенка и 74 взрослых с диабетом 1 типа. Участников случайным образом распределили либо в группу с навигатором, либо в группу обычной помощи. К современным технологиям относятся датчики непрерывного мониторинга глюкозы и инсулиновые помпы.\n\nУлучшение использования этих технологий отметили у 64,4% участников группы с навигатором и у 53,3% в группе обычной помощи. Разница оказалась статистически незначимой (p=0,14).\n\nДополнительные результаты: участники, которые раньше не пользовались технологиями, чаще начинали их применять (отношение шансов 2,23; 95% ДИ 1,01–4,92; P=0,048), а более высокий исходный уровень HbA1c был связан с меньшей вероятностью улучшения (ОШ 0,77; 95% ДИ 0,61–0,96; P=0,02).\n\nАвторы делают вывод, что разговор о таких технологиях стоит начинать раньше, желательно ближе к моменту постановки диагноза. Краткое изложение не перечисляет других ограничений исследования.",
+    "en": "A randomized clinical trial called IMPACT, published in JAMA Network Open on December 1, 2026, examined whether a diabetes navigator without medical training could help people with type 1 diabetes start using advanced treatment technologies. 2 Minute Medicine published a summary of the study on December 26, 2026.\n\nThe trial included 74 children and 74 adults with type 1 diabetes. Participants were randomly assigned either to a group with the navigator or to a group receiving usual care. Advanced technologies include continuous glucose monitors and insulin pumps.\n\nImproved use of these technologies was seen in 64.4% of participants in the navigator group and 53.3% in the usual-care group. The difference was not statistically significant (p=0.14).\n\nAmong other findings, participants who were new to the technology were more likely to start using it (odds ratio 2.23; 95% CI 1.01–4.92; P=0.048), while a higher baseline HbA1c was linked to a lower chance of improvement (OR 0.77; 95% CI 0.61–0.96; P=0.02).\n\nThe authors conclude that conversations about these technologies should begin early, ideally closer to the time of diagnosis. The summary does not list other limitations of the study.",
+    "kk": "JAMA Network Open журналында 2026 жылдың 1 желтоқсанында жарияланған IMPACT деп аталатын рандомизирленген клиникалық зерттеуде медициналық білімі жоқ диабет навигаторы 1 типті диабеті бар адамдарға заманауи емдеу технологияларын бастауға көмектесе ала ма, соны тексерді. 2 Minute Medicine сайты зерттеудің қысқаша мазмұнын 2026 жылдың 26 желтоқсанында жариялады.\n\nЗерттеуге 1 типті диабеті бар 74 бала мен 74 ересек қатысты. Қатысушылар кездейсоқ түрде навигаторы бар топқа немесе әдеттегі көмек алатын топқа бөлінді. Заманауи технологияларға үздіксіз глюкозаны бақылау датчиктері мен инсулин помпалары жатады.\n\nОсы технологияларды пайдалануды жақсартқанын навигатор тобында қатысушылардың 64,4%, әдеттегі көмек тобында 53,3% көрсетті. Айырмашылық статистикалық маңызды емес болды (p=0,14).\n\nҚосымша нәтижелер: бұрын технологияны қолданбаған қатысушылар оны бастауға жиірек бейім болды (шансты қатынас 2,23; 95% СА 1,01–4,92; P=0,048), ал бастапқы HbA1c деңгейі жоғары болған сайын жақсару ықтималдығы төмендеді (ШҚ 0,77; 95% СА 0,61–0,96; P=0,02).\n\nАвторлар бұл технологиялар туралы әңгімені ерте, диагноз қойылғанға жақын уақытта бастау қажет деп санайды. Қысқаша мазмұнда зерттеудің басқа шектеулері көрсетілмеген.",
+    "de": "In der randomisierten klinischen Studie IMPACT, die am 1. Dezember 2026 in JAMA Network Open veröffentlicht wurde, prüften Forschende, ob ein Diabetes-Navigator ohne medizinische Ausbildung Menschen mit Typ-1-Diabetes dabei helfen kann, moderne Behandlungstechnologien zu nutzen. Eine Zusammenfassung der Studie veröffentlichte 2 Minute Medicine am 26. Dezember 2026.\n\nAn der Studie nahmen 74 Kinder und 74 Erwachsene mit Typ-1-Diabetes teil. Sie wurden zufällig entweder der Navigator-Gruppe oder der Gruppe mit üblicher Versorgung zugeteilt. Zu den fortschrittlichen Technologien zählen kontinuierliche Glukosemessgeräte und Insulinpumpen.\n\nEine verbesserte Nutzung dieser Technologien zeigten 64,4 % der Teilnehmenden in der Navigator-Gruppe, verglichen mit 53,3 % in der Gruppe mit üblicher Versorgung. Der Unterschied war statistisch nicht signifikant (p=0,14).\n\nUnter den weiteren Ergebnissen war die Wahrscheinlichkeit einer Nutzungsverbesserung bei Teilnehmenden, die bisher keine Technologie verwendeten, höher (Odds Ratio 2,23; 95-%-KI 1,01–4,92; P=0,048). Ein höherer HbA1c-Ausgangswert ging dagegen mit einer geringeren Chance auf Verbesserung einher (OR 0,77; 95-%-KI 0,61–0,96; P=0,02).\n\nDie Autorinnen und Autoren schlussfolgern, dass Gespräche über diese Technologien früh beginnen sollten, idealerweise näher am Zeitpunkt der Diagnose. Die Zusammenfassung nennt keine weiteren Einschränkungen der Studie.",
+    "es": "En el ensayo clínico aleatorizado IMPACT, publicado en JAMA Network Open el 1 de diciembre de 2026, se evaluó si un navegador de diabetes sin formación médica podía ayudar a personas con diabetes tipo 1 a empezar a usar tecnologías avanzadas de tratamiento. 2 Minute Medicine publicó un resumen del estudio el 26 de diciembre de 2026.\n\nEn el estudio participaron 74 niños y 74 adultos con diabetes tipo 1, asignados al azar al grupo con navegador o al grupo de atención habitual. Entre las tecnologías avanzadas figuran los sistemas de monitoreo continuo de glucosa y las bombas de insulina.\n\nUna mejor utilización de estas tecnologías se observó en el 64,4 % de los participantes del grupo con navegador, frente al 53,3 % del grupo de atención habitual. La diferencia no fue estadísticamente significativa (p=0,14).\n\nEntre otros resultados, los participantes que aún no usaban estas tecnologías tuvieron más probabilidades de empezar a hacerlo (odds ratio 2,23; IC 95 % 1,01–4,92; P=0,048), mientras que una HbA1c basal más alta se asoció con una menor probabilidad de mejora (OR 0,77; IC 95 % 0,61–0,96; P=0,02).\n\nLos autores concluyen que las conversaciones sobre estas tecnologías deberían comenzar pronto, idealmente cerca del momento del diagnóstico. El resumen no menciona otras limitaciones del estudio."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники с навигатором и группа обычной помощи (улучшение использования технологий)",
+      "en": "Navigator group vs usual-care group (improved technology use)",
+      "kk": "Навигатор тобы мен әдеттегі көмек тобы (технологияны пайдаланудың жақсаруы)",
+      "de": "Navigator-Gruppe vs. Gruppe mit üblicher Versorgung (verbesserte Technologienutzung)",
+      "es": "Grupo con navegador vs. atención habitual (mejora en el uso de tecnologías)"
+     },
+     "v": {
+      "ru": "64,4% против 53,3%; p=0,14 (не статистически значимо)",
+      "en": "64.4% vs 53.3%; p=0.14 (not statistically significant)",
+      "kk": "64,4% қарсы 53,3%; p=0,14 (статистикалық маңызды емес)",
+      "de": "64,4 % vs. 53,3 %; p=0,14 (nicht statistisch signifikant)",
+      "es": "64,4 % frente a 53,3 %; p=0,14 (no estadísticamente significativo)"
+     }
+    },
+    {
+     "k": {
+      "ru": "Участники исследования",
+      "en": "Study participants",
+      "kk": "Зерттеу қатысушылары",
+      "de": "Studienteilnehmende",
+      "es": "Participantes del estudio"
+     },
+     "v": {
+      "ru": "74 ребенка и 74 взрослых с диабетом 1 типа",
+      "en": "74 children and 74 adults with type 1 diabetes",
+      "kk": "1 типті диабеті бар 74 бала мен 74 ересек",
+      "de": "74 Kinder und 74 Erwachsene mit Typ-1-Diabetes",
+      "es": "74 niños y 74 adultos con diabetes tipo 1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ntkSj9vYz01",
+   "cat": "devices",
+   "stage": "report",
+   "date": "2026-12-26",
+   "added": "2026-12-27T08:55:02.208Z",
+   "title": {
+    "ru": "Почему использование автоматизированной доставки инсулина различается между клиниками?",
+    "en": "Why does automated insulin delivery use vary by clinic?",
+    "kk": "Неліктен автоматтандырылған инсулин жеткізуді қолдану клиникадан клиникаға әртүрлі?",
+    "de": "Warum variiert die Nutzung automatisierter Insulinabgabe je nach Klinik?",
+    "es": "¿Por qué varía el uso de la administración automatizada de insulina según la clínica?"
+   },
+   "text": {
+    "ru": "Материал рассматривает, почему клиники различаются по частоте назначения систем автоматизированной доставки инсулина.",
+    "en": "An article examines why clinics differ in how often they use automated insulin delivery systems.",
+    "kk": "Мақалада клиникалардың автоматтандырылған инсулин жеткізу жүйелерін тағайындау жиілігі неге әртүрлі екені қарастырылған.",
+    "de": "Ein Artikel untersucht, warum Kliniken sich darin unterscheiden, wie häufig sie automatisierte Insulinabgabesysteme einsetzen.",
+    "es": "Un artículo analiza por qué las clínicas difieren en la frecuencia con la que usan sistemas automatizados de administración de insulina."
+   },
+   "url": "https://www.diabetesincontrol.com/pediatric-automated-insulin-delivery-disparities/",
+   "src": "Diabetes In Control",
+   "photoQuery": "insulin pump device",
+   "photo": {
+    "id": "u_0rXHOonM9Ug",
+    "url": "https://images.unsplash.com/photo-1683027611367-055941a0380d?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8aW5zdWxpbiUyMHB1bXAlMjBkZXZpY2V8ZW58MXwwfHx8MTc5ODM2MTcxNHww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-person-holding-an-insulin-injection-0rXHOonM9Ug?utm_source=dia_news&utm_medium=referral",
+    "alt": "a person holding an insulin injection"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Исследовательское письмо, опубликованное онлайн 17 декабря 2026 года в журнале Diabetes, Obesity and Metabolism, сообщает, что различия между детскими центрами диабета в Италии объясняют значительную часть географических колебаний использования автоматизированной доставки инсулина (AID) у детей с диабетом 1 типа. Работу возглавил Андреа Энцо Скарамуцца с коллегами при участии Группы по изучению диабета Итальянского общества детской эндокринологии и диабета.\n\nПоскольку анализ опирался на общие показатели каждого центра, он не может показать, предпочитала ли семья инъекции, ждала ли обучения или ей вообще не предлагали AID. В качестве иллюстрации статья описывает регион с двумя одинаковыми клиниками, где доля использования AID составляет 80% и 20%: средний показатель 50% выглядит так же, как в регионе, где в обеих клиниках по 50%, хотя внутренний разрыв составляет 60 пунктов.\n\nТакие разрывы поднимают вопросы о том, как каждый центр знакомит с технологией, организует обучение, поддерживает семьи и кого наблюдает. Роль могут играть направляющие центры, большая доля недавно диагностированных детей и региональная политика. Автор статьи отмечает, что показатель AID одного центра сам по себе плохо отражает качество лечения.\n\nСтатья также разбирает смежные данные. Метаанализ 2025 года в JAMA Pediatrics показал, что AID в среднем снижал A1C на 0,41 процентного пункта, а время в целевом диапазоне за сутки увеличивал на 11,5 пункта, однако только два исследования сообщали о качестве жизни. Итальянский опрос 59 центров, опубликованный в 2025 году, выявил сокращение числа центров с 68 до 59 за десятилетие при росте среднего числа детей на центр на 22%.\n\nИсследование сети в Лигурии сообщило о росте использования AID с 50,0% до 79,5% у 88 пациентов за 12 месяцев, но без внешней группы сравнения. Клиникам рекомендуется отслеживать каждый этап — от первого разговора до получения устройства и посещения обучения — и планировать наблюдение в первый месяц. Итальянские данные не устанавливают причин; нужны дальнейшие исследования, чтобы отделить барьеры от предпочтений.",
+    "en": "A research letter published online on December 17, 2026, in Diabetes, Obesity and Metabolism reports that differences between pediatric diabetes centers in Italy account for much of the regional variation in automated insulin delivery (AID) use among children with type 1 diabetes. The work was led by Andrea Enzo Scaramuzza and colleagues, with the Diabetes Study Group of the Italian Society for Paediatric Endocrinology and Diabetes.\n\nBecause the analysis relied on each center's overall totals, it cannot show whether a family preferred injections, was waiting for training or had never been offered AID. To illustrate, the article describes a region with two equal clinics at 80% and 20% AID use: the 50% average looks the same as in a region where both clinics sit at 50%, even though the internal gap is 60 percentage points.\n\nSuch gaps raise questions about how each center introduces the technology, schedules training, supports families and whom it serves. Referral patterns, a high share of newly diagnosed children and regional policies may all play a part. The article notes that one center's AID rate alone would be a weak measure of care quality.\n\nThe piece also reviews related evidence. A 2025 JAMA Pediatrics meta-analysis found that AID lowered A1C by 0.41 percentage points on average and raised 24-hour time in range by 11.5 points, although only two trials reported quality-of-life outcomes. A 2025 Italian survey of 59 centers found that the number of centers fell from 68 to 59 over a decade, while the average number of children per center rose 22%.\n\nA study of a Liguria network reported AID use rising from 50.0% to 79.5% among 88 patients over 12 months, but it had no external comparison group. The article recommends that clinics track each step, from first discussion to device receipt and training attendance, and plan follow-up within the first month. The Italian findings do not establish causes; further research is needed to separate barriers from family preferences.",
+    "kk": "2026 жылдың 17 желтоқсанында Diabetes, Obesity and Metabolism журналында онлайн жарияланған зерттеу хатында Италиядағы балалар диабет орталықтары арасындағы айырмашылықтар 1-типті диабеті бар балалар арасында автоматтандырылған инсулин жеткізуін (AID) пайдаланудағы аймақтық ауытқулардың басым бөлігін түсіндіретіні айтылған. Жұмысты Андреа Энцо Скарамуцца бастап, оған Италиялық балалар эндокринологиясы және диабет қоғамының Диабет зерттеу тобы қатысқан.\n\nТалдау әр орталықтың жалпы көрсеткіштеріне негізделгендіктен, отбасы инъекцияны қалағанын, оқытуды күткенін немесе оған AID ұсынылмағанын көрсете алмайды. Мақалада мысал келтірілген: екі бірдей клиникада AID пайдалану 80% және 20% болған аймақта орташа көрсеткіш 50% болады, бұл екі клиникада да 50% болатын аймақпен бірдей көрінеді, бірақ клиникалар арасындағы ішкі айырмашылық 60 пайыздық пункт.\n\nМұндай айырмашылықтар әр орталықтың технологияны қалай енгізетіні, оқытуды қалай ұйымдастыратыны, отбасыларды қалай қолдайтыны және кімге қызмет көрсетetіні туралы сұрақтар туғызады. Жіберу үлгілері, жаңадан диагноз қойылған балалардың үлесі және аймақтық саясат та рөл атқаруы мүмкін. Мақалада бір орталықтың AID көрсеткіші өздігінен медициналық көмек сапасының әлсіз өлшемі екені ескертіледі.\n\nJAMA Pediatrics журналындағы 2025 жылғы метаталдау AID орташа есеппен A1C-ді 0,41 проценттік пунктке төмендеткенін және тәулік бойы мақсатты диапазондағы уақытты 11,5 пунктке арттырғанын көрсетті; дегенмен тек екі сынақ өмір сапасы туралы хабарлаған. Италияның 59 орталығы арасындағы 2025 жылғы сауалнамада он жыл ішінде орталықтар саны 68-ден 59-ға түскені, ал орталыққа шаққандағы балалардың орташа саны 22%-ға өскені анықталған.\n\nЛигурия желісі туралы зерттеуде 12 ай ішінде 88 пациенттің AID пайдалануы 50,0%-дан 79,5%-ға өскені хабарланған, бірақ сыртқы салыстыру тобы болмаған. Клиникаларға бірінші әңгімеден құрылғыны алуға және оқуға қатысуға дейінгі әр қадамды бақылап, алғашқы айдағы бақылауды жоспарлау ұсынылады. Италия деректері себептерді анықтамайды; кедергілер мен отбасылық таңдауды ажырату үшін әрі қарай зерттеу қажет.",
+    "de": "Ein am 17. Dezember 2026 online veröffentlichter Forschungsbrief in Diabetes, Obesity and Metabolism berichtet, dass Unterschiede zwischen Kinderdiabeteszentren in Italien einen großen Teil der regionalen Schwankungen bei der Nutzung automatisierter Insulinabgabe (AID) durch Kinder mit Typ-1-Diabetes erklären. Die Arbeit wurde von Andrea Enzo Scaramuzza und Kollegen geleitet, mit der Diabetes Study Group der Italienischen Gesellschaft für Pädiatrische Endokrinologie und Diabetes.\n\nDa die Analyse auf Gesamtzahlen je Zentrum beruhte, lässt sich nicht erkennen, ob eine Familie Injektionen bevorzugte, auf eine Schulung wartete oder nie ein AID-System angeboten bekam. Als Beispiel beschreibt der Artikel eine Region mit zwei gleich großen Kliniken, in denen 80 % bzw. 20 % der Kinder AID nutzen: Der Durchschnitt von 50 % sieht genauso aus wie in einer Region, in der beide Kliniken bei 50 % liegen, obwohl der Unterschied zwischen den Kliniken 60 Prozentpunkte beträgt.\n\nSolche Unterschiede werfen Fragen auf: wie jedes Zentrum die Technik einführt, Schulungen organisiert, Familien unterstützt und wen es betreut. Überweisungsmuster, ein hoher Anteil neu diagnostizierter Kinder und regionale Vorgaben können eine Rolle spielen. Der Artikel weist darauf hin, dass die AID-Quote eines einzelnen Zentrums allein ein schwacher Maßstab für die Versorgungsqualität ist.\n\nEine Metaanalyse im JAMA Pediatrics aus dem Jahr 2025 fand, dass AID das A1C im Mittel um 0,41 Prozentpunkte senkte und die Zeit im Zielbereich über 24 Stunden um 11,5 Punkte erhöhte; allerdings berichteten nur zwei Studien über die Lebensqualität. Eine italienische Umfrage unter 59 Zentren aus dem Jahr 2025 ergab, dass die Zahl der Zentren in einem Jahrzehnt von 68 auf 59 sank, während die durchschnittliche Zahl der Kinder pro Zentrum um 22 % stieg.\n\nEine Studie zu einem Netzwerk in Ligurien berichtete, dass die AID-Nutzung bei 88 Patienten innerhalb von 12 Monaten von 50,0 % auf 79,5 % stieg, allerdings ohne externe Vergleichsgruppe. Kliniken sollten jeden Schritt von der ersten Besprechung bis zur Geräteübergabe und Schulungsteilnahme erfassen und die Nachsorge im ersten Monat planen. Die italienischen Befunde klären keine Ursachen; weitere Forschung ist nötig, um Hürden von Präferenzen zu trennen.",
+    "es": "Una carta de investigación publicada en línea el 17 de diciembre de 2026 en Diabetes, Obesity and Metabolism informa de que las diferencias entre centros de diabetes pediátrica en Italia explican gran parte de la variación regional en el uso de la administración automatizada de insulina (AID) entre niños con diabetes tipo 1. El trabajo lo dirigió Andrea Enzo Scaramuzza junto con colegas, con el Grupo de Estudio de Diabetes de la Sociedad Italiana de Endocrinología y Diabetes Pediátricas.\n\nComo el análisis se basó en totales de cada centro, no puede determinar si una familia prefería las inyecciones, esperaba formación o nunca le habían ofrecido AID. Para ilustrarlo, el artículo describe una región con dos clínicas de igual tamaño, con un uso de AID del 80 % y del 20 %: el promedio de 50 % parece el mismo que en una región donde ambas clínicas están en 50 %, aunque la diferencia interna sea de 60 puntos porcentuales.\n\nBrechas así plantean preguntas sobre cómo cada centro introduce la tecnología, organiza la formación, apoya a las familias y a quién atiende. Los patrones de derivación, una alta proporción de niños recién diagnosticados y las políticas regionales también pueden influir. El artículo advierte de que la tasa de AID de un solo centro sería una medida pobre de la calidad de la atención.\n\nUn metanálisis de 2025 en JAMA Pediatrics halló que la AID redujo la A1C en promedio 0,41 puntos porcentuales y aumentó el tiempo en rango de 24 horas en 11,5 puntos, aunque solo dos ensayos informaron sobre calidad de vida. Una encuesta italiana de 59 centros publicada en 2025 constató que el número de centros bajó de 68 a 59 en una década, mientras que el promedio de niños por centro aumentó un 22 %.\n\nUn estudio retrospectivo de una red en Liguria informó de que el uso de AID entre 88 pacientes subió de 50,0 % a 79,5 % en 12 meses, aunque sin grupo de comparación externo. Se recomienda a las clínicas seguir cada etapa, desde la primera conversación hasta la entrega del dispositivo y la asistencia a la formación, y planificar el seguimiento en el primer mes. Los hallazgos italianos no establecen causas; hacen falta más estudios para separar las barreras de las preferencias."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Снижение A1C при использовании AID (метаанализ 2025 года)",
+      "en": "A1C change with AID (2025 meta-analysis)",
+      "kk": "AID кезіндегі A1C өзгерісі (2025 метаталдау)",
+      "de": "A1C-Veränderung mit AID (Metaanalyse 2025)",
+      "es": "Cambio de A1C con AID (metanálisis 2025)"
+     },
+     "v": {
+      "ru": "на 0,41 процентного пункта ниже",
+      "en": "0.41 percentage points lower",
+      "kk": "0,41 проценттік пунктке төмен",
+      "de": "0,41 Prozentpunkte niedriger",
+      "es": "0,41 puntos porcentuales menos"
+     }
+    },
+    {
+     "k": {
+      "ru": "Время в целевом диапазоне за 24 часа при AID (метаанализ 2025 года)",
+      "en": "24-hour time in range with AID (2025 meta-analysis)",
+      "kk": "AID кезіндегі 24 сағаттық мақсатты диапазондағы уақыт (2025 метаталдау)",
+      "de": "Zeit im Zielbereich über 24 Stunden mit AID (Metaanalyse 2025)",
+      "es": "Tiempo en rango en 24 horas con AID (metanálisis 2025)"
+     },
+     "v": {
+      "ru": "на 11,5 процентного пункта выше",
+      "en": "11.5 percentage points higher",
+      "kk": "11,5 проценттік пунктке жоғары",
+      "de": "11,5 Prozentpunkte höher",
+      "es": "11,5 puntos porcentuales más"
+     }
+    }
+   ]
+  },
   {
    "id": "nGhCP29jPTU",
    "cat": "research",
@@ -2285,387 +2607,6 @@ const DIA_NEWS={
    ]
   },
   {
-   "id": "nWTA_b2M9NQ",
-   "cat": "research",
-   "date": "2026-12-23",
-   "added": "2026-12-24T08:56:10.948Z",
-   "title": {
-    "ru": "В Москве девять из десяти пациентов с диабетом регулярно сдают анализы на сахар",
-    "en": "In Moscow, nine in ten diabetes patients regularly get blood sugar tests",
-    "kk": "Мәскеуде қант диабеті бар пациенттердің тоғыз проценті қант деңгейін үнемі тексертеді",
-    "de": "In Moskau lassen neun von zehn Diabetes-Patienten regelmäßig ihren Blutzucker testen",
-    "es": "En Moscú, nueve de cada diez pacientes con diabetes se hacen regularmente análisis de azúcar"
-   },
-   "text": {
-    "ru": "По данным сообщения, в Москве большинство пациентов с диабетом регулярно проходят необходимые анализы на уровень сахара.",
-    "en": "According to the report, most diabetes patients in Moscow regularly take the necessary blood sugar tests.",
-    "kk": "Хабарға сәйкес, Мәскеуде қант диабеті бар пациенттердің басым бөлігі қант деңгейіне қажетті тексерулерден үнемі өтеді.",
-    "de": "Laut Bericht lassen sich in Moskau die meisten Diabetes-Patienten regelmäßig die nötigen Blutzuckerwerte messen.",
-    "es": "Según el informe, la mayoría de los pacientes con diabetes en Moscú se hacen regularmente los análisis de azúcar necesarios."
-   },
-   "url": "https://newsroom24.ru/moskva/news/zdorove/2026/news_398374/",
-   "src": "Newsroom24",
-   "photoQuery": "blood glucose test tubes laboratory",
-   "local": true,
-   "photoTried": true,
-   "body": {
-    "ru": "Новость о том, что в Москве большинство людей с диабетом регулярно проверяют уровень сахара, появилась 23 декабря 2026 года. Девять из десяти пациентов контролируют глюкозу с помощью анализов. Ранее за своим состоянием следила лишь половина больных.\n\nПо словам заместителя мэра Москвы по социальным вопросам Анастасии Раковой, в городе на диспансерном учёте состоят полмиллиона человек с сахарным диабетом. Лекарства для них закупаются за счёт города, а глюкометры помогают измерять содержание глюкозы в крови.\n\nАкадемик РАН Алексей Шабунин, директор Московского медицинского научно-клинического центра имени С.П. Боткина и главный хирург Москвы, в интервью рассказал, почему врачи столицы уделяют диабету особое внимание и как удалось убедить горожан следить за здоровьем, хотя болезнь долго не даёт о себе знать.\n\nДиабет заметно повышает риск сердечно-сосудистых заболеваний. Среди самых опасных осложнений специалисты называют ишемическую болезнь сердца, инфаркт миокарда, инсульт и поражение артерий нижних конечностей.\n\nВ материале не уточняется, за какой период произошли изменения в доле пациентов, которые проверяют сахар, и каким методом получены цифры. Публикация опирается на слова городских властей и интервью, а дальнейших шагов в тексте не описано. Источником сведений указана «Российская газета».",
-    "en": "Reports published on 23 December 2026 say that nine in ten people with diabetes in Moscow regularly check their blood sugar through lab tests. Previously, only half of patients monitored their glucose levels.\n\nDeputy Mayor for social affairs Anastasia Rakova said half a million Muscovites with diabetes are registered for dispensary care in the capital. The city pays for their medications, and glucose meters help them track blood glucose.\n\nIn an interview, Academy member Alexei Shabunin, director of the Botkin Moscow Scientific and Clinical Center and the city's chief surgeon, explained why capital doctors pay close attention to diabetes and how residents were persuaded to keep track of their health, even though the disease often shows no symptoms for a long time.\n\nDiabetes significantly raises the risk of cardiovascular disease. Specialists name coronary heart disease, myocardial infarction, stroke and damage to arteries in the lower limbs among the most dangerous complications.\n\nThe article does not say over what period the change occurred, or how the figures were gathered. It relies on statements from city officials and an interview, and it does not describe next steps. The original piece credits Rossiyskaya Gazeta as its source.",
-    "kk": "2026 жылдың 23 желтоқсанында жарияланған хабарларда Мәскеуде диабеті бар науқастардың тоғызы қант деңгейін үнемі анализ арқылы тексеретіні айтылған. Бұрын науқастардың тек жартысы ғана глюкоза деңгейін бақылап отырған.\n\nМәскеу мэрінің әлеуметтік мәселелер жөніндегі орынбасары Анастасия Ракова астанада диабеті бар жарты миллион тұрғын диспансерлік есепте тұрғанын айтты. Олардың дәрі-дәрмектерін қала сатып алады, ал глюкометрлер қандағы глюкозаны өлшеуге көмектеседі.\n\nРҒА академигі, С.П. Боткин атындағы Мәскеу медициналық ғылыми-клиникалық орталығының директоры әрі Мәскеудің бас хирургі Алексей Шабунин сұхбатында астана дәрігерлері диабетке неге ерекше назар аударатынын және ауру ұзақ уақыт білінбейтін болса да тұрғындарды өз денсаулығын бақылауға қалай көндіргенін түсіндірді.\n\nДиабет жүрек-қан тамырлары ауруларының қаупін айтарлықтай арттырады. Мамандар ең қауіpti асқынулар қатарына жүректің ишемиялық ауруын, миокард инфарктісін, инсультті және төменгі аяқ артерияларының зақымдалуын жатқызады.\n\nМақалада өзгерістің қай кезеңде болғаны және цифрлар қалай жиналғаны нақтыланбаған. Материал қала лауазымды тұлғаларының сөзіне және сұхбатқа негізделген, әрі кейінгі қадамдар сипатталмаған. Дереккөз ретінде «Российская газета» көрсетілген.",
-    "de": "Am 23. Dezember 2026 wurde berichtet, dass in Moskau neun von zehn Menschen mit Diabetes ihren Blutzucker regelmäßig per Laboruntersuchung kontrollieren lassen. Früher überwachte nur die Hälfte der Patienten ihre Glukosewerte.\n\nDie für Soziales zuständige Stellvertreterin des Moskauer Bürgermeisters, Anastasia Rakova, nannte eine halbe Million Hauptstädter mit Diabetes, die in der Dispensarbetreuung erfasst sind. Die Stadt finanziert die Medikamente, Glukometer helfen beim Messen des Glukosegehalts im Blut.\n\nIm Interview erläuterte der Akademiker Alexej Schabunin, Direktor des Botkin-Zentrums in Moskau und oberster Chirurg der Stadt, warum die Ärzte der Hauptstadt dem Diabetes so viel Aufmerksamkeit schenken und wie es gelang, die Bewohner zur Kontrolle zu bewegen, obwohl sich die Krankheit lange nicht bemerkbar macht.\n\nDiabetes erhöht das Risiko für Herz-Kreislauf-Erkrankungen deutlich. Fachleute zählen koronare Herzkrankheit, Herzinfarkt, Schlaganfall und Schäden an den Arterien der unteren Extremitäten zu den gefährlichsten Komplikationen.\n\nDer Beitrag nennt nicht, über welchen Zeitraum sich die Quote verändert hat und wie die Zahlen erhoben wurden. Er stützt sich auf Aussagen der Stadtverwaltung und ein Interview und beschreibt keine weiteren Schritte. Als Quelle wird die Zeitung Rossijskaja Gaseta angegeben.",
-    "es": "Según informó el 23 de diciembre de 2026 un medio ruso, nueve de cada diez pacientes con diabetes en Moscú se hacen análisis de azúcar con regularidad. Antes, solo la mitad de los enfermos seguía el nivel de glucosa.\n\nLa vicealcaldesa de Moscú para asuntos sociales, Anastasia Rakova, indicó que medio millón de moscovitas con diabetes están registrados en el seguimiento dispensarial de la capital. La ciudad compra los medicamentos para ellos y los glucómetros ayudan a medir la glucosa en sangre.\n\nEn una entrevista, el académico Alexéi Shabunin, director del Centro Científico y Clínico Botkin de Moscú y jefe de cirugía de la ciudad, explicó por qué los médicos de la capital prestan tanta atención a la diabetes y cómo lograron que los residentes vigilaran su estado, aunque la enfermedad tarda mucho en dar señales.\n\nLa diabetes aumenta notablemente el riesgo de enfermedades cardiovasculares. Los especialistas señalan como complicaciones más peligrosas la cardiopatía isquémica, el infarto de miocardio, el ictus y el daño en las arterias de las extremidades inferiores.\n\nEl texto no precisa en qué periodo se produjo el cambio ni cómo se obtuvieron las cifras. Se basa en declaraciones de las autoridades municipales y en una entrevista, y no describe próximos pasos. La fuente citada es el diario Rossiyskaya Gazeta."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Доля пациентов с диабетом в Москве, регулярно сдающих анализы на сахар",
-      "en": "Share of Moscow diabetes patients who regularly take blood sugar tests",
-      "kk": "Мәскеуде диабеті бар науқастардың қант деңгейін үнемі тексеретін үлесі",
-      "de": "Anteil der Moskauer Diabetes-Patienten, die regelmäßig Blutzuckertests machen",
-      "es": "Proporción de pacientes con diabetes en Moscú que se hacen análisis de azúcar con regularidad"
-     },
-     "v": {
-      "ru": "девять из десяти",
-      "en": "Nine in ten",
-      "kk": "Он науқастың тоғызы",
-      "de": "Neun von zehn",
-      "es": "Nueve de cada diez"
-     }
-    },
-    {
-     "k": {
-      "ru": "Пациенты с диабетом, состоящие на диспансерном учёте в Москве",
-      "en": "Moscow residents with diabetes registered for dispensary care",
-      "kk": "Мәскеуде диспансерлік есепте тұрған диабеті бар тұрғындар",
-      "de": "In Moskau in der Dispensarbetreuung erfasste Menschen mit Diabetes",
-      "es": "Residentes de Moscú con diabetes registrados en el seguimiento dispensarial"
-     },
-     "v": {
-      "ru": "полмиллиона человек",
-      "en": "Half a million people",
-      "kk": "Жарты миллион адам",
-      "de": "Eine halbe Million Menschen",
-      "es": "Medio millón de personas"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nZHc_b2M9NQ",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-23",
-   "added": "2026-12-24T08:56:10.948Z",
-   "title": {
-    "ru": "Исследование в Сеуле: высокое лечение, но низкое достижение целевых показателей",
-    "en": "Seoul diabetes study finds high treatment but low target attainment",
-    "kk": "Сеул зерттеуі: емдеу жоғары, бірақ мақсатты көрсеткіштерге жету төмен",
-    "de": "Studie aus Seoul: hohe Behandlungsquote, aber geringe Zielerreichung bei Diabetes",
-    "es": "Estudio en Seúl: alto nivel de tratamiento, pero bajo logro de los objetivos en diabetes"
-   },
-   "text": {
-    "ru": "Исследование в Сеуле показало, что большинство пациентов с диабетом получают лечение, но редко достигают целевых показателей.",
-    "en": "A Seoul study found that most diabetes patients receive treatment but rarely reach their target levels.",
-    "kk": "Сеулдегі зерттеу қант диабеті бар пациенттердің көпшілігі емдеу алғанымен, мақсатты деңгейге сирек жететінін көрсетті.",
-    "de": "Eine Studie aus Seoul zeigt, dass die meisten Diabetes-Patienten behandelt werden, ihre Zielwerte aber selten erreichen.",
-    "es": "Un estudio en Seúl halló que la mayoría de los pacientes con diabetes recibe tratamiento, pero rara vez alcanza sus objetivos."
-   },
-   "url": "https://bioengineer.org/seoul-diabetes-study-finds-high-treatment-low-target-attainment/",
-   "src": "Bioengineer.org",
-   "photoQuery": "medical chart clipboard clinic",
-   "local": true,
-   "photo": {
-    "id": "u_7n2suA0AmjY",
-    "url": "https://images.unsplash.com/photo-1777805865927-a6ee4c4eacb1?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8bWVkaWNhbCUyMGNoYXJ0JTIwY2xpcGJvYXJkJTIwY2xpbmljfGVufDF8MHx8fDE3OTgxMDI1OTN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sasun Bughdaryan",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/clipboard-with-stethoscope-on-a-brown-background-7n2suA0AmjY?utm_source=dia_news&utm_medium=referral",
-    "alt": "Clipboard with stethoscope on a brown background"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Исследование диабета в Сеуле, опубликованное в журнале Frontiers in Endocrinology, показало: большинство взрослых с диагнозом получают лечение, однако лишь меньшая часть леченых пациентов достигает рекомендованных уровней сахара в крови. По объединённым данным опросов о здоровье за 2013–2018 годы, 93,9% участников с диагнозом диабета принимали препараты. Среди получающих лечение у 23,0% уровень HbA1c был ниже 6,5%, а у 46,6% — ниже 7,0%.\n\nАвторы объединили три анализа. Первый опирался на Корейское национальное обследование здоровья и питания: данные шести лет по 6 125 жителям Сеула от 19 лет и старше. Второй использовал записи медицинских осмотров Службы национального медицинского страхования по жителям Сеула от 20 лет за 2009–2017 годы, чтобы оценить распространённость по районам. Третий сравнивал все 25 административных районов Сеула в 2017 году. По мнению исследователей, наборы данных дополняют друг друга, но не полностью сопоставимы.\n\nПо всему городу распространённость диабета среди взрослых жителей Сеула составила 10,2% с учётом весов выборки. Около 63,3% людей с диабетом имели врачебный диагноз; таким образом, 36,7% не знали о своём состоянии по критериям исследования. Целевые пороги HbA1c были фиксированными, а не индивидуальными: ниже 6,5% (ориентир Корейской ассоциации диабета) и ниже 7,0% (ориентир глобальных рекомендаций).\n\nВ районном анализе нескорректированная распространённость выросла с 8,4% в 2009 году до 10,6% в 2017-м, а стандартизованная по возрасту и полу оценка — с 8,0% до 8,9%. В 2017 году показатели по районам колебались от 8,1% в Сочхо-гу до 13,2% в Каннбук-гу. В исследовательской многофакторной модели из четырёх факторов только злоупотребление алкоголем значимо связывалось с распространённостью (β = 1,12; p = 0,015).\n\nРезультаты описывают прошлые закономерности в Сеуле, а не нынешнее положение дел, и не доказывают, что местный образ жизни или доходы вызвали различия между районами. Вмешательства в исследовании не проверялись; не учитывались такие факторы, как индекс массы тела, питание и доступ к медицинской помощи; часть данных получена от людей, проходивших медосмотры. Авторы отмечают, что для оценки текущей ситуации понадобились бы более свежие данные.",
-    "en": "A study of diabetes care in Seoul, published in the journal Frontiers in Endocrinology, found that treatment was widespread among adults with a diagnosis, but few treated patients reached recommended blood-sugar targets. In pooled health survey data from 2013 to 2018, 93.9% of participants with diagnosed diabetes were taking medication. Among those treated, 23.0% had HbA1c below 6.5%, and 46.6% were below 7.0%.\n\nThe researchers combined three analyses. One used the Korea National Health and Nutrition Examination Survey, pooling six years of data for 6,125 Seoul residents aged 19 or older. Another drew on National Health Insurance Service examination records for Seoul residents aged 20 or older from 2009 to 2017 to estimate prevalence by district. A third compared all 25 Seoul administrative districts in 2017. The authors note that the datasets are complementary rather than directly comparable.\n\nCitywide, survey-weighted diabetes prevalence among Seoul adults was 10.2%. About 63.3% of people with diabetes had a doctor's diagnosis, leaving 36.7% unaware of their condition under the study's definitions. The HbA1c thresholds were fixed rather than individualized: below 6.5%, cited from Korean Diabetes Association guidance, and below 7.0%, cited from global guidelines.\n\nIn the district analysis, crude prevalence rose from 8.4% in 2009 to 10.6% in 2017, while the age- and sex-standardized estimate moved from 8.0% to 8.9%. In 2017, district crude prevalence ranged from 8.1% in Seocho-gu to 13.2% in Gangbuk-gu. In an exploratory multivariable model of four district factors, only heavy drinking was significantly linked to prevalence (β = 1.12; p = 0.015).\n\nThe findings describe past patterns in Seoul, not current conditions, and they do not show that local lifestyle or income caused differences between districts. The study did not test interventions and did not adjust for factors such as body mass index, diet or healthcare access, and it relied partly on people who took part in health examinations. The authors say that assessing current conditions would require more recent data.",
-    "kk": "Сеулдағы диабетті емдеу туралы зерттеу, Frontiers in Endocrinology журналында жарияланған, диагноз қойылған ересектер арасында емнің кең таралғанын, бірақ емделушілердің азы ғана ұсынылған қант деңгейінің мақсатты көрсеткіштеріне жеткенін анықтаған. 2013–2018 жылдардағы біріктірілген денсаулық сауалнамасы деректері бойынша диабеті диагноз қойылған қатысушылардың 93,9%-ы дәрі қабылдаған. Емделушілер арасында HbA1c 6,5%-дан төмен 23,0%-да, ал 7,0%-дан төмен 46,6%-да болған.\n\nЗерттеушілер үш талдауды біріктірді. Біреуі Корея ұлттық денсаулық және тамақтану сауалнамасына (KNHANES) сүйенді: Сеул тұрғындарынан 19 жас және одан үлкен 6 125 адамның алты жылдық деректері біріктірілді. Екіншісі 2009–2017 жылдардағы Ұлттық денсаулық сақтау сақтандыру қызметінің (NHIS) тексеру жазбаларын пайдаланып, әр ауданның таралуын бағалады. Үшіншісі 2017 жылы Сеулдің 25 әкімшілік ауданын салыстырды. Авторлар деректер жиынтықтары бір-бірін толықтырады, бірақ тікелей салыстырылмайды деп атап өтеді.\n\nҚала бойынша Сеул ересектері арасындағы диабеттің таралуы сауалнама салмағымен есептегенде 10,2% болған. Диабеті бар адамдардың шамамен 63,3%-ы дәрігер диагнозын алған, яғни зерттеу анықтамалары бойынша 36,7% өз жағдайын білмеген. HbA1c шектері жеке мақсаттардың орнына бекітілген мәндер болды: Корей диабет қауымдастығының нұсқауына сілтеме жасалған 6,5%-дан төмен және жаһандық нұсқауларға сілтеме жасалған 7,0%-дан төмен.\n\nАудандық талдауда шикі таралу 2009 жылғы 8,4%-дан 2017 жылы 10,6%-ға дейін өсті, ал жасы мен жынысы бойынша стандартталған көрсеткіш 8,0%-дан 8,9%-ға дейін көтерілді. 2017 жылы аудандар бойынша шикі таралу Сочхо-гуда 8,1%-дан Каннбук-гуда 13,2%-ға дейін болды. Төрт факторлы зерттеушілік көпфакторлы модельде тек артық алкогольдік ішімдік ішу таралумен елеулі байланысты болды (β = 1,12; p = 0,015).\n\nНәтижелер Сеулдегі өткен заңдылықтарды сипаттайды, қазіргі жағдайды емес, және жергілікті өмір салты немесе табыс аудандар арасындағы айырмашылықтарға себеп болғанын дәлелдемейді. Зерттеуде араласу шаралары сыналмады; дене салмағы индексі, тамақтану және медициналық көмекке қолжетімділік сияқты факторлар ескерілмеген, ал деректердің бір бөлігі денсаулық тексеруінен өткен адамдардан алынған. Авторлардың айтуынша, қазіргі жағдайды бағалау үшін жаңартылған деректер қажет.",
-    "de": "Eine in der Fachzeitschrift Frontiers in Endocrinology veröffentlichte Studie zur Diabetesversorgung in Seoul ergab, dass die Behandlung bei diagnostizierten Erwachsenen weit verbreitet ist, aber nur wenige Behandelte die empfohlenen Blutzuckerzielwerte erreichen. In zusammengefassten Gesundheitsbefragungsdaten von 2013 bis 2018 nahmen 93,9 % der Teilnehmenden mit diagnostiziertem Diabetes Medikamente ein. Unter den Behandelten lag der HbA1c bei 23,0 % unter 6,5 % und bei 46,6 % unter 7,0 %.\n\nDie Forschenden kombinierten drei Analysen. Eine stützte sich auf die Korea National Health and Nutrition Examination Survey mit sechs zusammengefassten Erhebungsjahren und 6.125 Einwohnern Seouls ab 19 Jahren. Eine weitere nutzte Untersuchungsdaten der nationalen Krankenversicherung (NHIS) für Seouler ab 20 Jahren von 2009 bis 2017, um die Prävalenz je Bezirk zu schätzen. Eine dritte verglich alle 25 Verwaltungsbezirke Seouls im Jahr 2017. Die Autorinnen und Autoren betonen, dass sich die Datensätze ergänzen, aber nicht direkt vergleichbar sind.\n\nStadtweit lag die gewichtete Diabetesprävalenz bei Erwachsenen in Seoul bei 10,2 %. Rund 63,3 % der Menschen mit Diabetes waren ärztlich diagnostiziert; damit blieben 36,7 % nach den Studiendefinitionen ohne Kenntnis ihres Zustands. Die HbA1c-Schwellen waren feste Werte statt individueller Ziele: unter 6,5 % gemäß der Korean Diabetes Association und unter 7,0 % gemäß globalen Leitlinien.\n\nIn der Bezirksanalyse stieg die ungewichtete Prävalenz von 8,4 % (2009) auf 10,6 % (2017), während der alters- und geschlechtsstandardisierte Wert von 8,0 % auf 8,9 % kletterte. 2017 reichten die Bezirkswerte von 8,1 % in Seocho-gu bis 13,2 % in Gangbuk-gu. In einem explorativen multivariablen Modell mit vier Faktoren hing nur starker Alkoholkonsum signifikant mit der Prävalenz zusammen (β = 1,12; p = 0,015).\n\nDie Ergebnisse beschreiben frühere Muster in Seoul, nicht die heutige Lage, und sie belegen nicht, dass lokale Lebensstil- oder Einkommensunterschiede die Unterschiede zwischen den Bezirken verursachten. Interventionen wurden nicht getestet; Faktoren wie Body-Mass-Index, Ernährung und Zugang zur Gesundheitsversorgung flossen nicht ein, und ein Teil der Daten stammt von Personen, die an Untersuchungen teilnahmen. Für eine Einschätzung der aktuellen Situation wären laut den Autoren neuere Daten nötig.",
-    "es": "Un estudio sobre la atención de la diabetes en Seúl, publicado en la revista Frontiers in Endocrinology, halló que el tratamiento está muy extendido entre los adultos con diagnóstico, pero pocos pacientes tratados alcanzan los objetivos recomendados de azúcar en sangre. En datos combinados de encuestas de salud de 2013 a 2018, el 93,9 % de los participantes con diabetes diagnosticada tomaba medicación. Entre los tratados, el 23,0 % tenía una HbA1c inferior al 6,5 % y el 46,6 %, inferior al 7,0 %.\n\nLos investigadores combinaron tres análisis. Uno utilizó la Encuesta Nacional Coreana de Salud y Nutrición, con datos agrupados de seis años de 6.125 residentes de Seúl de 19 años o más. Otro se basó en registros de exámenes del Servicio Nacional de Seguro de Salud para residentes de Seúl de 20 años o más entre 2009 y 2017, con el fin de estimar la prevalencia por distrito. Un tercero comparó los 25 distritos administrativos de Seúl en 2017. Los autores señalan que los conjuntos de datos son complementarios, no directamente comparables.\n\nEn toda la ciudad, la prevalencia ponderada de diabetes entre los adultos de Seúl fue del 10,2 %. Alrededor del 63,3 % de las personas con diabetes tenía un diagnóstico médico, lo que deja al 36,7 % sin conocer su condición según las definiciones del estudio. Los umbrales de HbA1c fueron fijos, no individualizados: por debajo del 6,5 %, según la guía de la Asociación Coreana de Diabetes, y por debajo del 7,0 %, según guías globales.\n\nEn el análisis por distritos, la prevalencia bruta subió del 8,4 % en 2009 al 10,6 % en 2017, mientras que la cifra estandarizada por edad y sexo pasó del 8,0 % al 8,9 %. En 2017, la prevalencia bruta por distrito varió entre el 8,1 % en Seocho-gu y el 13,2 % en Gangbuk-gu. En un modelo multivariable exploratorio con cuatro factores, solo el consumo intensivo de alcohol se asoció significativamente con la prevalencia (β = 1,12; p = 0,015).\n\nLos hallazgos describen patrones pasados en Seúl, no la situación actual, y no demuestran que el estilo de vida o los ingresos locales causen las diferencias entre distritos. El estudio no evaluó intervenciones y no incluyó factores como el índice de masa corporal, la dieta o el acceso a la atención sanitaria; parte de los datos procede de personas que participaron en exámenes de salud. Según los autores, evaluar la situación actual requeriría datos más recientes."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Доля получающих лечение среди people с диагнозом диабета (2013–2018, объединённые данные опросов)",
-      "en": "Share of diagnosed diabetes participants receiving medication (pooled survey, 2013–2018)",
-      "kk": "Диабеті диагноз қойылған қатысушылардың дәрі қабылдау үлесі (2013–2018, біріктірілген сауалнама)",
-      "de": "Anteil der Teilnehmenden mit diagnostiziertem Diabetes, die Medikamente erhalten (gepoolte Befragung, 2013–2018)",
-      "es": "Proporción de participantes con diabetes diagnosticada que reciben medicación (encuesta agrupada, 2013–2018)"
-     },
-     "v": {
-      "ru": "93,9%",
-      "en": "93.9%",
-      "kk": "93,9%",
-      "de": "93,9 %",
-      "es": "93,9 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Доля леченых с HbA1c ниже 6,5%",
-      "en": "Share of treated participants with HbA1c below 6.5%",
-      "kk": "HbA1c 6,5%-дан төмен емделушілердің үлесі",
-      "de": "Anteil der Behandelten mit HbA1c unter 6,5 %",
-      "es": "Proporción de tratados con HbA1c inferior al 6,5 %"
-     },
-     "v": {
-      "ru": "23,0%",
-      "en": "23.0%",
-      "kk": "23,0%",
-      "de": "23,0 %",
-      "es": "23,0 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Нескорректированная распространённость диабета в Сеуле в 2017 году",
-      "en": "Crude diabetes prevalence across Seoul in 2017",
-      "kk": "Сеулдегі диабеттің шикі таралуы, 2017 жыл",
-      "de": "Ungewichtete Diabetesprävalenz in Seoul im Jahr 2017",
-      "es": "Prevalencia bruta de diabetes en Seúl en 2017"
-     },
-     "v": {
-      "ru": "10,6%",
-      "en": "10.6%",
-      "kk": "10,6%",
-      "de": "10,6 %",
-      "es": "10,6 %"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nFJRP29jPTU",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-23",
-   "added": "2026-12-24T08:56:10.948Z",
-   "title": {
-    "ru": "Новое исследование подтверждает связь между воздействием пестицидов и диабетом",
-    "en": "Study reinforces link between pesticide exposure and diabetes",
-    "kk": "Жаңа зерттеу пестицидтерге ұшырау мен қант диабеті арасындағы байланысты растайды",
-    "de": "Studie bestätigt Zusammenhang zwischen Pestizidbelastung und Diabetes",
-    "es": "Un estudio refuerza la relación entre la exposición a pesticidas y la diabetes"
-   },
-   "text": {
-    "ru": "Исследование подтверждает связь между контактом с пестицидами и риском диабета.",
-    "en": "A study reinforces the link between pesticide exposure and the risk of diabetes.",
-    "kk": "Зерттеу пестицидтермен байланыс пен қант диабетінің қаупі арасындағы байланысты растайды.",
-    "de": "Eine Studie bestätigt den Zusammenhang zwischen Pestizidkontakt und dem Diabetesrisiko.",
-    "es": "Un estudio confirma la relación entre la exposición a pesticidas y el riesgo de diabetes."
-   },
-   "url": "https://beyondpesticides.org/dailynewsblog/2026/12/study-reinforces-pesticide-exposure-link-to-diabetes/",
-   "src": "Beyond Pesticides",
-   "photoQuery": "agricultural field crop sprayer",
-   "photo": {
-    "id": "u_ch1kOhA5_XM",
-    "url": "https://images.unsplash.com/photo-1655130944329-b3a63166f6b5?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8YWdyaWN1bHR1cmFsJTIwZmllbGQlMjBjcm9wJTIwc3ByYXllcnxlbnwxfDB8fHwxNzk4MTAyNTk1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "James Baltz",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-few-farm-machines-in-a-field-ch1kOhA5_XM?utm_source=dia_news&utm_medium=referral",
-    "alt": "a few farm machines in a field"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "23 декабря 2026 года издание Beyond Pesticides сообщило об исследовании, опубликованном в журнале International Journal of Environmental Research and Public Health. Авторы установили, что у работников, применяющих пестициды, уровень глюкозы натощак заметно выше у участников с диабетом, а также у тех, у кого диабет сочетается с гипертонией.\n\nВ исследование включали людей старше 21 года, у которых диабет 2 типа и/или гипертония были диагностированы не менее чем шесть месяцев назад. Анализ опирался на данные базы Agricultural Health Study, которую в 1993 году создали Национальный институт рака и Национальный институт наук о здоровье окружающей среды.\n\nПо данным статьи, результаты указывают на больший риск диабета при воздействии хлорорганических, фосфорорганических и карбаматных инсектицидов, фенокси- и других гербицидов, а также фумиганта «четыреххлористый углерод/дисульфид».\n\nВ материале отмечается, что сельскохозяйственные рабочие и иммигрантские сообщества несут непропорционально большие последствия воздействия пестицидов, включая нарушения обмена веществ, такие как диабет. Также упоминается отдельное исследование в журнале Toxics: хроническое воздействие фосфорорганических пестицидов связывали с метаболическим синдромом у сельскохозяйственных рабочих, а этот синдром тесно связан с диабетом 2 типа.",
-    "en": "On December 23, 2026, Beyond Pesticides reported on a study published in the International Journal of Environmental Research and Public Health. The authors found that pesticide applicators had markedly higher fasting blood glucose levels among participants with diabetes, and among those with diabetes combined with hypertension.\n\nEligible participants were over 21 years old and had been diagnosed with type 2 diabetes and/or hypertension for at least six months. The analysis drew on the Agricultural Health Study database, which the National Cancer Institute and the National Institute of Environmental Health Sciences set up in 1993.\n\nAccording to the article, the results point to a greater diabetes risk linked to exposure to organochlorine, organophosphate and carbamate insecticides, phenoxy and other herbicides, and the fumigant carbon tetrachloride/disulfide.\n\nThe article notes that farmworkers and immigrant communities bear a disproportionate burden from pesticide exposure, including metabolic conditions such as diabetes. It also cites a separate study in the journal Toxics, which linked chronic exposure to organophosphorus pesticides with metabolic syndrome in farmworkers, a condition strongly tied to type 2 diabetes.",
-    "kk": "2026 жылғы 23 желтоқсанда Beyond Pesticides басылымы International Journal of Environmental Research and Public Health журналында жарияланған зерттеу туралы хабарлады. Зерттеушілер пестицид қолданушыларда қант диабеті бар қатысушылардың, сондай-ақ диабеті мен гипертониясы қатар жүретіндердің ашқарнындағы глюкоза деңгейі айтарлықтай жоғары екенін анықтады.\n\nЗерттеуге 21 жастан асқан, 2 типті қант диабеті және/немесе гипертония диагнозы кем дегенде алты ай бұрын қойылған адамдар қатысты. Талдау 1993 жылы Ұлттық онкологиялық институт пен Ұлттық қоршаған орта денсаулығы ғылымдары институты іске қосқан Agricultural Health Study деректер базасына негізделді.\n\nМақалада көрсетілгендей, нәтижелер хлорорганикалық, фосфорорганикалық және карбаматты инсектицидтерге, фенокси және басқа гербицидтерге, сондай-ақ «көміртек тетрахлориді/дисульфиді» фумигантына ұшырау диабет қаупінің артуымен байланысты екенін көрсетеді.\n\nМатериалда ауыл шаруашылығы жұмысшылары мен көші-қон қауымдастықтары пестицидтердің әсерін басқаларға қарағанда көбірек көретіні, соның ішінде қант диабеті сияқты зат алмасу бұзылыстары туралы айтылады. Сондай-ақ Toxics журналындағы бөлек зерттеу еске алынады: ұзақ уақыт фосфорорганикалық пестицидтерге ұшырау ауыл шаруашылығы жұмысшыларында метаболикалық синдроммен байланыстырылған, ал бұл синдром 2 типті диабетпен тығыз байланысты.",
-    "de": "Am 23. Dezember 2026 berichtete Beyond Pesticides über eine Studie, die im International Journal of Environmental Research and Public Health veröffentlicht wurde. Die Forschenden stellten fest, dass Pestizidanwender mit Diabetes sowie mit Diabetes und Bluthochdruck deutlich höhere Nüchternblutglukosewerte aufweisen.\n\nEingeschlossen wurden Personen über 21 Jahre, bei denen seit mindestens sechs Monaten Typ-2-Diabetes und/oder Bluthochdruck diagnostiziert worden war. Die Auswertung stützte sich auf die Datenbank der Agricultural Health Study, die 1993 vom National Cancer Institute und vom National Institute of Environmental Health Sciences eingerichtet wurde.\n\nLaut dem Bericht deuten die Ergebnisse auf ein höheres Diabetesrisiko bei Kontakt mit chlororganischen, organophosphathaltigen und carbamathaltigen Insektiziden, Phenoxy- und anderen Herbiziden sowie dem Fumigans Kohlenstofftetrachlorid/-disulfid hin.\n\nDer Artikel hebt hervor, dass Landarbeitende und Einwanderergemeinschaften unverhältnismäßig stark von Pestizidbelastung und Stoffwechselfolgen wie Diabetes betroffen sind. Außerdem wird eine weitere Studie in der Zeitschrift Toxics genannt, die chronische Exposition gegenüber organophosphorhaltigen Pestiziden mit dem metabolischen Syndrom bei Landarbeitenden in Verbindung bringt; dieses ist eng mit Typ-2-Diabetes verknüpft.",
-    "es": "El 23 de diciembre de 2026, Beyond Pesticides informó sobre un estudio publicado en la revista International Journal of Environmental Research and Public Health. Los investigadores hallaron que los aplicadores de pesticidas presentan niveles de glucosa en ayunas notablemente más altos en los participantes con diabetes, y en quienes tienen diabetes combinada con hipertensión.\n\nPodían participar personas mayores de 21 años a las que se había diagnosticado diabetes tipo 2 y/o hipertensión durante al menos seis meses. El análisis se basó en la base de datos del Agricultural Health Study, creada en 1993 por el Instituto Nacional del Cáncer y el Instituto Nacional de Ciencias de la Salud Ambiental.\n\nSegún el artículo, los resultados apuntan a un mayor riesgo de diabetes asociado con la exposición a insecticidas organoclorados, organofosforados y carbamatos, a herbicidas fenoxi y otros, y al fumigante tetracloruro/disulfuro de carbono.\n\nEl texto señala que los trabajadores agrícolas y las comunidades inmigrantes sufren de forma desproporcionada los efectos de la exposición a pesticidas, incluidos problemas metabólicos como la diabetes. También menciona un estudio en la revista Toxics que vincula la exposición crónica a pesticidas organofosforados con el síndrome metabólico en trabajadores agrícolas, una condición fuertemente ligada a la diabetes tipo 2."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Возрастной критерий участников",
-      "en": "Participant age criterion",
-      "kk": "Қатысушылардың жас шегі",
-      "de": "Altersgrenze der Teilnehmenden",
-      "es": "Criterio de edad de los participantes"
-     },
-     "v": {
-      "ru": "Старше 21 года",
-      "en": "Over 21 years old",
-      "kk": "21 жастан асқан",
-      "de": "Über 21 Jahre",
-      "es": "Mayores de 21 años"
-     }
-    },
-    {
-     "k": {
-      "ru": "Срок диагноза для включения",
-      "en": "Diagnosis duration required for inclusion",
-      "kk": "Қосылу үшін диагноз қойылған мерзім",
-      "de": "Erforderliche Dauer der Diagnose für die Aufnahme",
-      "es": "Tiempo de diagnóstico requerido para la inclusión"
-     },
-     "v": {
-      "ru": "Не менее шести месяцев",
-      "en": "At least six months",
-      "kk": "Кем дегенде алты ай",
-      "de": "Mindestens sechs Monate",
-      "es": "Al menos seis meses"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nkpVP29jPTU",
-   "cat": "approval",
-   "stage": "launch",
-   "date": "2026-12-23",
-   "added": "2026-12-24T08:56:10.948Z",
-   "title": {
-    "ru": "Новое лекарство от диабета и ожирения появится в России до конца 2026 года",
-    "en": "New diabetes and obesity drug to appear in Russia by end of 2026",
-    "kk": "Қант диабеті мен семіздікке қарсы жаңа дәрі 2026 жылдың соңына дейін Ресейде пайда болады",
-    "de": "Neues Diabetes- und Adipositas-Medikament soll bis Ende 2026 in Russland erhältlich sein",
-    "es": "Un nuevo medicamento para la diabetes y la obesidad llegará a Rusia antes de finales de 2026"
-   },
-   "text": {
-    "ru": "Сообщается, что новый препарат для лечения диабета и ожирения появится в России до конца 2026 года.",
-    "en": "Reports say a new medicine for diabetes and obesity will become available in Russia by the end of 2026.",
-    "kk": "Хабарламада қант диабеті мен семіздікті емдеуге арналған жаңа дәрі 2026 жылдың соңына дейін Ресейде пайда болатыны айтылады.",
-    "de": "Berichten zufolge wird ein neues Medikament gegen Diabetes und Adipositas bis Ende 2026 in Russland verfügbar sein.",
-    "es": "Según informes, un nuevo medicamento para la diabetes y la obesidad estará disponible en Rusia antes de finales de 2026."
-   },
-   "url": "https://360.ru/news/zdorove/novoe-lekarstvo-ot-diabeta-i-ozhirenija-pojavitsja-v-rossii-do-kontsa-2026-goda/",
-   "src": "360.ru",
-   "photoQuery": "pharmaceutical pills blister pack",
-   "local": true,
-   "photo": {
-    "id": "u_4W-cqCMZdOg",
-    "url": "https://images.unsplash.com/photo-1789983361998-1cf433741217?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTF8fHBoYXJtYWNldXRpY2FsJTIwcGlsbHMlMjBibGlzdGVyJTIwcGFja3xlbnwxfDB8fHwxNzk4MTAyNTk4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Miles Burke",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/blister-packs-with-white-pills-4W-cqCMZdOg?utm_source=dia_news&utm_medium=referral",
-    "alt": "Two silver blister packs with white pills on a grey surface"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Новый российский препарат для лечения ожирения и сахарного диабета второго типа, по сообщению пресс-службы биофармацевтической компании «Промомед», поступит в аптеки до конца декабря 2026 года. Препарат назвали «Экзетта», его действующее вещество — тирзепатид.\n\nПроизводитель предусмотрел шесть дозировок — от 2,5 до 15 миллиграммов — и выбрал формат многодозовой шприц-ручки. Компания рассчитывает, что в течение января 2027 года лекарство станет доступно во всех регионах России.\n\nВыход нового средства происходит на фоне роста спроса на препараты от диабета и ожирения. По данным Центра развития перспективных технологий, которые приводит РИА «Новости», с января по октябрь 2026 года в стране продали 13,6 миллиона упаковок отечественных средств на основе семаглутида и тирзепатида.\n\nСроки опираются на планы производителя, поэтому реальная доступность препарата будет зависеть от того, выполнятся ли эти планы. Объём продаж относится к уже выпускаемым отечественным препаратам, так что новинка выходит на рынок, где такие лекарства и так расходятся большими партиями.",
-    "en": "A new Russian medicine for obesity and type 2 diabetes is expected to reach pharmacies in Russia by the end of December 2026, according to the press service of the biopharmaceutical company Promomed. The product is called Exetta, and its active ingredient is tirzepatide.\n\nThe manufacturer has planned six dosage strengths, from 2.5 mg to 15 mg, and has chosen a multi-dose pen injector format. The company expects the drug to be available in all Russian regions during January 2027.\n\nThe launch comes amid rising demand for diabetes and obesity medicines in Russia. According to data from the Center for Advanced Technology Development, cited by RIA Novosti, 13.6 million packs of domestic semaglutide- and tirzepatide-based drugs were sold between January and October 2026.\n\nThe timeline rests on the manufacturer's plans, so actual availability depends on whether those plans hold. The sales figure covers domestic drugs based on tirzepatide and semaglutide, so the new product enters a market where such medicines already sell in large numbers.",
-    "kk": "Семіздік пен 2-типті қант диабетін емдеуге арналған жаңа ресейлік препарат 2026 жылдың соңына дейін дәріханаларға түседі деп «Промомед» биофармацевтикалық компаниясының баспасөз қызметі хабарлады. Препараттың атауы — «Экзетта», белсенді заты — тирзепатид.\n\nӨндіруші алты дозалану нұсқасын жоспарлаған: 2,5 миллиграммнан 15 миллиграммға дейін, және көп дозалы шприц-қалам пішімін таңдаған. Компания 2027 жылдың қаңтар айы ішінде препараттың Ресейдің барлық өңірлерінде қолжетімді болуын күтеді.\n\nБұл шығарылым Ресейде диабет пен семіздікке арналған дәрілерге сұраныс өсіп тұрған кезеңде жүзеге асып отыр. РИА «Новости» таратқан «Перспективалық технологияларды дамыту орталығы» деректеріне сәйкес, 2026 жылдың қаңтарынан қазанына дейін елде семаглутид және тирзепатид негізіндегі отандық препараттардың 13,6 миллион орамы сатылған.\n\nМерзімдер өндірушінің жоспарларына сүйенеді, сондықтан препараттың нақты қолжетімділігі осы жоспарлардың орындалуына байланысты. Сатылым көрсеткіші қазірдің өзінде шығарылып жатқан отандық препараттарға қатысты, сондықтан жаңа өнім мұндай дәрілер үлкен көлемде сатылатын нарыққа шығады.",
-    "de": "Ein neues russisches Arzneimittel zur Behandlung von Adipositas und Typ-2-Diabetes soll laut der Pressestelle des Biopharmaunternehmens Promomed bis Ende Dezember 2026 in Apotheken erhältlich sein. Das Präparat trägt den Namen „Exetta“, sein Wirkstoff ist Tirzepatid.\n\nDer Hersteller hat sechs Dosierungen von 2,5 mg bis 15 mg vorgesehen und sich für einen Mehrdosen-Pen entschieden. Das Unternehmen rechnet damit, dass das Medikament im Januar 2027 in allen Regionen Russlands verfügbar ist.\n\nDie Markteinführung fällt in eine Zeit wachsender Nachfrage nach Arzneimitteln gegen Diabetes und Adipositas in Russland. Laut Daten des Zentrums für die Entwicklung moderner Technologien, zitiert von RIA Novosti, wurden von Januar bis Oktober 2026 13,6 Millionen Packungen inländischer Präparate auf Basis von Semaglutid und Tirzepatid verkauft.\n\nDer Zeitplan beruht auf den Plänen des Herstellers; ob die Verfügbarkeit tatsächlich zu den genannten Terminen erreicht wird, hängt davon ab, ob diese Pläne eingehalten werden. Die Verkaufszahl betrifft bereits erhältliche inländische Produkte, sodass das neue Mittel in einen Markt mit bereits hohen Absatzmengen eintritt.",
-    "es": "Un nuevo medicamento ruso para la obesidad y la diabetes tipo 2 llegará a las farmacias de Rusia antes de finales de diciembre de 2026, según informó el servicio de prensa de la compañía biofarmacéutica Promomed. El fármaco se llama Exetta y su principio activo es la tirzepatida.\n\nEl fabricante ha previsto seis dosis, de 2,5 mg a 15 mg, y ha optado por un formato de pluma inyectora multidosis. La empresa calcula que el producto estará disponible en todas las regiones de Rusia durante enero de 2027.\n\nEl lanzamiento se produce en un momento de creciente demanda de medicamentos para la diabetes y la obesidad en Rusia. Según datos del Centro para el Desarrollo de Tecnologías Avanzadas, citados por RIA Novosti, entre enero y octubre de 2026 se vendieron 13,6 millones de envases de fármacos nacionales basados en semaglutida y tirzepatida.\n\nEl calendario depende de los planes del fabricante, por lo que la disponibilidad real dependerá de que esos planes se cumplan. La cifra de ventas corresponde a productos nacionales ya comercializados, de modo que el nuevo medicamento entra en un mercado donde estos fármacos ya se venden en grandes volúmenes."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Дозировки препарата «Экзетта»",
-      "en": "Exetta dosage strengths",
-      "kk": "«Экзетта» препаратының дозалары",
-      "de": "Dosierungen von Exetta",
-      "es": "Dosis de Exetta"
-     },
-     "v": {
-      "ru": "Шесть дозировок от 2,5 до 15 мг",
-      "en": "Six dosage strengths, from 2.5 mg to 15 mg",
-      "kk": "Алты доза, 2,5 мг-нан 15 мг-ға дейін",
-      "de": "Sechs Dosierungen von 2,5 mg bis 15 mg",
-      "es": "Seis dosis, de 2,5 mg a 15 mg"
-     }
-    },
-    {
-     "k": {
-      "ru": "Продажи отечественных препаратов на основе семаглутида и тирзепатида",
-      "en": "Sales of domestic semaglutide- and tirzepatide-based drugs",
-      "kk": "Семаглутид және тирзепатид негізіндегі отандық препараттардың сатылымы",
-      "de": "Verkauf inländischer Semaglutid- und Tirzepatid-Präparate",
-      "es": "Ventas de fármacos nacionales basados en semaglutida y tirzepatida"
-     },
-     "v": {
-      "ru": "13,6 миллиона упаковок с января по октябрь 2026 года",
-      "en": "13.6 million packs, January to October 2026",
-      "kk": "2026 жылдың қаңтарынан қазанына дейін 13,6 миллион орам",
-      "de": "13,6 Millionen Packungen, Januar bis Oktober 2026",
-      "es": "13,6 millones de envases, de enero a octubre de 2026"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nlUVT9vYz01",
-   "cat": "community",
-   "stage": "community",
-   "date": "2026-12-23",
-   "added": "2026-12-23T08:52:05.512Z",
-   "title": {
-    "ru": "Свыше 12 тысяч жителей Вологодчины прошли обучение в школах сахарного диабета",
-    "en": "Over 12,000 Residents of the Vologda Region Trained in Diabetes Schools",
-    "kk": "Вологда облысында қант диабеті мектептерінде 12 мыңнан астам адам оқудан өтті",
-    "de": "Über 12.000 Einwohner der Region Wologda haben Diabetes-Schulungen absolviert",
-    "es": "Más de 12 000 residentes de la región de Vologda se han formado en escuelas de diabetes"
-   },
-   "text": {
-    "ru": "В Вологодской области более 12 тысяч человек прошли обучение в школах сахарного диабета.",
-    "en": "More than 12,000 people in the Vologda Region have completed training in diabetes schools.",
-    "kk": "Вологда облысында 12 мыңнан astam адам қант диабеті мектептерінде оқудан өтті.",
-    "de": "In der Region Wologda haben mehr als 12.000 Menschen eine Schulung an Diabetesschulen absolviert.",
-    "es": "Más de 12 000 personas en la región de Vologda han completado la formación en escuelas de diabetes."
-   },
-   "url": "https://www.severinfo.ru/society/93265-svyshe-12-tysjach-grazhdan-proshli-obuchenie-v-shkolah-saharnogo-diabeta-na-vologodchine.html",
-   "src": "СеверИнфо",
-   "photoQuery": "blood glucose meter",
-   "local": true,
-   "photo": {
-    "id": "u_ZJaK9jQXeDA",
-    "url": "https://images.unsplash.com/photo-1624454002429-40ed87a5ec04?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8Z2x1Y29zZSUyMG1ldGVyJTIwdGVzdCUyMHN0cmlwc3xlbnwxfDB8fHwxNzk4MDE1OTI4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Towfiqu barbhuiya",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/white-digital-device-beside-white-pen-ZJaK9jQXeDA?utm_source=dia_news&utm_medium=referral",
-    "alt": "white digital device beside white pen"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "В Вологодской области на системной основе действует комплекс мер по борьбе с сахарным диабетом. В городах и округах региона работают 22 специализированные школы, где основное внимание уделяют просвещению жителей о диабете и преддиабете. Заголовок публикации сообщает, что обучение в этих школах прошли свыше 12 тысяч человек.\n\nВ материале поясняется разница между двумя состояниями. При гипергликемии содержание глюкозы в крови выходит за верхнюю границу нормы, и со временем страдают сосуды и внутренние органы. При гипогликемии, наоборот, уровень глюкозы опускается ниже нормальных значений. В тексте подчёркивается, что оба состояния требуют внимания и обсуждения с врачом, а симптомы нельзя игнорировать.\n\nСпециалисты советуют не пропускать диспансеризацию, где берутся анализы, позволяющие вовремя заметить отклонения. При повторяющейся слабости или резких упадках сил стоит обратиться к терапевту. Питание и лекарства без назначения врача менять не следует. Подробности о правильном питании можно получить в ближайшей школе сахарного диабета по месту жительства.\n\nРабота ведётся в рамках национального проекта «Продолжительная и активная жизнь». Публикация не содержит данных о числе больных в регионе, динамике заболеваемости или результатах обучения, а также не описывает дальнейших шагов программы. Материал опубликован ИА «СеверИнфо» 23 декабря 2026 года.",
-    "en": "The Vologda Region is carrying out a set of measures against diabetes on an ongoing basis. Its cities and districts host 22 specialized diabetes schools focused on educating residents about diabetes and prediabetes. The headline reports that more than 12,000 residents have completed training in these schools.\n\nThe article explains the difference between two conditions. In hyperglycemia, blood glucose rises above the normal range, and over time blood vessels and organs suffer. In hypoglycemia, glucose falls below normal levels. The piece stresses that both conditions call for attention and a discussion with a doctor, and that symptoms should not be ignored.\n\nSpecialists advise not skipping routine health checkups, which include tests that can flag deviations early. Repeated weakness or sudden drops in energy warrant a visit to a therapist. Diet and medication should not be changed without a doctor's prescription. More information on proper nutrition is available at the nearest diabetes school based on place of residence.\n\nThe work is part of the national project \"Long and Active Life\". The report does not give figures on the number of patients in the region, trends in incidence, or training outcomes, and it does not describe any next steps. The material was published by the SeverInfo news agency on 23 December 2026.",
-    "kk": "Вологда облысында қант диабетіне қарсы шаралар кешені жүйелі түрде жүзеге асырылуда. Өңір қалалары мен округтерінде халыққа диабет пен преддиабет туралы түсіндіруге баса назар аударатын 22 мамандандырылған мектеп жұмыс істейді. Мақала тақырыбында 12 мыңнан астам тұрғынның осы мектептерде оқудан өткені айтылған.\n\nМатериалда екі жағдайдың айырмашылығы түсіндіріледі. Гипергликемия кезінде қандағы глюкоза қалыпты шектен жоғарылайды, уақыт өте келе тамырлар мен ағзалар зардап шегеді. Гипогликемияда, керісінше, глюкоза деңгейі қалыпты мәннен төмендейді. Материалда екі жағдай да назар аударуды және дәрігермен талқылауды қажет ететіні, симптомдарды елеусіз қалдыруға болмайтыны атап өтіледі.\n\nМамандар медициналық тексеруден өтуді тастамауға кеңес береді, себебі оған ауытқуларды уақытында байқауға көмектесетін талдаулар кіреді. Қайталанатын әлсіздік немесе күштің кенет төмендеуі болса, терапевтке қаралу керек. Дәрігердің тағайындауынсыз тамақтануды немесе дәрі-дәрмектерді өзгертуге болмайды. Дұрыс тамақтану туралы толығырақ мәлімет тұрғылықты жердегі ең жақын қант диабеті мектебінен алынуы мүмкін.\n\nЖұмыс «Ұзақ және белсенді өмір» ұлттық жобасы аясында жүргізіледі. Жарияланымда өңірдегі науқастар саны, сырқаттанушылық динамикасы немесе оқу нәтижелері туралы деректер жоқ, сондай-ақ бағдарламаның келесі қадамдары сипатталмаған. Материалды «СеверИнфо» ақпарат агенттігі 2026 жылғы 23 желтоқсанда жариялады.",
-    "de": "In der Region Wologda werden laufend Maßnahmen gegen Diabetes umgesetzt. In den Städten und Landkreisen gibt es 22 spezialisierte Schulen, die vor allem über Diabetes und Prädiabetes aufklären. Die Überschrift nennt mehr als 12.000 Einwohner, die an diesen Schulen eine Schulung absolviert haben.\n\nDer Beitrag erklärt den Unterschied zwischen zwei Zuständen. Bei einer Hyperglykämie steigt der Blutzucker über den Normbereich, und mit der Zeit werden Gefäße und Organe geschädigt. Bei einer Hypoglykämie sinkt der Glukosewert dagegen unter das normale Niveau. Laut Text verlangen beide Zustände Aufmerksamkeit und ein Gespräch mit dem Arzt; Symptome sollten nicht ignoriert werden.\n\nFachleute raten, die ärztlichen Vorsorgeuntersuchungen mit Blutuntersuchungen nicht auszulassen, denn so lassen sich Abweichungen frühzeitig erkennen. Bei wiederholter Schwäche oder plötzlichen Einbrüchen der Energie sollte man eine Hausarztpraxis aufsuchen. Ernährung und Medikamente sollten nicht ohne ärztliche Verordnung verändert werden. Weitere Informationen zur richtigen Ernährung gibt es an der nächstgelegenen Diabetesschule am Wohnort.\n\nDie Arbeit läuft im Rahmen des nationalen Projekts „Langes und aktives Leben“. Der Bericht enthält keine Angaben zur Zahl der Erkrankten in der Region, zur Entwicklung der Erkrankungszahlen oder zu den Ergebnissen der Schulungen und beschreibt keine nächsten Schritte. Das Material wurde am 23. Dezember 2026 von der Nachrichtenagentur SeverInfo veröffentlicht.",
-    "es": "La región de Vologda aplica de forma continua un conjunto de medidas contra la diabetes. En sus ciudades y distritos funcionan 22 escuelas especializadas, centradas en informar a la población sobre la diabetes y la prediabetes. El titular indica que más de 12 000 residentes han completado la formación en estas escuelas.\n\nEl texto aclara la diferencia entre dos situaciones. En la hiperglucemia, la glucosa en sangre supera el rango normal y, con el tiempo, daña vasos sanguíneos y órganos. En la hipoglucemia, en cambio, el nivel de glucosa cae por debajo de lo normal. Según el material, ambas situaciones requieren atención y consulta con el médico, y no conviene ignorar los síntomas.\n\nLos especialistas aconsejan no saltarse los chequeos médicos periódicos, que incluyen análisis capaces de detectar desviaciones a tiempo. Ante debilidad repetida o caídas bruscas de energía, conviene acudir a un terapeuta. No se deben cambiar la alimentación ni los medicamentos sin receta médica. Más información sobre una alimentación adecuada puede obtenerse en la escuela de diabetes más cercana al domicilio.\n\nLa iniciativa forma parte del proyecto nacional «Vida larga y activa». La nota no ofrece cifras sobre el número de pacientes de la región, la evolución de los casos ni los resultados de la formación, y tampoco describe próximos pasos. El material fue publicado por la agencia SeverInfo el 23 de diciembre de 2026."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Специализированные школы сахарного диабета в регионе",
-      "en": "Specialized diabetes schools in the region",
-      "kk": "Өңірдегі мамандандырылған қант диабеті мектептері",
-      "de": "Spezialisierte Diabetesschulen in der Region",
-      "es": "Escuelas especializadas de diabetes en la región"
-     },
-     "v": {
-      "ru": "22",
-      "en": "22",
-      "kk": "22",
-      "de": "22",
-      "es": "22"
-     }
-    },
-    {
-     "k": {
-      "ru": "Прошли обучение в школах (по данным заголовка)",
-      "en": "Completed training in the schools (per headline)",
-      "kk": "Мектептерде оқудан өткендер (тақырып бойынша)",
-      "de": "Schulungsteilnehmer an den Schulen (laut Überschrift)",
-      "es": "Personas que completaron la formación (según el titular)"
-     },
-     "v": {
-      "ru": "свыше 12 тысяч человек",
-      "en": "more than 12,000 people",
-      "kk": "12 мыңнан астам адам",
-      "de": "mehr als 12.000 Personen",
-      "es": "más de 12 000 personas"
-     }
-    }
-   ]
-  },
-  {
    "id": "cure-katie-beth-hand",
    "cat": "cure",
    "stage": "results",
@@ -3150,6 +3091,21 @@ const DIA_NEWS={
   }
  ],
  "seen": [
+  "https://inews.co.uk/inews-lifestyle/changed-life-cell-transplant-cures-type-1-diabetes-4969008",
+  "это изменило мою жизнь пересадка клеток которая излечивает диабет 1 типа",
+  "it s changed my life the cell transplant that cures type 1 diabetes",
+  "https://sm1.kz/ii-i-tehnologii/implant-ubiraet-lishnij-sahar-iz-krovi-bez-insulina-poka-ego-ispytali-tolko-na-myshah/",
+  "имплант выводит лишний сахар из крови без инсулина пока испытан только на мышах",
+  "implant removes excess sugar from blood without insulin so far tested only in mice",
+  "https://medicaldialogues.in/diabetes-endocrinology/news/time-restricted-eating-may-modestly-improve-glycemic-control-in-type-2-diabetes-study-184790",
+  "ограничение времени приёма пищи может умеренно улучшить контроль глюкозы при диабете 2 типа исследование",
+  "time restricted eating may modestly improve glycemic control in type 2 diabetes study",
+  "https://www.2minutemedicine.com/use-of-a-lay-diabetes-navigator-does-not-improve-use-of-advanced-diabetes-technologies/",
+  "помощь навигатора по диабету из числа непрофессионалов не повышает использование современных технологий лечения",
+  "use of a lay diabetes navigator does not improve use of advanced diabetes technologies",
+  "https://www.diabetesincontrol.com/pediatric-automated-insulin-delivery-disparities/",
+  "почему использование автоматизированной доставки инсулина различается между клиниками",
+  "why does automated insulin delivery use vary by clinic",
   "https://www.amur.life/world/2026/12/26/ukoly-insulina-mogut-uyti-v-proshloe-rossiyskie-himiki-ispytali-novuyu-tehnologiyu",
   "уколы инсулина могут уйти в прошлое российские химики испытали новую технологию",
   "insulin injections could become a thing of the past russian chemists test new technology",
@@ -3237,21 +3193,6 @@ const DIA_NEWS={
   "https://ufa-town.ru/bash/view/v-baskirii-150-diabetikov-ostalis-bez-lgotnyh-lekarstv-iz-za-vracebnyh-komissij",
   "в башкирии 150 жителей с диабетом остались без лекарств",
   "in bashkortostan 150 residents with diabetes left without medicines",
-  "https://newsroom24.ru/moskva/news/zdorove/2026/news_398374/",
-  "в москве девять из десяти пациентов с диабетом регулярно сдают анализы на сахар",
-  "in moscow nine in ten diabetes patients regularly get blood sugar tests",
-  "https://bioengineer.org/seoul-diabetes-study-finds-high-treatment-low-target-attainment/",
-  "исследование в сеуле высокое лечение но низкое достижение целевых показателей",
-  "seoul diabetes study finds high treatment but low target attainment",
-  "https://beyondpesticides.org/dailynewsblog/2026/12/study-reinforces-pesticide-exposure-link-to-diabetes/",
-  "новое исследование подтверждает связь между воздействием пестицидов и диабетом",
-  "study reinforces link between pesticide exposure and diabetes",
-  "https://360.ru/news/zdorove/novoe-lekarstvo-ot-diabeta-i-ozhirenija-pojavitsja-v-rossii-do-kontsa-2026-goda/",
-  "новое лекарство от диабета и ожирения появится в россии до конца 2026 года",
-  "new diabetes and obesity drug to appear in russia by end of 2026",
-  "https://www.severinfo.ru/society/93265-svyshe-12-tysjach-grazhdan-proshli-obuchenie-v-shkolah-saharnogo-diabeta-na-vologodchine.html",
-  "свыше 12 тысяч жителей вологодчины прошли обучение в школах сахарного диабета",
-  "over 12 000 residents of the vologda region trained in diabetes schools",
   "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
   "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
   "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
@@ -3270,6 +3211,21 @@ const DIA_NEWS={
   "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
   "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
   "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
+  "https://newsroom24.ru/moskva/news/zdorove/2026/news_398374/",
+  "в москве девять из десяти пациентов с диабетом регулярно сдают анализы на сахар",
+  "in moscow nine in ten diabetes patients regularly get blood sugar tests",
+  "https://bioengineer.org/seoul-diabetes-study-finds-high-treatment-low-target-attainment/",
+  "исследование в сеуле высокое лечение но низкое достижение целевых показателей",
+  "seoul diabetes study finds high treatment but low target attainment",
+  "https://beyondpesticides.org/dailynewsblog/2026/12/study-reinforces-pesticide-exposure-link-to-diabetes/",
+  "новое исследование подтверждает связь между воздействием пестицидов и диабетом",
+  "study reinforces link between pesticide exposure and diabetes",
+  "https://360.ru/news/zdorove/novoe-lekarstvo-ot-diabeta-i-ozhirenija-pojavitsja-v-rossii-do-kontsa-2026-goda/",
+  "новое лекарство от диабета и ожирения появится в россии до конца 2026 года",
+  "new diabetes and obesity drug to appear in russia by end of 2026",
+  "https://www.severinfo.ru/society/93265-svyshe-12-tysjach-grazhdan-proshli-obuchenie-v-shkolah-saharnogo-diabeta-na-vologodchine.html",
+  "свыше 12 тысяч жителей вологодчины прошли обучение в школах сахарного диабета",
+  "over 12 000 residents of the vologda region trained in diabetes schools",
   "https://www.amur.life/news/2026/12/23/trevozhnaya-tendenciya-v-amurskoy-oblasti-u-detey-stali-vyyavlyat-diabet-vzroslyh",
   "тревожная тенденция в амурской области у детей выявляют диабет характерный для взрослых",
   "alarming trend children in amur region diagnosed with adult type diabetes",
@@ -4634,22 +4590,7 @@ const DIA_NEWS={
   "randomised trial protocol outlines smartphone glucose monitoring in gestational diabetes",
   "https://primamedia.ru/news/2676017/",
   "тысячи пациентов с диабетом хватает ли лекарств в приморье",
-  "thousands of diabetes patients are there enough medicines in primorye",
-  "https://ulanmedia.ru/news/2681645/",
-  "в бурятии за девять месяцев из за диабета ампутировали конечности 125 жителям",
-  "in buryatia 125 residents had limbs amputated due to diabetes in nine months",
-  "https://www.dvnovosti.ru/khab/2026/11/14/199369/",
-  "в хабаровске прошел благотворительный забег в поддержку людей с диабетом",
-  "charity run in support of people with diabetes held in khabarovsk",
-  "https://airpress.kz/health/vsemirnyj-den-borby-s-diabetom-2026/",
-  "всемирный день борьбы с диабетом сегодня 14 ноября",
-  "world diabetes day today 14 november",
-  "https://region15.ru/vedushhie-endokrinologi-rossii-obsudili-novye-podhody-k-diagnostike-i-lecheniyu-saharnogo-diabeta/",
-  "ведущие эндокринологи россии обсудили новые подходы к диагностике и лечению сахарного диабета",
-  "leading russian endocrinologists discuss new approaches to diabetes diagnosis and treatment",
-  "http://pervomedia.ru/post/saharnyj-diabet-na-srednem-urale-stremitelno-molodeet-soobshchayut-endokrinologi-28137",
-  "сахарный диабет на среднем урале стремительно молодеет сообщают эндокринологи",
-  "diabetes is rapidly affecting younger people in the middle urals endocrinologists report"
+  "thousands of diabetes patients are there enough medicines in primorye"
  ],
  "stats": {
   "year": "2024–2025",
