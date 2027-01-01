@@ -7,8 +7,469 @@
    events[]: {name, start, end?, place?, url?}: the conference calendar. Empty hides it. */
 const DIA_NEWS={
  "demo": false,
- "updated": "2026-12-31T09:30:36.149Z",
+ "updated": "2027-01-01T09:51:59.787Z",
  "items": [
+  {
+   "id": "nWnc_b2M9NQ",
+   "cat": "access",
+   "stage": "policy",
+   "date": "2027-01-01",
+   "added": "2027-01-01T09:51:59.787Z",
+   "title": {
+    "ru": "Бесплатные лекарства в Казахстане с 1 января: что изменилось для пациентов с диабетом и хроническими заболеваниями",
+    "en": "Free medicines in Kazakhstan from January 1: what changes for people with diabetes and chronic diseases",
+    "kk": "Қазақстанда 1 қаңтардан бастап тегін дәрілер: қант диабеті және созылмалы аурулары бар пациенттер үшін не өзгерді",
+    "de": "Kostenlose Medikamente in Kasachstan ab 1. Januar: Was sich für Menschen mit Diabetes und chronischen Krankheiten ändert",
+    "es": "Medicamentos gratuitos en Kazajistán desde el 1 de enero: qué cambia para pacientes con diabetes y enfermedades crónicas"
+   },
+   "text": {
+    "ru": "С 1 января в Казахстане меняется система бесплатного лекарственного обеспечения, что касается пациентов с диабетом и хроническими заболеваниями.",
+    "en": "From January 1, Kazakhstan's free medicine provision changes for patients with diabetes and chronic conditions.",
+    "kk": "1 қаңтардан бастап Қазақстанда қант диабетімен және созылмалы аурулармен ауыратын пациенттерге тегін дәрілік қамтамасыз ету жүйесі өзгереді.",
+    "de": "Ab dem 1. Januar ändert sich in Kasachstan die kostenlose Arzneimittelversorgung für Patienten mit Diabetes und chronischen Erkrankungen.",
+    "es": "Desde el 1 de enero cambia en Kazajistán el suministro gratuito de medicamentos para pacientes con diabetes y enfermedades crónicas."
+   },
+   "url": "https://dknews.kz/ru/v-strane/415515-besplatnye-lekarstva-v-kazahstane-s-1-yanvarya-chto",
+   "src": "DKNews.kz",
+   "photoQuery": "pharmacy shelves",
+   "local": true,
+   "photo": {
+    "id": "u_ZWXBPqf0rlI",
+    "url": "https://images.unsplash.com/photo-1611072965169-e1534f6f300c?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTd8fHBoYXJtYWN5JTIwc2hlbHZlc3xlbnwxfDB8fHwxNzk4Nzk3MTIwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "THLT LCX",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/white-plastic-bottles-on-brown-wooden-shelf-ZWXBPqf0rlI?utm_source=dia_news&utm_medium=referral",
+    "alt": "white plastic bottles on brown wooden shelf"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Новый список бесплатных и льготных препаратов и медицинских изделий начал работать в Казахстане 1 января 2027 года. Его положения затрагивают взрослых и детей с хроническими болезнями, включая людей с сахарным диабетом. Отдельным группам пациентов может полагаться до 1460 тест-полосок для измерения глюкозы в крови в год.\n\nОснованием стал приказ министра здравоохранения от 25 мая 2026 года № 57, который вступил в силу с начала 2027 года. Документ в новой редакции определяет препараты и изделия, которые выдаются при амбулаторном лечении в рамках гарантированного объёма бесплатной медпомощи (ГОБМП) и системы обязательного социального медицинского страхования (ОСМС).\n\nОсобое внимание уделено людям с диабетом первого и второго типов. Право на тест-полоски и их число зависят от возраста, диагноза, назначенной инсулинотерапии и позиции в перечне. Годовые нормы на одного пациента: взрослые с диабетом 1 типа — 1460; взрослые с диабетом 2 типа — 365, 730 или 1460; дети с диабетом 1 типа — 1460; дети с диабетом 2 типа — 1460.\n\nНормы применяются с 1 января 2027 года. Текст статьи не раскрывает все условия полностью; точные правила содержатся в самом приказе, на который ссылается издание.",
+    "en": "A revised list of free and preferential medicines and medical products took effect in Kazakhstan on 1 January 2027. It covers adults and children with chronic conditions, including people with diabetes. For certain patient groups, the list provides for up to 1,460 glucose test strips per year.\n\nThe changes stem from order No. 57 of the Minister of Health, dated 25 May 2026, which entered into force on 1 January 2027. The document sets out, in a new version, the drugs and medical products issued to citizens during outpatient treatment under the guaranteed volume of free medical care (GOBMP) and the compulsory social health insurance system (OSMS).\n\nSpecial attention is given to people with type 1 and type 2 diabetes. Eligibility for test strips and their number depend on the patient's age, diagnosis, prescribed insulin therapy and the relevant position on the list. The annual allowance per patient is 1,460 strips for adults with type 1 diabetes, 365, 730 or 1,460 for adults with type 2, and 1,460 each for children with type 1 and type 2 diabetes.\n\nThe norms apply from 1 January 2027. The article does not spell out every condition in full; the exact rules are set out in the order itself, which the outlet links to.",
+    "kk": "2027 жылдың 1 қаңтарынан бастап Қазақстанда тегін және жеңілдікпен берілетін дәрілік заттар мен медициналық бұйымдардың жаңартылған тізімі күшіне енді. Ол созылмалы аурулары бар ересектер мен балаларға, соның ішінде қант диабеті бар адамдарға қатысты. Кейбір пациент санаттарына жылына 1460-қа дейін қан глюкозасын өлшеуге арналған тест-жолақтар қарастырылған.\n\nӨзгерістердің негізі – Денсаулық сақтау министрінің 2026 жылғы 25 мамырдағы № 57 бұйрығы, ол 2027 жылдың 1 қаңтарынан күшіне енді. Құжат жаңа редакцияда амбулаториялық емдеу кезінде тегін медициналық көмектің кепілдендірілген көлемі (ГОБМП) және міндетті әлеуметтік медициналық сақтандыру жүйесі (ОСМС) аясында азаматтарға берілетін дәрілер мен медициналық бұйымдарды белгілейді.\n\nЕрекше назар 1-ші және 2-ші типтегі қант диабеті бар адамдарға аударылған. Тест-жолақтарға құқық пен олардың саны пациенттің жасына, диагнозына, тағайындалған инсулинотерапиясына және тізімдегі тиісті позицияға байланысты. Бір пациентке жылдық норма: 1-ші типтегі ересектерге – 1460; 2-ші типтегі ересектерге – 365, 730 немесе 1460; 1-ші және 2-ші типтегі балаларға – әрқайсысына 1460.\n\nНормалар 2027 жылдың 1 қаңтарынан қолданылады. Мақала мәтінінде әр норманың барлық шарттары толық ашылмаған; нақты ережелер басылым сілтеме жасаған бұйрықта көрсетілген.",
+    "de": "Seit dem 1. Januar 2027 gilt in Kasachstan eine aktualisierte Liste kostenloser und vergünstigter Arzneimittel und Medizinprodukte. Sie betrifft Erwachsene und Kinder mit chronischen Erkrankungen, darunter Menschen mit Diabetes. Für bestimmte Patientengruppen sind bis zu 1.460 Blutzucker-Teststreifen pro Jahr vorgesehen.\n\nGrundlage ist die Verordnung Nr. 57 des Gesundheitsministers vom 25. Mai 2026, die am 1. Januar 2027 in Kraft getreten ist. Das Dokument legt in neuer Fassung fest, welche Medikamente und Medizinprodukte Bürgern bei ambulanter Behandlung im Rahmen der garantierten kostenlosen medizinischen Versorgung (GOBMP) und der obligatorischen sozialen medizinischen Versicherung (OSMS) ausgegeben werden.\n\nBesonders berücksichtigt werden Menschen mit Diabetes Typ 1 und Typ 2. Anspruch auf Teststreifen und deren Anzahl hängen vom Alter, der Diagnose, der verordneten Insulintherapie und der jeweiligen Position auf der Liste ab. Die Jahresnorm je Patient beträgt bei Erwachsenen mit Typ 1 1.460 Streifen, bei Erwachsenen mit Typ 2 365, 730 oder 1.460 Streifen sowie bei Kindern mit Typ 1 und Typ 2 jeweils 1.460.\n\nDie Normen gelten ab dem 1. Januar 2027. Der Artikel führt nicht alle Bedingungen im Detail aus; die genauen Regeln stehen in der Verordnung selbst, auf die das Medium verlinkt.",
+    "es": "Desde el 1 de enero de 2027 está vigente en Kazajistán una lista actualizada de medicamentos y productos sanitarios gratuitos y con descuento. Afecta a adultos y niños con enfermedades crónicas, incluidas las personas con diabetes. Para determinados grupos de pacientes se prevé el suministro de hasta 1.460 tiras reactivas para medir la glucosa en sangre al año.\n\nEl cambio se basa en la orden n.º 57 del ministro de Salud, de 25 de mayo de 2026, que entró en vigor el 1 de enero de 2027. El documento, en su nueva redacción, define los fármacos y productos médicos que se entregan a los ciudadanos durante el tratamiento ambulatorio dentro de la atención médica gratuita garantizada (GOBMP) y del seguro médico social obligatorio (OSMS).\n\nSe presta especial atención a las personas con diabetes tipo 1 y tipo 2. El derecho a las tiras y su cantidad dependen de la edad, el diagnóstico, la insulinoterapia prescrita y la posición correspondiente en la lista. La norma anual por paciente es de 1.460 tiras para adultos con tipo 1; 365, 730 o 1.460 para adultos con tipo 2; y 1.460 para niños con tipo 1 y con tipo 2.\n\nLas normas se aplican desde el 1 de enero de 2027. El artículo no detalla todas las condiciones; las reglas exactas figuran en la propia orden, a la que enlaza el medio."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Тест-полосок в год, взрослые с диабетом 1 типа",
+      "en": "Test strips per year, adults with type 1 diabetes",
+      "kk": "Жылына тест-жолақтар, 1-ші типтегі қант диабеті бар ересектер",
+      "de": "Teststreifen pro Jahr, Erwachsene mit Typ-1-Diabetes",
+      "es": "Tiras reactivas al año, adultos con diabetes tipo 1"
+     },
+     "v": {
+      "ru": "1460",
+      "en": "1,460",
+      "kk": "1460",
+      "de": "1.460",
+      "es": "1.460"
+     }
+    },
+    {
+     "k": {
+      "ru": "Вступление в силу приказа министра здравоохранения № 57",
+      "en": "Entry into force of Health Minister's order No. 57",
+      "kk": "Денсаулық сақтау министрінің № 57 бұйрығының күшіне енуі",
+      "de": "Inkrafttreten der Verordnung Nr. 57 des Gesundheitsministers",
+      "es": "Entrada en vigor de la orden n.º 57 del ministro de Salud"
+     },
+     "v": {
+      "ru": "1 января 2027 года",
+      "en": "1 January 2027",
+      "kk": "2027 жылдың 1 қаңтары",
+      "de": "1. Januar 2027",
+      "es": "1 de enero de 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nmVnP29jPTU",
+   "cat": "cure",
+   "stage": "early",
+   "date": "2026-12-31",
+   "added": "2027-01-01T09:51:59.787Z",
+   "title": {
+    "ru": "Стволовые терапии диабета могут потребовать большего, чем замена клеток",
+    "en": "Diabetes stem cell therapies may need more than replacement",
+    "kk": "Қант диабетіне арналған бағаналы жасушалық терапия тек жасушаларды ауыстырумен шектелмеуі мүмкін",
+    "de": "Stammzelltherapien bei Diabetes brauchen womöglich mehr als nur Zellersatz",
+    "es": "Las terapias con células madre para la diabetes podrían necesitar más que un simple reemplazo"
+   },
+   "text": {
+    "ru": "Статья Bioengineer.org рассказывает о стволовых терапиях диабета и предполагает, что для успеха может понадобиться больше, чем замена утраченных клеток.",
+    "en": "A Bioengineer.org article discusses stem cell therapies for diabetes and suggests they may need more than simple cell replacement.",
+    "kk": "Bioengineer.org мақаласы қант диабетіне арналған бағаналы жасушалық терапияны талқылайды және оның сәтті болуы үшін жасушаларды ауыстырудан көбірек нәрсе қажет болуы мүмкін екенін айтады.",
+    "de": "Ein Artikel von Bioengineer.org befasst sich mit Stammzelltherapien bei Diabetes und legt nahe, dass mehr als ein bloßer Zellersatz nötig sein könnte.",
+    "es": "Un artículo de Bioengineer.org analiza las terapias con células madre para la diabetes y sugiere que podrían requerir más que un simple reemplazo celular."
+   },
+   "url": "https://bioengineer.org/diabetes-stem-cell-therapies-may-need-more-than-replacement/",
+   "src": "Bioengineer.org",
+   "photoQuery": "laboratory stem cell culture",
+   "photo": {
+    "id": "u_RlOAwXt2fEA",
+    "url": "https://images.unsplash.com/photo-1614935151651-0bea6508db6b?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8bGFib3JhdG9yeSUyMHN0ZW0lMjBjZWxsJTIwY3VsdHVyZXxlbnwxfDB8fHwxNzk4Nzk3MTIzfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Julia Koblitz",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/scientist-using-pipette-with-test-tubes-in-lab-RlOAwXt2fEA?utm_source=dia_news&utm_medium=referral",
+    "alt": "scientist using pipette with test tubes in lab"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Обзор, опубликованный 31 декабря 2026 года в журнале Frontiers in Genome Editing, утверждает, что замены инсулин-продуцирующих бета-клеток может быть недостаточно для длительного контроля диабета. Авторы делят работы по стволовым технологиям на четыре направления: создание новых бета-клеток, изменение иммунного ответа, поддержка среды трансплантата и модификация клеток, чтобы снизить их распознавание иммунной системой. Работа представляет собой обобщение лабораторных, животных и ранних клинических исследований, а не новое испытание комбинированной терапии.\n\nОбзор объясняет, что при диабете 1 типа бета-клетки разрушаются в результате аутоиммунных процессов, а при диабете 2 типа метаболический стресс приводит к постепенной потере их функции. Современные препараты описываются как в основном компенсирующие, а не восстанавливающие. Трансплантация островков может восстановить выработку инсулина, но её ограничивают нехватка донорских органов, потеря трансплантата, отторжение и необходимость пожизненной иммуносупрессии.\n\nРанние клинические данные неоднозначны. В программе VC-02 пересаженные клетки давали обнаруживаемый C-пептид, однако стабильной независимости от инсулина достичь не удалось. В группе из 14 участников, получивших зимислецел, C-пептид был обнаруживаем через 12 месяцев; таблица в обзоре показывает, что 10 из 12 получивших полную дозу достигли независимости от инсулина на 365-й день. Препарат VX-264, представляющий собой макрокапсулу, был прекращён после того, как не достиг конечной точки эффективности. В фазе II испытания аутологичной трансплантации гемопоэтических стволовых клеток при недавно возникшем диабете 1 типа 11 из 14 пациентов, которые первоначально обошлись без инсулина, вернулись к инсулину в течение медианы 19,5 месяца.\n\nАвторы также указывают на нерешённые вопросы: снабжение трансплантата кислородом, формирование кровеносных сосудов, возможный риск опухоли из-за оставшихся недифференцированных клеток и стабильность производства. Главный вывод: стратегия, сосредоточенная только на замене клеток, вряд ли даст устойчивое модифицирование болезни, а интегрированные методы остаются направлением исследований, клиническая ценность которых ещё не проверена. Выводы основаны на исследованиях на животных, клеточных моделях и небольших исследованиях с участием людей.",
+    "en": "A review published on December 31, 2026 in the journal Frontiers in Genome Editing argues that replacing insulin-producing beta cells may not be enough for lasting control of diabetes. The authors sort stem cell research into four areas: making new beta cells, adjusting immune responses, supporting the graft's surroundings, and engineering cells to be less visible to the immune system. The paper synthesises laboratory, animal and early clinical work; it is not a new trial of a combined therapy.\n\nThe review explains that in type 1 diabetes, autoimmune activity destroys beta cells, while in type 2 diabetes, metabolic stress leads to gradual loss. Current medicines are described as mostly compensatory rather than restorative. Islet transplantation can restore insulin release, but it is constrained by limited donor organs, graft loss, rejection and the need for lifelong immunosuppression.\n\nEarly clinical data show mixed results. In the VC-02 programme, transplanted cells produced detectable C-peptide, but consistent insulin independence was not achieved. In a cohort of 14 participants given zimislecel, C-peptide was detectable at 12 months; a table in the review shows 10 of 12 full-dose recipients were insulin-independent at day 365. The macroencapsulation product VX-264 was discontinued after missing its efficacy endpoint. In a phase II trial of autologous haematopoietic stem cell transplantation in recent-onset type 1 diabetes, 11 of 14 patients who had initially become insulin-independent relapsed within a median of 19.5 months.\n\nThe authors also flag unresolved issues: oxygen supply to the graft, blood vessel formation, possible tumour risk from leftover undifferentiated cells, and manufacturing consistency. Their central conclusion is that a replacement-focused strategy alone is unlikely to deliver durable disease modification, and that integrated treatments remain a research direction whose clinical value has yet to be tested. The findings come from animal studies, cell models and small human studies.",
+    "kk": "31 желтоқсан 2026 жылы Frontiers in Genome Editing журналында жарияланған шолу инсулин өндіретін бета-жасушаларды ауыстыру диабетті ұзақ уақыт бақылауға жеткіліксіз болуы мүмкін деп тұжырымдайды. Авторлар бағаналық жасушалық зерттеулерді төрт бағытқа бөледі: жаңа бета-жасушаларды жасау, иммундық жауапты өзгерту, трансплантат ортасын қолдау және жасушаларды иммундық жүйеге байқалуы аз етіп өңдеу. Жұмыс зертханалық, жануарлар және ерте клиникалық зерттеулердің жинақтауы болып табылады, комбинацияланған емнің жаңа сынағы емес.\n\nШолуда 1 типті диабетте бета-жасушалар аутоиммундық белсенділік нәтижесінде жойылатыны, ал 2 типтіде метаболизмдік стресс бұл жасушалардың біртіндеп жоғалуына әкелетіні түсіндіріледі. Қазіргі дәрілер негізінен қалпына келтірмей, өтемдеуші әсер беретіні айтылады. Аралшықтарды трансплантациялау инсулин бөлінуін қалпына келтіре алады, бірақ донорлық ағзалардың шектеулілігі, трансплантаттың жоғалуы, қабылдамау және өмір бойы иммуносупрессия қажеттілігі оны шектейді.\n\nЕрте клиникалық деректер аралас нәтиже көрсетеді. VC-02 бағдарламасында трансплантталған жасушалар анықталатын C-пептид берді, бірақ инсулиннен тұрақты тәуелсіздікке қол жеткізілмеді. Зимислецел алған 14 адамнан тұратын топта C-пептид 12 айда анықталды; шолудағы кестеде толық дозаны алғандардың 12-нен 10-ы 365-күні инсулиннен тәуелсіз болғаны көрсетілген. VX-264 макрокапсулалық препараты тиімділік соңғы нүктесіне жете алмағандықтан тоқтатылды. Жаңа басталған 1 типті диабетте аутологиялық гематопоэтикалық бағаналық жасушаларды трансплантациялаудың II фазалық сынағында бастапқыда инсулиннен тәуелсіз болған 14 науқастың 11-і медианасы 19,5 ай ішінде инсулинге қайта оралды.\n\nАвторлар шешілмеген мәселелерді де атап өтеді: трансплантатқа оттегі жеткізілуі, қан тамырларының түзілуі, дифференциацияланбаған қалған жасушалардан туындайтын ісік қаупі және өндірістің тұрақтылығы. Негізгі қорытынды: тек ауыстыруға бағытталған стратегия аурудың ұзақ мерзімді түзелуін қамтамасыз ете алмауы мүмкін, ал интеграцияланған емдер клиникалық мәні әлі сыналмаған зерттеу бағыты болып қала береді. Нәтижелер жануарлар зерттеулеріне, жасушалық модельдерге және шағын адам зерттеулеріне негізделген.",
+    "de": "Eine am 31. Dezember 2026 in der Fachzeitschrift Frontiers in Genome Editing veröffentlichte Übersichtsarbeit kommt zu dem Schluss, dass der Ersatz insulinproduzierender Beta-Zellen für eine dauerhafte Kontrolle des Diabetes womöglich nicht ausreicht. Die Autoren ordnen die Stammzellforschung in vier Bereiche: die Erzeugung neuer Beta-Zellen, die Veränderung von Immunreaktionen, die Unterstützung der Umgebung des Transplantats und die gezielte Veränderung von Zellen, damit das Immunsystem sie weniger erkennt. Die Arbeit fasst Labor-, Tier- und frühe klinische Studien zusammen; sie ist keine neue Studie zu einer kombinierten Therapie.\n\nBei Typ-1-Diabetes zerstören autoimmune Prozesse die Beta-Zellen, bei Typ-2-Diabetes führt metabolischer Stress zu einem fortschreitenden Verlust. Die heutigen Behandlungen wirken nach Einschätzung der Übersicht überwiegend ausgleichend statt wiederherstellend. Eine Inseltransplantation kann die Insulinausschüttung wiederherstellen, ist aber durch begrenzte Spenderorgane, Transplantatverlust, Abstoßung und die Notwendigkeit einer lebenslangen Immununterdrückung eingeschränkt.\n\nDie frühen klinischen Daten sind gemischt. Im VC-02-Programm bildeten transplantierte Zellen nachweisbares C-Peptid, doch eine konstante Insulinunabhängigkeit wurde nicht erreicht. In einer Gruppe von 14 Teilnehmenden, die Zimislecel erhielten, war C-Peptid nach 12 Monaten nachweisbar; eine Tabelle der Übersicht zeigt, dass 10 von 12 Empfängern der vollen Dosis am Tag 365 insulinunabhängig waren. Das Makroverkapselungsprodukt VX-264 wurde eingestellt, nachdem es seinen Wirksamkeitsendpunkt verfehlt hatte. In einer Phase-II-Studie zur autologen hämatopoetischen Stammzelltransplantation bei kürzlich aufgetretenem Typ-1-Diabetes kehrten 11 von 14 Patienten, die zunächst insulinunabhängig geworden waren, innerhalb eines medianen Zeitraums von 19,5 Monaten zu Insulin zurück.\n\nAls ungelöst nennen die Autoren zudem die Sauerstoffversorgung des Transplantats, die Gefäßbildung, ein mögliches Tumorrisiko durch verbliebene undifferenzierte Zellen sowie die Konstanz der Herstellung. Ihr zentrales Fazit lautet, dass eine allein auf Ersatz ausgerichtete Strategie kaum eine dauerhafte Krankheitsmodifikation erreichen dürfte; integrierte Behandlungen bleiben eine Forschungsrichtung, deren klinischer Nutzen noch zu prüfen ist. Die Befunde stammen aus Tierstudien, Zellmodellen und kleinen Studien am Menschen.",
+    "es": "Una revisión publicada el 31 de diciembre de 2026 en la revista Frontiers in Genome Editing sostiene que reemplazar las células beta productoras de insulina podría no bastar para lograr un control duradero de la diabetes. Los autores agrupan la investigación con células madre en cuatro líneas: generar nuevas células beta, modificar las respuestas inmunitarias, apoyar el entorno del injerto y diseñar células menos visibles para el sistema inmunitario. El trabajo resume estudios de laboratorio, con animales y clínicos tempranos; no es un nuevo ensayo de un tratamiento combinado.\n\nEn la diabetes tipo 1, la actividad autoinmune destruye las células beta; en la tipo 2, el estrés metabólico provoca una pérdida progresiva. Según la revisión, los tratamientos actuales son en gran medida compensatorios y no restauran de forma fiable la función. El trasplante de islotes puede restablecer la secreción de insulina, pero su uso está limitado por la escasez de órganos donantes, la pérdida del injerto, el rechazo y la necesidad de inmunosupresión de por vida.\n\nLos datos clínicos tempranos son mixtos. En el programa VC-02, las células trasplantadas produjeron péptido C detectable, pero no se logró una independencia de la insulina constante. En una cohorte de 14 participantes tratados con zimislecel, el péptido C fue detectable a los 12 meses; una tabla de la revisión indica que 10 de 12 receptores de dosis completa estaban sin insulina en el día 365. El producto de macroencapsulación VX-264 se discontinuó tras no alcanzar su criterio de eficacia. En un ensayo de fase II con trasplante autólogo de células madre hematopoyéticas en diabetes tipo 1 de inicio reciente, 11 de 14 pacientes que inicialmente dejaron la insulina volvieron a necesitarla en una mediana de 19,5 meses.\n\nLos autores también señalan como problemas sin resolver el suministro de oxígeno al injerto, la formación de vasos sanguíneos, un posible riesgo tumoral por células indiferenciadas residuales y la consistencia de la fabricación. Su conclusión central es que una estrategia centrada solo en el reemplazo difícilmente logrará una modificación duradera de la enfermedad, y que los tratamientos integrados siguen siendo una línea de investigación cuyo valor clínico aún debe probarse. Los hallazgos proceden de estudios con animales, modelos celulares y pequeños estudios en humanos."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Независимость от инсулина на 365-й день у получивших полную дозу зимислецела",
+      "en": "Insulin independence at day 365 among full-dose zimislecel recipients",
+      "kk": "Толық дозаны алған зимислецел реципиенттеріндегі 365-күні инсулинсіз тәуелсіздік",
+      "de": "Insulinunabhängigkeit am Tag 365 bei Empfängern der vollen Zimislecel-Dosis",
+      "es": "Independencia de la insulina al día 365 en receptores de dosis completa de zimislecel"
+     },
+     "v": {
+      "ru": "10 из 12",
+      "en": "10 of 12",
+      "kk": "12-нен 10",
+      "de": "10 von 12",
+      "es": "10 de 12"
+     }
+    },
+    {
+     "k": {
+      "ru": "Возврат к инсулину после аутологичной трансплантации гемопоэтических стволовых клеток",
+      "en": "Return to insulin after autologous haematopoietic stem cell transplantation",
+      "kk": "Аутологиялық гематопоэтикалық бағаналық жасушаларды трансплантациядан кейін инсулинге қайта оралу",
+      "de": "Rückkehr zu Insulin nach autologer hämatopoetischer Stammzelltransplantation",
+      "es": "Regreso a la insulina tras trasplante autólogo de células madre hematopoyéticas"
+     },
+     "v": {
+      "ru": "11 из 14 в течение медианы 19,5 месяца",
+      "en": "11 of 14 within a median of 19.5 months",
+      "kk": "14-тен 11-і медианасы 19,5 ай ішінде",
+      "de": "11 von 14 innerhalb eines Medians von 19,5 Monaten",
+      "es": "11 de 14 en una mediana de 19,5 meses"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nJRdz9vYz01",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-31",
+   "added": "2027-01-01T09:51:59.787Z",
+   "title": {
+    "ru": "Длительный преддиабет может быть связан с повышенным риском рака поджелудочной железы: исследование",
+    "en": "Long-term prediabetes may be linked to higher pancreatic cancer risk: study",
+    "kk": "Ұзаққа созылған преддиабет ұйқы безі обыры қаупінің артуымен байланысты болуы мүмкін: зерттеу",
+    "de": "Langfristiger Prädiabetes könnte mit einem erhöhten Risiko für Bauchspeicheldrüsenkrebs zusammenhängen: Studie",
+    "es": "El prediabetes prolongado podría estar relacionado con un mayor riesgo de cáncer de páncreas: estudio"
+   },
+   "text": {
+    "ru": "Медики Medical Dialogues сообщают о связи длительного преддиабета с более высоким риском рака поджелудочной железы.",
+    "en": "Medical Dialogues reports a possible link between long-term prediabetes and a higher risk of pancreatic cancer.",
+    "kk": "Medical Dialogues ұзаққа созылған преддиабет пен ұйқы безі обыры қаупінің жоғарылауы арасындағы мүмкін байланыс туралы хабарлайды.",
+    "de": "Medical Dialogues berichtet über einen möglichen Zusammenhang zwischen langfristigem Prädiabetes und einem höheren Risiko für Bauchspeicheldrüsenkrebs.",
+    "es": "Medical Dialogues informa de una posible relación entre el prediabetes prolongado y un mayor riesgo de cáncer de páncreas."
+   },
+   "url": "https://medicaldialogues.in/mdtv/oncology/videos/scientists-explore-connection-between-long-term-prediabetes-and-pancreatic-cancer-186353",
+   "src": "Medical Dialogues",
+   "photoQuery": "pancreas anatomy model",
+   "photo": {
+    "id": "u_bye_nDbQqEw",
+    "url": "https://images.unsplash.com/photo-1743767587835-7a80fe384236?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8cGFuY3JlYXMlMjBhbmF0b215JTIwbW9kZWx8ZW58MXwwfHx8MTc5ODc5NzEyNXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Aakash Dhage",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-detailed-diagram-of-the-human-digestive-system-bye_nDbQqEw?utm_source=dia_news&utm_medium=referral",
+    "alt": "A detailed diagram of the human digestive system"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Medical Dialogues сообщает о исследовании, опубликованном в журнале JAMA Oncology, в котором проверялось, связан ли долгий преддиабет с риском рака поджелудочной железы. Учёные проанализировали медицинские записи почти 2,4 миллиона взрослых в Гонконге за период с 2007 по 2022 год.\n\nЗа это время у 4 796 участников развился рак поджелудочной железы. Люди с преддиабетом в начале наблюдения имели в первые три года почти двукратный риск по сравнению с теми, чей уровень сахара был в норме. Среди тех, чей сахар оставался в диапазоне преддиабета и после трёх лет, относительный риск был выше на 42%. Участники, у которых преддиабет перешёл в диабет, имели риск выше на 58%.\n\nАвторы указывают на ограничения. Сам рак поджелудочной железы может влиять на уровень сахара до постановки диагноза, что отчасти объясняет связь. Исследование не доказывает, что преддиабет вызывает рак поджелудочной железы, и не показывает, что снижение сахара предотвращает болезнь.\n\nНужны дальнейшие исследования, чтобы выяснить, может ли обратное развитие преддиабета снизить риск рака поджелудочной железы. До тех пор результаты описывают связь, а не причину.",
+    "en": "Medical Dialogues reports on a study published in the journal JAMA Oncology that examined whether long-lasting prediabetes is linked to the risk of pancreatic cancer. The researchers analysed health records of nearly 2.4 million adults in Hong Kong covering the years 2007 to 2022.\n\nDuring this period, 4,796 participants developed pancreatic cancer. People with prediabetes at the start of the study had almost twice the risk during the first three years compared with people whose blood sugar was normal. Among those whose blood sugar remained in the prediabetes range after three years, the relative risk was 42% higher. Participants who progressed from prediabetes to diabetes had a 58% higher risk.\n\nThe authors point to limitations. Pancreatic cancer itself can affect blood sugar before a diagnosis is made, which may partly explain the association. The study does not prove that prediabetes causes pancreatic cancer, and it does not show that lowering blood sugar prevents the disease.\n\nFurther research is needed to establish whether reversing prediabetes can reduce the risk of pancreatic cancer. Until then, the findings describe an association rather than a cause.",
+    "kk": "Medical Dialogues жариялаған хабарда JAMA Oncology журналында жарияланған зерттеу сипатталған. Онда ұзаққа созылған преддиабеттің ұйқы безі обыры қаупіне қатысы қарастырылған. Ғалымдар 2007–2022 жылдар аралығында Гонконгтегі шамамен 2,4 миллион ересектің медициналық жазбаларын талдаған.\n\nОсы кезеңде 4 796 қатысушыда ұйқы безінің обыры дамыған. Зерттеудің басында преддиабеті бар адамдарда алғашқы үш жылда қалыпты қант деңгейі бар адамдарға қарағанда қауіп шамамен екі есе жоғары болған. Үш жылдан кейін де қан қантының деңгейі преддиабет диапазонында қалған адамдарда салыстырмалы қауіп 42%-ға жоғары болған. Преддиабеттен қантты диабетке көшкен қатысушылардың қаупі 58%-ға жоғары болған.\n\nАвторлар шектеулерді атап өтеді. Ұйқы безінің обыры диагноз қойылғанға дейін-ақ қан қантына әсер етуі мүмкін, бұл байланыстың бір бөлігін түсіндіруі ықтимал. Зерттеу преддиабеттің ұйқы безі обырын тудыратынын дәлелдемейді және қант деңгейін төмендету ауруды алдын алатынын көрсетпейді.\n\nПреддиабеттің кері дамуы ұйқы безі обыры қаупін азайта ала ма, соны анықтау үшін әрі қарай зерттеулер қажет. Осыған дейін нәтижелер себепті емес, байланысты сипаттайды.",
+    "de": "Medical Dialogues berichtet über eine im Journal JAMA Oncology veröffentlichte Studie, die untersucht hat, ob ein langanhaltender Prädiabetes mit dem Risiko für Bauchspeicheldrüsenkrebs zusammenhängt. Die Forschenden werteten Krankenakten von knapp 2,4 Millionen Erwachsenen in Hongkong für die Jahre 2007 bis 2022 aus.\n\nIn diesem Zeitraum entwickelten 4.796 Teilnehmende Bauchspeicheldrüsenkrebs. Menschen mit Prädiabetes zu Studienbeginn hatten in den ersten drei Jahren ein nahezu doppelt so hohes Risiko wie Menschen mit normalem Blutzucker. Bei jenen, deren Blutzucker nach drei Jahren weiterhin im Prädiabetes-Bereich lag, war das relative Risiko um 42 % erhöht. Teilnehmende, bei denen sich aus dem Prädiabetes ein Diabetes entwickelte, hatten ein um 58 % höheres Risiko.\n\nDie Autorinnen und Autoren nennen Einschränkungen. Bauchspeicheldrüsenkrebs kann den Blutzucker schon vor der Diagnose beeinflussen, was den Zusammenhang teilweise erklären könnte. Die Studie belegt nicht, dass Prädiabetes Bauchspeicheldrüsenkrebs verursacht, und sie zeigt nicht, dass eine Senkung des Blutzuckers die Krankheit verhindert.\n\nWeitere Forschung ist nötig, um zu klären, ob sich das Risiko durch die Rückbildung eines Prädiabetes senken lässt. Bis dahin beschreiben die Ergebnisse einen Zusammenhang und keine Ursache.",
+    "es": "Medical Dialogues informa sobre un estudio publicado en la revista JAMA Oncology que examinó si el prediabetes prolongado se relaciona con el riesgo de cáncer de páncreas. Los investigadores revisaron los historiales médicos de casi 2,4 millones de adultos en Hong Kong entre 2007 y 2022.\n\nDurante ese periodo, 4.796 participantes desarrollaron cáncer de páncreas. Las personas con prediabetes al inicio del estudio tuvieron casi el doble de riesgo durante los primeros tres años en comparación con quienes tenían glucosa normal. Entre quienes seguían en el rango de prediabetes tras tres años, el riesgo relativo fue un 42 % mayor. Quienes pasaron de prediabetes a diabetes presentaron un riesgo 58 % superior.\n\nLos autores señalan limitaciones. El propio cáncer de páncreas puede alterar la glucosa en sangre antes del diagnóstico, lo que podría explicar en parte la asociación. El estudio no demuestra que el prediabetes cause cáncer de páncreas, ni que bajar la glucosa prevenga la enfermedad.\n\nSe necesitan más investigaciones para determinar si revertir el prediabetes puede reducir el riesgo de cáncer de páncreas. Mientras tanto, los resultados describen una asociación, no una causa."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Относительный риск рака поджелудочной железы у участников с сохраняющимся преддиабетом после 3 лет",
+      "en": "Relative risk of pancreatic cancer in participants with persistent prediabetes after 3 years",
+      "kk": "3 жылдан кейін преддиабеті сақталған қатысушылардағы ұйқы безі обыры салыстырмалы қаупі",
+      "de": "Relatives Risiko für Bauchspeicheldrüsenkrebs bei anhaltendem Prädiabetes nach 3 Jahren",
+      "es": "Riesgo relativo de cáncer de páncreas con prediabetes persistente tras 3 años"
+     },
+     "v": {
+      "ru": "на 42% выше",
+      "en": "42% higher",
+      "kk": "42%-ға жоғары",
+      "de": "42 % höher",
+      "es": "42 % mayor"
+     }
+    },
+    {
+     "k": {
+      "ru": "Участники исследования (записи о здоровье, Гонконг, 2007–2022)",
+      "en": "Study participants (health records, Hong Kong, 2007–2022)",
+      "kk": "Зерттеу қатысушылары (денсаулық жазбалары, Гонконг, 2007–2022)",
+      "de": "Studienteilnehmende (Krankenakten, Hongkong, 2007–2022)",
+      "es": "Participantes del estudio (historiales médicos, Hong Kong, 2007–2022)"
+     },
+     "v": {
+      "ru": "почти 2,4 миллиона взрослых",
+      "en": "nearly 2.4 million adults",
+      "kk": "шамамен 2,4 миллион ересек",
+      "de": "knapp 2,4 Millionen Erwachsene",
+      "es": "casi 2,4 millones de adultos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nWNBP29jPTU",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-31",
+   "added": "2027-01-01T09:51:59.787Z",
+   "title": {
+    "ru": "Регулярное употребление орехов связано со снижением риска диабета 2 типа",
+    "en": "Regular nut consumption linked to lower risk of type 2 diabetes",
+    "kk": "Жаңғақты жиі тұтыну 2 типті диабет қаупінің төмендеуімен байланысты",
+    "de": "Regelmäßiger Nussverzehr mit geringerem Risiko für Typ-2-Diabetes verbunden",
+    "es": "El consumo regular de frutos secos se asocia con un menor riesgo de diabetes tipo 2"
+   },
+   "text": {
+    "ru": "По данным сообщения, регулярное употребление орехов связано с более низким риском диабета 2 типа.",
+    "en": "According to the report, regular nut consumption is associated with a lower risk of type 2 diabetes.",
+    "kk": "Хабарламаға сәйкес, жаңғақты жиі тұтыну 2 типті диабет қаупінің төмендеуімен байланысты.",
+    "de": "Laut Bericht ist regelmäßiger Nussverzehr mit einem geringeren Risiko für Typ-2-Diabetes verbunden.",
+    "es": "Según el informe, el consumo regular de frutos secos se asocia con un menor riesgo de diabetes tipo 2."
+   },
+   "url": "https://scientificrussia.ru/articles/regularnoe-upotreblenie-orehov-snizaet-riska-razvitia-diabeta-vtorogo-tipa",
+   "src": "Научная Россия",
+   "photoQuery": "mixed nuts bowl",
+   "photo": {
+    "id": "u_yUnSTyiGL80",
+    "url": "https://images.unsplash.com/photo-1657986020391-732179775c66?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTF8fG1peGVkJTIwbnV0cyUyMGJvd2x8ZW58MXwwfHx8MTc5ODc5NzEyN3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Charles Chen",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-bowl-of-nuts-yUnSTyiGL80?utm_source=dia_news&utm_medium=referral",
+    "alt": "a bowl of nuts"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Исследование, опубликованное в журнале Gut, указывает на то, что регулярное употребление некоторых видов орехов сопряжено с благоприятной метаболической активностью, а она, в свою очередь, тесно связана с более низким риском диабета 2 типа. Авторы отмечают, что орехи ранее соотносили со снижением риска сердечно-сосудистых и метаболических заболеваний, однако биологические механизмы этого явления остаются неясными.\n\nДля анализа исследователи объединили сведения о потреблении орехов, результаты анализов крови на метаболиты, образцы кала, сердечные и метаболические биомаркеры (триглицериды, холестерин, С-реактивный белок) и данные о развитии болезней у 7738 участников нескольких исследований. Учёные выявили микробы и циркулирующие метаболиты, связанные с употреблением орехов, и сопоставили их с биомаркерами, а также с частотой диабета 2 типа и сердечно-сосудистых заболеваний. Восемь видов микроорганизмов были связаны с употреблением всех орехов, кроме арахиса.\n\nСильнее всего с благоприятным профилем кардиометаболических биомаркеров, меньшей прибавкой веса и снижением риска диабета 2 типа на 39% связан вид Maccoyibacter intestinihominis. В целом употребление орехов соответствовало меньшему набору веса на 0,5–1 кг и более низкому риску диабета 2 типа.\n\nАвторы предполагают возможные механизмы: ненасыщенные жирные кислоты и более длинные углеродные цепи связаны с повышенным расходом энергии и митохондриальным метаболизмом, а полифенолы и клетчатка могут стимулировать выработку антиоксидантов и подавлять образование токсинов. Микробная ферментация клетчатки даёт короткоцепочечные жирные кислоты, которые поддерживают кишечный барьер и повышают чувствительность к инсулину. Статья не описывает дальнейших шагов или рекомендаций, вытекающих из исследования.",
+    "en": "A study published in the journal Gut suggests that regular consumption of certain nuts goes along with favourable metabolic activity, which in turn is closely tied to a lower risk of type 2 diabetes. The authors note that nuts were previously associated with reduced risk of cardiovascular and metabolic diseases, but the biological pathways behind this remain unclear.\n\nTo analyse this, the researchers combined information on nut intake, blood tests for metabolites, stool samples, heart and metabolic biomarkers (triglycerides, cholesterol, C-reactive protein) and disease outcomes from 7,738 participants across several studies. They identified microbes and circulating metabolites linked to nut consumption and compared them with biomarkers and with rates of type 2 diabetes and cardiovascular disease. Eight microbial species were associated with eating all nuts except peanuts.\n\nThe species Maccoyibacter intestinihominis had the strongest link to a favourable cardiometabolic biomarker profile, smaller weight gain and a 39% lower risk of type 2 diabetes. Overall, nut consumption corresponded to 0.5–1 kg less weight gain and a lower risk of type 2 diabetes.\n\nThe authors propose possible mechanisms: unsaturated fatty acids and longer carbon chains are associated with higher energy expenditure and mitochondrial metabolism, while polyphenols and fibre may stimulate antioxidant production and suppress toxin formation. Microbial fermentation of fibre produces short-chain fatty acids that help maintain the gut barrier and improve insulin sensitivity. The article does not describe further steps or recommendations arising from the study.",
+    "kk": "Gut журналында жарияланған зерттеу кейбір жаңғақтарды үнемі тұтынудың қолайлы метаболизмдік белсенділікпен байланысты екенін айтады, ал ол өз кезегінде 2-типті қант диабеті қаупінің төмендеуімен тығыз байланысты. Мақала авторларының атап өтуінше, жаңғақтар бұрын жүрек-қан тамыры және метаболизмдік аурулар қаупінің төмендеуімен байланыстырылған, бірақ бұл құбылыстың биологиялық жолдары әлі анық емес.\n\nЗерттеушілер мұны тексеру үшін жаңғақ тұтыну туралы деректерді, қандағы метаболиттерге талдауларды, нәжіс үлгілерін, жүрек және метаболизм биомаркерлерін (триглицеридтер, холестерин, С-реактивті ақуыз) және бірнеше зерттеудегі 7738 қатысушының аурулар бойынша нәтижелерін біріктірді. Олар жаңғақ тұтынумен байланысты микробтар мен айналымдағы метаболиттерді анықтап, оларды биомаркерлермен және 2-типті қант диабеті мен жүрек-қан тамыры ауруларының жиілігімен салыстырды. Арахисті қоспағанда, барлық жаңғақты тұтынумен 8 микроорганизм түрі байланысты болды.\n\nMaccoyibacter intestinihominis түрі кардиометаболизмдік биомаркерлердің қолайлы профилімен, аз салмақ қосумен және 2-типті қант диабеті қаупінің 39%-ға төмендеуімен ең күшті байланысты көрсетті. Жалпы алғанда, жаңғақ тұтыну 0,5–1 кг аз салмақ қосумен және 2-типті қант диабеті қаупінің төмендеуімен сәйкес келді.\n\nАвторлар мүмкін механизмдерді ұсынады: қанықпаған май қышқылдары мен ұзынырақ көміртек тізбектері энергия шығынының артуымен және митохондриялық метаболизммен байланысты, ал полифенолдар мен талшық антиоксидант өндірісін ынталандырып, уыттардың пайда болуын тежеуі мүмкін. Талшықтың микробтық ферментациясы ішек кедергісін қолдайтын және инсулинге сезімталдықты арттыратын қысқа тізбекті май қышқылдарын түзеді. Мақалада зерттеуден туындайтын әрі қарайғы қадамдар немесе ұсыныстар сипатталмаған.",
+    "de": "Eine in der Fachzeitschrift Gut veröffentlichte Studie legt nahe, dass der regelmäßige Verzehr bestimmter Nüsse mit einer günstigen Stoffwechselaktivität einhergeht, die wiederum eng mit einem geringeren Risiko für Typ-2-Diabetes verknüpft ist. Die Autoren weisen darauf hin, dass Nüsse zuvor mit einem verminderten Risiko für Herz-Kreislauf- und Stoffwechselerkrankungen in Verbindung gebracht wurden, die biologischen Mechanismen dahinter bleiben jedoch unklar.\n\nDafür kombinierten die Forschenden Angaben zum Nusskonsum, Blutuntersuchungen auf Metaboliten, Stuhlproben, Herz- und Stoffwechselbiomarker (Triglyceride, Cholesterin, C-reaktives Protein) sowie Krankheitsverläufe von 7.738 Teilnehmenden aus mehreren Studien. Sie identifizierten Mikroben und zirkulierende Metaboliten, die mit dem Nussverzehr zusammenhängen, und verglichen sie mit Biomarkern sowie mit der Häufigkeit von Typ-2-Diabetes und Herz-Kreislauf-Erkrankungen. Acht Mikroorganismenarten standen im Zusammenhang mit dem Verzehr aller Nüsse außer Erdnüssen.\n\nAm stärksten verbunden mit einem günstigen kardiometabolischen Biomarkerprofil, geringerer Gewichtszunahme und einem um 39 % niedrigeren Typ-2-Diabetes-Risiko war die Art Maccoyibacter intestinihominis. Insgesamt entsprach der Nussverzehr einer um 0,5–1 kg geringeren Gewichtszunahme und einem niedrigeren Typ-2-Diabetes-Risiko.\n\nDie Autoren schlagen mögliche Mechanismen vor: Ungesättigte Fettsäuren und längere Kohlenstoffketten werden mit höherem Energieverbrauch und Mitochondrienstoffwechsel in Verbindung gebracht, während Polyphenole und Ballaststoffe die Bildung von Antioxidantien fördern und die Entstehung von Toxinen hemmen könnten. Die mikrobielle Fermentation der Ballaststoffe erzeugt kurzkettige Fettsäuren, die die Darmbarriere stützen und die Insulinempfindlichkeit verbessern können. Weitere Schritte oder Empfehlungen, die sich aus der Studie ergeben, nennt der Artikel nicht.",
+    "es": "Un estudio publicado en la revista Gut sugiere que el consumo habitual de ciertos frutos secos va acompañado de una actividad metabólica favorable, que a su vez está estrechamente ligada a un menor riesgo de diabetes tipo 2. Los autores señalan que los frutos secos se habían asociado antes con un menor riesgo de enfermedades cardiovasculares y metabólicas, aunque los mecanismos biológicos subyacentes siguen sin estar claros.\n\nPara analizarlo, los investigadores combinaron datos sobre el consumo de frutos secos, análisis de sangre de metabolitos, muestras de heces, biomarcadores cardíacos y metabólicos (triglicéridos, colesterol, proteína C reactiva) y resultados de enfermedades de 7.738 participantes de varios estudios. Identificaron microbios y metabolitos circulantes vinculados al consumo y los compararon con los biomarcadores y con la frecuencia de diabetes tipo 2 y enfermedades cardiovasculares. Ocho especies de microorganismos se asociaron con el consumo de todos los frutos secos excepto el cacahuete.\n\nLa especie Maccoyibacter intestinihominis mostró la relación más fuerte con un perfil cardiometabólico favorable, menor aumento de peso y un riesgo de diabetes tipo 2 un 39 % inferior. En conjunto, el consumo de frutos secos se correspondió con una ganancia de peso de 0,5–1 kg menor y con un menor riesgo de diabetes tipo 2.\n\nLos autores plantean posibles mecanismos: los ácidos grasos insaturados y las cadenas de carbono más largas se relacionan con un mayor gasto energético y con el metabolismo mitocondrial, mientras que los polifenoles y la fibra podrían estimular la producción de antioxidantes y frenar la formación de toxinas. La fermentación microbiana de la fibra genera ácidos grasos de cadena corta que ayudan a mantener la barrera intestinal y mejoran la sensibilidad a la insulina. El artículo no describe pasos posteriores ni recomendaciones derivadas del estudio."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Снижение риска диабета 2 типа, связанное с Maccoyibacter intestinihominis",
+      "en": "Lower type 2 diabetes risk linked to Maccoyibacter intestinihominis",
+      "kk": "Maccoyibacter intestinihominis байланысты 2-типті қант диабеті қаупінің төмендеуі",
+      "de": "Geringeres Typ-2-Diabetes-Risiko mit Maccoyibacter intestinihominis verbunden",
+      "es": "Menor riesgo de diabetes tipo 2 vinculado a Maccoyibacter intestinihominis"
+     },
+     "v": {
+      "ru": "на 39%",
+      "en": "39%",
+      "kk": "39%-ға",
+      "de": "39 %",
+      "es": "39 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Участники, данные которых объединили исследователи",
+      "en": "Participants whose data the researchers combined",
+      "kk": "Зерттеушілер деректерін біріктірген қатысушылар",
+      "de": "Teilnehmende, deren Daten zusammengeführt wurden",
+      "es": "Participantes cuyos datos combinaron los investigadores"
+     },
+     "v": {
+      "ru": "7738",
+      "en": "7,738",
+      "kk": "7738",
+      "de": "7.738",
+      "es": "7.738"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nDJzP29jPTU",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-31",
+   "added": "2027-01-01T09:51:59.787Z",
+   "title": {
+    "ru": "14-летнее исследование: один тип телосложения связан с риском диабета в 3,5 раза выше",
+    "en": "14-year study finds one body type had 3.5 times higher diabetes risk",
+    "kk": "14 жылдық зерттеу: бір дене типінде диабет қаупі 3,5 есе жоғары екені анықталды",
+    "de": "14-jährige Studie: Ein Körpertyp war mit 3,5-fach höherem Diabetesrisiko verbunden",
+    "es": "Estudio de 14 años: un tipo de cuerpo tenía un riesgo de diabetes 3,5 veces mayor"
+   },
+   "text": {
+    "ru": "MindBodyGreen пишет о 14-летнем исследовании, в котором один тип телосложения был связан с риском диабета в 3,5 раза выше.",
+    "en": "MindBodyGreen reports on a 14-year study in which one body type was linked to a 3.5 times higher diabetes risk.",
+    "kk": "MindBodyGreen 14 жылдық зерттеу туралы жазады, онда бір дене типі диабет қаупінің 3,5 есе жоғарылауымен байланысты болған.",
+    "de": "MindBodyGreen berichtet über eine 14-jährige Studie, in der ein Körpertyp mit einem 3,5-fach höheren Diabetesrisiko verbunden war.",
+    "es": "MindBodyGreen informa de un estudio de 14 años en el que un tipo de cuerpo se asoció con un riesgo de diabetes 3,5 veces mayor."
+   },
+   "url": "https://www.mindbodygreen.com/articles/study-of-480000-adults-found-this-hidden-diabetes-risk-factor-you-should-know",
+   "src": "MindBodyGreen",
+   "photoQuery": "waist measuring tape",
+   "photo": {
+    "id": "u_T7HwkGByU6k",
+    "url": "https://images.unsplash.com/photo-1778918006439-cdf6b220b561?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTF8fHdhaXN0JTIwbWVhc3VyaW5nJTIwdGFwZXxlbnwxfDB8fHwxNzk4Nzk3MTI4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sasun Bughdaryan",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/woman-measuring-her-chest-with-a-tape-measure-T7HwkGByU6k?utm_source=dia_news&utm_medium=referral",
+    "alt": "Woman measuring her chest with a tape measure"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Исследователи проанализировали данные 479 607 взрослых из UK Biobank, крупной британской исследовательской базы. На старте у участников не было диабета 2 типа, а наблюдение длилось в среднем (медиана) 14 лет. Материал об этих результатах опубликован на сайте mindbodygreen 31 декабря 2026 года.\n\nВместо того чтобы опираться только на массу тела или ИМТ, команда измеряла процент жира в организме, соотношение мышечной массы и массы тела, а также силу кистевой динамометрии. Участников разделили по составу тела. Особый интерес вызвала группа с саркопеническим ожирением: избыток жира в сочетании с низкой мышечной массой или силой. Ранее связь с диабетом отдельно находили у ожирения и у низкой мышечной массы.\n\nПочти 33 000 участников заболели диабетом 2 типа за время наблюдения. Наибольший риск отмечался у людей, у которых были одновременно ожирение и низкая мышечная масса, а не только ожирение. По сравнению с людьми со здоровым составом тела у тех, у кого было саркопеническое ожирение, вероятность развития диабета 2 типа была более чем в 3,5 раза выше. Те, кто со временем переходил в эту категорию, отмечали рост риска.\n\nСтатья объясняет, что мышцы запасают значительную часть глюкозы в организме и помогают регулировать уровень сахара в крови, реагируя на инсулин, поэтому потеря мышц на фоне роста жировой массы ослабляет эту поддержку. Как способы сохранить мышцы, она предлагает силовые тренировки, достаточное количество белка и ежедневную активность.\n\nРезультаты описаны как связи (ассоциации). В статье не обсуждаются другие ограничения исследования и дальнейшие шаги исследователей. Материал относится к лайфстайл-медиа, а не к клинической рекомендации.",
+    "en": "Researchers analysed data from 479,607 adults in the UK Biobank, a large British research resource. None had type 2 diabetes at the start, and they were followed for a median of 14 years. The findings were covered in a mindbodygreen article published on 31 December 2026.\n\nInstead of relying on weight or BMI alone, the team measured body fat percentage, muscle mass relative to body weight, and handgrip strength. Participants were grouped by body composition. The group of particular interest had sarcopenic obesity: excess body fat combined with low muscle mass or strength. Earlier studies had linked obesity and low muscle mass to diabetes separately.\n\nNearly 33,000 participants developed type 2 diabetes during follow-up. The highest risk appeared in people with both obesity and low muscle mass, not obesity alone. Compared with people with healthy body composition, those with sarcopenic obesity were more than three and a half times as likely to develop type 2 diabetes. Those who shifted into this category over time saw their risk increase.\n\nThe article notes that muscles store much of the body's glucose and help regulate blood sugar by responding to insulin, so losing muscle while gaining fat weakens that support. As ways to keep muscle, it suggests strength training, enough protein and daily movement.\n\nThe results describe associations. The article does not discuss other limitations of the study or the researchers' next steps. It is a lifestyle-media report rather than a clinical guideline.",
+    "kk": "Зерттеушілер Біріккен Корольдіктің үлкен зерттеу деректер қоры UK Biobank-тегі 479 607 ересек адамның деректерін талдады. Зерттеу басталғанда қатысушылардың ешқайсысында 2 типті қант диабеті болған жоқ, оларды медиана бойынша 14 жыл бақылады. Бұл нәтижелер туралы mindbodygreen сайтында 2026 жылғы 31 желтоқсанда жарияланған мақала шықты.\n\nТек салмаққа немесе ДСИ-ге сүйенудің орнына зерттеушілер дене майының пайызын, салмаққа қатысты бұлшықет массасын және білек күшін өлшеді. Қатысушылар дене құрамы бойынша топтарға бөлінді. Ерекше қызығушылық туғызған топ саркопеникалық семіздік болды: артық дене майы мен төмен бұлшықет массасы немесе күші қосылған. Бұрынғы зерттеулерде семіздік пен бұлшықет массасының төмендігі диабетпен жеке-жеке байланыстырылған.\n\nБақылау кезеңінде 33 000-ға жуық қатысушыда 2 типті қант диабеті дамыды. Ең жоғары қауіп семіздік пен бұлшықет массасының төмендігі бірге кездескен адамдарда байқалды, семіздігі ғана бар адамдарда емес. Дене құрамы қалыпты адамдармен салыстырғанда саркопеникалық семіздігі бар адамдарда 2 типті диабет дамуы үш жарым еседен көп ықтимал болды. Уақыт өте келе осы санатқа өткен адамдардың қауіпі артқан.\n\nМақалада бұлшықеттің организмдегі глюкозаның едәуір бөлігін сақтайтыны және инсулинге жауап беру арқылы қан қантын реттеуге көмектесетіні айтылады, сондықтан май көбейіп, бұлшықет азайғанда бұл қолдау әлсірейді. Бұлшықетті сақтаудың жолы ретінде күш жаттығулары, жеткілікті ақуыз және күнделікті қозғалыс ұсынылады.\n\nНәтижелер арасындағы байланысты сипаттайды. Мақалада зерттеудің басқа шектеулері және зерттеушілердің келесі қадамдары талқыланбайды. Бұл клиникалық ұсыныс емес, лайфстайл медиасының материалы.",
+    "de": "Forschende analysierten Daten von 479.607 Erwachsenen aus der britischen UK Biobank, einer großen Forschungsdatenbank. Zu Studienbeginn hatte keiner der Teilnehmenden Typ-2-Diabetes; sie wurden median 14 Jahre lang beobachtet. Über die Ergebnisse berichtete mindbodygreen in einem Artikel vom 31. Dezember 2026.\n\nStatt sich allein auf Körpergewicht oder BMI zu stützen, erfasste das Team den Körperfettanteil, das Verhältnis von Skelettmuskelmasse zum Körpergewicht und die Handkraft. Die Teilnehmenden wurden nach ihrer Körperzusammensetzung eingeteilt. Besonders im Fokus stand die sarkopenische Adipositas, also ein Übermaß an Körperfett kombiniert mit geringer Muskelmasse oder -kraft. Frühere Arbeiten hatten Adipositas und geringe Muskelmasse bereits einzeln mit Diabetes in Verbindung gebracht.\n\nKnapp 33.000 Teilnehmende entwickelten im Studienverlauf Typ-2-Diabetes. Das höchste Risiko zeigte sich bei Menschen mit gleichzeitiger Adipositas und geringer Muskelmasse, nicht bei Adipositas allein. Verglichen mit Personen mit gesunder Körperzusammensetzung war die Wahrscheinlichkeit, Typ-2-Diabetes zu entwickeln, bei sarkopenischer Adipositas mehr als dreieinhalbmal so hoch. Wer im Lauf der Zeit in diese Kategorie wechselte, erlebte einen Anstieg des Risikos.\n\nDer Artikel erklärt, dass Muskeln einen großen Teil des Blutzuckers speichern und über ihre Insulinempfindlichkeit zur Blutzuckerregulation beitragen; gehen Muskeln verloren, während Körperfett zunimmt, fällt diese Unterstützung weg. Als Möglichkeiten zum Muskelerhalt nennt der Beitrag Krafttraining, ausreichend Protein und tägliche Bewegung.\n\nDie Ergebnisse beschreiben Zusammenhänge. Der Artikel geht weder auf weitere Einschränkungen der Studie noch auf nächste Schritte der Forschenden ein. Es handelt sich um einen Lifestyle-Medienbericht und nicht um eine klinische Leitlinie.",
+    "es": "Los investigadores analizaron datos de 479.607 adultos del UK Biobank, una gran base de datos de investigación británica. Ninguno tenía diabetes tipo 2 al inicio, y se les hizo seguimiento durante una mediana de 14 años. Los resultados aparecieron en un artículo de mindbodygreen publicado el 31 de diciembre de 2026.\n\nEn lugar de basarse solo en el peso o el IMC, el equipo midió el porcentaje de grasa corporal, la masa muscular en relación con el peso y la fuerza de prensión manual. Los participantes se clasificaron según su composición corporal. El grupo que más interesó fue el de obesidad sarcopénica, es decir, exceso de grasa corporal combinado con poca masa o fuerza muscular. Estudios anteriores habían vinculado por separado la obesidad y la baja masa muscular con la diabetes.\n\nCasi 33.000 participantes desarrollaron diabetes tipo 2 durante el seguimiento. El riesgo más alto se observó en personas con obesidad y baja masa muscular a la vez, y no en quienes solo tenían obesidad. En comparación con personas con una composición corporal sana, quienes tenían obesidad sarcopénica tenían más de tres veces y media más probabilidades de desarrollar diabetes tipo 2. Quienes pasaron a esa categoría con el tiempo vieron aumentar su riesgo.\n\nEl artículo explica que los músculos almacenan una parte importante de la glucosa del cuerpo y ayudan a regular el azúcar en sangre al responder a la insulina, de modo que perder músculo mientras aumenta la grasa debilita ese apoyo. Sugiere el entrenamiento de fuerza, una ingesta suficiente de proteínas y el movimiento diario como formas de mantener la masa muscular.\n\nLos resultados describen asociaciones, y el artículo no analiza otras limitaciones del estudio ni los próximos pasos de los investigadores. Se trata de una publicación de medios de estilo de vida, no de una guía clínica."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники исследования",
+      "en": "Study participants",
+      "kk": "Зерттеу қатысушылары",
+      "de": "Studienteilnehmende",
+      "es": "Participantes del estudio"
+     },
+     "v": {
+      "ru": "479 607 взрослых из UK Biobank, без диабета 2 типа на старте",
+      "en": "479,607 adults from the UK Biobank, none with type 2 diabetes at the start",
+      "kk": "UK Biobank-тегі 479 607 ересек, басталғанда 2 типті диабеті жоқ",
+      "de": "479.607 Erwachsene aus der UK Biobank, zu Beginn ohne Typ-2-Diabetes",
+      "es": "479.607 adultos del UK Biobank, ninguno con diabetes tipo 2 al inicio"
+     }
+    },
+    {
+     "k": {
+      "ru": "Медианное время наблюдения",
+      "en": "Median follow-up",
+      "kk": "Медиана бойынша бақылау мерзімі",
+      "de": "Median der Nachbeobachtung",
+      "es": "Seguimiento mediano"
+     },
+     "v": {
+      "ru": "14 лет",
+      "en": "14 years",
+      "kk": "14 жыл",
+      "de": "14 Jahre",
+      "es": "14 años"
+     }
+    },
+    {
+     "k": {
+      "ru": "Риск диабета 2 типа при саркопеническом ожирении",
+      "en": "Type 2 diabetes risk with sarcopenic obesity",
+      "kk": "Саркопеникалық семіздікте 2 типті диабет қаупі",
+      "de": "Typ-2-Diabetes-Risiko bei sarkopenischer Adipositas",
+      "es": "Riesgo de diabetes tipo 2 con obesidad sarcopénica"
+     },
+     "v": {
+      "ru": "более чем в 3,5 раза выше, чем при здоровом составе тела",
+      "en": "more than 3.5 times higher than with healthy body composition",
+      "kk": "дене құрамы қалыпты адамдармен салыстырғанда 3,5 еседен көп жоғары",
+      "de": "mehr als dreieinhalbfach höher als bei gesunder Körperzusammensetzung",
+      "es": "más de 3,5 veces mayor que con una composición corporal sana"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nVk0_b2M9NQ",
+   "cat": "research",
+   "stage": "early",
+   "date": "2026-12-31",
+   "added": "2027-01-01T09:51:59.787Z",
+   "title": {
+    "ru": "Metrnl защищает сердце при диабете в экспериментах на животных",
+    "en": "Metrnl protects diabetic hearts in animal studies",
+    "kk": "Metrnl жануарларға жүргізілген зерттеулерде диабетпен ауырған жүректі қорғайды",
+    "de": "Metrnl schützt das diabetische Herz in Tierstudien",
+    "es": "Metrnl protege el corazón diabético en estudios con animales"
+   },
+   "text": {
+    "ru": "Обзор Bioengineer.org описывает результаты экспериментов на животных, согласно которым Metrnl защищает сердце при диабете.",
+    "en": "A Bioengineer.org review describes animal studies finding that Metrnl protects the heart in diabetes.",
+    "kk": "Bioengineer.org шолуында Metrnl қант диабетінде жүректі қорғайтыны жануарларға жүргізілген зерттеулерде анықталғаны сипатталған.",
+    "de": "Ein Bioengineer.org-Überblick beschreibt Tierstudien, in denen Metrnl das Herz bei Diabetes schützt.",
+    "es": "Una revisión de Bioengineer.org describe estudios con animales que indican que Metrnl protege el corazón en la diabetes."
+   },
+   "url": "https://bioengineer.org/review-finds-metrnl-protects-diabetic-hearts-in-animal-studies/",
+   "src": "Bioengineer.org",
+   "photoQuery": "heart anatomy model",
+   "photo": {
+    "id": "u_z8_-Fmfz06c",
+    "url": "https://images.unsplash.com/photo-1530026186672-2cd00ffc50fe?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8aGVhcnQlMjBhbmF0b215JTIwbW9kZWx8ZW58MXwwfHx8MTc5ODc5NzEzMHww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Robina Weermeijer",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/human-heart-illustration-z8_-Fmfz06c?utm_source=dia_news&utm_medium=referral",
+    "alt": "human heart illustration"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "31 декабря 2026 года Bioengineer.org опубликовал материал о повторном обзоре 2026 года в журнале Frontiers in Cardiovascular Medicine. Авторы собрали данные о метеорин-подобном белке (Metrnl) при диабетической болезни сердца. Опыты на диабетических животных связывают этот белок с меньшим повреждением сердца, но не показывают, что снижение Metrnl является главной причиной диабетической кардиомиопатии. Большая часть данных получена в небольшом числе исследований на грызунах, а у людей с диабетической кардиомиопатией такой же паттерн пока не подтвержден.\n\nДиабетическая кардиомиопатия - это структурные и функциональные изменения сердечной мышцы, связанные с диабетом и возникающие независимо от классических факторов риска, таких как ишемическая болезнь сердца, гипертензия и поражение клапанов. По описанию обзора, процесс может начинаться с диастолической дисфункции и жесткости миокарда и переходить в систолическое нарушение и сердечную недостаточность. В этом участвуют метаболический и окислительный стресс, воспаление и митохондриальная дисфункция, но сами по себе эти процессы не доказывают, что Metrnl управляет течением болезни у людей.\n\nВ одном из выделенных исследований использовали мышей с диабетом 1 типа, вызванным стрептозотоцином, мышей db/db (модель диабета 2 типа) и кардиомиоциты, обработанные высокой концентрацией глюкозы. В диабетических моделях уровень Metrnl в миокарде был снижен. Повышенная экспрессия Metrnl в сердце уменьшала активные формы кислорода и гибель клеток, улучшала фракцию выброса левого желудочка и смягчала гипертрофию и фиброз; снижение Metrnl ухудшало эти показатели. Предполагаемый путь включает LKB1/AMPK и ULK1, но авторы предупреждают, что он основан на одном исследовании на диабетических мышах и требует повторной проверки. Доказательств прямого связывания Metrnl с LKB1 или AMPK нет.\n\nДанные по людям неоднозначны. У 446 пациентов с сердечной недостаточностью более высокий уровень Metrnl в плазме был связан с риском смерти. У 381 пациента с инфарктом миокарда с подъемом ST более высокий уровень через 12 часов после начала симптомов независимо прогнозировал смерть или нефатальный инфаркт в течение трех лет, однако это ассоциации, а не доказанная причинность. Метаанализ 17 исследований не выявил значимой общей разницы у людей с диабетом 2 типа. Ни в одном исследовании не измеряли Metrnl в миокарде при диабетической кардиомиопатии, и никто не проверял его повышение в клиническом испытании. Авторы призывают провести проспективные стандартизированные исследования на людях, прежде чем Metrnl можно будет считать биомаркером или терапевтической мишенью.",
+    "en": "On December 31, 2026, Bioengineer.org published a report on a 2026 narrative review in Frontiers in Cardiovascular Medicine. The authors gathered evidence on meteorin-like protein (Metrnl) in diabetic heart disease. Experiments in diabetic animals link this protein to less heart damage, but they do not show that reduced Metrnl is a main cause of diabetic cardiomyopathy. Most of the data come from a small number of rodent studies, and the same pattern has not yet been confirmed in people with diabetic cardiomyopathy.\n\nDiabetic cardiomyopathy refers to structural and functional changes in the heart muscle linked to diabetes that occur independently of classic risk factors such as coronary artery disease, hypertension and valve disease. According to the review, the process may begin with diastolic dysfunction and stiffening of the myocardium and progress to systolic impairment and heart failure. Metabolic and oxidative stress, inflammation and mitochondrial dysfunction are involved, but these processes alone do not prove that Metrnl controls the course of the disease in people.\n\nOne highlighted study used mice with type 1 diabetes induced by streptozotocin, db/db mice (a type 2 diabetes model) and heart muscle cells treated with high glucose. In the diabetic models, Metrnl levels in the myocardium were lower. Higher Metrnl expression in the heart reduced reactive oxygen species and cell death, improved left ventricular ejection fraction and lessened hypertrophy and fibrosis; lowering Metrnl worsened these measures. The proposed pathway involves LKB1/AMPK and ULK1, but the authors caution that it rests on a single study in diabetic mice and needs independent replication. No evidence shows that Metrnl directly binds LKB1 or AMPK.\n\nHuman findings are mixed. In 446 people with heart failure, higher plasma Metrnl was linked to a higher risk of death. In 381 people with ST-segment elevation myocardial infarction, higher levels measured 12 hours after symptoms began independently predicted death or non-fatal myocardial infarction over three years, but these are associations rather than proven causes. A meta-analysis of 17 studies found no significant overall difference in people with type 2 diabetes. No study has measured Metrnl in the myocardium of people with diabetic cardiomyopathy, and no clinical trial has tested raising it. The authors call for prospective, standardized studies in humans before Metrnl can be considered a biomarker or therapeutic target.",
+    "kk": "2026 жылдың 31 желтоқсанында Bioengineer.org Frontiers in Cardiovascular Medicine журналында 2026 жылы жарияланған нарративтік шолу туралы хабар таратты. Авторлар метеорин тәрізді ақуыз (Metrnl) туралы диабеттік жүрек ауруындағы деректерді жинақтаған. Диабеті бар жануарлардағы тәжірибелер бұл ақуызды жүрек зақымының азаюымен байланыстырады, бірақ Metrnl төмендеуі диабеттік кардиомиопатияның басты себебі екенін көрсетпейді. Дәлелдердің көбі аз ғана кеміргіштерге жасалған зерттеулерден алынған, ал диабеттік кардиомиопатиясы бар адамдарда дәл осы үлгі әлі расталмаған.\n\nДиабеттік кардиомиопатия — қантты диабетпен байланысты жүрек етінің құрылымдық және функционалдық өзгерістері; олар коронарлық артерия ауруы, гипертензия және қақпақша ауруы сияқты дәстүрлі қауіп факторларына тәуелсіз дамиды. Шолуға сәйкес, бұл үдеріс диастолалық дисфункциядан және миокард қатаюынан басталып, систолалық әлсіреуге және жүрек жеткіліксіздігіне ұласуы мүмкін. Метаболизмдік және тотығу стресі, қабыну мен митохондрия дисфункциясы да қатысады, бірақ бұл процестердің өзі Metrnl адамдағы ауру барысын басқаратынын дәлелдемейді.\n\nБөлектеліп көрсетілген бір зерттеуде стрептозотоцин арқылы 1 типті диабет туғызылған тышқандар, db/db тышқандары (2 типті диабет моделі) және жоғары глюкозамен өңделген жүрек жасушалары пайдаланылды. Диабеттік модельдерде миокардтағы Metrnl деңгейі төмен болды. Жүректе Metrnl көрсеткішінің артуы реактивті оттегі түрлерін және жасуша өлімін азайтып, сол қарынша айдау фракциясын жақсартты, гипертрофия мен фиброзды басты; ал Metrnl азайғанда бұл көрсеткіштер нашарлады. Ұсынылған жол LKB1/AMPK және ULK1 арқылы өтеді, бірақ авторлар бұл бір диабетті тышқан зерттеуіне негізделгенін және тәуелсіз қайталануы қажеттігін ескертеді. Metrnl-дің LKB1 немесе AMPK-мен тікелей байланысатынын дәлелдейтін дерек жоқ.\n\nАдамдар туралы деректер қарама-қайшы. Жүрек жеткіліксіздігі бар 446 адамда плазмадағы Metrnl деңгейінің жоғарылауы өлім қаупінің артуымен байланысты болды. ST-сегменті көтерілген миокард инфаркті бар 381 адамда симптомдар басталғаннан 12 сағаттан кейін өлшенген жоғары деңгей үш жыл ішінде өлімді немесе өлімге әкелмейтін инфаркт жағдайын тәуелсіз болжаған, бірақ бұл байланыстар, дәлелденген себептер емес. 17 зерттеудің метаанализі 2 типті диабеті бар адамдарда маңызды жалпы айырмашылық таппаған. Диабеттік кардиомиопатиясы бар адамдардың миокардында Metrnl өлшенген зерттеу жоқ, ал оның деңгейін көтеруді клиникалық сынақта тексерген жоқ. Авторлар Metrnl биомаркер немесе емдік нысана деп саналмас бұрын адамдарда болжамды, стандартталған зерттеулер қажет деп санайды.",
+    "de": "Am 31. Dezember 2026 berichtete Bioengineer.org über eine narrative Übersichtsarbeit aus dem Jahr 2026 in Frontiers in Cardiovascular Medicine. Die Autoren sammelten Belege zum Meteorin-ähnlichen Protein (Metrnl) bei diabetischen Herzerkrankungen. Experimente an diabetischen Tieren verbinden dieses Protein mit weniger Herzschäden, zeigen aber nicht, dass ein verringertes Metrnl eine Hauptursache der diabetischen Kardiomyopathie ist. Die meisten Daten stammen aus wenigen Nagetierstudien, und das gleiche Muster ist bei Menschen mit diabetischer Kardiomyopathie bisher nicht bestätigt.\n\nAls diabetische Kardiomyopathie gelten strukturelle und funktionelle Veränderungen des Herzmuskels im Zusammenhang mit Diabetes, die unabhängig von klassischen Risikofaktoren wie koronarer Herzkrankheit, Bluthochdruck und Klappenerkrankungen auftreten. Laut der Übersicht kann der Prozess mit einer diastolischen Funktionsstörung und einer Versteifung des Myokards beginnen und zu systolischer Beeinträchtigung und Herzinsuffizienz fortschreiten. Stoffwechsel- und oxidativer Stress, Entzündungen und mitochondriale Funktionsstörungen spielen eine Rolle, doch diese Prozesse allein belegen nicht, dass Metrnl den Krankheitsverlauf beim Menschen steuert.\n\nIn einer hervorgehobenen Studie wurden Mäuse mit durch Streptozotocin ausgelöstem Typ-1-Diabetes, db/db-Mäuse (ein Modell für Typ-2-Diabetes) und mit hoher Glukose behandelte Herzmuskelzellen untersucht. In den diabetischen Modellen war der Metrnl-Spiegel im Herzmuskel niedriger. Mehr Metrnl im Herzen verringerte reaktive Sauerstoffspezies und Zelltod, verbesserte die linksventrikuläre Auswurffraktion und milderte Hypertrophie und Fibrose; weniger Metrnl verschlechterte diese Werte. Der vorgeschlagene Signalweg verläuft über LKB1/AMPK und ULK1, beruht laut den Autoren aber auf einer einzigen Studie an diabetischen Mäusen und muss unabhängig überprüft werden. Belege für eine direkte Bindung von Metrnl an LKB1 oder AMPK gibt es nicht.\n\nDie Befunde beim Menschen sind uneinheitlich. Bei 446 Menschen mit Herzinsuffizienz war ein höheres Plasma-Metrnl mit einem höheren Sterberisiko verbunden. Bei 381 Menschen mit ST-Hebungsinfarkt sagten höhere Werte, 12 Stunden nach Symptombeginn gemessen, über drei Jahre unabhängig Tod oder nicht tödlichen Herzinfarkt voraus, wobei es sich um Zusammenhänge und nicht um nachgewiesene Ursachen handelt. Eine Metaanalyse von 17 Studien fand bei Typ-2-Diabetes keinen signifikanten Gesamtunterschied. Bei Menschen mit diabetischer Kardiomyopathie wurde Metrnl im Herzmuskel noch nie gemessen, und eine klinische Studie zu seiner Erhöhung fehlt. Die Autoren fordern prospektive, standardisierte Studien am Menschen, bevor Metrnl als Biomarker oder Therapieziel gelten kann.",
+    "es": "El 31 de diciembre de 2026, Bioengineer.org publicó una información sobre una revisión narrativa de 2026 en la revista Frontiers in Cardiovascular Medicine. Los autores reunieron evidencias sobre la proteína similar a meteorina (Metrnl) en la enfermedad cardíaca diabética. Los experimentos en animales diabéticos la relacionan con menos daño cardíaco, pero no demuestran que una Metrnl reducida sea una causa principal de la miocardiopatía diabética. La mayor parte de los datos procede de un número reducido de estudios en roedores, y el mismo patrón aún no se ha confirmado en personas con miocardiopatía diabética.\n\nLa miocardiopatía diabética se refiere a cambios estructurales y funcionales del músculo cardíaco asociados a la diabetes que aparecen con independencia de factores de riesgo clásicos como la enfermedad coronaria, la hipertensión y la enfermedad valvular. Según la revisión, el proceso puede comenzar con disfunción diastólica y rigidez del miocardio y avanzar hacia deterioro sistólico e insuficiencia cardíaca. Intervienen el estrés metabólico y oxidativo, la inflamación y la disfunción mitocondrial, pero estos procesos por sí solos no prueban que Metrnl controle la evolución de la enfermedad en las personas.\n\nEn un estudio destacado se usaron ratones con diabetes tipo 1 inducida por estreptozotocina, ratones db/db (modelo de diabetes tipo 2) y células cardíacas tratadas con glucosa alta. En los modelos diabéticos, los niveles de Metrnl en el miocardio eran más bajos. Una mayor expresión de Metrnl en el corazón redujo las especies reactivas de oxígeno y la muerte celular, mejoró la fracción de eyección del ventrículo izquierdo y atenuó la hipertrofia y la fibrosis; una menor cantidad de Metrnl empeoró esos parámetros. La vía propuesta implica LKB1/AMPK y ULK1, pero los autores advierten que se basa en un único estudio en ratones diabéticos y necesita replicarse de forma independiente. No hay evidencia de que Metrnl se una directamente a LKB1 o AMPK.\n\nLos datos en humanos son mixtos. En 446 personas con insuficiencia cardíaca, un Metrnl plasmático más alto se asoció con un mayor riesgo de muerte. En 381 personas con infarto con elevación del segmento ST, niveles más altos medidos 12 horas después del inicio de los síntomas predijeron de forma independiente la muerte o el infarto no mortal durante tres años, aunque se trata de asociaciones y no de causas demostradas. Un metaanálisis de 17 estudios no encontró una diferencia global significativa en personas con diabetes tipo 2. Ningún estudio ha medido Metrnl en el miocardio de personas con miocardiopatía diabética, y ningún ensayo clínico ha probado su elevación. Los autores piden estudios prospectivos y estandarizados en humanos antes de considerar Metrnl un biomarcador o una diana terapéutica."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Пациенты с сердечной недостаточностью в когорте",
+      "en": "People with heart failure in the cohort",
+      "kk": "Когортадағы жүрек жеткіліксіздігі бар адамдар",
+      "de": "Menschen mit Herzinsuffizienz in der kohorte",
+      "es": "Personas con insuficiencia cardíaca en la cohorte"
+     },
+     "v": {
+      "ru": "446",
+      "en": "446",
+      "kk": "446",
+      "de": "446",
+      "es": "446"
+     }
+    },
+    {
+     "k": {
+      "ru": "Метаанализ исследований диабета 2 типа",
+      "en": "Meta-analysis of type 2 diabetes studies",
+      "kk": "2 типті диабет бойынша метаанализ",
+      "de": "Metaanalyse zu Typ-2-Diabetes-Studien",
+      "es": "Metaanálisis de estudios de diabetes tipo 2"
+     },
+     "v": {
+      "ru": "17 исследований",
+      "en": "17 studies",
+      "kk": "17 зерттеу",
+      "de": "17 Studien",
+      "es": "17 estudios"
+     }
+    }
+   ]
+  },
   {
    "id": "nVVrP29jPTU",
    "cat": "drugs",
@@ -445,6 +906,311 @@ const DIA_NEWS={
    ]
   },
   {
+   "id": "nZGUj9vYz01",
+   "cat": "access",
+   "stage": "policy",
+   "date": "2026-12-30",
+   "added": "2027-01-01T09:51:59.787Z",
+   "title": {
+    "ru": "Взрослым с диабетом 1 типа компенсируют 75% стоимости датчиков глюкозы",
+    "en": "Adults with type 1 diabetes to get 75% of glucose sensor costs covered",
+    "kk": "1 типті диабеті бар ересектерге глюкоза датчиктерінің құнының 75% өтеледі",
+    "de": "Erwachsene mit Typ-1-Diabetes erhalten 75 % der Kosten für Glukosesensoren erstattet",
+    "es": "Adultos con diabetes tipo 1 recibirán compensado el 75 % del coste de los sensores de glucosa"
+   },
+   "text": {
+    "ru": "Взрослым пациентам с диабетом 1 типа будут компенсировать 75% стоимости датчиков глюкозы.",
+    "en": "Adult patients with type 1 diabetes will be reimbursed for 75% of the cost of glucose sensors.",
+    "kk": "1 типті диабеті бар ересек пациенттерге глюкоза датчиктерінің құнының 75% өтемақы беріледі.",
+    "de": "Erwachsene Patienten mit Typ-1-Diabetes erhalten 75 % der Kosten für Glukosesensoren erstattet.",
+    "es": "Los pacientes adultos con diabetes tipo 1 recibirán un reembolso del 75 % del coste de los sensores de glucosa."
+   },
+   "url": "https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-pieaugusajiem-ar-1-tipa-diabetu-kompenses-75-no-glikozes-sensoru-summas.a677276/",
+   "src": "LSM",
+   "photoQuery": "continuous glucose monitor sensor",
+   "local": true,
+   "photoTried": true,
+   "body": {
+    "ru": "С 1 января 2027 года Латвия возьмёт на себя 75% расходов на системы непрерывного мониторинга глюкозы для взрослых с диабетом 1-го типа. Поддержка распространится на пациентов от 18 лет, которые до этого такой компенсации не получали. Правительство поддержало поправки к правилам Кабинета министров, которые это предусматривают.\n\nДо сих пор датчики оплачивались для людей младше 18 лет и для отдельных групп: беременных и женщин в послеродовом периоде, пациентов после трансплантации органов и после резекции поджелудочной железы. Группы, которые уже получают полное возмещение в 100%, ничего не потеряют: для них условия сохраняются.\n\nВ Латвии около 7100 человек живут с диабетом 1-го типа. Расширение программы оценивается в 3,23 млн евро в год или 9,69 млн евро за три года. По расчётам министерства, полное 100% возмещение для всех обошлось бы примерно в 7,81 млн евро в год, поэтому выбрали 75% с учётом возможностей бюджета, оставив возможность увеличить долю в будущем. Сумма 75% считается от цены, которая применяется в системе компенсации.\n\nКомпенсация инсулиновых помп и их принадлежностей будет решаться отдельно в 2027 году.",
+    "en": "From 1 January 2027, Latvia will cover three quarters of the cost of continuous glucose monitoring systems for adults with type 1 diabetes. The support extends to people aged 18 and over who have not received such reimbursement before. The government has backed amendments to cabinet regulations that provide for this.\n\nUntil now, sensors were funded for people under 18 and for certain groups: pregnant women and women in the postpartum period, patients after organ transplants, and those who had a pancreatic resection. People in groups that already receive full 100% reimbursement will see no change in their terms.\n\nAbout 7,100 people live with type 1 diabetes in Latvia. Expanding the programme is estimated to cost €3.23 million a year, or €9.69 million over three years. According to ministry calculations, full 100% reimbursement for everyone would have cost about €7.81 million a year, so the 75% option was chosen in view of budget limits, with a possible increase considered later. The 75% is calculated from the price applied in the reimbursement system.\n\nReimbursement for insulin pumps and their accessories will be handled separately in 2027.",
+    "kk": "2027 жылдың 1 қаңтарынан бастап Латвия 1-типті қант диабеті бар ересектер үшін үздіксіз глюкоза мониторингі жүйелерінің құнының төрт бөлігінің үшеуін өтейтін болады. Бұл қолдау бұған дейін мұндай өтемақы алмаған 18 жастан асқан адамдарға таралады. Үкімет осыны көздейтін Министрлер кабинетінің ережелеріне түзетулерді қолдады.\n\nОсы уақытқа дейін датчиктер 18 жасқа дейінгі адамдарға және жеке топтарға төленіп келді: жүкті әйелдерге және босанғаннан кейінгі кезеңдегі әйелдерге, ағзаларды трансплантациядан кейінгі пациенттерге және ұйқы безінің резекциясынан кейінгі пациенттерге. 100% өтемақы алып жүрген топтардың жағдайы өзгермейді.\n\nЛатвияда 1-типті қант диабетімен шамамен 7100 адам өмір сүреді. Бағдарламаны кеңейтуге жылына 3,23 млн еуро, үш жылда 9,69 млн еуро жұмсалатыны болжанады. Министрліктің есебі бойынша барлығына 100% өтемақы жылына шамамен 7,81 млн еуро тұрар еді, сондықтан бюджет мүмкіндігін ескеріп 75% таңдалды, болашақта үлесті арттыру мүмкіндігі қаралады. 75% сома өтемақы жүйесінде қолданылатын бағадан есептеледі.\n\nИнсулинді сораптар мен оларға арналған керек-жарақтарды өтеу мәселесі 2027 жылы бөлек шешіледі.",
+    "de": "Ab dem 1. Januar 2027 übernimmt Lettland 75 % der Kosten für kontinuierliche Glukosemesssysteme, also Glukosesensoren, für Erwachsene mit Typ-1-Diabetes. Betroffen sind Menschen ab 18 Jahren, die bisher keine solche Erstattung bekommen haben. Die Regierung hat Änderungen an den Regeln des Ministerkabinetts unterstützt, die dies vorsehen.\n\nBisher wurden die Sensoren für Menschen unter 18 Jahren und für bestimmte Gruppen bezahlt, darunter Schwangere und Frauen nach der Geburt, Patientinnen und Patienten nach einer Organtransplantation sowie nach einer Teilentfernung der Bauchspeicheldrüse. Wer bereits eine vollständige Erstattung von 100 % erhält, bleibt unverändert abgesichert.\n\nIn Lettland leben rund 7.100 Menschen mit Typ-1-Diabetes. Die Ausweitung des Programms wird auf 3,23 Millionen Euro pro Jahr oder 9,69 Millionen Euro über drei Jahre geschätzt. Nach Berechnungen des Ministeriums hätte eine 100-prozentige Erstattung für alle rund 7,81 Millionen Euro jährlich gekostet. Wegen der Haushaltslage fiel die Wahl auf 75 %, eine spätere Erhöhung soll jedoch geprüft werden. Die 75 % werden auf Basis des im Erstattungssystem geltenden Preises berechnet.\n\nDie Erstattung für Insulinpumpen und deren Zubehör wird im Jahr 2027 separat geregelt.",
+    "es": "Desde el 1 de enero de 2027, Letonia cubrirá el 75 % del coste de los sistemas de monitorización continua de glucosa para adultos con diabetes tipo 1. La medida afecta a personas de 18 años o más que hasta ahora no habían recibido esta compensación. El Gobierno respaldó las modificaciones de las normas del Consejo de Ministros que lo establecen.\n\nHasta ahora, los sensores se financiaban para menores de 18 años y para determinados grupos: mujeres embarazadas y en el periodo posparto, pacientes con trasplante de órganos y personas a las que se les había extirpado parte del páncreas. Quienes ya reciben una compensación total del 100 % no verán cambios en sus condiciones.\n\nEn Letonia viven unas 7.100 personas con diabetes tipo 1. Según las estimaciones, ampliar el programa costaría 3,23 millones de euros al año, o 9,69 millones de euros en tres años. Según los cálculos del ministerio, una compensación del 100 % para todos habría costado unos 7,81 millones de euros al año; por las limitaciones presupuestarias se eligió el 75 %, aunque se valorará aumentarlo en el futuro. El 75 % se calcula a partir del precio aplicado en el sistema de compensación.\n\nLa compensación de las bombas de insulina y sus accesorios se tratará por separado en 2027."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Доля компенсации стоимости датчиков глюкозы для взрослых с диабетом 1-го типа с 1 января 2027 года",
+      "en": "Share of glucose sensor cost compensated for adults with type 1 diabetes from 1 January 2027",
+      "kk": "2027 жылдың 1 қаңтарынан бастап 1-типті қант диабеті бар ересектер үшін глюкоза датчиктерінің өтелетін үлесі",
+      "de": "Erstattungsanteil der Glukosesensor-Kosten für Erwachsene mit Typ-1-Diabetes ab 1. Januar 2027",
+      "es": "Porcentaje del coste de los sensores de glucosa compensado para adultos con diabetes tipo 1 desde el 1 de enero de 2027"
+     },
+     "v": {
+      "ru": "75%",
+      "en": "75%",
+      "kk": "75%",
+      "de": "75 %",
+      "es": "75 %"
+     }
+    },
+    {
+     "k": {
+      "ru": "Расходы на расширение компенсации в год",
+      "en": "Annual cost of expanding the compensation",
+      "kk": "Өтемақыны кеңейтудің жылдық шығыны",
+      "de": "Jährliche Kosten der Ausweitung der Erstattung",
+      "es": "Coste anual de ampliar la compensación"
+     },
+     "v": {
+      "ru": "3,23 млн евро",
+      "en": "€3.23 million",
+      "kk": "3,23 млн еуро",
+      "de": "3,23 Mio. Euro",
+      "es": "3,23 millones de euros"
+     }
+    },
+    {
+     "k": {
+      "ru": "Число людей с диабетом 1-го типа в Латвии",
+      "en": "People with type 1 diabetes in Latvia",
+      "kk": "Латвиядағы 1-типті қант диабеті бар адамдар",
+      "de": "Menschen mit Typ-1-Diabetes in Lettland",
+      "es": "Personas con diabetes tipo 1 en Letonia"
+     },
+     "v": {
+      "ru": "около 7100",
+      "en": "about 7,100",
+      "kk": "шамамен 7100",
+      "de": "rund 7.100",
+      "es": "unas 7.100"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nFp3P29jPTU",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-30",
+   "added": "2027-01-01T09:51:59.787Z",
+   "title": {
+    "ru": "Порядок упражнений может влиять на уровень сахара в крови при диабете",
+    "en": "Order of exercises may affect blood sugar in diabetes",
+    "kk": "Жаттығулардың реттілігі диабеттегі қан қантына әсер етуі мүмкін",
+    "de": "Die Reihenfolge von Übungen kann den Blutzucker bei Diabetes beeinflussen",
+    "es": "El orden de los ejercicios puede afectar la glucemia en la diabetes"
+   },
+   "text": {
+    "ru": "MY.UA сообщает, что порядок выполнения упражнений может влиять на уровень сахара в крови у людей с диабетом.",
+    "en": "MY.UA reports that the order in which exercises are performed may affect blood sugar levels in people with diabetes.",
+    "kk": "MY.UA жаттығулар орындау реттілігі диабеті бар адамдардағы қан қантының деңгейіне әсер етуі мүмкін екенін хабарлайды.",
+    "de": "MY.UA berichtet, dass die Reihenfolge der Übungen den Blutzuckerspiegel bei Menschen mit Diabetes beeinflussen kann.",
+    "es": "MY.UA informa de que el orden en que se realizan los ejercicios puede afectar la glucemia en personas con diabetes."
+   },
+   "url": "https://my.ua/news/cluster/2026-12-30-poriadok-uprazhnenii-mozhet-vliiat-na-sakhar-v-krovi-pri-diabete",
+   "src": "MY.UA",
+   "photoQuery": "dumbbells gym equipment",
+   "photo": {
+    "id": "u_CQfNt66ttZM",
+    "url": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MXx8ZHVtYmJlbGxzJTIwZ3ltJTIwZXF1aXBtZW50fGVufDF8MHx8fDE3OTg3OTcxMzd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Danielle Cerullo",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/woman-standing-surrounded-by-exercise-equipment-CQfNt66ttZM?utm_source=dia_news&utm_medium=referral",
+    "alt": "woman standing surrounded by exercise equipment"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "30 декабря 2026 года MY.UA со ссылкой на From-UA сообщил, что порядок кардио- и силовых тренировок может влиять на уровень глюкозы у людей с диабетом 2 типа. Результаты опубликованы в журнале iScience.\n\nУчёные проанализировали данные 56 человек с диабетом 2 типа из Китая, средний возраст которых составлял 63 года. До исследования регулярными тренировками никто из них не занимался. Участников разбили на две группы: первая 30 минут крутила педали велотренажёра, затем 30 минут выполняла силовые упражнения на всё тело; вторая проходила те же блоки в обратном порядке. Занятия проводились трижды в неделю.\n\nЧерез 8 недель у группы, начинавшей с кардио, заметно снизились средний и ночной уровни глюкозы, а также HbA1c — показатель среднего уровня сахара за 2–3 месяца. Участники, начинавшие с силовых нагрузок, отмечали более стабильный сахар с меньшими колебаниями.\n\nИсследователи предлагают возможное объяснение, связанное с гликогеном — запасом глюкозы в мышцах. Силовые тренировки расходуют его много, и, по их гипотезе, кардио в начале частично опустошает эти запасы, поэтому мышцы во время силовой части сильнее забирают глюкозу из крови. Авторы подчёркивают, что это предположение требует проверки. Семейный врач Дэвид Катлер отмечает, что упражнения улучшают контроль сахара и наращивают мышечную массу.\n\nЭксперты рекомендуют минимум 150 минут умеренной нагрузки в неделю и силовые занятия не реже двух раз. Для снижения сахара полезнее может быть кардио в начале, для уменьшения колебаний — силовые. Людям на инсулине или препаратах, стимулирующих его выработку, нужно учитывать дозы, питание и режим тренировок, чтобы избежать опасной гипогликемии, и обсудить план с врачом. Исследование было небольшим и коротким, в нём участвовали только люди с диабетом 2 типа, поэтому общего вывода о лучшем порядке сделать нельзя.",
+    "en": "On 30 December 2026, MY.UA, citing the outlet From-UA, reported that the order in which people do cardio and strength exercises may affect blood sugar in people with type 2 diabetes. The findings were published in the journal iScience.\n\nResearchers analyzed data from 56 people with type 2 diabetes in China, whose average age was 63. None had been training regularly before the study. Participants were split into two groups: one pedaled a stationary bike for 30 minutes and then did 30 minutes of full-body strength exercises, while the other did the same blocks in reverse order. Sessions took place three times a week.\n\nAfter 8 weeks, the group that began with cardio showed significant reductions in average and nighttime glucose, as well as in HbA1c, a marker of average blood sugar over the previous 2–3 months. Those who started with strength work had steadier sugar levels with smaller swings.\n\nThe researchers offer a possible explanation tied to glycogen, the glucose stored in muscles. Strength training uses a lot of it, and their hypothesis is that early cardio partly depletes these reserves, so muscles draw more glucose from the blood during the strength part. The authors stress that this idea still needs testing. Family physician David Cutler says exercise improves sugar control and builds muscle mass.\n\nExperts recommend at least 150 minutes of moderate activity per week and strength training at least twice a week. Starting with cardio may be more useful for lowering sugar, while starting with strength may reduce fluctuations. People on insulin or on drugs that stimulate its production should account for doses, diet and training schedule to avoid dangerous hypoglycemia, and should discuss their plan with a doctor. The study was small and short and included only people with type 2 diabetes, so no general conclusion about the best order can be drawn.",
+    "kk": "2026 жылдың 30 желтоқсанында MY.UA From-UA басылымына сілтеме жасап, кардио мен күш жаттығуларының реті 2-типті қант диабеті бар адамдардың қан қантына әсер етуі мүмкін екенін хабарлады. Нәтижелер iScience журналында жарияланды.\n\nҒалымдар Қытайдан шыққан 2-типті қант диабеті бар 56 адамның деректерін талдады, олардың орташа жасы 63 болды. Зерттеуге дейін олардың ешқайсысы тұрақты жаттықпаған. Қатысушылар екі топқа бөлінді: бірінші топ 30 минут велотренажерде педальдап, содан кейін 30 минут бүкіл денеге арналған күш жаттығуларын орындады; екінші топ сол блоктарды кері ретпен өтті. Сабақтар аптасына үш рет өтті.\n\n8 аптадан кейін кардиодан бастаған топта орташа және түнгі глюкоза деңгейлері, сондай-ақ соңғы 2–3 айдағы орташа қант көрсеткіші HbA1c айтарлықтай төмендеді. Күш жаттығуынан бастағандарда қант тұрақтырақ болып, тербелістер азырақ байқалды.\n\nЗерттеушілер бұлшықеттегі глюкоза қоры — гликогенге байланысты мүмкін түсініктеме ұсынады. Күш жаттығулары оны көп жұмсайды, ал олардың болжамынша, алдымен берілген кардио осы қорды ішінара азайтады, сондықтан күш бөлігі кезінде бұлшықеттер қаннан глюкозаны көбірек алады. Авторлар бұл әлі тексеруді қажет ететін болжам екенін атап өтеді. Отбасылық дәрігер Дэвид Катлер жаттығулар қант бақылауын жақсартып, бұлшық ет массасын арттыратынын айтады.\n\nСарапшылар аптасына кемінде 150 минут орташа жүктеме және аптасына кемінде екі рет күш жаттығуын ұсынады. Қантты төмендету үшін алдымен кардио пайдалырақ болуы мүмкін, ал тербелісті азайту үшін күштен бастау ұсынылады. Инсулин немесе оның өндірісін ынталандыратын препараттар қабылдайтын адамдар қауіпті гипогликемиядан аулақ болу үшін дозаны, тамақтануды және жаттығу кестесін ескеріп, дәрігермен кеңесуі керек. Зерттеу шағын және қысқа болды, оған тек 2-типті қант диабеті бар адамдар қатысты, сондықтан ең жақсы реттің жалпы қорытындысын жасау мүмкін емес.",
+    "de": "Am 30. Dezember 2026 berichtete MY.UA unter Berufung auf das Portal From-UA, dass die Reihenfolge von Ausdauer- und Krafttraining den Blutzuckerspiegel bei Menschen mit Typ-2-Diabetes beeinflussen kann. Die Ergebnisse wurden im Fachjournal iScience veröffentlicht.\n\nForschende werteten Daten von 56 Menschen mit Typ-2-Diabetes aus China aus, deren Durchschnittsalter bei 63 Jahren lag. Vor der Studie hatte keiner von ihnen regelmäßig trainiert. Die Teilnehmenden wurden in zwei Gruppen geteilt: Die eine fuhr 30 Minuten Heimtrainer und absolvierte danach 30 Minuten Kraftübungen für den ganzen Körper, die andere machte dieselben Einheiten in umgekehrter Reihenfolge. Die Einheiten fanden dreimal pro Woche statt.\n\nNach 8 Wochen zeigten sich in der Gruppe, die mit Ausdauertraining begann, deutlich niedrigere mittlere und nächtliche Glukosewerte sowie ein gesunkener HbA1c-Wert, der den durchschnittlichen Zuckerspiegel der letzten 2–3 Monate widerspiegelt. Wer mit Krafttraining startete, hatte stabilere Zuckerwerte mit geringeren Schwankungen.\n\nAls mögliche Erklärung nennen die Forschenden Glykogen, den in den Muskeln gespeicherten Glukosevorrat. Krafttraining verbraucht davon viel. Nach ihrer Hypothese leert Ausdauertraining zu Beginn diese Speicher teilweise, sodass die Muskeln während des Krafttrainings mehr Glukose aus dem Blut aufnehmen. Die Autoren betonen, dass dies eine noch zu prüfende Hypothese ist. Der Familienmediziner David Cutler erklärt, Bewegung verbessere die Zuckerkontrolle und baue Muskelmasse auf.\n\nExperten empfehlen mindestens 150 Minuten moderate Belastung pro Woche und Krafttraining mindestens zweimal pro Woche. Ausdauer zuerst könnte eher zur Senkung des Zuckers beitragen, Krafttraining zuerst eher zur Verringerung von Schwankungen. Menschen, die Insulin oder Medikamente einnehmen, die die Insulinproduktion anregen, sollten Dosierung, Ernährung und Trainingsplan berücksichtigen, um gefährliche Unterzuckerungen zu vermeiden, und ärztlichen Rat einholen. Die Studie war klein und kurz und umfasste nur Menschen mit Typ-2-Diabetes; eine allgemeingültige Aussage zur besten Reihenfolge ist daher nicht möglich.",
+    "es": "El 30 de diciembre de 2026, MY.UA, citando al medio From-UA, informó de que el orden de los ejercicios cardiovasculares y de fuerza puede influir en la glucemia de personas con diabetes tipo 2. Los resultados se publicaron en la revista iScience.\n\nLos investigadores analizaron datos de 56 personas con diabetes tipo 2 de China, con una edad media de 63 años. Ninguna había entrenado con regularidad antes del estudio. Los participantes se dividieron en dos grupos: uno pedaleó 30 minutos en una bicicleta estática y después hizo 30 minutos de ejercicios de fuerza para todo el cuerpo; el otro realizó los mismos bloques en orden inverso. Las sesiones se llevaron a cabo tres veces por semana.\n\nTras 8 semanas, el grupo que empezó con cardio mostró reducciones significativas de la glucosa media y nocturna, así como de la HbA1c, un indicador del nivel medio de azúcar en los 2–3 meses previos. Quienes empezaron con fuerza tuvieron niveles de azúcar más estables, con menos oscilaciones.\n\nLos investigadores ofrecen una posible explicación relacionada con el glucógeno, la glucosa almacenada en los músculos. El entrenamiento de fuerza consume mucho. Su hipótesis es que el cardio inicial agota parcialmente esas reservas, de modo que los músculos captan más glucosa de la sangre durante la parte de fuerza. Los autores señalan que se trata de una idea que aún debe comprobarse. El médico de familia David Cutler explica que el ejercicio mejora el control del azúcar y aumenta la masa muscular.\n\nLos expertos recomiendan al menos 150 minutos de actividad moderada a la semana y ejercicios de fuerza al menos dos veces por semana. Empezar con cardio podría ser más útil para bajar el azúcar, mientras que empezar con fuerza podría reducir las fluctuaciones. Las personas que usan insulina o fármacos que estimulan su producción deben tener en cuenta las dosis, la alimentación y el horario de entrenamiento para evitar una hipoglucemia peligrosa, y consultar con su médico. El estudio fue pequeño y breve, e incluyó solo a personas con diabetes tipo 2, por lo que no permite una conclusión general sobre el mejor orden."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники исследования",
+      "en": "Study participants",
+      "kk": "Зерттеу қатысушылары",
+      "de": "Studienteilnehmende",
+      "es": "Participantes del estudio"
+     },
+     "v": {
+      "ru": "56 человек с диабетом 2 типа",
+      "en": "56 people with type 2 diabetes",
+      "kk": "2-типті қант диабеті бар 56 адам",
+      "de": "56 Menschen mit Typ-2-Diabetes",
+      "es": "56 personas con diabetes tipo 2"
+     }
+    },
+    {
+     "k": {
+      "ru": "Продолжительность исследования",
+      "en": "Study duration",
+      "kk": "Зерттеу ұзақтығы",
+      "de": "Studiendauer",
+      "es": "Duración del estudio"
+     },
+     "v": {
+      "ru": "8 недель, по 3 занятия в неделю",
+      "en": "8 weeks, 3 sessions per week",
+      "kk": "8 апта, аптасына 3 сабақ",
+      "de": "8 Wochen, 3 Einheiten pro Woche",
+      "es": "8 semanas, 3 sesiones por semana"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nZDM_b2M9NQ",
+   "cat": "research",
+   "stage": "results",
+   "date": "2026-12-30",
+   "added": "2027-01-01T09:51:59.787Z",
+   "title": {
+    "ru": "Пожилые пациенты о уходе, который выходит за рамки лечения раны, при диабетических язвах",
+    "en": "Older adults describe care beyond the wound in diabetic ulcer study",
+    "kk": "Қариялар қант диабетіндегі жара емінен тыс көмек туралы: зерттеу",
+    "de": "Ältere Erwachsene beschreiben Versorgung über die Wunde hinaus: Studie zu diabetischen Geschwüren",
+    "es": "Adultos mayores describen la atención más allá de la herida en un estudio sobre úlceras diabéticas"
+   },
+   "text": {
+    "ru": "Исследование Bioengineer.org описывает, как пожилые пациенты оценивают уход при диабетических язвах, выходящий за рамки самой раны.",
+    "en": "A Bioengineer.org study describes how older adults view care for diabetic ulcers that extends beyond the wound itself.",
+    "kk": "Bioengineer.org зерттеуі қарт пациенттердің диабеттік жаралар кезіндегі жараның өзінен тыс күтім туралы пікірін сипаттайды.",
+    "de": "Eine Studie von Bioengineer.org beschreibt, wie ältere Erwachsene die Versorgung diabetischer Geschwüre über die Wunde hinaus bewerten.",
+    "es": "Un estudio de Bioengineer.org describe cómo los adultos mayores valoran la atención de las úlceras diabéticas más allá de la herida."
+   },
+   "url": "https://bioengineer.org/older-adults-describe-care-beyond-the-wound-in-diabetes-ulcer-study/",
+   "src": "Bioengineer.org",
+   "photoQuery": "diabetic foot examination",
+   "photo": {
+    "id": "u_QBzckSn4fpo",
+    "url": "https://images.unsplash.com/photo-1768508236664-3f294aaf7d41?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8M3x8ZGlhYmV0aWMlMjBmb290JTIwZXhhbWluYXRpb258ZW58MXwwfHx8MTc5ODc5NzEzOXww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Julius Toltesi",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/close-up-of-a-person-receiving-treatment-on-their-heel-QBzckSn4fpo?utm_source=dia_news&utm_medium=referral",
+    "alt": "Close-up of a person receiving treatment on their heel"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Пожилые люди с хроническими диабетическими язвами стопы считают, что хорошая помощь выходит далеко за рамки лечения раны. Об этом говорится в качественном исследовании, о котором 30 декабря 2026 года сообщил Bioengineer.org; работа опубликована в журнале BMC Nursing. Основываясь на интервью в Тегеране и Исфахане (Иран), авторы выделили три взаимосвязанных направления: подстройка помощи под обстоятельства человека, сохранение достоинства и права выбора, когда нужна помощь, и ощущение, что медицинские работники видят и слышат пациента.\n\nИсследование под руководством Садеги и Эсмаэли включило 37 человек, которых опрашивали с января по август 2026 года в пяти центрах ухода за ранами в двух городах. В их числе были 10 взрослых старше 60 лет, семь членов семьи, ухаживающих за больными, 15 медсестёр, четыре врача и один психолог. Пожилые участники жили с язвами от 1,5 до восьми лет; их средний возраст составил 73,7 года (диапазон от 61 до 85 лет). Интервью проводились индивидуально, в полуструктурированном формате, и длились от 50 до 75 минут.\n\nУчастники рассказывали, как язвы влияли на подвижность, работу, семейные роли и финансы, а боль, усталость и трудности с поездками осложняли уход. Многие хотели задавать вопросы и участвовать в решениях и считали, что нуждаться в помощи не лишает права выбирать. Некоторые описывали, как родственники говорили за них, а ценили врачей и медсестёр, которые уделяли время, слушали за пределами раны и проявляли сочувствие.\n\nАвторы отмечают важные ограничения. В исследование вошли только 10 пожилых людей, все набраны в специализированных центрах двух иранских городов, а рассказы, основанные на самоотчётах, могут зависеть от памяти или желания дать приемлемые ответы. Работа не показывает, что какой-либо подход улучшает заживление или качество жизни; авторы призывают к более широким исследованиям, которые проверят, как эти идеи можно применять на практике.",
+    "en": "Older adults with chronic diabetic foot ulcers say good care extends well beyond treating the wound, according to a qualitative study reported on December 30, 2026 by Bioengineer.org and published in BMC Nursing. Based on interviews in Tehran and Isfahan, Iran, participants' views fell into three linked areas: tailoring care to each person's circumstances, preserving dignity and choice when help is needed, and feeling seen and heard by health professionals.\n\nThe study, led by Sadeghi and Esmaeli, involved 37 people interviewed between January and August 2026 at five wound care centres in the two cities. These included 10 adults aged 60 or older, seven family caregivers, 15 nurses, four physicians and one psychologist. The older adults had lived with their ulcers for 1.5 to eight years and had a mean age of 73.7 years (range 61 to 85). Interviews were individual and semi-structured, and lasted 50 to 75 minutes.\n\nParticipants described how ulcers affected mobility, work, family roles and finances, and how pain, fatigue and travel difficulties complicated care. Many wanted to ask questions and join decisions, and said needing help did not remove their right to choose. Some described family members speaking for them, and valued clinicians who took time, listened beyond the wound and responded with empathy.\n\nThe authors note important limits. Only 10 older adults were included, all recruited through specialised centres in two Iranian cities, and self-reported accounts may be shaped by memory or a wish to give acceptable answers. The study does not show that any approach improves healing or quality of life; the authors call for wider research to test how these ideas could be used in practice.",
+    "kk": "Диабеттік созылмалы аяқ жарасы бар үлкен жастағы адамдар жақсы күтімнің тек жараны емдеумен шектелмейтінін айтады. Бұл туралы 2026 жылдың 30 желтоқсанында Bioengineer.org хабарлаған, BMC Nursing журналында жарияланған сапалық зерттеуде айтылған. Иранның Тегеран мен Исфахан қалаларындағы сұхбаттар негізінде қатысушылардың пікірлері үш өзара байланысты бағытқа бөлінді: күтімді адамның жағдайына бейімдеу, көмек қажет болғанда қадір-қасиет пен таңдау құқығын сақтау, және денсаулық сақтау қызметкерлерінің оны көріп, тыңдайтынын сезіну.\n\nСадеги мен Эсмаэли жетекшілік еткен зерттеуге 2026 жылдың қаңтарынан тамызына дейін екі қаладағы бес жара күтімі орталығында сұхбат берген 37 адам қатысты. Олардың арасында 60 жас және одан үлкен 10 ересек, жеті отбасылық күтуші, 15 медбике, төрт дәрігер және бір психолог болды. Үлкен жастағы қатысушылар жараларымен 1,5-тен сегіз жылға дейін өмір сүрген; орташа жасы 73,7 жас болды (61-ден 85-ке дейін). Сұхбаттар жеке, жартылай құрылымдалған түрде өтті және 50-75 минутқа созылды.\n\nҚатысушылар жаралардың жүріп-тұруға, жұмысқа, отбасылық рөлдерге және қаржыға қалай әсер еткенін, ал ауырсыну, шаршау және жол қиындықтары күтімді қалай күрделендіретінін айтты. Көбі сұрақ қоюды және шешімдерге қатысуды қалады, көмекке мұқтаж болу олардың таңдау құқығын алып тастамайтынын айтты. Кейбірі туыстары олардың орнына сөйлейтінін сипаттады; ал уақыт бөліп, жарадан тыс жағдайды тыңдап, жанашырлық танытқан дәрігерлер мен медбикелерге жоғары баға берді.\n\nАвторлар маңызды шектеулерді атап өтеді. Зерттеуге тек 10 үлкен жастағы адам қатысты, барлығы екі иран қаласының мамандандырылған орталықтарынан іріктелді, ал өзін-өзі баяндауға негізделген әңгімелерге жадына сүйену немесе қолайлы жауап беру ниеті әсер етуі мүмкін. Жұмыс ешқандай тәсілдің жараның жазылуын немесе өмір сапасын жақсартатынын көрсетпейді; авторлар бұл идеялардың практикада қалай қолданылуын сынау үшін кең көлемді зерттеулер қажет екенін айтады.",
+    "de": "Ältere Menschen mit chronischen diabetischen Fußgeschwüren sagen, dass gute Versorgung weit über die Behandlung der Wunde hinausgeht. Das berichtete Bioengineer.org am 30. Dezember 2026 über eine qualitative Studie, die in der Fachzeitschrift BMC Nursing erschienen ist. Auf Grundlage von Interviews in Teheran und Isfahan im Iran ließen sich die Sichtweisen der Teilnehmenden in drei zusammenhängende Bereiche gliedern: die Anpassung der Versorgung an die Lebensumstände des Einzelnen, der Erhalt von Würde und Selbstbestimmung, wenn Hilfe nötig ist, sowie das Gefühl, von Fachkräften gesehen und gehört zu werden.\n\nDie Studie unter Leitung von Sadeghi und Esmaeli umfasste 37 Personen, die zwischen Januar und August 2026 in fünf Wundversorgungszentren der beiden Städte befragt wurden. Dazu gehörten 10 Erwachsene ab 60 Jahren, sieben pflegende Angehörige, 15 Pflegekräfte, vier Ärztinnen und Ärzte sowie eine Psychologin oder ein Psychologe. Die älteren Teilnehmenden hatten ihre Geschwüre zwischen 1,5 und acht Jahre; ihr Durchschnittsalter lag bei 73,7 Jahren (Spanne 61 bis 85). Die Interviews fanden einzeln und halbstrukturiert statt und dauerten 50 bis 75 Minuten.\n\nDie Teilnehmenden schilderten, wie Geschwüre Mobilität, Arbeit, Familienrollen und Finanzen beeinflussten, und wie Schmerzen, Müdigkeit und Schwierigkeiten beim Reisen die Versorgung erschwerten. Viele wollten Fragen stellen und an Entscheidungen beteiligt sein; Hilfe zu brauchen, nehme ihnen das Recht zur Wahl nicht. Einige berichteten, dass Familienmitglieder für sie sprachen. Geschätzt wurden Fachkräfte, die sich Zeit nahmen, über die Wunde hinaus zuhörten und einfühlsam reagierten.\n\nDie Forschenden nennen wichtige Grenzen. Es wurden nur 10 ältere Menschen einbezogen, alle aus spezialisierten Zentren in zwei iranischen Städten, und selbstberichtete Schilderungen können von Erinnerung oder dem Wunsch nach passenden Antworten geprägt sein. Die Studie zeigt nicht, dass ein bestimmter Ansatz die Heilung oder Lebensqualität verbessert; die Forschenden fordern breitere Untersuchungen, um zu prüfen, wie diese Aspekte in der Praxis genutzt werden könnten.",
+    "es": "Adultos mayores con úlceras crónicas del pie diabético afirman que la buena atención va mucho más allá del tratamiento de la herida. Así lo recoge un estudio cualitativo informado por Bioengineer.org el 30 de diciembre de 2026 y publicado en la revista BMC Nursing. Con base en entrevistas realizadas en Teherán e Isfahán (Irán), las opiniones de los participantes se agruparon en tres áreas relacionadas: adaptar la atención a las circunstancias de cada persona, preservar la dignidad y la capacidad de decidir cuando se necesita ayuda, y sentirse vistos y escuchados por los profesionales sanitarios.\n\nEl estudio, dirigido por Sadeghi y Esmaeli, incluyó a 37 personas entrevistadas entre enero y agosto de 2026 en cinco centros de cuidado de heridas de ambas ciudades. Participaron 10 adultos de 60 años o más, siete cuidadores familiares, 15 enfermeras y enfermeros, cuatro médicos y un psicólogo. Los mayores llevaban entre 1,5 y ocho años con sus úlceras; su edad media era de 73,7 años (rango de 61 a 85). Las entrevistas fueron individuales, semiestructuradas, en persa, y duraron entre 50 y 75 minutos.\n\nLos participantes describieron cómo las úlceras afectaban la movilidad, el trabajo, los roles familiares y las finanzas, y cómo el dolor, el cansancio y las dificultades para desplazarse complicaban los cuidados. Muchos querían hacer preguntas y participar en las decisiones, y dijeron que necesitar ayuda no les quita el derecho a elegir. Algunos contaron que sus familiares hablaban por ellos. Valoraban a los profesionales que dedicaban tiempo, escuchaban más allá de la herida y respondían con empatía.\n\nLos autores señalan límites importantes. Solo se incluyó a 10 personas mayores, todas reclutadas en centros especializados de dos ciudades iraníes, y los relatos autoinformados pueden verse influidos por la memoria o por el deseo de dar respuestas aceptables. El estudio no demuestra que ningún enfoque mejore la cicatrización o la calidad de vida; los investigadores piden más estudios en otros entornos para comprobar cómo aplicar estas ideas en la práctica."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Участники исследования",
+      "en": "Study participants",
+      "kk": "Зерттеу қатысушылары",
+      "de": "Studienteilnehmende",
+      "es": "Participantes del estudio"
+     },
+     "v": {
+      "ru": "37 человек, в том числе 10 пожилых пациентов старше 60 лет",
+      "en": "37 people, including 10 adults aged 60 or older",
+      "kk": "37 адам, оның ішінде 60 жас және одан үлкен 10 ересек",
+      "de": "37 Personen, darunter 10 Erwachsene ab 60 Jahren",
+      "es": "37 personas, entre ellas 10 adultos de 60 años o más"
+     }
+    },
+    {
+     "k": {
+      "ru": "Средний возраст пожилых участников",
+      "en": "Mean age of older participants",
+      "kk": "Үлкен жастағы қатысушылардың орташа жасы",
+      "de": "Durchschnittsalter der älteren Teilnehmenden",
+      "es": "Edad media de los mayores participantes"
+     },
+     "v": {
+      "ru": "73,7 года (диапазон от 61 до 85 лет)",
+      "en": "73.7 years (range 61 to 85)",
+      "kk": "73,7 жас (61-ден 85-ке дейін)",
+      "de": "73,7 Jahre (Spanne 61 bis 85)",
+      "es": "73,7 años (rango de 61 a 85)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nFFRP29jPTU",
+   "cat": "research",
+   "stage": "report",
+   "date": "2026-12-30",
+   "added": "2027-01-01T09:51:59.787Z",
+   "title": {
+    "ru": "Менопауза усиливает инсулинорезистентность: риски для женщин",
+    "en": "Menopause intensifies insulin resistance: risks for women",
+    "kk": "Менопауза инсулинге төзімсіздікті күшейтеді: әйелдер үшін қауіптер",
+    "de": "Wechseljahre verstärken die Insulinresistenz: Risiken für Frauen",
+    "es": "La menopausia intensifica la resistencia a la insulina: riesgos para las mujeres"
+   },
+   "text": {
+    "ru": "Наука Mail пишет, что менопауза усиливает инсулинорезистентность и связанные с ней риски для женщин.",
+    "en": "Nauka Mail writes that menopause intensifies insulin resistance and the related risks for women.",
+    "kk": "Наука Mail менопаузаның инсулинге төзімсіздікті күшейтетіні және әйелдер үшін онымен байланысты қауіптер туралы жазады.",
+    "de": "Nauka Mail schreibt, dass die Menopause die Insulinresistenz verstärkt und damit verbundene Risiken für Frauen erhöht.",
+    "es": "Nauka Mail escribe que la menopausia intensifica la resistencia a la insulina y los riesgos asociados para las mujeres."
+   },
+   "url": "https://science.mail.ru/news/63607-menopauza-usilivaet-insulinorezistentnost/",
+   "src": "Наука Mail",
+   "photoQuery": "blood glucose test strips",
+   "photo": {
+    "id": "u_bPRZiasA8SM",
+    "url": "https://images.unsplash.com/photo-1684157127180-f7ffd7b67db9?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OXx8Ymxvb2QlMjBnbHVjb3NlJTIwdGVzdCUyMHN0cmlwc3xlbnwxfDB8fHwxNzk4Nzk3MTQyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
+    "credit": "Sweet Life",
+    "license": "Unsplash",
+    "link": "https://unsplash.com/photos/a-person-testing-blood-sugar-bPRZiasA8SM?utm_source=dia_news&utm_medium=referral",
+    "alt": "a person testing blood sugar"
+   },
+   "photoV": 2,
+   "body": {
+    "ru": "Новое исследование показало, что у женщин инсулинорезистентность нарастает быстрее во время менопаузы, и это происходит даже без учета набора веса. Известно, что этот процесс предшествует диабету 2 типа и усиливается в среднем возрасте; по данным авторов, ускорение именно в период менопаузального перехода показано впервые. Материал опубликован 30 декабря 2026 года.\n\nНаиболее быстрый рост приходится на четырехлетний период, который начинается примерно за полтора года до последней менструации. Ведущий автор Арун Карламангла отметил, что команда не ожидала начала ускорения уже в период перехода. Исследователи статистически исключили влияние индекса массы тела и выяснили, что одной менопаузы достаточно для роста инсулинорезистентности; точный механизм пока неясен.\n\nАвторы связывают результаты с сердечно-сосудистым риском, который у женщин после менопаузы растет, а одной из его причин называют ускорение инсулинорезистентности. По словам специалистов, лекарств от симптомов менопаузы недостаточно без изменений образа жизни. Советуют уделять внимание питанию и физической активности еще до менопаузы.\n\nДанные получены в рамках SWAN, крупного продольного исследования менопаузального перехода в США. С 1995 года в нем наблюдают многоэтническую группу женщин, которым тогда было около 40 лет. В статье не указан размер выборки и не описаны дальнейшие исследования.",
+    "en": "A new study reports that insulin resistance in women increases faster during menopause, and this happens even when weight gain is not taken into account. The process is known to precede type 2 diabetes and intensify in middle age; according to the authors, the acceleration during the menopausal transition is shown here for the first time. The report was published on 30 December 2026.\n\nThe fastest rise falls within a four-year period that begins about a year and a half before the last menstrual period. Lead author Arun Karlamangla said the team did not expect the acceleration to begin already during the transition. The researchers statistically controlled for body mass index and found that menopause alone was enough to drive a rise in insulin resistance; the exact mechanism remains unclear.\n\nThe authors link the findings to cardiovascular risk, which grows in women after menopause, and name faster insulin resistance as one of its causes. According to specialists, medications for menopausal symptoms are not enough on their own without lifestyle changes. They advise paying attention to diet and physical activity before menopause begins.\n\nThe data come from SWAN, a large longitudinal study of the menopausal transition in the United States. Since 1995 it has followed a multiethnic group of women who were about 40 years old at the time. The article does not state the sample size and does not describe follow-up studies.",
+    "kk": "Жаңа зерттеу менопауза кезінде әйелдерде инсулинрезистенттіліктің салмақ қосылуына тәуелсіз жылдамдайтынын көрсетті. Бұл үдеріс 2 типті диабетке апаратыны және орта жаста күшейетіні белгілі; авторлардың айтуынша, менопауза өтпелі кезеңіндегі осы жылдамдық алғаш рет дәлелденді. Материал 2026 жылдың 30 желтоқсанында жарияланған.\n\nЕң жылдам өсу соңғы етеккір кезеңіне шамамен бір жарым жыл қалғанда басталатын төрт жылдық мерзімге келеді. Жетекші автор Арун Карламангла зерттеу тобы жылдамдаудың өтпелі кезеңде-ақ басталатынын күтпегенін айтты. Зерттеушілер дене массасы индексінің әсерін статистикалық тұрғыдан бақылағанда, тек менопауза инсулинрезистенттілікті арттыруға жеткілікті болғанын анықтаған; нақты механизмі әлі белгісіз.\n\nАвторлар нәтижелерді менопаузадан кейін әйелдерде өсетін жүрек-қан тамырлары қаупімен байланыстырады, оның себептерінің бірі ретінде инсулинрезистенттіліктің жылдамдауын атайды. Мамандардың айтуынша, менопауза белгілерін жеңілдететін дәрілер өмір салтын өзгертпей жеткіліксіз. Тамақтануға және дене белсенділігіне менопауза басталғанға дейін мән беру ұсынылады.\n\nДеректер АҚШ-тағы менопаузалық өтпелі кезеңді ұзақ мерзімде зерттейтін ірі SWAN жобасынан алынған. 1995 жылдан бері онда сол кезде шамамен 40 жаста болған көпэтникалық әйелдер тобы бақыланады. Мақалада үлгі көлемі көрсетілмеген және кейінгі зерттеулер сипатталмаған.",
+    "de": "Eine neue Studie zeigt, dass sich die Insulinresistenz bei Frauen in den Wechseljahren beschleunigt, und zwar auch dann, wenn man eine Gewichtszunahme nicht berücksichtigt. Bekannt ist, dass diese Entwicklung einem Typ-2-Diabetes vorausgeht und im mittleren Lebensalter zunimmt; laut den Autoren ist die Beschleunigung während des Übergangs in die Menopause hier erstmals belegt. Der Bericht erschien am 30. Dezember 2026.\n\nDer stärkste Anstieg fällt in einen Zeitraum von vier Jahren, der etwa eineinhalb Jahre vor der letzten Menstruation beginnt. Der leitende Autor Arun Karlamangla sagte, das Team habe nicht erwartet, dass die Beschleunigung schon während des Übergangs einsetzt. Die Forschenden kontrollierten statistisch den Body-Mass-Index und stellten fest, dass allein die Menopause ausreicht, um die Insulinresistenz steigen zu lassen; der genaue Mechanismus ist noch unklar.\n\nDie Ergebnisse werden mit dem kardiovaskulären Risiko in Verbindung gebracht, das bei Frauen nach der Menopause steigt; als eine Ursache wird die raschere Insulinresistenz genannt. Laut Fachleuten reichen Medikamente gegen Beschwerden der Menopause ohne Veränderungen des Lebensstils nicht aus. Ernährung und körperliche Aktivität sollten bereits vor dem Beginn der Menopause im Blick sein.\n\nDie Daten stammen aus SWAN, einer großen Längsschnittstudie zum Übergang in die Menopause in den USA. Seit 1995 wird dort eine multiethnische Gruppe von Frauen beobachtet, die damals etwa 40 Jahre alt waren. Der Artikel nennt weder die Größe der Stichprobe noch beschreibt er Folgestudien.",
+    "es": "Un nuevo estudio señala que la resistencia a la insulina en las mujeres aumenta más rápido durante la menopausia, y que esto ocurre incluso sin tener en cuenta la ganancia de peso. Se sabe que este proceso precede a la diabetes tipo 2 y se intensifica en la mediana edad; según los autores, es la primera vez que se demuestra la aceleración durante la transición a la menopausia. El informe se publicó el 30 de diciembre de 2026.\n\nEl mayor aumento se produce en un periodo de cuatro años que comienza alrededor de un año y medio antes de la última menstruación. El autor principal, Arun Karlamangla, afirmó que el equipo no esperaba que la aceleración empezara ya durante la transición. Los investigadores controlaron estadísticamente el índice de masa corporal y concluyeron que la menopausia por sí sola basta para provocar un aumento de la resistencia a la insulina; el mecanismo exacto aún no está claro.\n\nLos autores relacionan los resultados con el riesgo cardiovascular, que aumenta en las mujeres después de la menopausia, y señalan la aceleración de la resistencia a la insulina como una de sus causas. Según los especialistas, los medicamentos para los síntomas de la menopausia no bastan por sí solos sin cambios en el estilo de vida. Recomiendan prestar atención a la alimentación y a la actividad física antes de que comience la menopausia.\n\nLos datos proceden de SWAN, un gran estudio longitudinal sobre la transición menopáusica en Estados Unidos. Desde 1995 sigue a un grupo multiétnico de mujeres que tenían unos 40 años en aquel momento. El artículo no indica el tamaño de la muestra ni describe estudios de seguimiento."
+   },
+   "facts": [
+    {
+     "k": {
+      "ru": "Период самого быстрого роста",
+      "en": "Fastest-growth period",
+      "kk": "Ең жылдам өсу кезеңі",
+      "de": "Zeitraum des stärksten Anstiegs",
+      "es": "Periodo de mayor aumento"
+     },
+     "v": {
+      "ru": "четыре года, начиная примерно за полтора года до последней менструации",
+      "en": "Four years, starting about 1.5 years before the last menstrual period",
+      "kk": "төрт жыл, соңғы етеккір кезеңіне шамамен бір жарым жыл қалғанда басталады",
+      "de": "vier Jahre, beginnend etwa 1,5 Jahre vor der letzten Menstruation",
+      "es": "cuatro años, desde unos 1,5 años antes de la última menstruación"
+     }
+    },
+    {
+     "k": {
+      "ru": "Возраст участниц SWAN в 1995 году",
+      "en": "Age of SWAN participants in 1995",
+      "kk": "SWAN қатысушыларының 1995 жылғы жасы",
+      "de": "Alter der SWAN-Teilnehmerinnen 1995",
+      "es": "Edad de las participantes de SWAN en 1995"
+     },
+     "v": {
+      "ru": "около 40 лет",
+      "en": "about 40 years old",
+      "kk": "шамамен 40 жас",
+      "de": "etwa 40 Jahre",
+      "es": "unos 40 años"
+     }
+    }
+   ]
+  },
+  {
    "id": "nJVRT9vYz01",
    "cat": "access",
    "date": "2026-12-30",
@@ -475,7 +1241,7 @@ const DIA_NEWS={
     "alt": "A yellow medical sensor attached to a person's arm"
    },
    "photoV": 2,
-   "bodyTries": 1
+   "bodyTries": 2
   },
   {
    "id": "nRVUT9vYz01",
@@ -1872,718 +2638,6 @@ const DIA_NEWS={
    ]
   },
   {
-   "id": "nbEU_b2M9NQ",
-   "cat": "access",
-   "stage": "policy",
-   "date": "2026-12-29",
-   "added": "2026-12-29T09:41:18.517Z",
-   "title": {
-    "ru": "Минздрав разъяснил критерии установления инвалидности при сахарном диабете",
-    "en": "Ministry of Health Explains Criteria for Disability Status in Diabetes",
-    "kk": "Денсаулық сақтау министрлігі қант диабетіндегі мүгедектік мәртебесін белгілеу критерийлерін түсіндірді",
-    "de": "Gesundheitsministerium erläutert Kriterien für die Anerkennung von Behinderung bei Diabetes",
-    "es": "El Ministerio de Salud aclara los criterios para reconocer la discapacidad por diabetes"
-   },
-   "text": {
-    "ru": "Разъяснены критерии, по которым устанавливают инвалидность при сахарном диабете.",
-    "en": "The criteria used to establish disability status in diabetes have been clarified.",
-    "kk": "Қант диабетінде мүгедектік мәртебесін белгілеу үшін қолданылатын критерийлер түсіндірілді.",
-    "de": "Die Kriterien zur Feststellung einer Behinderung bei Diabetes wurden erläutert.",
-    "es": "Se han aclarado los criterios con los que se establece la discapacidad por diabetes."
-   },
-   "url": "https://thepharma.media/news/44295-moz-rozyasnilo-kriteriyi-vstanovlennya-invalidnosti-pri-cukrovomu-diabeti-29122026",
-   "src": "the Pharma Media",
-   "photoQuery": "medical examination office desk documents",
-   "local": true,
-   "photoTried": true,
-   "body": {
-    "ru": "Минздрав Украины объяснил, как решают вопрос об инвалидности при сахарном диабете. По состоянию на 16 декабря 2026 года экспертные команды, оценивающие повседневное функционирование человека, рассмотрели 41 612 дел, где диабет был главной причиной направления на оценку. В 35 546 случаях (85,4%) инвалидность установили или подтвердили, в 4 974 (12%) не установили либо отменили, а в 1 092 (2,6%) решение не принимали, поскольку оценка проводилась с другой целью.\n\nСам по себе диагноз диабета, независимо от типа, не служит ни основанием для инвалидности, ни причиной отказа. Должны одновременно присутствовать три условия: стойкие нарушения функций организма, ограничения жизнедеятельности и потребность в мерах социальной защиты. Эксперты учитывают контроль гликемии, эффективность инсулинотерапии, осложнения, сердечно-сосудистый риск и влияние болезни на быт. Отсутствие тяжелых хронических осложнений или работа сами по себе не дают основания для отказа.\n\nПостановлением Кабмина от 28 октября 2026 года № 1359 обновлен перечень состояний, при которых инвалидность назначают на пять лет или бессрочно. Людям с диабетом 1 или 2 типа пятилетний срок положен при перечисленных осложнениях: хронической болезни почек 3Б–5 стадии, пролиферативной диабетической ретинопатии, тяжелой автономной нейропатии или частых тяжелых гипогликемиях. Бессрочный статус возможен, например, при потере зрения, ампутации конечностей или болезни почек, требующей постоянной почечной заместительной терапии.\n\nПри ухудшении состояния можно попросить о повторной оценке, не дожидаясь окончания срока. Решение обжалуют в течение 40 календарных дней со дня отправки выписки — в Центр оценки функционального состояния личности либо в суде.\n\nВ Минздраве подчеркнули, что доступ к инсулину, пероральным сахароснижающим препаратам и тест-полоскам по Программе медицинских гарантий не зависит от статуса инвалидности.",
-    "en": "Ukraine's Ministry of Health has set out how it decides disability status for people with diabetes. As of 16 December 2026, expert teams assessing daily functioning had reviewed 41,612 cases where diabetes was the main reason for referral. Disability was established or confirmed in 35,546 of them (85.4%) and was not granted or was cancelled in 4,974 (12%). In 1,092 cases (2.6%) no decision was made, because the assessment served other purposes.\n\nA diabetes diagnosis alone, whatever its type, is neither a basis for disability nor a reason to refuse it. Three conditions must be present at once: lasting impairment of bodily functions, limits on daily life, and need for social protection measures. Teams weigh glycaemic control, insulin therapy effectiveness, complications, cardiovascular risk and the impact of the disease on everyday life. The absence of severe chronic complications or having a job does not, on its own, justify a refusal.\n\nA cabinet resolution of 28 October 2026 (No. 1359) updated the list of conditions that qualify for disability for five years or indefinitely. For people with type 1 or type 2 diabetes, a five-year term applies when listed complications are present, such as stage 3B–5 chronic kidney disease, proliferative diabetic retinopathy, severe autonomic neuropathy or frequent severe hypoglycaemia. Indefinite status is possible, for example, after vision loss, limb amputation, or kidney disease requiring permanent renal replacement therapy.\n\nIf health deteriorates, a patient can request a reassessment before the period ends. Decisions can be appealed within 40 calendar days of receiving the extract, either to the functional status assessment centre or through the courts.\n\nThe ministry stresses that access to insulin, oral glucose-lowering drugs and test strips under the Medical Guarantees Programme does not depend on disability status.",
-    "kk": "Украина Денсаулық сақтау министрлігі қант диабеті бар адамдарға мүгедектік мәртебесін қалай белгілейтінін түсіндірді. 2026 жылғы 16 желтоқсанға дейінгі мәлімет бойынша, күнделікті жұмыс қабілетін бағалайтын сарапшылар тобы диабет бағалауға жіберудің негізгі себебі болған 41 612 істі қарады. Олардың 35 546-сында (85,4%) мүгедектік белгіленді немесе расталды, 4 974-інде (12%) берілмеді немесе алынды. 1 092 жағдайда (2,6%) бағалау басқа мақсатта жүргізілгендіктен шешім қабылданбады.\n\nДиагноздың өзі, түріне қарамастан, мүгедектікке негіз немесе бас тартуға себеп бола алмайды. Бір мезгілде үш шарт болуы керек: ағза қызметінің тұрақты бұзылысы, күнделікті өмірдің шектелуі және әлеуметтік қорғау шараларына қажеттілік. Сарапшылар глюкоза бақылауын, инсулинмен емнің тиімділігін, асқынуларды, жүрек-қан тамыр қаупін және аурудың күнделікті өмірге әсерін ескереді. Ауыр созылмалы асқынулардың болмауы немесе жұмыс істеуі өздігінен бас тартуға негіз емес.\n\nҰлттық үкімет қаулысымен (2026 жылғы 28 қазан, № 1359) мүгедектікті бес жылға немесе мерзімсіз белгілейтін жағдайлар тізімі жаңартылды. 1 немесе 2 типті қант диабеті бар адамдарға тізімдегі асқынулар болған кезде бес жылдық мерзім қойылады: бүйрек созылмалы ауруы 3Б–5 сатысы, пролифератив диабеттік ретинопатия, ауыр автономды нейропатия немесе жиі кездесетін ауыр гипогликемия. Мерзімсіз мәртебе, мысалы, көру қабілетінің жоғалуынан, аяқ-қол ампутациясынан немесе тұрақты бүйрек алмастыру емін қажет ететін бүйрек ауруынан кейін мүмкін.\n\nДенсаулық нашарласа, мерзім аяқталғанға дейін қайта бағалауды сұрауға болады. Шешімге үзінді жіберілген күннен бастап 40 күнтізбелік күн ішінде шағым беруге болады — Тұлғаның функционалдық жағдайын бағалау орталығына немесе сот арқылы.\n\nМинистрлік атап өткендей, Медициналық кепілдіктер бағдарламасы бойынша инсулинге, ауызша қант төмендетуші препараттарға және тест-жолақтарға қолжетімділік мүгедектік мәртебесіне тәуелді емес.",
-    "de": "Das ukrainische Gesundheitsministerium hat erläutert, wie über den Behindertenstatus bei Diabetes entschieden wird. Stand 16. Dezember 2026 hatten Expertenteams, die die alltägliche Funktionsfähigkeit beurteilen, 41.612 Fälle geprüft, in denen Diabetes der Hauptgrund für die Überweisung war. In 35.546 davon (85,4 %) wurde eine Behinderung festgestellt oder bestätigt, in 4.974 (12 %) nicht gewährt oder aufgehoben. In 1.092 Fällen (2,6 %) wurde keine Entscheidung getroffen, weil die Begutachtung anderen Zwecken diente.\n\nDie Diagnose Diabetes allein, unabhängig vom Typ, begründet weder eine Behinderung noch rechtfertigt sie eine Ablehnung. Drei Voraussetzungen müssen gleichzeitig vorliegen: dauerhafte Funktionsstörungen des Körpers, Einschränkungen im Alltag und ein Bedarf an sozialen Schutzmaßnahmen. Die Teams berücksichtigen die Blutzuckereinstellung, die Wirksamkeit der Insulintherapie, Komplikationen, das Herz-Kreislauf-Risiko und die Auswirkungen der Krankheit auf den Alltag. Fehlende schwere chronische Komplikationen oder eine Berufstätigkeit allein begründen keine Ablehnung.\n\nMit einer Verordnung des Ministerkabinetts vom 28. Oktober 2026 (Nr. 1359) wurde die Liste der Zustände aktualisiert, bei denen eine Behinderung für fünf Jahre oder unbefristet festgestellt wird. Bei Typ-1- oder Typ-2-Diabetes gilt eine Frist von fünf Jahren bei bestimmten gelisteten Komplikationen, etwa chronischer Nierenerkrankung im Stadium 3B–5, proliferativer diabetischer Retinopathie, schwerer autonomer Neuropathie oder häufigen schweren Hypoglykämien. Eine unbefristete Anerkennung ist etwa nach Sehverlust, Amputation von Gliedmaßen oder bei Nierenerkrankung mit dauerhafter Nierenersatztherapie möglich.\n\nVerschlechtert sich der Gesundheitszustand, kann vor Ablauf der Frist eine neue Begutachtung beantragt werden. Gegen eine Entscheidung kann innerhalb von 40 Kalendertagen nach Versand des Auszugs Widerspruch beim Zentrum für die Bewertung des funktionalen Zustands eingelegt werden oder der Rechtsweg beschritten werden.\n\nDas Ministerium betont, dass der Zugang zu Insulin, oralen blutzuckersenkenden Arzneimitteln und Teststreifen im Rahmen des Programms medizinischer Garantien nicht vom Status als Person mit Behinderung abhängt.",
-    "es": "El Ministerio de Salud de Ucrania explicó cómo se decide el estatus de discapacidad en personas con diabetes. Al 16 de diciembre de 2026, los equipos de expertos que evalúan el funcionamiento cotidiano habían revisado 41.612 casos en los que la diabetes fue el motivo principal de la derivación. En 35.546 de ellos (85,4 %) la discapacidad se estableció o se confirmó, y en 4.974 (12 %) no se concedió o se anuló. En 1.092 casos (2,6 %) no se tomó ninguna decisión, porque la evaluación tenía otros fines.\n\nEl diagnóstico de diabetes por sí solo, sea del tipo que sea, no basta para reconocer una discapacidad ni justifica una denegación. Deben darse a la vez tres condiciones: alteraciones duraderas de las funciones del organismo, limitaciones en la vida diaria y necesidad de medidas de protección social. Los equipos tienen en cuenta el control glucémico, la eficacia de la insulinoterapia, las complicaciones, el riesgo cardiovascular y el impacto de la enfermedad en la vida cotidiana. La ausencia de complicaciones crónicas graves o tener empleo no basta, por sí sola, para denegarla.\n\nUna resolución del Gabinete de Ministros del 28 de octubre de 2026 (n.º 1359) actualizó la lista de afecciones que dan derecho a la discapacidad por cinco años o de forma indefinida. Para las personas con diabetes tipo 1 o tipo 2, el plazo de cinco años se aplica cuando existen determinadas complicaciones incluidas en la lista, como enfermedad renal crónica en estadios 3B–5, retinopatía diabética proliferativa, neuropatía autonómica grave o hipoglucemias graves frecuentes. El reconocimiento indefinido es posible, por ejemplo, tras una pérdida de visión, la amputación de extremidades o una enfermedad renal que requiera terapia renal sustitutiva permanente.\n\nSi el estado de salud empeora, se puede solicitar una nueva evaluación antes de que termine el plazo. La decisión puede recurrirse en un plazo de 40 días naturales desde el envío del extracto, ante el Centro de Evaluación del Estado Funcional de la Persona, o por vía judicial.\n\nEl ministerio subraya que el acceso a la insulina, a los medicamentos orales para bajar la glucosa y a las tiras reactivas dentro del Programa de Garantías Médicas no depende de tener la condición de discapacidad."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Доля случаев с установленной или подтвержденной инвалидностью",
-      "en": "Share of cases with disability established or confirmed",
-      "kk": "Мүгедектік белгіленген немесе расталған жағдайлардың үлесі",
-      "de": "Anteil der Fälle mit festgestellter oder bestätigter Behinderung",
-      "es": "Proporción de casos con discapacidad reconocida o confirmada"
-     },
-     "v": {
-      "ru": "85,4% (35 546 из 41 612 дел)",
-      "en": "85.4% (35,546 of 41,612 cases)",
-      "kk": "85,4% (41 612 істің 35 546-сы)",
-      "de": "85,4 % (35.546 von 41.612 Fällen)",
-      "es": "85,4 % (35.546 de 41.612 casos)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Срок обжалования решения экспертной команды",
-      "en": "Appeal deadline for an expert team decision",
-      "kk": "Сарапшылар тобының шешімiне шағым беру мерзімі",
-      "de": "Widerspruchsfrist gegen eine Entscheidung des Expertenteams",
-      "es": "Plazo para recurrir una decisión del equipo de expertos"
-     },
-     "v": {
-      "ru": "40 календарных дней со дня отправки выписки",
-      "en": "40 calendar days from dispatch of the extract",
-      "kk": "Үзінді жіберілген күннен бастап 40 күнтізбелік күн",
-      "de": "40 Kalendertage ab Versand des Auszugs",
-      "es": "40 días naturales desde el envío del extracto"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nlp3P29jPTU",
-   "cat": "research",
-   "stage": "results",
-   "date": "2026-12-28",
-   "added": "2026-12-30T09:24:48.451Z",
-   "title": {
-    "ru": "Могут ли препараты GLP-1 помочь при алкогольной зависимости? Новое исследование предостерегает от поспешных выводов",
-    "en": "Can GLP-1 drugs help with alcohol dependence? New study warns against hasty conclusions",
-    "kk": "GLP-1 препараттары алкогольге тәуелділікке көмектесе ала ма? Жаңа зерттеу асығыс қорытындылардан ескертеді",
-    "de": "Können GLP-1-Medikamente bei Alkoholabhängigkeit helfen? Neue Studie warnt vor voreiligen Schlüssen",
-    "es": "¿Pueden los fármacos GLP-1 ayudar con la dependencia del alcohol? Un nuevo estudio advierte contra conclusiones precipitadas"
-   },
-   "text": {
-    "ru": "Новое исследование изучает возможную роль препаратов GLP-1 при алкогольной зависимости и призывает не делать поспешных выводов.",
-    "en": "A new study examines the possible role of GLP-1 drugs in alcohol dependence and cautions against hasty conclusions.",
-    "kk": "Жаңа зерттеу GLP-1 препараттарының алкогольге тәуелділіктегі мүмкін рөлін зерттейді және асығыс қорытындылардан ескертеді.",
-    "de": "Eine neue Studie untersucht die mögliche Rolle von GLP-1-Medikamenten bei Alkoholabhängigkeit und warnt vor voreiligen Schlüssen.",
-    "es": "Un nuevo estudio examina el posible papel de los fármacos GLP-1 en la dependencia del alcohol y advierte contra conclusiones precipitadas."
-   },
-   "url": "https://thepharma.media/news/44277-mogut-li-preparaty-glp-1-pomoc-pri-alkogolnoi-zavisimosti-novoe-issledovanie-predosteregaet-ot-pospesnyx-vyvodov-28122026",
-   "src": "the Pharma Media",
-   "photoQuery": "GLP-1 injection pen",
-   "photo": {
-    "id": "u_pJE1D3F-njU",
-    "url": "https://images.unsplash.com/photo-1747012128547-d6b2f5f59dce?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTV8fEdMUC0xJTIwaW5qZWN0aW9uJTIwcGVufGVufDF8MHx8fDE3OTg2MjI3MTF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "David Trinks",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/it-is-a-box-of-ozempic-injection-medication-pJE1D3F-njU?utm_source=dia_news&utm_medium=referral",
-    "alt": "It is a box of ozempic injection medication"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Американские исследователи проанализировали страховые данные за 2017–2024 годы по 2692 взрослым с диабетом 2 типа и расстройством, связанным с употреблением алкоголя. Работа опубликована 23 декабря в JAMA Network Open; в авторский коллектив вошли специалисты из Университета Эмори, Йельского университета и клиники Mayo. Из участников 1076 начали принимать препараты класса GLP-1, например семаглутид, лираглутид, дулаглутид или тирзепатид, а 1616 — одно из одобренных в США средств при алкогольной зависимости: налтрексон, акампросат или дисульфирам.\n\nЗа два года в группе GLP-1 относительный риск обращений в неотложную помощь или госпитализаций из-за острых последствий алкоголя оказался на 35% ниже: отношение рисков 0,65 (95% ДИ 0,42–0,96). Разница по обращениям, связанным с болезнями, вызванными алкоголем, статистической значимости не достигла. Дополнительный анализ показал, что другие сахароснижающие препараты второй линии, не относящиеся к GLP-1, тоже связаны с меньшим числом таких событий (отношение рисков 0,53; 95% ДИ 0,41–0,68), а при прямом сравнении GLP-1 с ними преимущества не выявлено.\n\nПо мнению авторов, вероятное объяснение — систематическое смещение, связанное с тем, кому врачи назначают препараты: группы могли различаться по тяжести зависимости, состоянию здоровья и доступу к помощи. Участников не распределяли по группам случайным образом, а учитывались визиты в медицинские учреждения, но не влечение к алкоголю или выпитый объём.\n\nАвторы подчеркивают, что гипотеза о влиянии GLP-1 на зависимость заслуживает дальнейшего изучения. Однако работа не устанавливает нового показания и не даёт оснований заменять одобренное лечение алкогольной зависимости этими препаратами.",
-    "en": "US researchers analysed insurance claims from 2017 to 2024 covering 2,692 adults with type 2 diabetes and alcohol use disorder. The study was published on December 23 in JAMA Network Open; the team included scientists from Emory University, Yale University and the Mayo Clinic. Of the participants, 1,076 started GLP-1 drugs such as semaglutide, liraglutide, dulaglutide or tirzepatide, while 1,616 began one of the medicines approved in the US for alcohol use disorder: naltrexone, acamprosate or disulfiram.\n\nOver two years, the relative risk of emergency visits or hospital admissions for acute alcohol-related effects was 35% lower in the GLP-1 group: risk ratio 0.65 (95% CI 0.42–0.96). The difference for visits or admissions linked to alcohol-caused diseases was not statistically significant. A supplementary analysis found that other second-line diabetes drugs not belonging to the GLP-1 class were also associated with fewer such events (risk ratio 0.53; 95% CI 0.41–0.68), and a direct comparison of GLP-1 drugs with those agents showed no significant advantage.\n\nThe authors consider a likely explanation to be a systematic bias linked to who doctors prescribe each drug to: patient groups may differ in severity of dependence, health status and access to care. Participants were not randomly assigned to groups, and the researchers measured visits to medical facilities rather than alcohol cravings or the amount consumed.\n\nThe authors note that the idea of a GLP-1 effect on dependence deserves further study. However, the work does not establish a new indication and provides no basis for replacing approved treatment for alcohol dependence with these medicines.",
-    "kk": "Америкалық зерттеушілер 2017–2024 жылдардағы сақтандыру деректерін талдады: 2 типті қант диабеті және алкогольмен байланысты бұзылысы бар 2692 ересек адам қамтылды. Жұмыс 23 желтоқсанда JAMA Network Open журналында жарияланды; авторлар қатарында Эмори университетінің, Йель университетінің және Mayo клиникасының мамандары бар. Қатысушылардың 1076-sы GLP-1 класындағы препараттарды (семаглутид, лираглутид, дулаглутид немесе тирзепатид) қабылдай бастады, ал 1616-сы алкогольге тәуелділікті емдеуге АҚШ-та рұқсат етілген құралдардың бірін — налтрексон, акампросат немесе дисульфирам — бастады.\n\nЕкі жыл ішінде GLP-1 тобында алкогольдің өткір салдарына байланысты жедел жәрдемге немесе ауруханаға жатқызылу қаупі 35%-ға төмен болды: қатынас қаупі 0,65 (95% СИ 0,42–0,96). Алкогольден туындайтын аурулар бойынша айырмашылық статистикалық маңызды болмады. Қосымша талдау көрсеткендей, GLP-1 класына жатпайтын басқа екінші қатардағы қант диабетіне қарсы препараттар да мұндай оқиғалардың азаюымен байланысты болды (қатынас қаупі 0,53; 95% СИ 0,41–0,68), ал GLP-1-ді олармен тікелей салыстырғанда статистикалық маңызды артықшылық табылмады.\n\nАвторлардың пікірінше, ықтимал себеп — дәрілерді кімге тағайындағанына байланысты жүйелі жаңылыс: топтар тәуелділіктің ауырлығы, денсаулық жағдайы және медициналық көмекке қолжетімділігі бойынша ерекшеленуі мүмкін. Қатысушылар топтарға кездейсоқ бөлінбеген, ал есепке алкогольге деген құштарлық немесе ішілген көлем емес, медициналық мекемелерге жүгіну алынған.\n\nАвторлар GLP-1-дің тәуелділікке әсері туралы болжам әрі қарай зерттеуге лайық екенін атап өтеді. Бірақ бұл жұмыс жаңа көрсетілімді анықтамайды және мақұлданған алкогольдік тәуелділікті емдеуді осы препараттармен алмастыруға негіз бермейді.",
-    "de": "US-Forschende haben Versicherungsdaten der Jahre 2017 bis 2024 ausgewertet, die 2.692 Erwachsene mit Typ-2-Diabetes und einer alkoholbezogenen Störung betrafen. Die Studie erschien am 23. Dezember im Journal JAMA Network Open; beteiligt waren unter anderem Fachleute der Emory University, der Yale University und der Mayo Clinic. Von den Teilnehmenden begannen 1.076 mit GLP-1-Präparaten wie Semaglutid, Liraglutid, Dulaglutid oder Tirzepatid, 1.616 dagegen mit einem der in den USA für alkoholbezogene Störungen zugelassenen Mittel: Naltrexon, Acamprosat oder Disulfiram.\n\nÜber zwei Jahre war das relative Risiko für Notfallbehandlungen oder Klinikaufenthalte wegen akuter alkoholbedingter Folgen in der GLP-1-Gruppe um 35 Prozent niedriger (Risikoverhältnis 0,65; 95-%-Konfidenzintervall 0,42–0,96). Bei Behandlungen wegen alkoholbedingter Erkrankungen fiel der Unterschied nicht statistisch signifikant aus. Eine Zusatzanalyse zeigte, dass auch andere Antidiabetika der zweiten Linie ohne GLP-1-Wirkung mit weniger alkoholbedingten Akutereignissen einhergingen (Risikoverhältnis 0,53; 95-%-KI 0,41–0,68); im direkten Vergleich mit diesen Mitteln fand sich für GLP-1 kein signifikanter Vorteil.\n\nAls wahrscheinliche Erklärung nennen die Autorinnen und Autoren eine systematische Verzerrung durch die Verordnungsindikation: Patienten, denen verschiedene Wirkstoffgruppen verordnet werden, können sich in Schweregrad der Abhängigkeit, Gesundheitszustand und Zugang zur Versorgung unterscheiden. Die Teilnehmenden wurden nicht randomisiert zugeteilt; gemessen wurden zudem Arztbesuche und Klinikeinweisungen, nicht das Verlangen nach Alkohol oder die getrunkene Menge.\n\nDie Hypothese eines Einflusses von GLP-1 auf die Abhängigkeit bleibt interessant und sollte untersucht werden. Die Arbeit begründet jedoch keine neue Zulassung und rechtfertigt nicht, zugelassene Behandlungen der Alkoholabhängigkeit durch diese Präparate zu ersetzen.",
-    "es": "Investigadores estadounidenses analizaron datos de seguros médicos de 2017 a 2024 sobre 2.692 adultos con diabetes tipo 2 y trastorno por consumo de alcohol. El estudio se publicó el 23 de diciembre en JAMA Network Open; en el equipo participaron especialistas de la Universidad Emory, la Universidad de Yale y la Clínica Mayo. De los participantes, 1.076 empezaron a recibir fármacos de la clase GLP-1, como semaglutida, liraglutida, dulaglutida o tirzepatida, y 1.616 comenzaron con alguno de los medicamentos aprobados en EE. UU. para este trastorno: naltrexona, acamprosato o disulfiram.\n\nDurante dos años, el riesgo relativo de visitas a urgencias o de hospitalizaciones por efectos agudos del alcohol fue un 35 % menor en el grupo de GLP-1 (cociente de riesgos 0,65; IC del 95 %: 0,42–0,96). La diferencia en visitas u hospitalizaciones por enfermedades causadas por el alcohol no fue estadísticamente significativa. Un análisis complementario reveló que otros antidiabéticos de segunda línea, no pertenecientes a la clase GLP-1, también se asociaban con menos eventos agudos relacionados con el alcohol (cociente de riesgos 0,53; IC del 95 %: 0,41–0,68), y en la comparación directa de GLP-1 con esos fármacos no apareció una ventaja significativa.\n\nLos autores consideran probable una explicación en forma de sesgo sistemático ligado a la indicación: los pacientes a quienes se prescriben distintos grupos de fármacos pueden diferir en gravedad de la dependencia, estado de salud y acceso a la atención. Las personas no se asignaron al azar a los grupos, y se midieron las consultas a centros sanitarios, no el deseo de beber ni la cantidad consumida.\n\nLa hipótesis de un efecto de GLP-1 sobre la dependencia sigue siendo interesante para investigar. Sin embargo, el trabajo no establece una nueva indicación ni justifica reemplazar los tratamientos aprobados para el alcoholismo por estos fármacos."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участники исследования",
-      "en": "Study participants",
-      "kk": "Зерттеу қатысушылары",
-      "de": "Studienteilnehmende",
-      "es": "Participantes del estudio"
-     },
-     "v": {
-      "ru": "2692 взрослых с диабетом 2 типа и расстройством, связанным с употреблением алкоголя",
-      "en": "2,692 adults with type 2 diabetes and alcohol use disorder",
-      "kk": "2 типті қант диабеті және алкогольмен байланысты бұзылысы бар 2692 ересек адам",
-      "de": "2.692 Erwachsene mit Typ-2-Diabetes und alkoholbezogener Störung",
-      "es": "2.692 adultos con diabetes tipo 2 y trastorno por consumo de alcohol"
-     }
-    },
-    {
-     "k": {
-      "ru": "Относительный риск неотложной помощи или госпитализации за 2 года (GLP-1)",
-      "en": "Relative risk of emergency visit or hospitalisation over 2 years (GLP-1)",
-      "kk": "2 жыл ішіндегі жедел жәрдемге немесе ауруханаға жатқызылу қаупі (GLP-1)",
-      "de": "Relatives Risiko für Notfall oder Klinikaufenthalt über 2 Jahre (GLP-1)",
-      "es": "Riesgo relativo de urgencias u hospitalización en 2 años (GLP-1)"
-     },
-     "v": {
-      "ru": "отношение рисков 0,65 (95% ДИ 0,42–0,96), на 35% ниже",
-      "en": "risk ratio 0.65 (95% CI 0.42–0.96), 35% lower",
-      "kk": "қатынас қаупі 0,65 (95% СИ 0,42–0,96), 35%-ға төмен",
-      "de": "Risikoverhältnis 0,65 (95-%-KI 0,42–0,96), 35 % niedriger",
-      "es": "cociente de riesgos 0,65 (IC 95 %: 0,42–0,96), 35 % menor"
-     }
-    }
-   ]
-  },
-  {
-   "id": "npXUT9vYz01",
-   "cat": "cure",
-   "stage": "phase1",
-   "date": "2026-12-28",
-   "added": "2026-12-29T09:41:18.517Z",
-   "title": {
-    "ru": "Sana открывает испытания генно-модифицированных островков поджелудочной железы",
-    "en": "Sana Opens Trial of Gene-Edited Pancreatic Islets",
-    "kk": "Sana генетикалық өңдеу арқылы өзгертілген ұйқы безі аралшықтарының сынағын ашты",
-    "de": "Sana startet Studie mit geneditierten Pankreasinseln",
-    "es": "Sana abre un ensayo con islotes pancreáticos editados genéticamente"
-   },
-   "text": {
-    "ru": "Компания Sana открыла испытание островковых клеток поджелудочной железы, модифицированных методом редактирования генов.",
-    "en": "Sana has opened a trial of pancreatic islet cells modified by gene editing.",
-    "kk": "Sana компаниясы гендік өңдеу әдісімен өзгертілген ұйқы безі аралшық жасушаларының сынағын ашты.",
-    "de": "Das Unternehmen Sana hat eine Studie mit durch Geneditierung veränderten Pankreas-Inselzellen gestartet.",
-    "es": "La empresa Sana ha abierto un ensayo con células de islotes pancreáticos modificadas mediante edición genética."
-   },
-   "url": "https://crisprmedicinenews.com/news/sana-opens-trial-of-gene-edited-pancreatic-islets/",
-   "src": "CRISPR Medicine News",
-   "photoQuery": "laboratory cell culture",
-   "photo": {
-    "id": "u_OYlhHhzksuk",
-    "url": "https://images.unsplash.com/photo-1631557676757-fcc7b1160be8?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8NXx8bGFib3JhdG9yeSUyMGNlbGwlMjBjdWx0dXJlfGVufDF8MHx8fDE3OTg1MzcyODV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "National Cancer Institute",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/hands-using-tweezers-with-petri-dish-OYlhHhzksuk?utm_source=dia_news&utm_medium=referral",
-    "alt": "Hands using tweezers to manipulate small white particles in a glass petri dish"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Sana Biotechnology из Сиэтла запустила первый американский центр для исследования фазы 1/2 препарата SC451, который представляет собой островковые клетки из стволовых клеток с генетической правкой. FDA одобрило исследование, в котором планируется участие около 12 взрослых с диабетом 1 типа. Исследователи хотят выяснить, сможет ли одна трансплантация избавить пациентов от зависимости от инсулина без иммуносупрессии. Об этом компания сообщила в пресс-релизе от 21 декабря 2026 года.\n\nИсходным материалом служат индуцированные плюрипотентные стволовые клетки донора с группой крови O-отрицательной. Их редактируют, из одного клона выращивают популяцию и направляют в островковые клетки поджелудочной железы. По словам компании, все клетки SC451 несут нужные изменения, тогда как в более раннем продукте UP421, где использовали островки умершего донора, таких было примерно 30%.\n\nУ обоих препаратов есть три общие генетические модификации. Выключение B2M и CIITA снижает экспрессию белков HLA I и II классов, что затрудняет распознавание клеток Т-лимфоцитами, но потеря HLA I класса может спровоцировать атаку натуральных киллеров. Дополнительная экспрессия CD47 должна это компенсировать, связываясь с SIRPα на NK-клетках и макрофагах. В работе с UP421 для выключения генов применяли CRISPR-Cas12b, а для CD47 — лентивирусный вектор; в анонсе SC451 не указаны нуклеаза и способ доставки. Кроме того, SC451 содержит генетический переключатель безопасности, позволяющий при необходимости устранить пересаженные клетки.\n\nУ одного реципиента UP421 островки вырабатывали инсулин не менее 14 месяцев без иммуносупрессии. Основной показатель эффективности SC451 — изменение пикового уровня C-пептида относительно исходного в ходе теста на толерантность к смешанной пище между 90 и 180 днями; независимость от инсулина является вторичной целью. Важное ограничение: предыдущий результат получен от одного пациента, а результатов SC451 в статье пока нет.",
-    "en": "Sana Biotechnology, based in Seattle, has activated its first American location for a Phase 1/2 study of SC451, a product made from gene-edited, stem cell-derived islet cells. The FDA cleared the investigation, which plans to involve about 12 adults with type 1 diabetes. Researchers want to learn whether a single transplant can make patients independent of insulin without immunosuppression. The company made the announcement in a press release dated 21 December 2026.\n\nThe starting material is induced pluripotent stem cells from a donor with O-negative blood. Engineers modify these cells, grow one clone from them, and steer that clone into pancreatic islet cells. According to the company, every SC451 cell bears the intended changes, whereas roughly 30% did in the earlier UP421 product, which relied on islets taken from a deceased donor.\n\nBoth products incorporate three genetic changes. Switching off B2M and CIITA reduces display of HLA class I and class II proteins, making it harder for T cells to recognise the cells, yet losing class I could provoke natural killer cells to attack. Added CD47 aims to offset that by binding SIRPα on NK cells and macrophages. The UP421 work used CRISPR-Cas12b for the knockouts and a lentiviral vector for CD47, while the SC451 announcement leaves out its nuclease and delivery approach. SC451 also carries a genetic safety switch that can eliminate transplanted cells if required.\n\nIn one UP421 recipient, the islets made insulin for at least 14 months without immunosuppression. The main efficacy measure for SC451 is the change from baseline in peak C-peptide during a mixed-meal tolerance test performed between days 90 and 180, with insulin independence as a secondary goal. A key caveat is that the earlier outcome comes from a single patient, and the article reports no SC451 results yet.",
-    "kk": "Seattle қаласындағы Sana Biotechnology компаниясы генетикалық өңделген, бағаналы жасушалардан алынған аралдық жасушалар тобы SC451 препаратының 1/2 фазалық зерттеуі үшін алғашқы америкалық орталығын іске қосты. FDA зерттеуге рұқсат берді, оған 1 типті диабеті бар шамамен 12 ересек адамды қатыстыру жоспарланған. Ғалымдар бір рет трансплантация иммуносупрессиясыз пациенттерді инсулинге тәуелділіктен босата ала ма, соны білгісі келеді. Компания бұл туралы 2026 жылғы 21 желтоқсандағы баспасөз релизінде жариялады.\n\nБастапқы материал — O-теріс қан тобы бар донордан алынған индукцияланған плюрипотентті бағаналы жасушалар. Инженерлер оларды өңдеп, бір клоннан популяция өсіріп, содан кейін ұйқы безінің аралдық жасушаларына бағыттайды. Компанияның айтуынша, SC451 жасушаларының барлығында қажетті өзгерістер бар, ал бұрынғы UP421 препаратында — қайтыс болған донордың аралдарын пайдаланғанда — мұндай жасушалар шамамен 30% болған.\n\nЕкі препаратта да үш ортақ генетикалық өзгеріс бар. B2M және CIITA гендерін өшіру HLA I және II кластарының ақуыздарының көрінуін азайтады, бұл Т-лимфоциттердің жасушаларды тануын қиындатады; дегенмен HLA I класының жоғалуы табиғи өлтіруші жасушаларды шабуылға итермелеуі мүмкін. Қосымша CD47 экспрессиясы NK жасушалары мен макрофагтардағы SIRPα-мен байланысып, осыны теңестіруге арналған. UP421 жұмысында өшіру үшін CRISPR-Cas12b, CD47 үшін лентивирустық вектор қолданылған; SC451 туралы хабарламада нуклеаза мен жеткізу тәсілі көрсетілмеген. Сонымен қатар SC451 қажет болған жағдайда енгізілген жасушаларды жоя алатын генетикалық қауіпсіздік ауыстырғышын қамтиды.\n\nUP421 препаратының бір реципиентінде аралдар иммуносупрессиясыз кемінде 14 ай инсулин өндірген. SC451 үшін негізгі тиімділік көрсеткіші — аралас тамақтану сынамасындағы шыңдық C-пептидтің бастапқы деңгейден өзгеруі, ол 90-нан 180-ші күнге дейінгі аралықта өлшенеді; инсулинге тәуелсіздік екінші дәрежелі мақсат. Басты шектеу: бұрынғы нәтиже бір пациенттен алынған, ал мақалада SC451 бойынша нәтижелер әлі жоқ.",
-    "de": "Das in Seattle ansässige Unternehmen Sana Biotechnology hat seinen ersten US-Standort für eine Phase-1/2-Studie mit SC451 aktiviert, einem Präparat aus gentechnisch editierten, aus Stammzellen gewonnenen Inselzellen. Die FDA hat die Untersuchung freigegeben; geplant ist die Teilnahme von rund 12 Erwachsenen mit Typ-1-Diabetes. Die Forscher wollen herausfinden, ob eine einzige Transplantation Patienten ohne Immunsuppression vom Insulin unabhängig machen kann. Die Ankündigung erfolgte in einer Pressemitteilung vom 21. Dezember 2026.\n\nAusgangsmaterial sind induzierte pluripotente Stammzellen eines Spenders mit der Blutgruppe 0-negativ. Diese Zellen werden modifiziert, daraus wird ein einzelner Klon vermehrt und dieser anschließend in Inselzellen der Bauchspeicheldrüse gelenkt. Laut dem Unternehmen tragen alle SC451-Zellen die vorgesehenen Änderungen; beim Vorgängerprodukt UP421, das Inseln eines verstorbenen Spenders nutzte, waren es etwa 30 Prozent.\n\nBeide Präparate enthalten drei genetische Eingriffe. Das Abschalten von B2M und CIITA verringert die Präsentation von HLA-Molekülen der Klassen I und II und erschwert T-Zellen das Erkennen der Zellen; der Verlust von HLA-Klasse I könnte jedoch natürliche Killerzellen zum Angriff anregen. Zusätzlich eingebrachtes CD47 soll dem entgegenwirken, indem es an SIRPα auf NK-Zellen und Makrophagen bindet. Bei UP421 kamen für die Ausschaltungen CRISPR-Cas12b und für CD47 ein lentiviraler Vektor zum Einsatz; die Ankündigung zu SC451 nennt weder die Nuklease noch die Transfermethode. SC451 trägt außerdem einen genetischen Sicherheitsschalter, mit dem transplantierte Zellen bei Bedarf beseitigt werden können.\n\nBei einem Empfänger von UP421 produzierten die Inseln ohne Immunsuppression mindestens 14 Monate lang Insulin. Die wichtigste Wirksamkeitsmessung bei SC451 ist die Veränderung des C-Peptid-Spitzenwerts gegenüber dem Ausgangswert bei einem gemischten Mahlzeiten-Toleranztest zwischen Tag 90 und Tag 180; die Insulinunabhängigkeit ist ein sekundäres Ziel. Einschränkend ist, dass das frühere Ergebnis von einem einzigen Patienten stammt und der Artikel noch keine SC451-Ergebnisse meldet.",
-    "es": "La empresa Sana Biotechnology, con sede en Seattle, ha puesto en marcha su primer centro en EE. UU. para un estudio de fase 1/2 de SC451, un producto formado por islotes derivados de células madre y editados genéticamente. La FDA autorizó la investigación, que prevé incluir a unos 12 adultos con diabetes tipo 1. Los investigadores quieren saber si un único trasplante puede lograr que los pacientes no dependan de la insulina sin inmunosupresión. La compañía hizo el anuncio en un comunicado de prensa fechado el 21 de diciembre de 2026.\n\nEl material de partida son células madre pluripotentes inducidas de un donante con sangre de grupo O negativo. Los ingenieros modifican estas células, cultivan a partir de ellas un clon y lo dirigen hacia células de los islotes pancreáticos. Según la empresa, todas las células de SC451 llevan los cambios previstos, mientras que en el producto anterior UP421, que empleaba islotes de un donante fallecido, lo hacía cerca del 30 %.\n\nAmbos productos incorporan tres modificaciones genéticas. Apagar B2M y CIITA reduce la presentación de las proteínas HLA de clase I y II, lo que dificulta que los linfocitos T reconozcan las células, aunque la pérdida del HLA de clase I podría provocar un ataque de células NK. La expresión adicional de CD47 pretende compensarlo al unirse a SIRPα en células NK y macrófagos. En el trabajo con UP421 se usó CRISPR-Cas12b para las eliminaciones y un vector lentiviral para CD47; el anuncio de SC451 no menciona la nucleasa ni el método de administración. SC451 incluye además un interruptor de seguridad genético que permite eliminar las células trasplantadas si fuera necesario.\n\nEn un receptor de UP421, los islotes produjeron insulina durante al menos 14 meses sin inmunosupresión. La principal medida de eficacia de SC451 es el cambio respecto al valor basal del péptido C máximo en una prueba de tolerancia a una comida mixta realizada entre los días 90 y 180; la independencia de la insulina es un objetivo secundario. Una limitación clave es que el resultado previo procede de un solo paciente, y el artículo aún no informa de resultados de SC451."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участники испытания SC451",
-      "en": "SC451 trial participants",
-      "kk": "SC451 сынағының қатысушылары",
-      "de": "Teilnehmer der SC451-Studie",
-      "es": "Participantes del ensayo SC451"
-     },
-     "v": {
-      "ru": "около 12 взрослых",
-      "en": "around 12 adults",
-      "kk": "шамамен 12 ересек",
-      "de": "rund 12 Erwachsene",
-      "es": "alrededor de 12 adultos"
-     }
-    },
-    {
-     "k": {
-      "ru": "Срок инсулинпродукции у одного реципиента UP421",
-      "en": "Insulin production in one UP421 recipient",
-      "kk": "UP421 бір реципиентіндегі инсулин өндіру ұзақтығы",
-      "de": "Insulinproduktion bei einem UP421-Empfänger",
-      "es": "Producción de insulina en un receptor de UP421"
-     },
-     "v": {
-      "ru": "не менее 14 месяцев без иммуносупрессии",
-      "en": "at least 14 months without immunosuppression",
-      "kk": "иммуносупрессиясыз кемінде 14 ай",
-      "de": "mindestens 14 Monate ohne Immunsuppression",
-      "es": "al menos 14 meses sin inmunosupresión"
-     }
-    },
-    {
-     "k": {
-      "ru": "Период оценки основной конечной точки SC451",
-      "en": "Assessment window for the SC451 primary endpoint",
-      "kk": "SC451 негізгі көрсеткішін бағалау кезеңі",
-      "de": "Bewertungszeitraum des primären Endpunkts von SC451",
-      "es": "Periodo de evaluación del criterio principal de SC451"
-     },
-     "v": {
-      "ru": "между 90 и 180 днями",
-      "en": "between days 90 and 180",
-      "kk": "90-нан 180-ші күнге дейін",
-      "de": "zwischen Tag 90 und Tag 180",
-      "es": "entre los días 90 y 180"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nMGs_b2M9NQ",
-   "cat": "cure",
-   "stage": "early",
-   "date": "2026-12-28",
-   "added": "2026-12-29T09:41:18.517Z",
-   "title": {
-    "ru": "Почему некоторые бета-клетки выживают при диабете 1 типа десятилетиями?",
-    "en": "Why Do Some Beta Cells Survive Type 1 Diabetes for Decades?",
-    "kk": "1 типті қант диабетінде кейбір бета-жасушалар неге ондаған жылдар бойы сақталады?",
-    "de": "Warum überleben manche Beta-Zellen bei Typ-1-Diabetes jahrzehntelang?",
-    "es": "¿Por qué algunas células beta sobreviven durante décadas en la diabetes tipo 1?"
-   },
-   "text": {
-    "ru": "Исследование изучает, почему часть бета-клеток сохраняется при диабете 1 типа на протяжении многих лет.",
-    "en": "A study examines why some beta cells persist for many years in type 1 diabetes.",
-    "kk": "Зерттеу 1 типті қант диабетінде кейбір бета-жасушалардың көп жылдар бойы неліктен сақталатынын зерттейді.",
-    "de": "Eine Studie untersucht, warum einige Beta-Zellen bei Typ-1-Diabetes über viele Jahre erhalten bleiben.",
-    "es": "Un estudio analiza por qué algunas células beta persisten durante muchos años en la diabetes tipo 1."
-   },
-   "url": "https://www.diabetesincontrol.com/surviving-beta-cells-in-type-1-diabetes/",
-   "src": "Diabetes In Control",
-   "photoQuery": "pancreatic beta cells microscope",
-   "photo": {
-    "id": "u_VdXNzBK5GRg",
-    "url": "https://images.unsplash.com/photo-1707862159311-80013c9ac100?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8MTR8fHBhbmNyZWF0aWMlMjBiZXRhJTIwY2VsbHMlMjBtaWNyb3Njb3BlfGVufDF8MHx8fDE3OTg1MzcyODd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "National Institute of Allergy and Infectious Diseases",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-purple-substance-with-yellow-dots-on-it-VdXNzBK5GRg?utm_source=dia_news&utm_medium=referral",
-    "alt": "a purple substance with yellow dots on it"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Исследователи изучили 68 поджелудочных желёз, переданных участниками Joslin 50-Year Medalist Study, и в каждой нашли клетки, содержащие инсулин, хотя диабет 1 типа длился десятилетиями. Одни клетки встречались по одной или парами, другие оставались сгруппированными в островках.\n\nКоманда Йельского университета во главе с Максвеллом Спарреллом и коллегами опубликовала исследование в журнале eLife 16 декабря 2026 года. Они проанализировали общедоступные данные по отдельным клеткам поджелудочной железы 56 доноров органов и выделили 35 165 бета-клеток, из них 2 390 от доноров с диабетом 1 типа. Группа клеток под названием C3 составляла медиану 15,3% проанализированных бета-клеток у доноров с диабетом 1 типа, против 2,7% у доноров с аутоантителами без диабета и 3,7% у доноров без диабета и аутоантител. Такой паттерн встречался и у людей без диабета.\n\nКлетки C3 демонстрировали сниженную активность генов, кодирующих аутоантигены (в том числе SLC30A8), и генов, участвующих в переработке и выделении инсулина (PCSK1, CPE), тогда как сам ген инсулина INS не отличался. Сигналы, в частности IRF1, указывали на влияние воспаления; воздействие интерферона-гамма, TNF-альфа и IL-1бета воспроизводило многие из этих изменений.\n\nОграничения: исследование измеряло активность генов, но не показало, что иммунные клетки действительно реже распознают эти клетки. Ткань собирали после смерти, поэтому нельзя определить, помогает ли паттерн C3 выживанию клеток или возникает из-за длительного воспаления, а также возраст каждой клетки. Отдельный анализ DCCT/EDIC (944 участника, в среднем 35 лет с диабетом 1 типа) выявил ответ С-пептида у 12,4%; более высокие уровни были связаны с реже встречающейся тяжёлой гипогликемией, но этот анализ клеток C3 не изучал.\n\nДальнейшие шаги: для понимания влияния на секрецию инсулина нужны прямые функциональные тесты; предстоит выяснить, помогают ли эти изменения выживанию клеток или лишь отражают воздействие воспаления.",
-    "en": "Researchers who examined 68 pancreases donated by participants in the Joslin 50-Year Medalist Study found insulin-containing cells in every one, even though the donors had lived with type 1 diabetes for decades. Some cells sat alone or in pairs, while others stayed grouped in islets.\n\nA Yale University team led by Maxwell Spurrell and colleagues published a study in eLife on December 16, 2026. They analyzed publicly available single-cell pancreatic data from 56 organ donors and identified 35,165 beta cells, 2,390 of them from donors with type 1 diabetes. A cell group called C3 made up a median of 15.3% of sampled beta cells in donors with type 1 diabetes, compared with 2.7% in donors with islet autoantibodies but no diabetes and 3.7% in donors with neither. The pattern also appeared in people without diabetes.\n\nC3 cells showed lower activity in genes encoding autoantigens, including SLC30A8, and in genes involved in processing and releasing insulin, such as PCSK1 and CPE, while the insulin gene INS itself did not differ. Signals such as IRF1 pointed to an influence from inflammation, and exposing islets to interferon-gamma, TNF-alpha and IL-1beta reproduced many of these changes.\n\nThe study has limits. It measured gene activity but did not show whether immune cells actually recognized or destroyed these cells less often. Because the tissue was collected after death, researchers cannot tell whether the C3 pattern helped cells survive or arose from prolonged inflammation, nor how old each cell was. Separately, a DCCT/EDIC analysis of 944 participants, who had lived with type 1 diabetes for an average of 35 years, found a C-peptide response in 12.4%. Higher responses were linked to less severe hypoglycemia, but that analysis did not examine C3 cells.\n\nNext, direct functional testing is needed to show how these changes affect insulin secretion. Whether they help cells survive or merely reflect exposure to inflammation remains to be determined.",
-    "kk": "Joslin 50-Year Medalist Study зерттеуіне қатысушылар берген 68 ұйқы безінің барлығынан зерттеушілер инсулин бар жасушаларды тапты, донорлар диабет 1 түрімен ондаған жыл өмір сүрсе де. Кейбір жасушалар жеке немесе жұп-жұбымен кездесті, ал басқалары аралшықтарда топтасып қалды.\n\nЙель университетінің командасы Maxwell Spurrell және әріптестерінің басшылығымен 2026 жылғы 16 желтоқсанда eLife журналында зерттеу жариялады. Олар 56 ағза донорынан алынған ұйқы безі жасушаларының жалпыға қолжетімді деректерін талдап, 35 165 бета-жасушаны анықтады, оның 2 390-ы диабет 1 түрі бар донорлардікі. C3 деп аталатын топ диабет 1 түрі бар донорларда сынама бета-жасушаларының медианасы бойынша 15,3% құрады; аутоантиденелері бар, бірақ диабеті жоқ донорларда — 2,7%, ал диабеті де, аутоантиденелері де жоқ донорларда — 3,7%. Бұл үлгі диабеті жоқ адамдарда да кездесті.\n\nC3 жасушаларында аутоантигендерді кодтайтын гендердің белсенділігі төмен болды (соның ішінде SLC30A8), сондай-ақ инсулинді өңдеуге және бөлуге қатысатын гендер (PCSK1, CPE) да төмендеді, ал инсулин гені INS айырмашылық көрсетпеді. IRF1 сияқты белгілер қабыну әсерін көрсетті; интерферон-гамма, TNF-альфа және IL-1бета әсері осы өзгерістердің көбін қайталады.\n\nШектеулері бар: зерттеу гендердің белсенділігін өлшеді, бірақ иммундық жасушалардың бұл жасушаларды шынымен сирек тани ма, жоқ па, дәлелдемеді. Ұлпа өлгеннен кейін алынғандықтан, C3 үлгісі жасушалардың аман қалуына ықпал етті ме, әлде ұзақ қабынудан пайда болды ма, соны ажырату мүмкін емес; әр жасушаның жасы да белгісіз. Бөлек DCCT/EDIC талдауы (944 қатысушы, диабет 1 түрімен орта есеппен 35 жыл) С-пептид жауабын 12,4% адамда анықтады; жоғары деңгейлер ауыр гипогликемияның аз болуымен байланысты болды, бірақ бұл талдау C3 жасушаларын зерттемеген.\n\nКелесі қадам ретінде инсулин бөлінуіне бұл өзгерістердің әсерін көрсету үшін тікелей функционалдық сынақтар қажет. Бұл өзгерістердің жасушалардың аман қалуына көмектесетіні, әлде тек қабыну әсерін көрсететіні әлі анықталмаған.",
-    "de": "Forscher untersuchten 68 gespendete Bauchspeicheldrüsen von Teilnehmern der Joslin-50-Year-Medalist-Studie und fanden in allen Insulin enthaltende Zellen, obwohl die Betroffenen seit Jahrzehnten Typ-1-Diabetes hatten. Manche lagen einzeln oder paarweise, andere blieben in Langerhans-Inseln zusammen.\n\nEin Team der Yale University um Maxwell Spurrell veröffentlichte am 16. Dezember 2026 eine Studie in eLife. Es wertete öffentlich zugängliche Einzelzelldaten von 56 Organspendern aus und identifizierte 35.165 Beta-Zellen, davon 2.390 von Spendern mit Typ-1-Diabetes. Eine Zellgruppe namens C3 machte bei Spendern mit Typ-1-Diabetes median 15,3 % der untersuchten Beta-Zellen aus, gegenüber 2,7 % bei Spendern mit Inselautoantikörpern ohne Diabetes und 3,7 % bei Spendern ohne Diabetes und ohne Autoantikörper. Das Muster trat auch bei Menschen ohne Diabetes auf.\n\nC3-Zellen zeigten geringere Aktivität bei Genen, die Autoantigene kodieren (darunter SLC30A8), und bei Genen für die Verarbeitung und Freisetzung von Insulin (PCSK1, CPE); das Insulingen INS selbst unterschied sich nicht. Signale wie IRF1 wiesen auf Einflüsse von Entzündungen hin; die Exposition gegenüber Interferon-gamma, TNF-alpha und IL-1beta reproduzierte viele dieser Veränderungen.\n\nGrenzen: Gemessen wurde die Genaktivität, nicht ob Immunzellen diese Zellen tatsächlich seltener erkennen. Da das Gewebe nach dem Tod entnommen wurde, lässt sich nicht klären, ob das C3-Muster das Überleben förderte oder durch langanhaltende Entzündung entstand; auch das Alter einzelner Zellen blieb unbekannt. Eine separate DCCT/EDIC-Analyse mit 944 Teilnehmern (im Mittel 35 Jahre Typ-1-Diabetes) fand bei 12,4 % eine C-Peptid-Antwort; höhere Werte gingen mit seltenerer schwerer Hypoglykämie einher, doch C3-Zellen wurden darin nicht untersucht.\n\nAls Nächstes sind direkte funktionelle Tests nötig, um zu zeigen, wie sich die Veränderungen auf die Insulinsekretion auswirken. Ob sie das Überleben unterstützen oder nur die Entzündungsexposition widerspiegeln, muss noch geklärt werden.",
-    "es": "Investigadores examinaron 68 páncreas donados por participantes del Joslin 50-Year Medalist Study y hallaron células que contienen insulina en todos ellos, pese a décadas de diabetes tipo 1. Algunas estaban aisladas o en pares, y otras seguían agrupadas en islotes.\n\nUn equipo de la Universidad de Yale, con Maxwell Spurrell y colegas, publicó un estudio en eLife el 16 de diciembre de 2026. Analizaron datos públicos de células pancreáticas individuales de 56 donantes de órganos e identificaron 35.165 células beta, de las cuales 2.390 procedían de donantes con diabetes tipo 1. Un grupo de células llamado C3 representó una mediana del 15,3 % de las células beta muestreadas en donantes con diabetes tipo 1, frente al 2,7 % en donantes con autoanticuerpos de islote sin diabetes y al 3,7 % en donantes sin diabetes ni autoanticuerpos. El patrón también apareció en personas sin diabetes.\n\nLas células C3 mostraron menor actividad en genes que codifican autoantígenos (incluido SLC30A8) y en genes que procesan y liberan insulina (PCSK1, CPE), mientras que el gen de la insulina INS no difería. Señales como IRF1 apuntaban a una influencia inflamatoria; la exposición a interferón gamma, TNF-alfa e IL-1beta reprodujo muchos de esos cambios.\n\nLas limitaciones son claras: el estudio midió la actividad génica, no si las células inmunitarias reconocían o destruían realmente estas células con menor frecuencia. Al obtenerse el tejido tras la muerte, no se puede determinar si el patrón C3 ayudó a sobrevivir o surgió por inflamación prolongada, ni la edad de cada célula. Un análisis separado del DCCT/EDIC (944 participantes, con una media de 35 años de diabetes tipo 1) halló respuesta de péptido C en el 12,4 %; los niveles más altos se asociaron con menos hipoglucemia grave, pero ese análisis no examinó las células C3.\n\nLos próximos pasos incluyen pruebas funcionales directas para saber cómo afectan estos cambios a la secreción de insulina. Aún falta determinar si ayudan a sobrevivir o solo reflejan la exposición a la inflamación."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Медианная доля клеток C3 среди бета-клеток у доноров с диабетом 1 типа",
-      "en": "Median share of C3 cells among sampled beta cells in donors with type 1 diabetes",
-      "kk": "Диабет 1 түрі бар донорлардағы C3 жасушаларының бета-жасушалардағы медиандық үлесі",
-      "de": "Medianer Anteil der C3-Zellen an den Beta-Zellen bei Spendern mit Typ-1-Diabetes",
-      "es": "Proporción mediana de células C3 entre las células beta en donantes con diabetes tipo 1"
-     },
-     "v": {
-      "ru": "15,3%",
-      "en": "15.3%",
-      "kk": "15,3%",
-      "de": "15,3 %",
-      "es": "15,3 %"
-     }
-    },
-    {
-     "k": {
-      "ru": "Доля участников DCCT/EDIC с ответом С-пептида после смешанного теста (из 944)",
-      "en": "Share of DCCT/EDIC participants with a C-peptide response to a mixed-meal test (of 944)",
-      "kk": "DCCT/EDIC қатысушыларының аралас тамақ сынағына С-пептид жауабы бар үлесі (944-тен)",
-      "de": "Anteil der DCCT/EDIC-Teilnehmer mit C-Peptid-Antwort im Mischmahlzeit-Test (von 944)",
-      "es": "Proporción de participantes del DCCT/EDIC con respuesta de péptido C a la prueba de comida mixta (de 944)"
-     },
-     "v": {
-      "ru": "12,4% (117 участников)",
-      "en": "12.4% (117 participants)",
-      "kk": "12,4% (117 қатысушы)",
-      "de": "12,4 % (117 Teilnehmer)",
-      "es": "12,4 % (117 participantes)"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nlJKP29jPTU",
-   "cat": "devices",
-   "stage": "early",
-   "date": "2026-12-28",
-   "added": "2026-12-29T09:41:18.517Z",
-   "title": {
-    "ru": "Швейцарские учёные разработали беспроводной чип для управления диабетом",
-    "en": "Swiss Scientists Develop Wireless Chip to Manage Diabetes",
-    "kk": "Швейцария ғалымдары қант диабетін басқаруға арналған сымсыз чип жасады",
-    "de": "Schweizer Forscher entwickeln drahtlosen Chip zur Diabetes-Behandlung",
-    "es": "Científicos suizos desarrollan un chip inalámbrico para controlar la diabetes"
-   },
-   "text": {
-    "ru": "Чип потенциально может заменить ежедневные инъекции инсулина и приём таблеток.",
-    "en": "The chip could potentially replace daily insulin injections and tablets.",
-    "kk": "Чип күнделікті инсулин инъекцияларын және таблеткаларды алмастыруы мүмкін.",
-    "de": "Der Chip könnte tägliche Insulininjektionen und Tabletten möglicherweise ersetzen.",
-    "es": "El chip podría sustituir las inyecciones diarias de insulina y las pastillas."
-   },
-   "url": "https://erithazhal.com/news/59018?lang=en",
-   "src": "Erithazhal News",
-   "photoQuery": "implantable microchip medical device",
-   "photo": {
-    "id": "u_hHg_oVpuVpo",
-    "url": "https://images.unsplash.com/photo-1728042153273-8f9eefe78590?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Mnx8aW1wbGFudGFibGUlMjBtaWNyb2NoaXAlMjBtZWRpY2FsJTIwZGV2aWNlfGVufDF8MHx8fDE3OTg1MzcyOTB8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Steve A Johnson",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-close-up-of-a-computer-chip-in-a-dark-room-hHg_oVpuVpo?utm_source=dia_news&utm_medium=referral",
-    "alt": "A close up of a computer chip in a dark room"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Швейцарские учёные создали беспроводной чип, который в перспективе может избавить пациентов с диабетом от ежедневных инъекций инсулина и приёма таблеток. Согласно сообщению Erithazhal News от 28 декабря 2026 года, устройство управляется со смартфона. Оно преобразует сахар из крови в глюконат, который затем выводится с мочой.\n\nПока технология проверялась только на мышах. После успешных испытаний на грызунах исследователи, по данным публикации, готовятся к клиническим испытаниям на людях. В статье не названы научное учреждение, журнал с результатами и число использованных мышей.\n\nАвтор материала называет этот подход перспективной альтернативой для контроля уровня сахара в крови без традиционных лекарств. Однако в тексте нет данных о том, насколько снизился уровень глюкозы у животных, нет сведений о безопасности и сроках начала испытаний на людях.\n\nСледующий этап — клинические испытания с участием людей. До их завершения чип остаётся экспериментальной разработкой, и в сообщении не указано, когда такая технология может стать доступной пациентам.",
-    "en": "Swiss researchers have built a wireless chip that could, in future, spare people with diabetes from daily insulin shots and tablets. According to the Erithazhal News report dated 28 December 2026, the device is operated from a smartphone. It turns blood sugar into gluconate, which the body then passes out in urine.\n\nSo far the technology has only been tested in mice. After successful trials on the rodents, the researchers are reportedly preparing clinical trials in humans. The article does not name the research institution or the journal that published the results, and it does not say how many mice were used.\n\nThe report calls the approach a promising alternative for controlling blood sugar without conventional medication. However, the text gives no data on how much glucose fell in the animals, no safety information, and no timeline for human testing.\n\nThe next stage is clinical trials involving people. Until those are completed, the chip remains an experimental development, and the report does not say when patients might be able to use it.",
-    "kk": "Швейцариялық ғалымдар диабетпен ауыратын науқастарды күнделікті инсулин инъекцияларынан және таблеткаларды қабылдаудан болашақта босатуы мүмкін сымсыз чип жасады. Erithazhal News басылымының 2026 жылғы 28 желтоқсандағы хабарламасына сәйкес, құрылғы смартфон арқылы басқарылады. Ол қандағы қантты глюконатқа айналдырады, содан кейін ол зәрмен шығарылады.\n\nБұл технология әзірге тек тышқандарда сыналған. Тышқандарда сынақтар сәтті өткеннен кейін, хабарламаға сәйкес, зерттеушілер адамдарда клиникалық сынақтарға дайындалып жатыр. Мақалада ғылыми мекеменің атауы, нәтижелер жарияланған журнал және пайдаланылған тышқандар саны көрсетілмеген.\n\nМатериал авторы бұл тәсілді дәстүрлі дәрі-дәрмектерсіз қандағы қант деңгейін бақылаудың перспективалы балама жолы деп атайды. Алайда мәтінде тышқандарда глюкоза деңгейі қаншалықты төмендегені туралы деректер, қауіпсіздік туралы мәліметтер және адамдарда сынақтың басталу мерзімі жоқ.\n\nКелесі кезең — адамдардың қатысуымен жүргізілетін клиникалық сынақтар. Олар аяқталғанға дейін чип эксперименттік әзірлеме болып қалады, ал хабарламада бұл технологияның науқастарға қашан қолжетімді болатыны көрсетілмеген.",
-    "de": "Schweizer Forschende haben einen drahtlosen Chip entwickelt, der künftig die täglichen Insulinspritzen und die Einnahme von Tabletten bei Diabetes überflüssig machen könnte. Laut dem Bericht von Erithazhal News vom 28. Dezember 2026 wird das Gerät über ein Smartphone gesteuert. Es wandelt den Blutzucker in Gluconat um, das anschließend über den Urin ausgeschieden wird.\n\nBisher wurde die Technik nur an Mäusen getestet. Nach erfolgreichen Versuchen an den Tieren bereiten sich die Forschenden laut dem Artikel nun auf klinische Studien am Menschen vor. Im Text werden weder die Forschungseinrichtung noch das Fachjournal genannt, und auch die Zahl der Mäuse bleibt offen.\n\nDer Beitrag beschreibt den Ansatz als vielversprechende Alternative, um den Blutzucker ohne herkömmliche Medikamente zu steuern. Allerdings enthält der Text keine Angaben dazu, wie stark der Glukosewert bei den Mäusen sank, keine Sicherheitsdaten und keinen Zeitplan für die Studien am Menschen.\n\nAls Nächstes stehen klinische Studien mit Menschen an. Bis diese abgeschlossen sind, bleibt der Chip ein experimentelles Konzept; der Bericht lässt offen, wann Patientinnen und Patienten die Technik nutzen könnten.",
-    "es": "Científicos suizos han desarrollado un chip inalámbrico que, en el futuro, podría eliminar la necesidad de las inyecciones diarias de insulina y de las pastillas para la diabetes. Según el reportaje de Erithazhal News del 28 de diciembre de 2026, el dispositivo se controla desde un teléfono inteligente. Convierte la glucosa en sangre en gluconato, que después se elimina por la orina.\n\nHasta ahora la técnica solo se ha probado en ratones. Tras los ensayos exitosos con los animales, los investigadores se preparan, según el artículo, para ensayos clínicos en personas. El texto no menciona la institución investigadora ni la revista especializada, y tampoco indica cuántos ratones se usaron.\n\nLa noticia describe el enfoque como una alternativa prometedora para controlar el azúcar en sangre sin medicamentos convencionales. Sin embargo, no aporta datos sobre cuánto bajó el nivel de glucosa en los ratones, ni información de seguridad, ni un calendario para los estudios en humanos.\n\nEl siguiente paso son los ensayos clínicos con personas. Hasta que concluyan, el chip sigue siendo un concepto experimental, y el reportaje no indica cuándo podrían acceder a él los pacientes."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Продукт преобразования сахара из крови",
-      "en": "Product of blood sugar conversion",
-      "kk": "Қандағы қантты айналдыру өнімі",
-      "de": "Produkt der Blutzucker-Umwandlung",
-      "es": "Producto de la conversión del azúcar en sangre"
-     },
-     "v": {
-      "ru": "глюконат, выводится с мочой",
-      "en": "gluconate, excreted in urine",
-      "kk": "глюконат, зәрмен шығарылады",
-      "de": "Gluconat, wird über den Urin ausgeschieden",
-      "es": "gluconato, se elimina por la orina"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nFZRP29jPTU",
-   "cat": "devices",
-   "stage": "results",
-   "date": "2026-12-28",
-   "added": "2026-12-29T09:41:18.517Z",
-   "title": {
-    "ru": "Исследование: непрерывный мониторинг глюкозы связан с улучшением HbA1c при диабете 2 типа",
-    "en": "Research Finds CGM Associated with HbA1c Benefits in Type 2 Diabetes",
-    "kk": "Зерттеу: үздіксіз глюкоза мониторингі 2 типті қант диабетінде HbA1c көрсеткішін жақсартуымен байланысты",
-    "de": "Studie: CGM hängt bei Typ-2-Diabetes mit besseren HbA1c-Werten zusammen",
-    "es": "Estudio: el MCG se asocia con mejores valores de HbA1c en la diabetes tipo 2"
-   },
-   "text": {
-    "ru": "Эксперты обсуждают барьеры для внедрения CGM в первичной медицинской помощи.",
-    "en": "Experts discuss the barriers to adopting CGM in primary care.",
-    "kk": "Сарапшылар бастапқы медициналық көмекте үздіксіз глюкоза мониторингін енгізудегі кедергілерді талқылайды.",
-    "de": "Experten diskutieren die Hürden für den Einsatz von CGM in der Primärversorgung.",
-    "es": "Los expertos analizan las barreras para adoptar el MCG en la atención primaria."
-   },
-   "url": "https://resources.healthgrades.com/pro/research-finds-cgm-associated-with-hba1c-benefits-in-type-2-diabetes-experts-discuss",
-   "src": "Healthgrades Health Library",
-   "photoQuery": "continuous glucose monitor sensor arm",
-   "photo": {
-    "id": "u_pqtd9ZB_NR8",
-    "url": "https://images.unsplash.com/photo-1683028866998-dd7aed8c4980?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8N3x8Y29udGludW91cyUyMGdsdWNvc2UlMjBtb25pdG9yJTIwc2Vuc29yfGVufDF8MHx8fDE3OTg1MzcyOTR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Sweet Life",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/a-person-looks-at-high-blood-glucose-results-on-smart-phone-pqtd9ZB_NR8?utm_source=dia_news&utm_medium=referral",
-    "alt": "a person looks at high blood glucose results on smart phone"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Рандомизированное кластерное исследование, опубликованное в журнале Annals of Internal Medicine, показало, что непрерывный мониторинг глюкозы (CGM) умеренно улучшил показатель HbA1c у взрослых с диабетом 2 типа, которым назначен инсулин. Исследователи из HealthPartners Institute в течение 12 месяцев наблюдали 360 участников и сравнивали CGM с обычным измерением глюкозы из пальца.\n\nВ группу CGM были распределены 192 участника, остальные использовали измерение из пальца. В среднем участники жили с диабетом 14,3 года, средний возраст составлял 60,5 года. Через 12 месяцев скорректированная средняя разница в изменении HbA1c составила 0,33 процентного пункта в пользу CGM. Уровень эмоционального дистресса в обеих группах был схожим.\n\nВрач общей практики, не участвовавший в исследовании, назвал такую разницу скромной для отдельного пациента, но потенциально значимой для большой популяции. Другой эксперт отметил, что испытание не показало напрямую снижения осложнений, таких как поражения сетчатки, почек или нервов. По его словам, оно продемонстрировало лучший контроль глюкозы, но пока не улучшение долгосрочных клинических исходов.\n\nАвторы пришли к выводу, что результаты поддерживают использование CGM как части ведения пациентов в первичной медицинской помощи. Испытание проходило в 50 обычных клиниках первичного звена. Эксперты отмечали, что CGM показывает ночные снижения и скачки после еды, которые могут пропускать редкие измерения из пальца.\n\nЭксперты также назвали препятствия для более широкого внедрения: нагрузку на персонал, необходимость обучать пациентов и врачей, перегрузку данными и стоимость. Пока неясно, каким пациентам технология принесет достаточную пользу, чтобы оправдать расходы. Эксперт подчеркнул, что пациенты, использующие CGM, должны сохранять доступ к обычному глюкометру.",
-    "en": "A cluster randomized trial published in Annals of Internal Medicine found that continuous glucose monitoring (CGM) produced a modest improvement in HbA1c among adults with insulin-treated type 2 diabetes. Researchers from the HealthPartners Institute followed 360 participants for 12 months and compared CGM with conventional fingerstick blood glucose testing.\n\nThe CGM group included 192 participants; the rest used fingerstick testing. On average, participants had lived with diabetes for 14.3 years, and their average age was 60.5 years. After 12 months, the adjusted mean difference in HbA1c change was 0.33 percentage points in favor of CGM. Emotional distress levels were similar in both groups.\n\nA family physician who was not involved in the study said the difference is modest for an individual patient but could matter across a large population. Another expert noted that the trial did not directly show fewer complications, such as eye, kidney or nerve damage. In his view, it showed better glucose control but not yet improved long-term clinical outcomes.\n\nThe researchers concluded that the results support using CGM as part of primary care management. The trial took place in 50 regular primary care clinics. Experts said CGM can reveal overnight lows and spikes after meals that occasional fingersticks may miss.\n\nExperts also named obstacles to wider adoption: staffing demands, education for patients and clinicians, data overload, and cost. It remains unclear which patients would gain enough benefit to justify the expense. One expert added that patients using CGM should keep access to a conventional glucose meter.",
-    "kk": "Annals of Internal Medicine журналында жарияланған кластерлік рандомизацияланған зерттеу үнемі глюкозаны бақылау (CGM) инсулин алатын 2 типті қант диабеті бар ересектерде HbA1c көрсеткішін шамалы жақсартқанын көрсетті. HealthPartners Institute зерттеушілері 12 ай бойы 360 қатысушыны бақылап, CGM-ді әдеттегі саусақтан қанды өлшеумен салыстырды.\n\nCGM тобына 192 қатысушы кірді, қалғандары саусақтан өлшеуді пайдаланды. Орташа есеппен қатысушылар диабетпен 14,3 жыл өмір сүрген, ал орташа жасы 60,5 болған. 12 айдан кейін HbA1c өзгерісінің түзетілген орташа айырмашылығы CGM пайдасына 0,33 пайыздық пунктке тең болды. Екі топта да эмоционалдық стресс деңгейі ұқсас болды.\n\nЗерттеуге қатыспаған жалпы практика дәрігері бұл айырмашылықты жеке пациент үшін шамалы, бірақ үлкен популяция үшін маңызды болуы мүмкін деп атады. Басқа сарапшы зерттеу көз, бүйрек немесе жүйке зақымдануы сияқты асқынуларды тікелей азайтқанын көрсетпегенін атап өтті. Оның пікірінше, ол глюкоза бақылауының жақсарғанын көрсетті, бірақ ұзақ мерзімді клиникалық нәтижелерді әлі дәлелдемеді.\n\nЗерттеушілер нәтижелер CGM-ді бастапқы медициналық көмектегі емдеу құрамдас бөлігі ретінде қолдайды деген қорытындыға келді. Зерттеу әдеттегі 50 бастапқы медициналық көмек клиникасында өткізілді. Сарапшылардың айтуынша, CGM түнгі төмендеулер мен тамақтанудан кейінгі көтерілулерді көрсете алады, ал сирек саусақтан өлшеу мұны байқамауы мүмкін.\n\nСарапшылар кеңінен енгізуге кедергілерді де атап өтті: қызметкерлерге жүктеме, пациенттер мен дәрігерлерді оқыту, деректердің артық көптігі және құн. Қай пациенттер шығынды ақтайтындай пайда көретіні әлі белгісіз. Бір сарапшы CGM қолданатын пациенттерге әдеттегі глюкометрге қолжетімділікті сақтау қажет екенін қосты.",
-    "de": "Eine im Annals of Internal Medicine veröffentlichte cluster-randomisierte Studie fand heraus, dass eine kontinuierliche Glukosemessung (CGM) den HbA1c-Wert bei Erwachsenen mit insulinbehandeltem Typ-2-Diabetes moderat verbesserte. Forschende des HealthPartners Institute verfolgten 360 Teilnehmende über 12 Monate und verglichen CGM mit der üblichen Blutzuckermessung per Fingerstich.\n\nDer CGM-Gruppe wurden 192 Teilnehmende zugeteilt, die übrigen nutzten Fingerstichmessungen. Im Durchschnitt lebten die Teilnehmenden seit 14,3 Jahren mit Diabetes, und ihr Durchschnittsalter lag bei 60,5 Jahren. Nach 12 Monaten betrug der bereinigte mittlere Unterschied der HbA1c-Veränderung 0,33 Prozentpunkte zugunsten von CGM. Das Ausmaß an emotionaler Belastung war in beiden Gruppen ähnlich.\n\nEin an der Studie nicht beteiligter Hausarzt bezeichnete den Unterschied für einzelne Patienten als gering, für große Bevölkerungsgruppen jedoch möglicherweise als bedeutsam. Ein anderer Experte merkte an, dass die Studie nicht direkt belegt, dass Komplikationen wie Augen-, Nieren- oder Nervenschäden seltener auftreten. Sie zeige eine bessere Blutzuckerkontrolle, aber noch keine verbesserten langfristigen klinischen Ergebnisse.\n\nDie Forschenden kamen zu dem Schluss, dass die Ergebnisse den Einsatz von CGM als Teil der Behandlung in der hausärztlichen Versorgung stützen. Die Studie wurde in 50 regulären Praxen der Primärversorgung durchgeführt. Experten sagten, CGM könne nächtliche Unterzuckerungen und Anstiege nach Mahlzeiten sichtbar machen, die gelegentliche Fingerstiche übersehen könnten.\n\nExperten nannten auch Hürden für eine breitere Einführung: Personalbedarf, Schulung von Patienten und Ärzten, Datenflut und Kosten. Unklar bleibt, welche Patienten einen ausreichenden Nutzen hätten, um die Ausgaben zu rechtfertigen. Ein Experte ergänzte, dass Patienten mit CGM weiterhin Zugang zu einem herkömmlichen Blutzuckermessgerät haben sollten.",
-    "es": "Un ensayo aleatorizado por conglomerados publicado en Annals of Internal Medicine encontró que la monitorización continua de glucosa (CGM) mejoró moderadamente la HbA1c en adultos con diabetes tipo 2 tratada con insulina. Investigadores del HealthPartners Institute siguieron a 360 participantes durante 12 meses y compararon la CGM con la medición convencional de glucosa por punción capilar.\n\nEl grupo de CGM incluyó a 192 participantes; el resto usó punciones capilares. En promedio, los participantes llevaban 14,3 años viviendo con diabetes y tenían una edad media de 60,5 años. Tras 12 meses, la diferencia media ajustada en el cambio de HbA1c fue de 0,33 puntos porcentuales a favor de la CGM. Los niveles de malestar emocional fueron similares en ambos grupos.\n\nUn médico de familia que no participó en el estudio dijo que la diferencia es modesta para un paciente individual, pero podría ser relevante en una población amplia. Otro experto señaló que el ensayo no demostró directamente menos complicaciones, como daño ocular, renal o nervioso. Según su análisis, mostró un mejor control de la glucosa, pero aún no mejores resultados clínicos a largo plazo.\n\nLos investigadores concluyeron que los resultados respaldan el uso de la CGM como parte del manejo en atención primaria. El ensayo se realizó en 50 consultas habituales de atención primaria. Los expertos explicaron que la CGM puede revelar descensos nocturnos y picos tras las comidas que las punciones ocasionales podrían pasar por alto.\n\nLos expertos también señalaron obstáculos para una adopción más amplia: la carga de personal, la formación de pacientes y médicos, la sobrecarga de datos y el coste. Sigue sin estar claro qué pacientes obtendrían suficiente beneficio para justificar el gasto. Un experto añadió que los pacientes que usan CGM deben mantener acceso a un glucómetro convencional."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участники и длительность испытания",
-      "en": "Trial participants and duration",
-      "kk": "Қатысушылар мен зерттеу ұзақтығы",
-      "de": "Teilnehmende und Studiendauer",
-      "es": "Participantes y duración del ensayo"
-     },
-     "v": {
-      "ru": "360 взрослых с диабетом 2 типа на инсулине, 12 месяцев",
-      "en": "360 adults with insulin-treated type 2 diabetes, 12 months",
-      "kk": "Инсулин алатын 2 типті диабеті бар 360 ересек, 12 ай",
-      "de": "360 Erwachsene mit insulinbehandeltem Typ-2-Diabetes, 12 Monate",
-      "es": "360 adultos con diabetes tipo 2 tratada con insulina, 12 meses"
-     }
-    },
-    {
-     "k": {
-      "ru": "Разница в изменении HbA1c между группами",
-      "en": "Difference in HbA1c change between groups",
-      "kk": "Топтар арасындағы HbA1c өзгерісінің айырмашылығы",
-      "de": "Unterschied der HbA1c-Veränderung zwischen den Gruppen",
-      "es": "Diferencia en el cambio de HbA1c entre grupos"
-     },
-     "v": {
-      "ru": "0,33 процентного пункта в пользу CGM",
-      "en": "0.33 percentage points in favor of CGM",
-      "kk": "CGM пайдасына 0,33 пайыздық пункт",
-      "de": "0,33 Prozentpunkte zugunsten von CGM",
-      "es": "0,33 puntos porcentuales a favor de la CGM"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nkZOP29jPTU",
-   "cat": "access",
-   "stage": "launch",
-   "date": "2026-12-28",
-   "added": "2026-12-29T09:41:18.517Z",
-   "title": {
-    "ru": "Губернатор Теннесси представил три инсулиновые формы и препарат GLP-1 от Regenix",
-    "en": "TN Governor Launches Regenix's Three Insulin Formulations and GLP-1 Drug",
-    "kk": "Теннесси губернаторы Regenix компаниясының үш инсулин түрі мен GLP-1 препаратын іске қосты",
-    "de": "Gouverneur von Tennessee stellt drei Insulinpräparate und GLP-1-Medikament von Regenix vor",
-    "es": "El gobernador de Tennessee lanza las tres formulaciones de insulina y el fármaco GLP-1 de Regenix"
-   },
-   "text": {
-    "ru": "Губернатор штата Теннесси запустил три инсулиновых препарата и препарат GLP-1 компании Regenix.",
-    "en": "The Governor of Tennessee launched three insulin products and a GLP-1 drug from Regenix.",
-    "kk": "Теннесси штатының губернаторы Regenix компаниясының үш инсулин препараты мен GLP-1 препаратын іске қосты.",
-    "de": "Der Gouverneur von Tennessee hat drei Insulinprodukte und ein GLP-1-Medikament von Regenix eingeführt.",
-    "es": "El gobernador de Tennessee lanzó tres productos de insulina y un fármaco GLP-1 de Regenix."
-   },
-   "url": "https://www.tribuneindia.com/news/business/tn-governor-launches-regenix-drugs-three-make-in-india-insulin-formulations-and-a-glp-1-drug-2-2",
-   "src": "Express Pharma",
-   "photoQuery": "insulin pen vials pharmacy",
-   "local": true,
-   "photo": {
-    "id": "u_S5y5jdRCCsk",
-    "url": "https://images.unsplash.com/photo-1745939931505-da371555a603?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8OXx8aW5zdWxpbiUyMHBlbiUyMHZpYWxzJTIwcGhhcm1hY3l8ZW58MXwwfHx8MTc5ODUzNzI5Nnww&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Haberdoedas",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/insulin-pen-and-its-packaging-are-shown-S5y5jdRCCsk?utm_source=dia_news&utm_medium=referral",
-    "alt": "Insulin pen and its packaging are shown"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "27 декабря 2026 года губернатор индийского штата Тамил Наду Раджендра Вишванат Арлекар представил в Ченнаи четыре препарата для лечения диабета, разработанных компанией Regenix Drugs Limited. Три из них — инсулины, четвёртый — препарат группы GLP-1. По данным компании, продукты предназначены для диабета 2 типа, а GLP-1 препарат также для ожирения. Некоторые издания датируют событие 28 декабря.\n\nРечь идёт о MYSULIN (инсулин человеческий короткого действия), MIXULIN (готовая смесь человеческого инсулина 30/70), SUSTAGLAR (длительно действующий базальный инсулин гларгин) и LIRASLIM (лираглутид). Компания сообщает, что все четыре продукта одобрены индийским регулятором CDSCO. Regenix называет себя первым и единственным производителем инсулинов в Тамил Наду; её завод в Ченнаи создан в 2018 году. В 2027 году компания планирует выпустить инсулин аспарт.\n\nГубернатор также запустил инициативу «One Drop Revolution» — общенациональную программу раннего выявления и профилактики диабета 2 типа с поквартирным скринингом. Цель — обследовать 10 миллионов (один крор) человек за пять лет, задействовав более 300 центров. Во время мероприятия 30 специалистов по диабету получили награды Diabetic Warrior Awards 2026.\n\nСтоит учитывать, что сведения в основном взяты из сообщения компании. Лираглутид, по её словам, может назначаться клинически подходящим пациентам с учётом одобренных показаний и индивидуальной оценки врача. Годовой оборот Regenix составляет 220 крор рупий, цель — 400 крор за три года. Арлекар отметил, что жителям сельских районов сложнее получить специализированную помощь и своевременную диагностику. Дальнейшие шаги: расширение линейки в 2027 году и многолетняя программа скрининга.",
-    "en": "On December 27, 2026, Tamil Nadu Governor Rajendra Vishwanath Arlekar presented four diabetes medicines in Chennai, developed by Regenix Drugs Limited. Three are insulin products and the fourth is a GLP-1 drug. According to the company, the products are intended for type 2 diabetes, and the GLP-1 drug is also intended for obesity. Some outlets date the event December 28.\n\nThe products are MYSULIN (human regular insulin), MIXULIN (premixed human insulin 30/70), SUSTAGLAR (long-acting basal insulin glargine) and LIRASLIM (liraglutide). The company says India's regulator CDSCO has approved all four. Regenix describes itself as the first and only insulin manufacturer based in Tamil Nadu, and its Chennai plant was set up in 2018. The company plans to introduce insulin aspart, a rapid-acting analogue, in 2027.\n\nThe governor also launched \"One Drop Revolution\", a nationwide initiative for early detection and prevention of type 2 diabetes that includes door-to-door screening. The aim is to screen 10 million (one crore) people over five years, using more than 300 centres. At the event, 30 diabetes specialists received the Diabetic Warrior Awards 2026.\n\nMost of the figures come from the company's announcement, so they have not been independently verified. According to the company, liraglutide may be prescribed to clinically eligible patients, based on approved indications and individual medical assessment. Regenix's annual turnover is ₹220 crore, with a target of ₹400 crore within three years. Arlekar said rural communities struggle to access specialised care and timely diagnosis. Next, the portfolio is set to expand in 2027, and the multi-year screening drive continues.",
-    "kk": "2026 жылдың 27 желтоқсанында Тамил Наду штатының губернаторы Раджендра Вишванат Арлекар Ченнайда Regenix Drugs Limited әзірлеген диабетке арналған төрт препаратты таныстырды. Үшеуі — инсулин өнімдері, төртіншісі — GLP-1 препараты. Компанияның айтуынша, өнімдер 2 типті диабетке арналған, ал GLP-1 препараты семіздікке де көрсетілген. Кейбір басылымдар оқиға күнін 28 желтоқсан деп көрсетеді.\n\nБұл — MYSULIN (адамның қысқа әсерлі инсулині), MIXULIN (адам инсулинінің 30/70 дайын қоспасы), SUSTAGLAR (ұзақ әсерлі базалды инсулин гларгин) және LIRASLIM (лираглутид). Компания Үндістанның CDSCO реттеушісі төрт өнімнің барлығын мақұлдағанын айтады. Regenix өзін Тамил Наду штатындағы алғашқы және жалғыз инсулин өндірушісі деп санайды; Ченнайдағы зауыт 2018 жылы іске қосылған. Компания 2027 жылы жылдам әсерлі инсулин аспартын шығаруды жоспарлап отыр.\n\nГубернатор сондай-ақ «One Drop Revolution» бастамасын іске қосты — 2 типті диабетті ерте анықтау мен алдын алуға арналған жалпыұлттық бағдарлама, үйлерді аралап скрининг жүргізіледі. Мақсат — бес жыл ішінде 10 миллион (бір крор) адамды тексеру, оған 300-ден астам орталық қатысады. Іс-шарада 30 диабет маманы Diabetic Warrior Awards 2026 сыйлығын алды.\n\nДеректердің көпшілігі компанияның мәлімдемесіне сүйенеді, сондықтан олар тәуелсіз тексерілмеген. Компанияның айтуынша, лираглутид клиникалық жарамды пациенттерге бекітілген көрсеткіштерге және дәрігердің жеке бағалауына сәйкес тағайындалуы мүмкін. Regenix-тің жылдық табысы 220 крор рупи, үш жыл ішінде 400 крорға жеткізу көзделген. Арлекар ауылдық аудандардың мамандандырылған көмек пен уақтылы диагностикаға қол жеткізуде қиындық көретінін айтты. Алдағы уақытта өнім желісі 2027 жылы кеңейтіледі, ал көпжылдық скрининг бағдарламасы жалғасады.",
-    "de": "Am 27. Dezember 2026 stellte der Gouverneur des indischen Bundesstaats Tamil Nadu, Rajendra Vishwanath Arlekar, in Chennai vier Diabetesmedikamente vor, die vom Unternehmen Regenix Drugs Limited entwickelt wurden. Drei davon sind Insulinpräparate, das vierte ist ein GLP-1-Medikament. Laut Unternehmensangaben sind die Produkte für Typ-2-Diabetes bestimmt, das GLP-1-Präparat zusätzlich für Adipositas. Einige Medien datieren das Ereignis auf den 28. Dezember.\n\nEs handelt sich um MYSULIN (humanes Regulär-Insulin), MIXULIN (vorgemischtes humanes Insulin 30/70), SUSTAGLAR (langwirksames Basalinsulin Glargin) und LIRASLIM (Liraglutid). Nach Angaben des Unternehmens hat die indische Zulassungsbehörde CDSCO alle vier Produkte genehmigt. Regenix bezeichnet sich als ersten und einzigen in Tamil Nadu ansässigen Insulinhersteller; das Werk in Chennai wurde 2018 eingerichtet. Für 2027 plant das Unternehmen die Einführung von Insulin aspart, einem schnell wirkenden Insulinanalogon.\n\nDer Gouverneur startete außerdem die Initiative „One Drop Revolution“, ein landesweites Programm zur Früherkennung und Vorbeugung von Typ-2-Diabetes mit Hausbesuchs-Screenings. Ziel ist es, innerhalb von fünf Jahren 10 Millionen (ein Crore) Menschen zu untersuchen, unter Einbeziehung von mehr als 300 Zentren. Bei der Veranstaltung erhielten 30 Diabetesfachleute die Diabetic Warrior Awards 2026.\n\nDie Angaben stammen überwiegend aus der Mitteilung des Unternehmens und sind daher nicht unabhängig geprüft. Laut Regenix kann Liraglutid klinisch geeigneten Patienten verordnet werden, entsprechend den zugelassenen Indikationen und einer individuellen ärztlichen Beurteilung. Der Jahresumsatz des Unternehmens liegt bei 220 Crore Rupien und soll innerhalb von drei Jahren auf 400 Crore steigen. Arlekar wies darauf hin, dass ländliche Gemeinden Schwierigkeiten haben, spezialisierte Versorgung und rechtzeitige Diagnosen zu erhalten. Als Nächstes folgen die Erweiterung des Portfolios 2027 und die mehrjährige Screening-Kampagne.",
-    "es": "El 27 de diciembre de 2026, el gobernador del estado indio de Tamil Nadu, Rajendra Vishwanath Arlekar, presentó en Chennai cuatro medicamentos para la diabetes desarrollados por Regenix Drugs Limited. Tres son formulaciones de insulina y el cuarto es un fármaco GLP-1. Según la compañía, están dirigidos a la diabetes tipo 2, y el GLP-1 también a la obesidad. Algunos medios sitúan el acto el 28 de diciembre.\n\nLos productos son MYSULIN (insulina humana regular), MIXULIN (insulina humana premezclada 30/70), SUSTAGLAR (insulina glargina basal de acción prolongada) y LIRASLIM (liraglutida). La empresa afirma que la autoridad india CDSCO aprobó los cuatro. Regenix se presenta como el primer y único fabricante de insulinas con sede en Tamil Nadu, y su planta de Chennai se creó en 2018. Para 2027, la compañía prevé lanzar la insulina aspart, un análogo de acción rápida.\n\nEl gobernador también puso en marcha \"One Drop Revolution\", una iniciativa nacional para la detección temprana y la prevención de la diabetes tipo 2, que incluye cribado puerta a puerta. El objetivo es examinar a 10 millones (un crore) de personas en cinco años, con más de 300 centros. En el acto, 30 especialistas en diabetes recibieron los Diabetic Warrior Awards 2026.\n\nLa mayoría de las cifras proceden del comunicado de la empresa, por lo que no han sido verificadas de forma independiente. Según Regenix, la liraglutida puede recetarse a pacientes clínicamente adecuados, según las indicaciones aprobadas y la evaluación médica individual. La facturación anual de la compañía es de 220 crore de rupias, con una meta de 400 crore en tres años. Arlekar señaló que las comunidades rurales tienen dificultades para acceder a atención especializada y a diagnósticos oportunos. Lo próximo es la ampliación de la cartera en 2027 y la campaña de cribado, que continuará durante varios años."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Одобрение регулятором CDSCO",
-      "en": "CDSCO approval",
-      "kk": "CDSCO мақұлдауы",
-      "de": "CDSCO-Zulassung",
-      "es": "Aprobación de la CDSCO"
-     },
-     "v": {
-      "ru": "все 4 препарата (по данным компании)",
-      "en": "all 4 products (according to the company)",
-      "kk": "4 препараттың барлығы (компания мәлімдемесі бойынша)",
-      "de": "alle 4 Produkte (laut Unternehmen)",
-      "es": "los 4 productos (según la empresa)"
-     }
-    },
-    {
-     "k": {
-      "ru": "Цель скрининга за пять лет",
-      "en": "Screening target over five years",
-      "kk": "Бес жылдағы скрининг мақсаты",
-      "de": "Screening-Ziel über fünf Jahre",
-      "es": "Objetivo de cribado en cinco años"
-     },
-     "v": {
-      "ru": "10 миллионов (один крор) человек",
-      "en": "10 million (one crore) people",
-      "kk": "10 миллион (бір крор) адам",
-      "de": "10 Millionen (ein Crore) Menschen",
-      "es": "10 millones (un crore) de personas"
-     }
-    }
-   ]
-  },
-  {
-   "id": "nNoUz9vYz01",
-   "cat": "access",
-   "stage": "approved",
-   "date": "2026-12-28",
-   "added": "2026-12-29T09:41:18.517Z",
-   "title": {
-    "ru": "Бразилия зарегистрировала недельный инсулин для диабета 2 типа; цена и доступ пока не определены",
-    "en": "Brazil Registers Weekly Insulin for Type 2 Diabetes; Price and Public Access Remain Unsettled",
-    "kk": "Бразилия 2 типті қант диабеті үшін апталық инсулинді тіркеді; бағасы мен қолжетімділігі әлі белгісіз",
-    "de": "Brasilien registriert Wochen-Insulin für Typ-2-Diabetes; Preis und öffentlicher Zugang sind ungeklärt",
-    "es": "Brasil registra insulina semanal para la diabetes tipo 2; precio y acceso público siguen sin resolverse"
-   },
-   "text": {
-    "ru": "Препарат зарегистрирован, но вопросы стоимости и доступа в государственной системе остаются открытыми.",
-    "en": "The product is registered, but questions about cost and public access remain open.",
-    "kk": "Препарат тіркелді, бірақ мемлекеттік жүйедегі бағасы мен қолжетімділігі туралы сұрақтар ашық күйінде қалып отыр.",
-    "de": "Das Präparat ist registriert, doch Fragen zu Kosten und öffentlichem Zugang bleiben offen.",
-    "es": "El producto está registrado, pero las cuestiones de costo y acceso en el sistema público siguen abiertas."
-   },
-   "url": "https://www.razonysaber.com/en/2026/brazil/brazil-weekly-insulin-onswick-anvisa-registration-access-december-28-2026/",
-   "src": "www.razonysaber.com",
-   "photoQuery": "insulin pen close-up",
-   "local": true,
-   "photo": {
-    "id": "u_9RuzM2chEws",
-    "url": "https://images.unsplash.com/photo-1763142842671-573188baaabd?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8N3x8aW5zdWxpbiUyMHBlbiUyMGNsb3NlLXVwfGVufDF8MHx8fDE3OTg1MzcyOTl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Julia Taubitz",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/three-injection-pens-with-colored-caps-on-table-9RuzM2chEws?utm_source=dia_news&utm_medium=referral",
-    "alt": "Three injection pens with colored caps on table"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Бразильский регулятор здравоохранения Anvisa зарегистрировал Onswick, инсулин для взрослых с диабетом 2 типа, который вводят один раз в неделю. Решение с датой 22 декабря вступило в силу после публикации в федеральном официальном вестнике 28 декабря. Держателем регистрации назван Eli Lilly do Brasil, а в документе указаны две формы выпуска с инъекционной ручкой. Регистрация не означает, что препарат уже продаётся в аптеках или что государственная система здравоохранения начнёт его поставлять.\n\nДействующее вещество — эфситора альфа, длительно действующий инсулин, который вводят подкожно. По данным Anvisa, размер молекулы, её связывание с белком, помогающим удерживаться в крови, и более слабое сродство к рецептору инсулина вместе замедляют выведение препарата, поэтому уколы можно делать примерно раз в неделю. Разрешение касается базального инсулина: не каждая инъекция в схеме лечения становится еженедельной, а контроль глюкозы в крови по-прежнему необходим.\n\nДанные об эффективности в основном получены в программе QWINT. Исследование QWINT-3, опубликованное в журнале The Lancet в 2025 году, распределило 986 взрослых, уже получавших базальный инсулин, между еженедельной эфситора альфа и ежедневным деглудеком; участвовали 127 центров в девяти странах. Основным показателем было изменение HbA1c на 26-й неделе. Еженедельный вариант соответствовал критерию не худшей эффективности, однако это не доказывает превосходства. Частота клинически значимой или тяжёлой гипогликемии была сопоставимой. Исследование финансировала Eli Lilly, общее наблюдение длилось 78 недель.\n\nКоммерческая продажа пока зависит от решения о ценах регулятора CMED, а дата старта не объявлена. Доступ через государственную систему SUS требует отдельной оценки комиссии Conitec, которая консультирует Минздрав. Anvisa подчёркивает индивидуальные целевые уровни глюкозы и низкий риск гипогликемии; сама регистрация не является основанием менять дозу или отменять действующую схему лечения.",
-    "en": "Brazil's health regulator Anvisa has registered Onswick, an insulin for adults with type 2 diabetes that is injected once a week. The decision, dated December 22, took effect after its publication in the federal official gazette on December 28. Eli Lilly do Brasil is named as the registration holder, and the document lists two presentations with an injection pen. Registration does not mean the product is already on pharmacy shelves or that the public health system will start supplying it.\n\nThe active ingredient is efsitora alfa, a long-acting insulin given under the skin. According to Anvisa, the molecule's size, its binding to a protein that helps it stay in the bloodstream, and its weaker affinity for the insulin receptor together slow its elimination, which allows injections roughly once a week. The authorization covers basal insulin: not every injection in a treatment plan becomes weekly, and blood glucose monitoring remains necessary.\n\nEfficacy data come mainly from the QWINT programme. The QWINT-3 study, published in The Lancet in 2025, randomly assigned 986 adults already using basal insulin to weekly efsitora alfa or daily degludec, across 127 sites in nine countries. The main measure was the change in HbA1c at week 26. The weekly option met the non-inferiority criterion, which does not prove superiority. Rates of clinically significant or severe hypoglycaemia were similar. Eli Lilly funded the study, and overall follow-up lasted 78 weeks.\n\nCommercial sales still depend on a pricing decision by the CMED regulator, and no launch date has been announced. Access through the public SUS system requires a separate assessment by Conitec, which advises the Health Ministry. Anvisa stresses individualised glucose targets and a low risk of hypoglycaemia; registration alone is not a reason to change the dose or stop an existing treatment plan.",
-    "kk": "Бразилия денсаулық сақтау реттеушісі Anvisa диабеттің 2-түрі бар ересектерге арналған, аптасына бір рет енгізілетін Onswick инсулинін тіркеді. 22 желтоқсандағы күнмен шыққан шешім федералдық ресми басылымда 28 желтоқсанда жарияланғаннан кейін күшіне енді. Тіркеуші ретінде Eli Lilly do Brasil аталған, құжатта инъекциялық қалам түріндегі екі нұсқа көрсетілген. Тіркеу препараттың дәріханаларда already сатылып жатқанын немесе мемлекеттік денсаулық сақтау жүйесі оны жеткізе бастайтынын білдірмейді.\n\nБелсенді зат — терінің астына енгізілетін ұзақ әсерлі инсулин эфситора альфа. Anvisa мәліметінше, молекуланың өлшемі, қанда ұстап тұруға көмектесетін ақуызбен байланысуы және инсулин рецепторына әлсіз жақындығы бірге препаратты шығаруды баяулатады, сондықтан уколдарды шамамен аптада бір рет жасауға болады. Рұқсат базальды инсулинге қатысты: емдеу жоспарындағы әр инъекция апталық бола бермейді, ал қан глюкозасын бақылау қажет күйінде қалады.\n\nТиімділік деректері негізінен QWINT бағдарламасынан алынған. 2025 жылы The Lancet журналында жарияланған QWINT-3 зерттеуінде базальды инсулин қабылдап жүрген 986 ересек кездейсоқ түрде аптасына бір рет эфситора альфа немесе күнделікті деглудек алатын топқа бөлінді; тоғыз елдегі 127 орталық қатысты. Негізгі көрсеткіш — 26-аптадағы HbA1c өзгерісі. Апталық нұсқа \"кем емес\" критерийіне сәйкес келді, бірақ бұл артықшылықты дәлелдемейді. Клиникалық маңызды немесе ауыр гипогликемия жиілігі ұқсас болды. Зерттеуді Eli Lilly қаржыландырды, жалпы бақылау 78 апта жүрді.\n\nКоммерциялық сату әлі де CMED реттеушісінің баға шешіміне байланысты, іске қосу күні жарияланбаған. SUS мемлекеттік жүйесі арқылы қолжетімділік Денсаулық сақтау министрлігіне кеңес беретін Conitec комиссиясының бөлек бағалауын талап етеді. Anvisa жеке глюкоза мақсаттарына және гипогликемия қаупінің төмен екеніне назар аударады; тек тіркеу дозаны өзгертуге немесе қолданыстағы емдеу жоспарын тоқтатуға негіз емес.",
-    "de": "Die brasilianische Gesundheitsbehörde Anvisa hat Onswick registriert, ein Insulin für Erwachsene mit Typ-2-Diabetes, das einmal pro Woche gespritzt wird. Die Entscheidung mit Datum vom 22. Dezember trat nach der Veröffentlichung im Bundesamtsblatt am 28. Dezember in Kraft. Als Zulassungsinhaberin wird Eli Lilly do Brasil genannt; das Dokument führt zwei Darreichungsformen mit Injektionspen auf. Die Registrierung bedeutet nicht, dass das Präparat schon in Apotheken erhältlich ist oder dass das öffentliche Gesundheitssystem es bereits liefert.\n\nDer Wirkstoff ist Efsitora alfa, ein langwirksames Insulin, das unter die Haut gespritzt wird. Laut Anvisa verlangsamen die Größe des Moleküls, seine Bindung an ein Protein, das es im Blut hält, und seine geringere Affinität zum Insulinrezeptor gemeinsam die Ausscheidung, weshalb Injektionen etwa einmal pro Woche möglich sind. Die Zulassung betrifft das Basalinsulin: Nicht jede Spritze im Behandlungsschema wird dadurch wöchentlich, und die Kontrolle des Blutzuckers bleibt nötig.\n\nDie Wirksamkeitsdaten stammen vor allem aus dem QWINT-Programm. Die 2025 im Fachjournal The Lancet veröffentlichte Studie QWINT-3 teilte 986 Erwachsene, die bereits Basalinsulin nutzten, zufällig auf wöchentliches Efsitora alfa oder tägliches Degludec auf; beteiligt waren 127 Zentren in neun Ländern. Hauptmaß war die Veränderung des HbA1c nach 26 Wochen. Die wöchentliche Option erfüllte das Nicht-Unterlegenheitskriterium, was jedoch keine Überlegenheit belegt. Klinisch bedeutsame oder schwere Hypoglykämien traten in ähnlicher Häufigkeit auf. Die Studie wurde von Eli Lilly finanziert; die Gesamtnachbeobachtung dauerte 78 Wochen.\n\nDer kommerzielle Verkauf hängt noch von einer Preisentscheidung der Regulierungsbehörde CMED ab, ein Starttermin ist nicht bekannt. Der Zugang über das öffentliche System SUS erfordert eine gesonderte Bewertung durch Conitec, die das Gesundheitsministerium berät. Anvisa betont individuelle Glukoseziele und das geringe Hypoglykämie-Risiko; allein die Registrierung ist kein Anlass, Dosis oder bestehendes Behandlungsschema eigenmächtig zu ändern.",
-    "es": "La agencia sanitaria brasileña Anvisa ha registrado Onswick, una insulina para adultos con diabetes tipo 2 que se inyecta una vez por semana. La decisión, fechada el 22 de diciembre, entró en vigor tras su publicación en el diario oficial federal el 28 de diciembre. Eli Lilly do Brasil figura como titular del registro, y el documento recoge dos presentaciones con pluma de inyección. El registro no significa que el medicamento ya esté en las farmacias ni que el sistema público de salud vaya a suministrarlo.\n\nEl principio activo es la efsitora alfa, una insulina de acción prolongada que se administra bajo la piel. Según Anvisa, el tamaño de la molécula, su unión a una proteína que la mantiene en la sangre y su menor afinidad por el receptor de insulina ralentizan conjuntamente su eliminación, lo que permite aplicar las inyecciones aproximadamente una vez por semana. La autorización se refiere a la insulina basal: no todas las inyecciones del esquema se vuelven semanales, y el control de la glucemia sigue siendo necesario.\n\nLos datos de eficacia proceden sobre todo del programa QWINT. El estudio QWINT-3, publicado en la revista The Lancet en 2025, asignó aleatoriamente a 986 adultos que ya usaban insulina basal a efsitora alfa semanal o a degludec diario, en 127 centros de nueve países. La medida principal fue el cambio de HbA1c en la semana 26. La opción semanal cumplió el criterio de no inferioridad, lo que no demuestra superioridad. La frecuencia de hipoglucemias clínicamente significativas o graves fue similar. El estudio fue financiado por Eli Lilly, y el seguimiento global duró 78 semanas.\n\nLa venta comercial depende todavía de una decisión de precios del regulador CMED, y no se ha anunciado una fecha de lanzamiento. El acceso a través del sistema público SUS requiere una evaluación aparte de Conitec, que asesora al Ministerio de Salud. Anvisa subraya los objetivos de glucemia individualizados y el bajo riesgo de hipoglucemia; el registro por sí solo no es motivo para cambiar la dosis ni abandonar el tratamiento vigente."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Участники исследования QWINT-3",
-      "en": "Participants in the QWINT-3 study",
-      "kk": "QWINT-3 зерттеуіне қатысушылар",
-      "de": "Teilnehmende der Studie QWINT-3",
-      "es": "Participantes del estudio QWINT-3"
-     },
-     "v": {
-      "ru": "986 взрослых",
-      "en": "986 adults",
-      "kk": "986 ересек",
-      "de": "986 Erwachsene",
-      "es": "986 adultos"
-     }
-    },
-    {
-     "k": {
-      "ru": "Общая продолжительность наблюдения в QWINT-3",
-      "en": "Overall follow-up in QWINT-3",
-      "kk": "QWINT-3 бойынша жалпы бақылау ұзақтығы",
-      "de": "Gesamte Nachbeobachtung in QWINT-3",
-      "es": "Seguimiento total en QWINT-3"
-     },
-     "v": {
-      "ru": "78 недель",
-      "en": "78 weeks",
-      "kk": "78 апта",
-      "de": "78 Wochen",
-      "es": "78 semanas"
-     }
-    }
-   ]
-  },
-  {
-   "id": "n0oxP29jPTU",
-   "cat": "market",
-   "stage": "report",
-   "date": "2026-12-28",
-   "added": "2026-12-29T09:41:18.517Z",
-   "title": {
-    "ru": "Рынок контрольных растворов для проверки глюкозы натощак будет расти до 2035 года",
-    "en": "Fasting Glucose Verification Control Solutions Market to Grow Through 2035",
-    "kk": "Ашқарын глюкозасын тексеруге арналған бақылау ерітінділерінің нарығы 2035 жылға дейін өседі",
-    "de": "Markt für Kontrolllösungen zur Nüchternglukose-Verifizierung wächst bis 2035",
-    "es": "El mercado de soluciones de control para verificar la glucosa en ayunas crecerá hasta 2035"
-   },
-   "text": {
-    "ru": "Рост связан с расширением скрининга и требованиями к качеству.",
-    "en": "Growth is linked to expanding screening and quality requirements.",
-    "kk": "Өсу скринингтің кеңеюімен және сапа талаптарымен байланысты.",
-    "de": "Das Wachstum ist mit der Ausweitung des Screenings und höheren Qualitätsanforderungen verbunden.",
-    "es": "El crecimiento está ligado a la expansión del cribado y a los requisitos de calidad."
-   },
-   "url": "https://www.indexbox.io/ru/blog/fasting-glucose-verification-controls-market-demand-to-grow-through-2035-as-diabetes-screening-expands/",
-   "src": "IndexBox",
-   "photoQuery": "blood glucose test strips meter",
-   "photo": {
-    "id": "u_BlgBBf_b_94",
-    "url": "https://images.unsplash.com/photo-1714642596931-2293df25c4a3?ixid=M3wxMTI3NDA0fDB8MXxzZWFyY2h8Nnx8Ymxvb2QlMjBnbHVjb3NlJTIwdGVzdCUyMHN0cmlwcyUyMG1ldGVyfGVufDF8MHx8fDE3OTg1MzczMDF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=jpg&fit=max",
-    "credit": "Jane Korsak",
-    "license": "Unsplash",
-    "link": "https://unsplash.com/photos/blood-glucose-meter-with-test-strips-BlgBBf_b_94?utm_source=dia_news&utm_medium=referral",
-    "alt": "A blood glucose meter with a lancing device and test strips on white"
-   },
-   "photoV": 2,
-   "body": {
-    "ru": "Аналитическая платформа IndexBox в отчёте от 28 декабря 2026 года прогнозирует, что мировой спрос на контрольные растворы для проверки глюкозы натощак будет расти на 6–8% в год до 2035 года. Такой рост, по прогнозу, связан с расширением скрининга диабета, ужесточением требований к качеству в лабораториях и увеличением числа исследований в клиниках и пунктах оказания помощи.\n\nВ рынок входят стандартизированные материалы и системы для проверки точности и повторяемости измерений глюкозы натощак: контрольные материалы, расходники, интегрированные системы, запчасти и обслуживание. Тест-полоски и глюкометры для домашнего самоконтроля в этот показатель не входят.\n\nПо оценке отчёта, на клиническую диагностику приходится 34% спроса, на лабораторные и прикроватные процедуры — 24%, на мониторинг пациентов — 18%, на хирургическую и процедурную помощь — 12%. Готовые жидкие форматы составляют примерно 55–65% стоимости закупок в мире, а на четырёх–шести крупнейших поставщиков, по оценке, приходится 70–80% глобальных закупок. Прикроватные контрольные материалы в первичной помощи и общественном здравоохранении, по прогнозу, будут расти быстрее — на 9–11% в год.\n\nРост могут сдерживать ограниченные поставки сыворотки и плазмы человека, различия в регистрации и сертификации между регионами, а также ценовое давление со стороны больничных объединений и национальных тендеров. Небольшим поставщикам мешают барьеры входа, связанные с валидацией продукции и надёжным снабжением биологическим сырьём.\n\nБазовый сценарий предполагает дальнейшее расширение скрининга диабета и постепенный рост прикроватного тестирования. При среднегодовом темпе 7% расчётный индекс рынка в 2035 году составит около 197 при значении 100 в 2025 году; в самой статье подчёркнуто, что это условный расчёт по сложному проценту, а не опубликованная оценка размера рынка. Отчёт является платным коммерческим продуктом, а его цифры — прогнозами, а не клиническими данными.",
-    "en": "The analytics platform IndexBox, in a report dated 28 December 2026, projects that global demand for control solutions used to verify fasting glucose will grow by 6–8% a year through 2035. The forecast links this growth to wider diabetes screening, tighter quality requirements in laboratories, and a rising number of tests in clinics and point-of-care settings.\n\nThe market covers standardized materials and systems used to check the accuracy and repeatability of fasting glucose measurements, including control materials, consumables, integrated systems, spare parts and servicing. Test strips and glucose meters used for personal home self-monitoring are not included.\n\nBy estimated share of demand, clinical diagnostics accounts for 34%, laboratory and bedside procedures 24%, patient monitoring 18%, and surgical and procedural care 12%. Ready-to-use liquid formats make up roughly 55–65% of worldwide purchase value, and four to six leading suppliers are estimated to hold 70–80% of global purchases. Bedside control materials used in primary care and public health are expected to grow faster, at 9–11% a year.\n\nGrowth could be held back by limited supply of human serum and plasma, differing registration and certification rules between regions, and price pressure from hospital groups and national tenders. Smaller suppliers face entry barriers tied to product validation and reliable sourcing of biological raw materials.\n\nThe base case assumes that diabetes screening keeps expanding and that bedside testing grows gradually. At an average annual rate of 7%, the article's illustrative calculation puts the 2035 market index at about 197, with 2025 set at 100; the article stresses that this is a compound-growth scenario, not a published estimate of market size. The report is a paid commercial product, and its figures are forecasts rather than clinical findings.",
-    "kk": "IndexBox аналитикалық платформасы 2026 жылғы 28 желтоқсандағы есебінде ашқарын глюкозаны тексеруге арналған бақылау ерітінділеріне әлемдік сұраныстың 2035 жылға дейін жылына 6–8% өсетінін болжайды. Болжам бұл өсімді диабетке скринингтің кеңеюімен, зертханалардағы сапа талаптарының күшеюімен және клиникалар мен емдеу пункттеріндегі тестілер санының артуымен байланыстырады.\n\nНарыққа ашқарын глюкоза өлшемдерінің дәлдігі мен қайталанғыштығын тексеруге арналған стандартталған материалдар мен жүйелер кіреді: бақылау материалдары, шығыс материалдар, интеграцияланған жүйелер, қосалқы бөлшектер және қызмет көрсету. Үйде өзін-өзі бақылауға арналған тест-жолақтар мен глюкометрлер бұл көрсеткішке кірмейді.\n\nЕсепте көрсетілгендей, сұраныстың 34%-ы клиникалық диагностикаға, 24%-ы зертханалық және төсек жанындағы процедураларға, 18%-ы науқастарды бақылауға, 12%-ы хирургиялық және процедуралық көмекке тиесілі деп бағаланады. Дайын сұйық форматтар әлемдік сатып алу құнының шамамен 55–65%-ын құрайды, ал ең ірі төрт–алты жеткізушіге жаһандық сатып алулардың шамамен 70–80%-ы тиесілі деп бағаланады. Бастапқы көмек пен қоғамдық денсаулық сақтаудағы төсек жанындағы бақылау материалдары жылына 9–11% өсіп, басқаларға қарағанда жылдамырақ дамиды деп күтілуде.\n\nӨсуге адам сарысуы мен плазмасының шектеулі қоры, аймақтар арасындағы тіркеу және сертификаттау ережелерінің айырмашылығы, сондай-ақ аурухана бірлестіктері мен ұлттық тендерлердің баға қысымы кедергі болуы мүмкін. Шағын жеткізушілер валидацияға және биологиялық шикізатты сенімді көздеуге байланысты кіру кедергілеріне тап болады.\n\nБазалық сценарий диабетке скринингтің одан әрі кеңеюін және төсек жанындағы тестілеудің біртіндеп өсуін болжайды. Жылдық орташа 7% қарқынмен есептегенде, мақаладағы шартты есеп бойынша 2035 жылғы нарық индексі 2025 жылғы 100 деңгейіне қарсы шамамен 197 болады; мақалада бұл күрделі пайыз бойынша есеп екені, жарияланған нарық көлемінің бағасы емес екені атап өтілген. Есеп — ақылы коммерциялық өнім, ал оның сандары клиникалық нәтижелер емес, болжамдар.",
-    "de": "Die Analyseplattform IndexBox prognostiziert in einem Bericht vom 28. Dezember 2026, dass die weltweite Nachfrage nach Kontrolllösungen zur Überprüfung der Nüchternglukose bis 2035 jährlich um 6–8 % steigen wird. Die Prognose führt dieses Wachstum auf den Ausbau des Diabetes-Screenings, strengere Qualitätsanforderungen in Laboren und eine wachsende Zahl von Tests in Kliniken und Versorgungseinrichtungen vor Ort zurück.\n\nErfasst werden standardisierte Materialien und Systeme, mit denen sich Genauigkeit und Reproduzierbarkeit von Nüchternglukosemessungen prüfen lassen, darunter Kontrollmaterialien, Verbrauchsmaterialien, integrierte Systeme, Ersatzteile und Wartung. Teststreifen und Blutzuckermessgeräte für die private Selbstkontrolle zu Hause gehören nicht dazu.\n\nNach geschätzten Anteilen entfallen 34 % der Nachfrage auf die klinische Diagnostik, 24 % auf Labor- und patientennahe Verfahren, 18 % auf die Patientenüberwachung und 12 % auf chirurgische und prozedurale Versorgung. Gebrauchsfertige flüssige Formate machen weltweit rund 55–65 % des Einkaufswerts aus; auf vier bis sechs führende Anbieter entfallen Schätzungen zufolge 70–80 % der globalen Einkäufe. Patientennahe Kontrollmaterialien in der Primärversorgung und im öffentlichen Gesundheitswesen sollen schneller wachsen, um 9–11 % pro Jahr.\n\nDas Wachstum könnten die begrenzte Verfügbarkeit von humanem Serum und Plasma, unterschiedliche Zulassungs- und Zertifizierungsregeln zwischen den Regionen sowie Preisdruck durch Klinikverbünde und nationale Ausschreibungen bremsen. Kleinere Anbieter stehen vor Markteintrittshürden, die mit Validierung und der verlässlichen Beschaffung biologischer Rohstoffe zusammenhängen.\n\nDas Basisszenario geht von einer weiteren Ausweitung des Diabetes-Screenings und einem schrittweisen Anstieg der patientennahen Tests aus. Bei 7 % jährlichem Wachstum ergibt die Modellrechnung des Artikels einen Indexwert von rund 197 für 2035, wobei 2025 = 100 gesetzt ist; der Artikel betont, dass es sich um eine Zinseszins-Rechnung und nicht um eine veröffentlichte Schätzung der Marktgröße handelt. Der Bericht ist ein kostenpflichtiges kommerzielles Produkt, seine Zahlen sind Prognosen und keine klinischen Befunde.",
-    "es": "La plataforma de análisis IndexBox prevé, en un informe del 28 de diciembre de 2026, que la demanda mundial de soluciones de control para verificar la glucosa en ayunas crecerá un 6–8 % anual hasta 2035. La previsión vincula ese crecimiento con la ampliación del cribado de diabetes, normas de calidad más estrictas en los laboratorios y un mayor número de pruebas en clínicas y centros de atención cercana al paciente.\n\nEl mercado abarca materiales y sistemas estandarizados para comprobar la exactitud y la repetibilidad de las mediciones de glucosa en ayunas: materiales de control, consumibles, sistemas integrados, piezas de repuesto y servicio técnico. Las tiras reactivas y los glucómetros de autocontrol doméstico no están incluidos.\n\nSegún las estimaciones del informe, la demanda se reparte así: diagnóstico clínico 34 %, procedimientos de laboratorio y cabecera del paciente 24 %, monitorización de pacientes 18 % y atención quirúrgica y de procedimientos 12 %. Los formatos líquidos listos para usar representan alrededor del 55–65 % del valor de compra mundial, y entre cuatro y seis grandes proveedores acumularían, según la estimación, el 70–80 % de las compras globales. Se prevé que los materiales de control para pruebas en cabecera en atención primaria y salud pública crezcan más rápido, un 9–11 % anual.\n\nEl crecimiento podría verse frenado por la oferta limitada de suero y plasma humanos, las diferencias regionales en registro y certificación, y la presión sobre los precios de los grupos hospitalarios y las licitaciones nacionales. Los proveedores pequeños enfrentan barreras de entrada vinculadas a la validación y al suministro fiable de materias primas biológicas.\n\nEl escenario base supone que el cribado de diabetes seguirá ampliándose y que las pruebas en cabecera crecerán de forma gradual. Con un ritmo medio anual del 7 %, el cálculo ilustrativo del artículo sitúa el índice del mercado en 2035 en unos 197, con 2025 como 100; el texto aclara que se trata de un escenario de interés compuesto y no de una estimación publicada del tamaño del mercado. El informe es un producto comercial de pago, y sus cifras son previsiones, no hallazgos clínicos."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Прогнозируемый годовой рост мирового спроса до 2035 года",
-      "en": "Projected annual growth in global demand through 2035",
-      "kk": "2035 жылға дейін әлемдік сұраныстың болжамды жылдық өсуі",
-      "de": "Prognostiziertes jährliches Wachstum der weltweiten Nachfrage bis 2035",
-      "es": "Crecimiento anual previsto de la demanda mundial hasta 2035"
-     },
-     "v": {
-      "ru": "6–8% в год",
-      "en": "6–8% per year",
-      "kk": "жылына 6–8%",
-      "de": "6–8 % pro Jahr",
-      "es": "6–8 % anual"
-     }
-    },
-    {
-     "k": {
-      "ru": "Прогнозируемый рост прикроватного контроля в первичной помощи и общественном здравоохранении",
-      "en": "Projected growth of bedside control materials in primary care and public health",
-      "kk": "Бастапқы көмек пен қоғамдық денсаулық сақтаудағы төсек жанындағы бақылау материалдарының болжамды өсуі",
-      "de": "Prognostiziertes Wachstum patientennaher Kontrollmaterialien in Primärversorgung und öffentlichem Gesundheitswesen",
-      "es": "Crecimiento previsto de los materiales de control en cabecera en atención primaria y salud pública"
-     },
-     "v": {
-      "ru": "9–11% в год",
-      "en": "9–11% per year",
-      "kk": "жылына 9–11%",
-      "de": "9–11 % pro Jahr",
-      "es": "9–11 % anual"
-     }
-    }
-   ]
-  },
-  {
-   "id": "n5wMz9vYz01",
-   "cat": "access",
-   "stage": "report",
-   "date": "2026-12-28",
-   "added": "2026-12-29T09:41:18.517Z",
-   "title": {
-    "ru": "Пакистан: не хватает только одной марки инсулина, а не всех",
-    "en": "Pakistan Says Only One Insulin Brand Is Missing, Not All of Them",
-    "kk": "Пакистан: инсулиннің барлық түрі емес, тек бір маркасы жетіспейді",
-    "de": "Pakistan: Nur eine Insulinmarke fehlt, nicht alle",
-    "es": "Pakistán afirma que solo falta una marca de insulina, no todas"
-   },
-   "text": {
-    "ru": "Власти заявили, что дефицит касается одной марки инсулина, а не всех препаратов.",
-    "en": "Authorities said the shortage affects one insulin brand rather than all of them.",
-    "kk": "Билік тапшылық инсулиннің барлық маркаларына емес, тек бір маркасына қатысты екенін мәлімдеді.",
-    "de": "Die Behörden erklärten, der Engpass betreffe eine Insulinmarke und nicht alle.",
-    "es": "Las autoridades afirmaron que la escasez afecta a una marca de insulina y no a todas."
-   },
-   "url": "https://www.techjuice.pk/pakistan-apidra-insulin-shortage-ministry-response/",
-   "src": "TechJuice",
-   "photoQuery": "insulin vials pharmacy shelf",
-   "local": true,
-   "photoTried": true,
-   "body": {
-    "ru": "Минздрав Пакистана опроверг сообщения о масштабной нехватке инсулина и заявил, что проблема касается только одной марки. Официальный представитель ведомства Саджид Шах подтвердил, что Apidra (инсулин глулизин) производства Sanofi недоступна из-за ограничений поставок на международном уровне. Опровержение последовало за публикациями в соцсетях, где утверждалось, что дефицит угрожает жизни пациентов с диабетом 1 типа по всей стране.\n\nApidra исчезла из аптек, а регулятор лекарств DRAP поддерживает позицию министерства. По имеющимся данным, Sanofi в настоящее время не поставляет препарат своему дистрибьютору в Пакистане.\n\nЧиновники указывают на два быстродействующих аналога: NovoRapid (инсулин аспарт, Novo Nordisk) и Humalog (инсулин лизпро, Eli Lilly), которые, по их словам, доступны по всей стране. Остальные основные классы инсулина, как сообщается, полностью доступны. Пациентам, использующим Apidra, рекомендовано не менять препарат без консультации с лечащим врачом, поскольку переход на другой инсулин требует точного подбора дозы и наблюдения.\n\nПо данным Международной диабетической федерации, в Пакистане около 34 миллионов человек живут с диабетом, что является третьим показателем в мире после Индии и Китая. Эксперты считают, что только местное производство может стать надежным долгосрочным решением, поскольку перебои возникают примерно каждые несколько месяцев с 2023 года.\n\nВ тексте не указано, когда поставки Apidra возобновятся.",
-    "en": "Pakistan's health ministry has rejected reports of a nationwide insulin shortage, saying that only one brand is affected. Ministry spokesperson Sajid Shah confirmed that Apidra (insulin glulisine), made by Sanofi, is unavailable because of international supply limits. The denial followed social media posts claiming that the shortage endangers people with Type 1 diabetes across the country.\n\nApidra is no longer found in pharmacies, and the drug regulator DRAP backs the ministry's position. Sanofi is reportedly not currently delivering the product to its distributor in Pakistan.\n\nOfficials point to two rapid-acting alternatives: NovoRapid (insulin aspart, from Novo Nordisk) and Humalog (insulin lispro, from Eli Lilly), which they say are available nationwide. The other main insulin classes are also reported as fully accessible. Patients using Apidra are advised not to change products without consulting their healthcare provider, because switching insulin requires precise dose adjustment and close monitoring.\n\nAccording to the International Diabetes Federation, about 34 million people live with diabetes in Pakistan, the third-highest total in the world after India and China. Experts believe local manufacturing is the only reliable long-term fix, as shortages have recurred roughly every few months since 2023.\n\nThe article does not say when Apidra supplies will resume.",
-    "kk": "Пакистанның денсаулық сақтау министрлігі ел бойынша инсулин тапшылығы туралы хабарларды жоққа шығарып, мәселенің тек бір маркаға қатысты екенін айтты. Министрлік өкілі Сажид Шах Sanofi өндірген Apidra (инсулин глулизин) халықаралық жеткізу шектеулеріне байланысты қолжетімсіз екенін растады. Жоққа шығару әлеуметтік желідегі хабарлардан кейін жасалды; онда тапшылықтың елдегі 1-типті қант диабеті бар адамдардың өміріне қауіп төндіретіні айтылған.\n\nApidra дәріханаларда жоқ, ал дәрілік заттарды реттейтін DRAP органы министрлік ұстанымын қолдайды. Хабарлар бойынша, Sanofi қазіргі уақытта препаратты Пакистандағы дистрибьюторына жеткізбей отыр.\n\nШенеуніктер екі жылдам әсер ететін баламаны атайды: NovoRapid (инсулин аспарт, Novo Nordisk) және Humalog (инсулин лизпро, Eli Lilly). Олар ел бойынша қолжетімді деп мәлімделеді. Инсулиннің басқа негізгі түрлері де толық қолжетімді екені айтылады. Apidra қолданатын науқастарға емдеуші дәрігеріне кеңеспей препаратты ауыстырмау ұсынылады, өйткені басқа инсулинге көшу дозаны дәл таңдауды және мұқият бақылауды қажет етеді.\n\nХалықаралық диабет федерациясының деректері бойынша, Пакистанда шамамен 34 миллион адам қант диабетімен өмір сүреді. Бұл көрсеткіш бойынша ел әлемде Үндістан мен Қытайдан кейінгі үшінші орында. Сарапшылардың пікірінше, тек жергілікті өндіріс ұзақ мерзімді сенімді шешім бола алады, себебі 2023 жылдан бері тапшылық шамамен әр бірнеше айда қайталанып отыр.\n\nМәтінде Apidra жеткізілімі қашан қалпына келетіні көрсетілмеген.",
-    "de": "Das pakistanische Gesundheitsministerium hat Berichte über einen landesweiten Insulinmangel zurückgewiesen und erklärt, nur eine Marke sei betroffen. Ministeriumssprecher Sajid Shah bestätigte, dass Apidra (Insulin glulisin) des Herstellers Sanofi wegen internationaler Lieferbeschränkungen nicht erhältlich ist. Die Klarstellung folgte auf Beiträge in sozialen Medien, die behaupteten, der Mangel gefährde Menschen mit Typ-1-Diabetes im ganzen Land.\n\nApidra ist in Apotheken nicht mehr zu finden, und die Arzneimittelbehörde DRAP unterstützt die Position des Ministeriums. Sanofi liefert das Präparat laut Berichten derzeit nicht an seinen Vertriebspartner in Pakistan.\n\nAls Alternativen nennen die Behörden die schnell wirkenden Analoga NovoRapid (Insulin aspart, Novo Nordisk) und Humalog (Insulin lispro, Eli Lilly), die landesweit verfügbar seien. Auch alle anderen wichtigen Insulinklassen seien vollständig zugänglich. Patienten, die Apidra verwenden, sollen vor einem Wechsel mit ihrer behandelnden Fachkraft sprechen, denn eine Umstellung erfordert eine genaue Dosisanpassung und engmaschige Kontrolle.\n\nLaut Internationaler Diabetes Föderation leben in Pakistan rund 34 Millionen Menschen mit Diabetes, womit das Land weltweit an dritter Stelle hinter Indien und China steht. Experten halten die heimische Produktion für die einzig verlässliche langfristige Lösung, da Engpässe seit 2023 etwa alle paar Monate auftreten.\n\nDer Text nennt keinen Termin, bis zu dem die Apidra-Lieferungen wieder aufgenommen werden.",
-    "es": "El Ministerio de Salud de Pakistán ha rechazado los informes sobre una escasez de insulina en todo el país y afirma que solo afecta a una marca. El portavoz ministerial Sajid Shah confirmó que Apidra (insulina glulisina), fabricada por Sanofi, no está disponible por limitaciones de suministro internacionales. La aclaración llegó tras publicaciones en redes sociales que afirmaban que la escasez pone en riesgo a pacientes con diabetes tipo 1 en todo el país.\n\nApidra ya no aparece en las farmacias, y el regulador de medicamentos DRAP respalda la postura del ministerio. Según los informes, Sanofi no está entregando actualmente el producto a su distribuidor en Pakistán.\n\nLas autoridades señalan como alternativas dos análogos de acción rápida: NovoRapid (insulina aspart, de Novo Nordisk) y Humalog (insulina lispro, de Eli Lilly), que, según dicen, están disponibles en todo el país. También se indica que el resto de las principales clases de insulina son plenamente accesibles. A quienes usan Apidra se les pide que consulten a su profesional sanitario antes de cambiar de producto, ya que pasar a otra insulina requiere un ajuste preciso de la dosis y un seguimiento estrecho.\n\nSegún la Federación Internacional de Diabetes, unas 34 millones de personas viven con diabetes en Pakistán, la tercera cifra más alta del mundo tras India y China. Los expertos consideran que la fabricación local es la única solución fiable a largo plazo, ya que las escaseces se repiten aproximadamente cada pocos meses desde 2023.\n\nEl texto no indica cuándo se reanudarán los suministros de Apidra."
-   },
-   "facts": [
-    {
-     "k": {
-      "ru": "Людей с диабетом в Пакистане",
-      "en": "People with diabetes in Pakistan",
-      "kk": "Пакистандағы қант диабеті бар адамдар",
-      "de": "Menschen mit Diabetes in Pakistan",
-      "es": "Personas con diabetes en Pakistán"
-     },
-     "v": {
-      "ru": "около 34 миллионов (по данным IDF, третье место в мире после Индии и Китая)",
-      "en": "about 34 million (IDF; third-highest worldwide after India and China)",
-      "kk": "шамамен 34 миллион (IDF деректері; әлемде Үндістан мен Қытайдан кейінгі үшінші орын)",
-      "de": "rund 34 Millionen (IDF; weltweit Platz drei nach Indien und China)",
-      "es": "unos 34 millones (FID; tercera cifra mundial tras India y China)"
-     }
-    }
-   ]
-  },
-  {
    "id": "cure-katie-beth-hand",
    "cat": "cure",
    "stage": "results",
@@ -3068,6 +3122,24 @@ const DIA_NEWS={
   }
  ],
  "seen": [
+  "https://dknews.kz/ru/v-strane/415515-besplatnye-lekarstva-v-kazahstane-s-1-yanvarya-chto",
+  "бесплатные лекарства в казахстане с 1 января что изменилось для пациентов с диабетом и хроническими заболеваниями",
+  "free medicines in kazakhstan from january 1 what changes for people with diabetes and chronic diseases",
+  "https://bioengineer.org/diabetes-stem-cell-therapies-may-need-more-than-replacement/",
+  "стволовые терапии диабета могут потребовать большего чем замена клеток",
+  "diabetes stem cell therapies may need more than replacement",
+  "https://medicaldialogues.in/mdtv/oncology/videos/scientists-explore-connection-between-long-term-prediabetes-and-pancreatic-cancer-186353",
+  "длительный преддиабет может быть связан с повышенным риском рака поджелудочной железы исследование",
+  "long term prediabetes may be linked to higher pancreatic cancer risk study",
+  "https://scientificrussia.ru/articles/regularnoe-upotreblenie-orehov-snizaet-riska-razvitia-diabeta-vtorogo-tipa",
+  "регулярное употребление орехов связано со снижением риска диабета 2 типа",
+  "regular nut consumption linked to lower risk of type 2 diabetes",
+  "https://www.mindbodygreen.com/articles/study-of-480000-adults-found-this-hidden-diabetes-risk-factor-you-should-know",
+  "14 летнее исследование один тип телосложения связан с риском диабета в 3 5 раза выше",
+  "14 year study finds one body type had 3 5 times higher diabetes risk",
+  "https://bioengineer.org/review-finds-metrnl-protects-diabetic-hearts-in-animal-studies/",
+  "metrnl защищает сердце при диабете в экспериментах на животных",
+  "metrnl protects diabetic hearts in animal studies",
   "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
   "популярный препарат от диабета снижает воспаление что может защищать сердце",
   "popular diabetes drug shown to lower inflammation which may protect the heart",
@@ -3083,6 +3155,18 @@ const DIA_NEWS={
   "https://bioengineer.org/blood-cell-indices-track-gestational-diabetes-risk-but-added-value-remains-unclear/",
   "показатели клеток крови отражают риск гестационного диабета но его дополнительная ценность неясна",
   "blood cell indices track gestational diabetes risk but added value remains unclear",
+  "https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-pieaugusajiem-ar-1-tipa-diabetu-kompenses-75-no-glikozes-sensoru-summas.a677276/",
+  "взрослым с диабетом 1 типа компенсируют 75 стоимости датчиков глюкозы",
+  "adults with type 1 diabetes to get 75 of glucose sensor costs covered",
+  "https://my.ua/news/cluster/2026-12-30-poriadok-uprazhnenii-mozhet-vliiat-na-sakhar-v-krovi-pri-diabete",
+  "порядок упражнений может влиять на уровень сахара в крови при диабете",
+  "order of exercises may affect blood sugar in diabetes",
+  "https://bioengineer.org/older-adults-describe-care-beyond-the-wound-in-diabetes-ulcer-study/",
+  "пожилые пациенты о уходе который выходит за рамки лечения раны при диабетических язвах",
+  "older adults describe care beyond the wound in diabetic ulcer study",
+  "https://science.mail.ru/news/63607-menopauza-usilivaet-insulinorezistentnost/",
+  "менопауза усиливает инсулинорезистентность риски для женщин",
+  "menopause intensifies insulin resistance risks for women",
   "https://www.rosbalt.ru/news/2026-12-30/ne-vydayut-datchiki-dlya-kontrolya-glyukozy-kuda-obraschatsya-patsientu-5771610",
   "не выдают датчики для контроля глюкозы куда обращаться пациенту",
   "glucose sensors not being issued where patients should turn",
@@ -3140,6 +3224,24 @@ const DIA_NEWS={
   "https://informeia.com/regenix-diabetes-drugs-2026/",
   "10 миллионов скринингов в ченнаи запущены четыре препарата от диабета",
   "1 crore screenings four diabetes drugs launched in chennai",
+  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
+  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
+  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
+  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
+  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
+  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
+  "https://investors.vrtx.com/node/35101/pdf",
+  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
+  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
+  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
+  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
+  "islet transplants with tegoprubart all 12 participants are living without insulin",
+  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
+  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
+  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
+  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
+  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
+  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://thepharma.media/news/44295-moz-rozyasnilo-kriteriyi-vstanovlennya-invalidnosti-pri-cukrovomu-diabeti-29122026",
   "минздрав разъяснил критерии установления инвалидности при сахарном диабете",
   "ministry of health explains criteria for disability status in diabetes",
@@ -3170,24 +3272,6 @@ const DIA_NEWS={
   "https://www.techjuice.pk/pakistan-apidra-insulin-shortage-ministry-response/",
   "пакистан не хватает только одной марки инсулина а не всех",
   "pakistan says only one insulin brand is missing not all of them",
-  "https://t1dexchange.org/articles/katie-beth-hand-eledon-islet-cell-transplant-study",
-  "251 день без инсулина история кэти бет хэнд пациентки 9 в исследовании тегопрубарта",
-  "251 days without insulin the story of katie beth hand patient no 9 in the tegoprubart trial",
-  "https://www.biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
-  "островки работают 14 месяцев без иммуносупрессии генно модифицированные клетки sana обходят иммунитет",
-  "islets working for 14 months without immunosuppression sana s gene edited cells evade the immune system",
-  "https://investors.vrtx.com/node/35101/pdf",
-  "островки из стволовых клеток vertex 10 из 12 пациентов без инсулина следующая версия подойдёт для любой группы крови",
-  "vertex s stem cell islets 10 of 12 patients off insulin and the next version is designed for any blood type",
-  "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine/",
-  "пересадка островковых клеток с тегопрубартом все 12 участников живут без инсулина",
-  "islet transplants with tegoprubart all 12 participants are living without insulin",
-  "https://stanfordhealthcare.org/stanford-health-care-now/2026/first-of-its-kind-allogeneic-islet-cell-transplant.html",
-  "стэнфорд островки и костный мозг от одного донора шаг к пересадке без пожизненных лекарств",
-  "stanford islets and bone marrow from one donor a step toward transplants without lifelong drugs",
-  "https://www.cell.com/cell/fulltext/S0092-8674(24)01022-5",
-  "островки из собственных клеток пациентки в китае женщина больше года живёт без инсулина",
-  "islets grown from the patient s own cells a woman in china has lived without insulin for over a year",
   "https://bioengineer.org/italian-diabetes-cohort-reports-lower-five-year-mortality-rate/",
   "итальянская когорта пациентов с диабетом сообщает о более низкой пятилетней смертности",
   "italian diabetes cohort reports lower five year mortality rate",
@@ -3360,7 +3444,6 @@ const DIA_NEWS={
   "https://www.breakthrought1d.org/news-and-updates/protect-insulin-you-make-after-diagnosis/",
   "можно ли защитить инсулин который организм ещё вырабатывает после диагноза диабета 1 типа",
   "can we protect the insulin you still make after a t1d diagnosis",
-  "https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-pieaugusajiem-ar-1-tipa-diabetu-kompenses-75-no-glikozes-sensoru-summas.a677276/",
   "взрослым пациентам с диабетом 1 типа в латвии будут компенсировать 75 стоимости датчиков глюкозы",
   "adults with type 1 diabetes in latvia to get 75 of glucose sensor costs reimbursed",
   "http://ldpr.ru/event/darya-golubeva-detyam-s-diabetom-dolzhny-razreshit-sdavat-ekzameny-s-sensorami-monitoringa-glyukozy/",
@@ -4538,36 +4621,7 @@ const DIA_NEWS={
   "при диабете несколько коротких пятиминутных прогулок полезнее одной долгой",
   "for diabetes frequent five minute walks beat one long walk",
   "https://bioengineer.org/high-frailty-rates-identified-in-older-indian-patients-with-diabetes/",
-  "в исследовании выявлена высокая частота старческой немощи у пожилых индийских пациентов с диабетом",
-  "high frailty rates identified in older indian patients with diabetes",
-  "https://bioengineer.org/hong-kong-study-establishes-valuation-function-for-diabetes-quality-of-life-instrument/",
-  "гонконгское исследование определило функцию оценки для инструмента качества жизни при диабете",
-  "hong kong study establishes valuation function for diabetes quality of life instrument",
-  "https://thepharma.media/pacijentu/43856-cukrovii-diabet-yaka-dopomoga-dostupna-za-programoyu-medicnix-garantii-ta-programoyu-dostupni-liki-18112026",
-  "какая помощь доступна при диабете по программе медицинских гарантий и программе доступные лекарства",
-  "what help is available for diabetes under the medical guarantees programme and the affordable medicines programme",
-  "https://top68.ru/news/health/2026-11-18/dopolnitelnye-preparaty-dlya-diabetikov-postupyat-v-apteki-v-blizhayshee-vremya-352105",
-  "дополнительные препараты для диабетиков поступят в аптеки в ближайшее время",
-  "additional diabetes medicines to reach pharmacies soon",
-  "https://badgerherald.com/news/science-news/2026/11/18/uw-researchers-target-cells-at-the-root-of-diabetes/",
-  "исследователи университета висконсина нацелились на клетки лежащие в основе диабета",
-  "uw researchers target cells at the root of diabetes",
-  "https://bioengineer.org/experimental-models-offer-critical-insights-into-multifactorial-diabetes-pathophysiology/",
-  "экспериментальные модели дают важные сведения о многофакторной патофизиологии диабета",
-  "experimental models offer critical insights into multifactorial diabetes pathophysiology",
-  "https://egov-buryatia.ru/minzdrav/press_center/news/detail.php?ID=211105",
-  "в бурятии обсудили вопросы борьбы с диабетом",
-  "buryatia discusses ways to fight diabetes",
-  "https://1tulatv.ru/novosti/300836-endokrinolog-rasskazal-pochemu-diabet-stali-chashche-vyyavlyat-u-yunyh-tulyakov.html",
-  "эндокринолог объяснил почему диабет стали чаще выявлять у юных туляков",
-  "endocrinologist explains why diabetes is being detected more often in young tula residents",
-  "https://cardiovascularbusiness.com/topics/healthcare-management/healthcare-policy/fda-clears-minimeds-tubeless-insulin-pump",
-  "fda разрешило безтрубочную инсулиновую помпу minimed",
-  "fda clears minimed s tubeless insulin pump",
-  "https://scitechdaily.com/fda-approves-breakthrough-treatment-that-helps-children-with-type-1-diabetes-keep-producing-insulin/",
-  "fda одобрило прорывной препарат помогающий детям с диабетом 1 типа сохранять выработку инсулина",
-  "fda approves breakthrough treatment that helps children with type 1 diabetes keep producing insulin",
-  "https://health.yahoo.com/conditions/endocrine/diabetes/articles/italian-diabetes-study-links-quitting-085700327.html"
+  "в исследовании выявлена высокая частота старческой немощи у пожилых индийских пациентов с диабетом"
  ],
  "stats": {
   "year": "2024–2025",
